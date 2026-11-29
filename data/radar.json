@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-29 14:39:30 UTC",
+ "updated_at": "2026-11-29 23:25:52 UTC",
  "ideas": {
   "cat-water-fountain": {
    "youtube": {
@@ -1323,8 +1323,8 @@
   "red-light-wand": {
    "youtube": {
     "keyword": "red light therapy wand",
-    "shorts_found": 28,
-    "median_views_top10": 17000,
+    "shorts_found": 31,
+    "median_views_top10": 7200,
     "max_views": 81000,
     "over_100k": 0,
     "over_1m": 0,
@@ -1335,24 +1335,24 @@
       "url": "https://www.youtube.com/shorts/kRtbiDYc0-M"
      },
      {
-      "title": "DOES IT WORK? ? Dr Shelby Review Usuie Red Light Therapy Wand",
-      "views": 31000,
-      "url": "https://www.youtube.com/shorts/f8wPCD_cPRg"
-     },
-     {
       "title": "Using  the Sola Wave Wand Red Light Therapy & the Activating Serum #solawavewand #shorts",
       "views": 30000,
       "url": "https://www.youtube.com/shorts/T-6rB7NqWs0"
      },
      {
-      "title": "3 things about red light therapy that you probably didn't know #shorts",
-      "views": 27000,
-      "url": "https://www.youtube.com/shorts/YG-svcr1u8c"
-     },
-     {
       "title": "Which red light therapy wand benefits are you most excited about? ✨ #solawavewand #solawave",
       "views": 24000,
       "url": "https://www.youtube.com/shorts/g0E7ZIQa5Qk"
+     },
+     {
+      "title": "Red Light Therapy Face Wand - What Each Color's Function Is #skincare #redlighttherapy",
+      "views": 10000,
+      "url": "https://www.youtube.com/shorts/GiyBgEH85uw"
+     },
+     {
+      "title": "Red light therapy facial wand from Vanilla🫶 #skincare #darkspots #texturedskin #facialwand",
+      "views": 7500,
+      "url": "https://www.youtube.com/shorts/8pptsTTIIZA"
      }
     ],
     "status": "LIVE"
@@ -1361,89 +1361,94 @@
    "trends_status": "LIVE",
    "market": {
     "score": 71,
-    "video_score": 61,
-    "trend_score": 85,
+    "video_score": 51,
+    "trend_score": 100,
     "crowding": "baja",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 17K vistas (el mayor, 81K)",
+     "Shorts: los 10 más vistos tienen una mediana de 7K vistas (el mayor, 81K)",
      "Competencia baja: casi nadie pasa el millón de vistas todavía",
-     "Google (EE. UU.): sube +24% en las últimas 4 semanas vs las 12 anteriores"
+     "Google (EE. UU.): sube +48% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-11-27 15:42:43 UTC",
+   "measured_at": "2026-11-29 23:25:29 UTC",
    "trends": {
-    "momentum_pct": 23.9,
+    "momentum_pct": 47.5,
     "low_volume": false,
-    "peak_ratio": 0.44,
-    "mean_recent": 44.0
+    "peak_ratio": 0.52,
+    "mean_recent": 51.8
    },
    "trends_series": [
-    70,
-    69,
-    73,
-    68,
-    79,
+    71,
+    71,
+    71,
+    84,
     53,
     47,
+    42,
     41,
-    43,
     39,
-    36,
-    36,
-    34,
-    35,
-    36,
-    36,
-    32,
-    35,
-    35,
     38,
+    36,
+    35,
+    32,
     37,
     36,
+    34,
     33,
-    40,
-    49,
-    54
+    35,
+    39,
+    36,
+    34,
+    34,
+    38,
+    47,
+    51,
+    71
    ],
-   "trends_at": "2026-11-24 16:34 UTC",
+   "trends_at": "2026-11-29 23:25:17 UTC",
    "rising": [
     {
+     "query": "nuvio red light therapy",
+     "growth": "Breakout"
+    },
+    {
+     "query": "gum revive red light therapy reviews",
+     "growth": "+3,000%"
+    },
+    {
+     "query": "wavytalk red light therapy mask",
+     "growth": "+1,200%"
+    },
+    {
+     "query": "shark depuffi",
+     "growth": "+1,050%"
+    },
+    {
      "query": "clara red light therapy mask",
-     "growth": "+1,400%"
+     "growth": "+900%"
     },
     {
-     "query": "ihome red light therapy mask",
-     "growth": "+600%"
-    },
-    {
-     "query": "megelin red light therapy",
-     "growth": "+500%"
-    },
-    {
-     "query": "red light therapy mat",
-     "growth": "+250%"
-    },
-    {
-     "query": "red light panel",
-     "growth": "+250%"
-    },
-    {
-     "query": "red light panel therapy",
-     "growth": "+250%"
+     "query": "red light therapy shower head",
+     "growth": "+800%"
     }
    ],
-   "rising_at": "2026-11-24 16:34:52 UTC"
+   "rising_at": "2026-11-29 23:25:29 UTC"
   },
   "scalp-massager": {
    "youtube": {
     "keyword": "electric scalp massager",
-    "shorts_found": 30,
-    "median_views_top10": 1030500,
-    "max_views": 27000000,
-    "over_100k": 15,
-    "over_1m": 5,
+    "shorts_found": 29,
+    "median_views_top10": 1600000,
+    "max_views": 52000000,
+    "over_100k": 13,
+    "over_1m": 7,
     "top": [
+     {
+      "title": "📦Order yours from the link in our Bio #shorts",
+      "views": 52000000,
+      "url": "https://www.youtube.com/shorts/sgTH-M5sgpI"
+     },
      {
       "title": "This Hair Massager Is Surprisingly Satisfying 😍✨ #Shorts",
       "views": 27000000,
@@ -1463,11 +1468,6 @@
       "title": "Testing an Electric Head Massager from Amazon!",
       "views": 1600000,
       "url": "https://www.youtube.com/shorts/RVkzbtZB2NU"
-     },
-     {
-      "title": "Meesho Scalp Massager #meesho #scalpmassager #shorts #youtubeshorts #hairgrowth #meeshofinds",
-      "views": 1400000,
-      "url": "https://www.youtube.com/shorts/d-vOUDEo_M0"
      }
     ],
     "status": "LIVE"
@@ -1475,72 +1475,72 @@
    "youtube_status": "LIVE",
    "trends_status": "LIVE",
    "market": {
-    "score": 61,
+    "score": 71,
     "video_score": 100,
-    "trend_score": 40,
+    "trend_score": 65,
     "crowding": "alta",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 1M vistas (el mayor, 27M)",
-     "Competencia alta: 5 Shorts pasan el millón de vistas",
-     "Google (EE. UU.): baja -17% en las últimas 4 semanas vs las 12 anteriores"
+     "Shorts: los 10 más vistos tienen una mediana de 1.6M vistas (el mayor, 52M)",
+     "Competencia alta: 7 Shorts pasan el millón de vistas",
+     "Google (EE. UU.): estable -8% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-11-27 15:42:47 UTC",
+   "measured_at": "2026-11-29 23:25:37 UTC",
    "trends": {
-    "momentum_pct": -17.2,
+    "momentum_pct": -7.8,
     "low_volume": false,
-    "peak_ratio": 0.23,
-    "mean_recent": 23.2
+    "peak_ratio": 0.26,
+    "mean_recent": 25.5
    },
    "trends_series": [
-    50,
-    58,
-    72,
-    61,
-    54,
-    29,
+    59,
+    73,
+    62,
+    55,
+    30,
     25,
     19,
+    22,
     23,
-    23,
-    20,
+    21,
     18,
-    76,
+    74,
     20,
-    23,
-    45,
-    21,
-    25,
-    23,
-    23,
     22,
-    21,
-    21,
+    44,
+    20,
     25,
     22,
-    25
+    23,
+    21,
+    21,
+    22,
+    24,
+    25,
+    24,
+    29
    ],
-   "trends_at": "2026-11-24 16:34 UTC",
+   "trends_at": "2026-11-29 23:25:35 UTC",
    "rising": [
     {
      "query": "hair scalp massager shampoo brush",
-     "growth": "+350%"
+     "growth": "+400%"
     },
     {
      "query": "wood scalp massager",
-     "growth": "+250%"
+     "growth": "+300%"
     },
     {
      "query": "scalp massager with red light",
-     "growth": "+250%"
-    },
-    {
-     "query": "scalp massager comb",
-     "growth": "+180%"
+     "growth": "+300%"
     },
     {
      "query": "silicone scalp massager",
+     "growth": "+190%"
+    },
+    {
+     "query": "scalp massager comb",
      "growth": "+180%"
     },
     {
@@ -1548,7 +1548,7 @@
      "growth": "+130%"
     }
    ],
-   "rising_at": "2026-11-24 16:35:00 UTC"
+   "rising_at": "2026-11-29 23:25:37 UTC"
   },
   "ice-roller": {
    "youtube": {
@@ -1758,10 +1758,10 @@
   "neck-stretcher": {
    "youtube": {
     "keyword": "neck stretcher cervical traction",
-    "shorts_found": 32,
+    "shorts_found": 30,
     "median_views_top10": 156000,
     "max_views": 5900000,
-    "over_100k": 9,
+    "over_100k": 8,
     "over_1m": 1,
     "top": [
      {
@@ -1771,7 +1771,7 @@
      },
      {
       "title": "Ever Seen This Neck-Stretching Machine?",
-      "views": 542000,
+      "views": 543000,
       "url": "https://www.youtube.com/shorts/2hrRnffV2c4"
      },
      {
@@ -1780,9 +1780,9 @@
       "url": "https://www.youtube.com/shorts/NZ9iampU0Fs"
      },
      {
-      "title": "I Bought Neck Stretcher on Amazon #amazonfinds #gadgets",
-      "views": 255000,
-      "url": "https://www.youtube.com/shorts/Bpnwae-_UdE"
+      "title": "Slow & Controlled: Neck Traction Thera #shorts #neckpain #chiropractic #tractiontherapy #drrelax",
+      "views": 181000,
+      "url": "https://www.youtube.com/shorts/YBkbZb8Hp-k"
      },
      {
       "title": "Neck stretcher from Amazon. Is it worth it?",
@@ -1806,7 +1806,7 @@
      "Google (EE. UU.): estable -6% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-11-28 00:46:01 UTC",
+   "measured_at": "2026-11-29 23:25:41 UTC",
    "trends": {
     "momentum_pct": -5.7,
     "low_volume": false,
@@ -1841,7 +1841,7 @@
     20,
     22
    ],
-   "trends_at": "2026-11-28 00:45:59 UTC",
+   "trends_at": "2026-11-28 00:45 UTC",
    "rising": [
     {
      "query": "mediness neck stretcher",
@@ -1873,36 +1873,36 @@
   "foot-massager": {
    "youtube": {
     "keyword": "foot massager machine",
-    "shorts_found": 32,
-    "median_views_top10": 411500,
-    "max_views": 131000000,
-    "over_100k": 10,
-    "over_1m": 2,
+    "shorts_found": 33,
+    "median_views_top10": 3900000,
+    "max_views": 140000000,
+    "over_100k": 13,
+    "over_1m": 7,
     "top": [
+     {
+      "title": "Larger Shower Foot Scrubber Mat Non-Slip Suction Cup Exfoliating Massage Cleaner! 🦶🛀",
+      "views": 140000000,
+      "url": "https://www.youtube.com/shorts/MZmDSftP_SM"
+     },
      {
       "title": "Foot Massage Cushion #satisfying #shot",
       "views": 131000000,
       "url": "https://www.youtube.com/shorts/vcEh30GmBEk"
      },
      {
-      "title": "Mini Massager Foot Pain Relief Uses Physiotherapy #shorts #shortvideo #physiotherapy",
-      "views": 1900000,
-      "url": "https://www.youtube.com/shorts/muh4awUNlJg"
+      "title": "I Tried This Viral Foot Massage Mat… WTF Was That?",
+      "views": 67000000,
+      "url": "https://www.youtube.com/shorts/ClGTbPOyZgA"
      },
      {
-      "title": "4 Easy Foot Massages to Instantly Soothe Tired Feet #shorts",
-      "views": 851000,
-      "url": "https://www.youtube.com/shorts/CfjNw48yqRE"
+      "title": "Product Link in Bio ( # 2581  ) ▶️ Multi-Point Reflexology Stress Relief Foot Massage Mat",
+      "views": 28000000,
+      "url": "https://www.youtube.com/shorts/EmHM-LOfAAI"
      },
      {
-      "title": "Lifelong Foot Massager Machine with Heating #viral #ytshorts #india #trending #shorts #2024 #health",
-      "views": 544000,
-      "url": "https://www.youtube.com/shorts/VbuxwfiT5ng"
-     },
-     {
-      "title": "Just a mat? Wait till you stand on it barefoot! Daily care with foot mat! Link in bio #acupressure",
-      "views": 452000,
-      "url": "https://www.youtube.com/shorts/TkxJExMJNsI"
+      "title": "Upgrade Your Shower Routine! Ultimate Hands-Free Foot Massage 🧼🦶",
+      "views": 5800000,
+      "url": "https://www.youtube.com/shorts/Dl09Clz9bxA"
      }
     ],
     "status": "LIVE"
@@ -1910,18 +1910,18 @@
    "youtube_status": "LIVE",
    "trends_status": "LIVE",
    "market": {
-    "score": 92,
-    "video_score": 95,
+    "score": 85,
+    "video_score": 100,
     "trend_score": 100,
-    "crowding": "media",
+    "crowding": "alta",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 412K vistas (el mayor, 131M)",
-     "Competencia media: 2 Shorts pasan el millón de vistas",
+     "Shorts: los 10 más vistos tienen una mediana de 3.9M vistas (el mayor, 140M)",
+     "Competencia alta: 7 Shorts pasan el millón de vistas",
      "Google (EE. UU.): sube +27% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-11-28 00:46:09 UTC",
+   "measured_at": "2026-11-29 23:25:45 UTC",
    "trends": {
     "momentum_pct": 26.9,
     "low_volume": false,
@@ -1956,7 +1956,7 @@
     27,
     34
    ],
-   "trends_at": "2026-11-28 00:46:06 UTC",
+   "trends_at": "2026-11-28 00:46 UTC",
    "rising": [
     {
      "query": "ornexis foot massager",
@@ -1988,17 +1988,12 @@
   "heated-eye-massager": {
    "youtube": {
     "keyword": "heated eye massager",
-    "shorts_found": 31,
-    "median_views_top10": 3000,
-    "max_views": 50000,
+    "shorts_found": 30,
+    "median_views_top10": 2800,
+    "max_views": 29000,
     "over_100k": 0,
     "over_1m": 0,
     "top": [
-     {
-      "title": "Tired eyes from scrolling? These Japanese self heating eye masks come in clutch! #shorts",
-      "views": 50000,
-      "url": "https://www.youtube.com/shorts/lGzki0TCXCg"
-     },
      {
       "title": "BAGS BE GONE WITH THE STYLPRO HEATED EYE MASSAGER🤍 #shorts",
       "views": 29000,
@@ -2015,6 +2010,11 @@
       "url": "https://www.youtube.com/shorts/PAP-VurAzIw"
      },
      {
+      "title": "LENA Heating/Cooling/Vibration Eye Massager | Remove Puffiness and Wrinkles! #shorts",
+      "views": 6000,
+      "url": "https://www.youtube.com/shorts/Qu_xfr15ctM"
+     },
+     {
       "title": "LENA Heating/Cooling/Vibration Eye Massager | Relieve Eye Fatigue | Eliminates Edema #shorts",
       "views": 4100,
       "url": "https://www.youtube.com/shorts/wQ9qm93BVBA"
@@ -2026,17 +2026,17 @@
    "trends_status": "LIVE",
    "market": {
     "score": 65,
-    "video_score": 42,
+    "video_score": 41,
     "trend_score": 100,
     "crowding": "baja",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 3K vistas (el mayor, 50K)",
+     "Shorts: los 10 más vistos tienen una mediana de 3K vistas (el mayor, 29K)",
      "Competencia baja: casi nadie pasa el millón de vistas todavía",
      "Google (EE. UU.): sube +34% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-11-28 00:46:15 UTC",
+   "measured_at": "2026-11-29 23:25:49 UTC",
    "trends": {
     "momentum_pct": 34.1,
     "low_volume": false,
@@ -2071,7 +2071,7 @@
     22,
     22
    ],
-   "trends_at": "2026-11-28 00:46:15 UTC",
+   "trends_at": "2026-11-28 00:46 UTC",
    "rising": [
     {
      "query": "phillips eye massager",
@@ -2104,26 +2104,11 @@
    "youtube": {
     "keyword": "mini massage gun",
     "shorts_found": 35,
-    "median_views_top10": 709500,
-    "max_views": 3100000,
-    "over_100k": 6,
-    "over_1m": 4,
+    "median_views_top10": 53500,
+    "max_views": 1000000,
+    "over_100k": 3,
+    "over_1m": 1,
     "top": [
-     {
-      "title": "Massage Gun Therapy for Shin Splints & Plantar Fasciitis #pt #mke #terapia #painrelief #therapy #fyp",
-      "views": 3100000,
-      "url": "https://www.youtube.com/shorts/oiRClacPAlE"
-     },
-     {
-      "title": "What you need to know about massage guns! #shorts",
-      "views": 1600000,
-      "url": "https://www.youtube.com/shorts/4DqNTpV2lcc"
-     },
-     {
-      "title": "Using a Mini Massage Gun for Foot and Ankle Rehab",
-      "views": 1500000,
-      "url": "https://www.youtube.com/shorts/WLWkx2V__kU"
-     },
      {
       "title": "⭐ Product Link in Comments ⭐Mini Electric Body Neck Relief Massager",
       "views": 1000000,
@@ -2131,8 +2116,23 @@
      },
      {
       "title": "Mini Massage Gun | Say Goodbye to Back Pain: How a Massage Gun Can Help",
-      "views": 943000,
+      "views": 950000,
       "url": "https://www.youtube.com/shorts/1lxcxe8DzyM"
+     },
+     {
+      "title": "2 Ta Rechargeable Body Massage Gun Small & Big Unboxing😱",
+      "views": 492000,
+      "url": "https://www.youtube.com/shorts/jw_H7TeXYJg"
+     },
+     {
+      "title": "2 Ta Rechargeable Body Massage Gun Small & Big Unboxing",
+      "views": 70000,
+      "url": "https://www.youtube.com/shorts/CbPgNKhes64"
+     },
+     {
+      "title": "New Mini Duita Massage Gun Usb charging Full Body massage Unboxing Deko 🔥",
+      "views": 67000,
+      "url": "https://www.youtube.com/shorts/jhRNFHHdo2k"
      }
     ],
     "status": "LIVE"
@@ -2140,18 +2140,18 @@
    "youtube_status": "LIVE",
    "trends_status": "LIVE",
    "market": {
-    "score": 71,
-    "video_score": 100,
+    "score": 70,
+    "video_score": 73,
     "trend_score": 65,
-    "crowding": "alta",
+    "crowding": "baja",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 710K vistas (el mayor, 3.1M)",
-     "Competencia alta: 4 Shorts pasan el millón de vistas",
+     "Shorts: los 10 más vistos tienen una mediana de 54K vistas (el mayor, 1M)",
+     "Competencia baja: casi nadie pasa el millón de vistas todavía",
      "Google (EE. UU.): estable +3% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-11-28 00:46:21 UTC",
+   "measured_at": "2026-11-29 23:25:52 UTC",
    "trends": {
     "momentum_pct": 2.9,
     "low_volume": false,
@@ -2186,7 +2186,7 @@
     39,
     47
    ],
-   "trends_at": "2026-11-28 00:46:21 UTC",
+   "trends_at": "2026-11-28 00:46 UTC",
    "rising": [],
    "rising_at": "2026-11-22 13:41:46 UTC"
   },
