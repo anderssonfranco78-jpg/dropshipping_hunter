@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-29 04:07:46 UTC",
+ "updated_at": "2026-11-29 14:39:30 UTC",
  "ideas": {
   "cat-water-fountain": {
    "youtube": {
@@ -226,12 +226,17 @@
   "lick-mat": {
    "youtube": {
     "keyword": "dog lick mat",
-    "shorts_found": 33,
-    "median_views_top10": 31500,
-    "max_views": 803000,
-    "over_100k": 2,
-    "over_1m": 0,
+    "shorts_found": 31,
+    "median_views_top10": 22500,
+    "max_views": 2700000,
+    "over_100k": 3,
+    "over_1m": 1,
     "top": [
+     {
+      "title": "Do you freeze your lick mats? 🧊😋 #thebkshop #shorts #lickmat",
+      "views": 2700000,
+      "url": "https://www.youtube.com/shorts/ECq1iK8lLqo"
+     },
      {
       "title": "Fall Flavored Lick Mat For Dogs! 🍂 #shorts",
       "views": 803000,
@@ -239,23 +244,18 @@
      },
      {
       "title": "*ASMR* PUPPY LICK MAT! #asmr #restock #dog #petproducts #amazonstorefront",
-      "views": 442000,
+      "views": 443000,
       "url": "https://www.youtube.com/shorts/MYuszDwVx7A"
      },
      {
-      "title": "Pride enrichment lickmat asmr🌈 #catasmr #catenrichment #asmr #asmrsounds",
-      "views": 86000,
-      "url": "https://www.youtube.com/shorts/QV7Z3oP9rvI"
+      "title": "BRAIN food lick mat for your dog 🧠🐕🧩 #shorts",
+      "views": 29000,
+      "url": "https://www.youtube.com/shorts/cyCYTuDmejE"
      },
      {
-      "title": "Lick Mats For Your Dog",
-      "views": 43000,
-      "url": "https://www.youtube.com/shorts/Gb8mqM4Tjxc"
-     },
-     {
-      "title": "How to use a Lickmat (the right way)",
-      "views": 34000,
-      "url": "https://www.youtube.com/shorts/1rm4J3cMB_I"
+      "title": "Anxious Dog at Bath Time? Try a Lick Mat",
+      "views": 25000,
+      "url": "https://www.youtube.com/shorts/XwD0EYDbybA"
      }
     ],
     "status": "LIVE"
@@ -297,19 +297,19 @@
    ],
    "trends_status": "LIVE",
    "market": {
-    "score": 66,
-    "video_score": 67,
+    "score": 64,
+    "video_score": 64,
     "trend_score": 65,
     "crowding": "baja",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 32K vistas (el mayor, 803K)",
+     "Shorts: los 10 más vistos tienen una mediana de 22K vistas (el mayor, 2.7M)",
      "Competencia baja: casi nadie pasa el millón de vistas todavía",
      "Google (EE. UU.): estable +9% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-11-27 15:42:18 UTC",
-   "trends_at": "2026-11-27 15:42:16 UTC",
+   "measured_at": "2026-11-29 14:39:21 UTC",
+   "trends_at": "2026-11-27 15:42 UTC",
    "rising": [
     {
      "query": "stainless steel lick mat",
@@ -329,35 +329,35 @@
   "laser-cat-toy": {
    "youtube": {
     "keyword": "automatic laser cat toy",
-    "shorts_found": 29,
-    "median_views_top10": 144000,
-    "max_views": 7700000,
+    "shorts_found": 31,
+    "median_views_top10": 147500,
+    "max_views": 9900000,
     "over_100k": 6,
-    "over_1m": 1,
+    "over_1m": 2,
     "top": [
      {
       "title": "The best cat toy | interactive cat laser toy 😹🐭",
-      "views": 7700000,
+      "views": 9900000,
       "url": "https://www.youtube.com/shorts/HDtMFiuLKmY"
      },
      {
       "title": "The best cat toy | interactive cat laser toy 😹🐭",
-      "views": 415000,
+      "views": 1300000,
       "url": "https://www.youtube.com/shorts/0_EF_HP5HTU"
      },
      {
+      "title": "Comment \"LASER\" 👇I will send you the link #cat #catgift",
+      "views": 956000,
+      "url": "https://www.youtube.com/shorts/tHxE-g8i1XU"
+     },
+     {
       "title": "Comment \"ADD\" for the ultimate indoor cat laser toy! #Shorts #Cats #Pets #Gadgets",
-      "views": 213000,
+      "views": 258000,
       "url": "https://www.youtube.com/shorts/j4p9Icsn18Y"
      },
      {
-      "title": "Toddler’s Hilarious Laser Pointer Teamwork with the Cat! 🐈🔴😂",
-      "views": 202000,
-      "url": "https://www.youtube.com/shorts/yV8Z2tIF9uA"
-     },
-     {
       "title": "The best cat toy | interactive cat laser toy 😹🐭",
-      "views": 165000,
+      "views": 171000,
       "url": "https://www.youtube.com/shorts/JYYnj8VQJLQ"
      }
     ],
@@ -400,19 +400,19 @@
    ],
    "trends_status": "LIVE",
    "market": {
-    "score": 84,
+    "score": 79,
     "video_score": 84,
     "trend_score": 85,
-    "crowding": "baja",
+    "crowding": "media",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 144K vistas (el mayor, 7.7M)",
-     "Competencia baja: casi nadie pasa el millón de vistas todavía",
+     "Shorts: los 10 más vistos tienen una mediana de 148K vistas (el mayor, 9.9M)",
+     "Competencia media: 2 Shorts pasan el millón de vistas",
      "Google (EE. UU.): sube +20% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-11-27 15:42:28 UTC",
-   "trends_at": "2026-11-27 15:42:24 UTC",
+   "measured_at": "2026-11-29 14:39:24 UTC",
+   "trends_at": "2026-11-27 15:42 UTC",
    "rising": [
     {
      "query": "lizzie the lizard cat toy",
@@ -444,10 +444,10 @@
   "pet-hair-roller": {
    "youtube": {
     "keyword": "pet hair remover roller",
-    "shorts_found": 42,
-    "median_views_top10": 300000,
+    "shorts_found": 29,
+    "median_views_top10": 23500,
     "max_views": 389000000,
-    "over_100k": 8,
+    "over_100k": 3,
     "over_1m": 1,
     "top": [
      {
@@ -456,14 +456,9 @@
       "url": "https://www.youtube.com/shorts/sdNKcmKzcko"
      },
      {
-      "title": "🐾 Tired of pet hair everywhere? Meet the ultimate pet hair removal brush!",
-      "views": 361000,
-      "url": "https://www.youtube.com/shorts/4_Lne4sQ2Q8"
-     },
-     {
-      "title": "Use This Roller Instead of Lint Roller!",
-      "views": 337000,
-      "url": "https://www.youtube.com/shorts/nE3JrIYTwpc"
+      "title": "Genius Tool For Removing Pet Hair! #shorts",
+      "views": 607000,
+      "url": "https://www.youtube.com/shorts/I7lfXDHI8rA"
      },
      {
       "title": "Testing Out The ChomChom Pet Hair Removal Roller | The Pack",
@@ -471,70 +466,71 @@
       "url": "https://www.youtube.com/shorts/-ODkUQHCeYk"
      },
      {
-      "title": "IKEA Lint Roller #ikea #cleanreview",
-      "views": 312000,
-      "url": "https://www.youtube.com/shorts/LvVW2dKQ1XQ"
+      "title": "Nootie Pet Hair Lint Roller #unboxing #lintroller #blinkit #shorts",
+      "views": 40000,
+      "url": "https://www.youtube.com/shorts/Rk_Z9JBi494"
+     },
+     {
+      "title": "This Tiny Pet Hair Remover Actually Works?! 🤯🐾",
+      "views": 36000,
+      "url": "https://www.youtube.com/shorts/wxclhu3Wb18"
      }
     ],
     "status": "LIVE"
    },
    "youtube_status": "LIVE",
    "trends": {
-    "momentum_pct": -9.8,
+    "momentum_pct": -1.2,
     "low_volume": false,
-    "peak_ratio": 0.12,
-    "mean_recent": 12.2
+    "peak_ratio": 0.14,
+    "mean_recent": 13.5
    },
    "trends_series": [
-    71,
-    47,
     42,
-    59,
-    54,
+    58,
+    55,
     49,
     25,
-    21,
+    22,
     15,
-    17,
-    13,
-    12,
-    15,
-    14,
-    11,
     16,
     14,
     13,
-    14,
-    13,
-    14,
+    15,
     14,
     12,
+    16,
     13,
-    12,
-    12
+    13,
+    15,
+    13,
+    13,
+    14,
+    13,
+    13,
+    13,
+    14,
+    13,
+    14
    ],
    "trends_status": "LIVE",
    "market": {
-    "score": 81,
-    "video_score": 92,
+    "score": 64,
+    "video_score": 64,
     "trend_score": 65,
     "crowding": "baja",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 300K vistas (el mayor, 389M)",
+     "Shorts: los 10 más vistos tienen una mediana de 24K vistas (el mayor, 389M)",
      "Competencia baja: casi nadie pasa el millón de vistas todavía",
-     "Google (EE. UU.): estable -10% en las últimas 4 semanas vs las 12 anteriores"
+     "Google (EE. UU.): estable -1% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-11-27 01:13:43 UTC",
-   "trends_at": "2026-11-20 04:57 UTC",
+   "measured_at": "2026-11-29 14:39:08 UTC",
+   "trends_at": "2026-11-29 14:39:06 UTC",
    "rising": [
     {
-     "query": "pure path pet hair remover",
-     "growth": "Breakout"
-    },
-    {
-     "query": "purepath pet hair remover",
+     "query": "odoban pet oxy stain remover",
      "growth": "Breakout"
     },
     {
@@ -546,119 +542,119 @@
      "growth": "Breakout"
     },
     {
+     "query": "nair body cream hair remover",
+     "growth": "Breakout"
+    },
+    {
      "query": "chomchom pet hair remover",
      "growth": "+190%"
     },
     {
      "query": "uproot pet hair remover",
-     "growth": "+170%"
+     "growth": "+180%"
     }
    ],
-   "rising_at": "2026-11-20 04:57:49 UTC"
+   "rising_at": "2026-11-29 14:39:08 UTC"
   },
   "spin-scrubber": {
    "youtube": {
     "keyword": "electric spin scrubber",
-    "shorts_found": 38,
-    "median_views_top10": 263000,
-    "max_views": 2300000,
-    "over_100k": 6,
-    "over_1m": 3,
+    "shorts_found": 30,
+    "median_views_top10": 16500,
+    "max_views": 2100000,
+    "over_100k": 3,
+    "over_1m": 1,
     "top": [
-     {
-      "title": "Checkout this cool electric floor mop 😲 #shorts",
-      "views": 2300000,
-      "url": "https://www.youtube.com/shorts/Jsn6RQ5EziQ"
-     },
      {
       "title": "Multi-Functional 5-in-1 Electric Spin Scrubber | Magic Power Cleaning Tool for Home 🧼✨",
       "views": 2100000,
       "url": "https://www.youtube.com/shorts/1gudMQbGsv0"
      },
      {
-      "title": "New RYOBI USB Power Scrubber 🫧",
-      "views": 2100000,
-      "url": "https://www.youtube.com/shorts/es5ssAzZbnY"
-     },
-     {
-      "title": "Home Cleaning Hacks | Easy Home Cleaning Tools | Agaro Spin Scrubber 🥳 #homefinds #finds #flipkart",
-      "views": 881000,
-      "url": "https://www.youtube.com/shorts/_tBx4F-4DBg"
+      "title": "This viral amazon scrubber is INCREDIBLE",
+      "views": 671000,
+      "url": "https://www.youtube.com/shorts/vpcUs3fqPdQ"
      },
      {
       "title": "Electric Spin Scrubber AMAZON FINDS",
-      "views": 410000,
+      "views": 411000,
       "url": "https://www.youtube.com/shorts/1wNm9y-8-7A"
+     },
+     {
+      "title": "Electric Spin Scrubber ⚡ Amazing Cleaning Gadget! #Shorts",
+      "views": 34000,
+      "url": "https://www.youtube.com/shorts/tWm0pYotVmo"
+     },
+     {
+      "title": "Electric Spin Scrubber Demo | Steamira Cleaning Brush #Shorts",
+      "views": 18000,
+      "url": "https://www.youtube.com/shorts/pniMuRubJuk"
      }
     ],
     "status": "LIVE"
    },
    "youtube_status": "LIVE",
    "trends": {
-    "momentum_pct": -16.0,
+    "momentum_pct": -7.4,
     "low_volume": false,
-    "peak_ratio": 0.23,
-    "mean_recent": 22.8
+    "peak_ratio": 0.24,
+    "mean_recent": 24.0
    },
    "trends_series": [
-    77,
-    52,
-    59,
+    60,
     73,
-    72,
+    73,
     69,
     41,
     42,
-    31,
-    31,
     30,
+    28,
+    31,
     29,
-    33,
+    31,
     35,
-    25,
+    28,
     31,
     26,
-    18,
-    29,
-    21,
+    17,
+    25,
     24,
-    24,
+    25,
+    28,
+    22,
+    19,
     23,
-    20,
     23,
-    25
+    23,
+    27
    ],
    "trends_status": "LIVE",
    "market": {
-    "score": 65,
-    "video_score": 90,
-    "trend_score": 40,
-    "crowding": "media",
+    "score": 62,
+    "video_score": 60,
+    "trend_score": 65,
+    "crowding": "baja",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 263K vistas (el mayor, 2.3M)",
-     "Competencia media: 3 Shorts pasan el millón de vistas",
-     "Google (EE. UU.): baja -16% en las últimas 4 semanas vs las 12 anteriores"
+     "Shorts: los 10 más vistos tienen una mediana de 16K vistas (el mayor, 2.1M)",
+     "Competencia baja: casi nadie pasa el millón de vistas todavía",
+     "Google (EE. UU.): estable -7% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-11-27 01:13:46 UTC",
-   "trends_at": "2026-11-20 04:57 UTC",
+   "measured_at": "2026-11-29 14:39:17 UTC",
+   "trends_at": "2026-11-29 14:39:16 UTC",
    "rising": [
     {
      "query": "hoto flexi cordless spin scrubber",
-     "growth": "+2,600%"
+     "growth": "+1,750%"
     },
     {
      "query": "hoto wand cordless spin scrubber",
-     "growth": "+200%"
+     "growth": "+150%"
     },
     {
      "query": "hoto electric spin scrubber",
      "growth": "+120%"
-    },
-    {
-     "query": "cordless electric spin scrubber",
-     "growth": "+70%"
     },
     {
      "query": "casabella power spin scrubber",
@@ -667,9 +663,13 @@
     {
      "query": "cordless spin scrubber",
      "growth": "+50%"
+    },
+    {
+     "query": "electric spin scrubber brush",
+     "growth": "+50%"
     }
    ],
-   "rising_at": "2026-11-15 22:11:05 UTC"
+   "rising_at": "2026-11-29 14:39:17 UTC"
   },
   "magnetic-window-cleaner": {
    "youtube": {
@@ -1109,25 +1109,20 @@
   "oil-sprayer": {
    "youtube": {
     "keyword": "oil sprayer for cooking",
-    "shorts_found": 27,
-    "median_views_top10": 135000,
-    "max_views": 1700000,
-    "over_100k": 6,
+    "shorts_found": 28,
+    "median_views_top10": 100500,
+    "max_views": 2000000,
+    "over_100k": 5,
     "over_1m": 1,
     "top": [
      {
-      "title": "olive oil spray & dispenser online shopping finds 🛍️🛒 #oildispenser #oliveoil #utilityproducts",
-      "views": 1700000,
-      "url": "https://www.youtube.com/shorts/UgXlrSlRKNY"
-     },
-     {
-      "title": "Oil Dispenser For Cooking #shorts",
-      "views": 498000,
-      "url": "https://www.youtube.com/shorts/V3WsN0FO6Rs"
+      "title": "Testing a 2 in 1 Oil Dispenser and Sprayer from Amazon!",
+      "views": 2000000,
+      "url": "https://www.youtube.com/shorts/d6SRz7v1KCg"
      },
      {
       "title": "Oil bottle. Cooking oil spray #temu #temuproducts #amazon #amazonfinds #amazonproducts",
-      "views": 280000,
+      "views": 281000,
       "url": "https://www.youtube.com/shorts/wtNoU2NCGRI"
      },
      {
@@ -1139,6 +1134,11 @@
       "title": "Olive oil cooking spray 👉 Could save you thousands of calories in a week",
       "views": 163000,
       "url": "https://www.youtube.com/shorts/ymhjkwt8GIM"
+     },
+     {
+      "title": "We Tried 6 Oil Sprayers for Prime Day",
+      "views": 107000,
+      "url": "https://www.youtube.com/shorts/w8a9WZP3L6c"
      }
     ],
     "status": "LIVE"
@@ -1146,18 +1146,18 @@
    "youtube_status": "LIVE",
    "trends_status": "LIVE",
    "market": {
-    "score": 66,
-    "video_score": 83,
+    "score": 64,
+    "video_score": 80,
     "trend_score": 40,
     "crowding": "baja",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 135K vistas (el mayor, 1.7M)",
+     "Shorts: los 10 más vistos tienen una mediana de 100K vistas (el mayor, 2M)",
      "Competencia baja: casi nadie pasa el millón de vistas todavía",
      "Google (EE. UU.): baja -12% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-11-27 15:42:33 UTC",
+   "measured_at": "2026-11-29 14:39:27 UTC",
    "trends": {
     "momentum_pct": -12.1,
     "low_volume": false,
@@ -1192,7 +1192,7 @@
     12,
     11
    ],
-   "trends_at": "2026-11-27 15:42:33 UTC",
+   "trends_at": "2026-11-27 15:42 UTC",
    "rising": [
     {
      "query": "kitchen oil sprayer",
@@ -1208,10 +1208,10 @@
   "milk-frother": {
    "youtube": {
     "keyword": "electric milk frother",
-    "shorts_found": 29,
-    "median_views_top10": 41950,
+    "shorts_found": 33,
+    "median_views_top10": 372000,
     "max_views": 2100000,
-    "over_100k": 3,
+    "over_100k": 8,
     "over_1m": 1,
     "top": [
      {
@@ -1220,24 +1220,24 @@
       "url": "https://www.youtube.com/shorts/GF1HPf29OaY"
      },
      {
+      "title": "Zulay FrothMate Milk Frother-Café-Style Foam at Home in Seconds! #coffee #linkinbio  #latte",
+      "views": 501000,
+      "url": "https://www.youtube.com/shorts/qpERPoVyYfQ"
+     },
+     {
+      "title": "Milk Frother vs NanoFoamer Comparison",
+      "views": 483000,
+      "url": "https://www.youtube.com/shorts/QVztPX-KgQg"
+     },
+     {
       "title": "Best Handheld Milk Frothers for Coffee Lovers – Buyer’s Guide",
-      "views": 472000,
+      "views": 474000,
       "url": "https://www.youtube.com/shorts/RXTOnRtgcoM"
      },
      {
       "title": "Electric Milk Frother - Effortless Barista-Style Froth - Durable & Non-Battery Operated",
-      "views": 422000,
+      "views": 423000,
       "url": "https://www.youtube.com/shorts/U7xJwL3hREA"
-     },
-     {
-      "title": "Electric milk frother | Amazon probox",
-      "views": 90000,
-      "url": "https://www.youtube.com/shorts/8wh6W4qPeHU"
-     },
-     {
-      "title": "He Thought It Was MAGIC… Until He Saw This Coffee Frother! 🤯☕ #Shorts",
-      "views": 77000,
-      "url": "https://www.youtube.com/shorts/b_-lgQJvqFI"
      }
     ],
     "status": "LIVE"
@@ -1245,18 +1245,18 @@
    "youtube_status": "LIVE",
    "trends_status": "LIVE",
    "market": {
-    "score": 77,
-    "video_score": 71,
+    "score": 90,
+    "video_score": 94,
     "trend_score": 85,
     "crowding": "baja",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 42K vistas (el mayor, 2.1M)",
+     "Shorts: los 10 más vistos tienen una mediana de 372K vistas (el mayor, 2.1M)",
      "Competencia baja: casi nadie pasa el millón de vistas todavía",
      "Google (EE. UU.): sube +24% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-11-27 15:42:39 UTC",
+   "measured_at": "2026-11-29 14:39:30 UTC",
    "trends": {
     "momentum_pct": 24.2,
     "low_volume": false,
@@ -1291,7 +1291,7 @@
     38,
     47
    ],
-   "trends_at": "2026-11-27 15:42:39 UTC",
+   "trends_at": "2026-11-27 15:42 UTC",
    "rising": [
     {
      "query": "rechargeable milk frother",
