@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-29 23:25:52 UTC",
+ "updated_at": "2026-11-30 04:42:11 UTC",
  "ideas": {
   "cat-water-fountain": {
    "youtube": {
@@ -2193,11 +2193,11 @@
   "car-gap-filler": {
    "youtube": {
     "keyword": "car seat gap filler",
-    "shorts_found": 30,
+    "shorts_found": 36,
     "median_views_top10": 79000,
     "max_views": 9700000,
     "over_100k": 4,
-    "over_1m": 2,
+    "over_1m": 3,
     "top": [
      {
       "title": "Product Link in Bio ( 258 ) ▶️Auto Seat Gap Organizer with Wireless Charger",
@@ -2211,7 +2211,7 @@
      },
      {
       "title": "Things keep falling into car seat gap？#CarHacks #SeatGapFiller #shorts",
-      "views": 956000,
+      "views": 1000000,
       "url": "https://www.youtube.com/shorts/yTRkWJaoajw"
      },
      {
@@ -2230,79 +2230,65 @@
    "youtube_status": "LIVE",
    "trends_status": "LIVE",
    "market": {
-    "score": 57,
+    "score": 75,
     "video_score": 77,
-    "trend_score": 40,
+    "trend_score": 85,
     "crowding": "media",
     "partial": false,
     "reasons": [
      "Shorts: los 10 más vistos tienen una mediana de 79K vistas (el mayor, 9.7M)",
-     "Competencia media: 2 Shorts pasan el millón de vistas",
-     "Google (EE. UU.): baja -18% en las últimas 4 semanas vs las 12 anteriores"
+     "Competencia media: 3 Shorts pasan el millón de vistas",
+     "Google (EE. UU.): sube +12% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-11-28 00:46:26 UTC",
+   "measured_at": "2026-11-30 04:41:51 UTC",
    "trends": {
-    "momentum_pct": -18.4,
+    "momentum_pct": 12.1,
     "low_volume": false,
-    "peak_ratio": 0.07,
-    "mean_recent": 7.0
+    "peak_ratio": 0.09,
+    "mean_recent": 9.2
    },
    "trends_series": [
-    19,
     29,
-    34,
-    29,
+    32,
     28,
-    10,
-    19,
+    27,
+    14,
+    20,
     14,
     12,
+    10,
+    9,
     8,
-    10,
-    10,
     8,
     11,
+    8,
+    8,
+    6,
+    7,
+    6,
+    12,
+    9,
     10,
     6,
-    0,
     10,
     9,
-    11,
-    10,
     8,
-    5,
-    9,
-    5,
-    9
+    10
    ],
-   "trends_at": "2026-11-25 01:41 UTC",
-   "rising": [
-    {
-     "query": "car seat gap filler organizer",
-     "growth": "+200%"
-    },
-    {
-     "query": "seat gap filler for car",
-     "growth": "+110%"
-    }
-   ],
-   "rising_at": "2026-11-25 01:41:53 UTC"
+   "trends_at": "2026-11-30 04:41:32 UTC",
+   "rising": [],
+   "rising_at": "2026-11-30 04:41:51 UTC"
   },
   "cordless-car-vacuum": {
    "youtube": {
     "keyword": "cordless car vacuum",
-    "shorts_found": 28,
-    "median_views_top10": 486000,
-    "max_views": 13000000,
-    "over_100k": 12,
-    "over_1m": 3,
+    "shorts_found": 30,
+    "median_views_top10": 319000,
+    "max_views": 2800000,
+    "over_100k": 10,
+    "over_1m": 2,
     "top": [
-     {
-      "title": "Mini Car Vacuum, Clean Fine Car Dust In One Click #creative #viral #shorts #amazing",
-      "views": 13000000,
-      "url": "https://www.youtube.com/shorts/IJ6-PMq_sRk"
-     },
      {
       "title": "Portable TEXUM TVC Vacuum Cleaner Unboxing🔥",
       "views": 2800000,
@@ -2315,13 +2301,18 @@
      },
      {
       "title": "Portable vacuum cleaner and blower that can be used both indoors and in car!",
-      "views": 938000,
+      "views": 939000,
       "url": "https://www.youtube.com/shorts/NGibBMV44nI"
      },
      {
       "title": "Portable Wireless Car Vacuum Cleaner Powerful Suction & Dual-Purpose #vacuumcleaner #shorts #gadgets",
-      "views": 539000,
+      "views": 546000,
       "url": "https://www.youtube.com/shorts/SKvUmY4igaM"
+     },
+     {
+      "title": "The best mobile detailing vac set up😎 #detailing #cardetailing #shorts",
+      "views": 329000,
+      "url": "https://www.youtube.com/shorts/QiIOPn4Mjn4"
      }
     ],
     "status": "LIVE"
@@ -2329,18 +2320,18 @@
    "youtube_status": "LIVE",
    "trends_status": "LIVE",
    "market": {
-    "score": 69,
-    "video_score": 97,
+    "score": 67,
+    "video_score": 93,
     "trend_score": 40,
     "crowding": "media",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 486K vistas (el mayor, 13M)",
-     "Competencia media: 3 Shorts pasan el millón de vistas",
+     "Shorts: los 10 más vistos tienen una mediana de 319K vistas (el mayor, 2.8M)",
+     "Competencia media: 2 Shorts pasan el millón de vistas",
      "Google (EE. UU.): baja -22% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-11-28 00:46:30 UTC",
+   "measured_at": "2026-11-30 04:41:56 UTC",
    "trends": {
     "momentum_pct": -22.1,
     "low_volume": false,
@@ -2407,36 +2398,36 @@
   "magsafe-car-mount": {
    "youtube": {
     "keyword": "magnetic phone car mount",
-    "shorts_found": 32,
-    "median_views_top10": 384000,
-    "max_views": 7200000,
-    "over_100k": 13,
-    "over_1m": 2,
+    "shorts_found": 29,
+    "median_views_top10": 331500,
+    "max_views": 6500000,
+    "over_100k": 12,
+    "over_1m": 1,
     "top": [
      {
-      "title": "Magnetic phone car mount magnet cell phone holder for dashboard| By Amazon ProBox",
-      "views": 7200000,
-      "url": "https://www.youtube.com/shorts/02-PNHwELa4"
-     },
-     {
-      "title": "Portronics Hold X Magnetic Vacuum Suction Mobile Holder",
-      "views": 1100000,
-      "url": "https://www.youtube.com/shorts/_xdih3hEhj4"
+      "title": "Product Link in Comments ▶️ Metal Magnetic Secure Drive Car Phone Holder",
+      "views": 6500000,
+      "url": "https://www.youtube.com/shorts/ghnYxwHbxEs"
      },
      {
       "title": "Vacuum Magnetic Phone Holder, 360° 📱 #shorts #youtubeshorts #fyp",
-      "views": 963000,
+      "views": 967000,
       "url": "https://www.youtube.com/shorts/Qv7yQ8GBP-Y"
      },
      {
-      "title": "360° Rotation Foldable Mobile Phone Holder #phoneholder #mobileholder #phonestand #stand",
-      "views": 483000,
-      "url": "https://www.youtube.com/shorts/D_KycHLqpi4"
+      "title": "How to Mount a Phone in Car | Magnetic Phone Holder #magnet #phoneholdercar",
+      "views": 499000,
+      "url": "https://www.youtube.com/shorts/sMwd-SMZ9ME"
      },
      {
-      "title": "Hold a Phone With Super Magnetic Vacuum Suction Phone Holder #phoneholder #magnetic",
-      "views": 430000,
-      "url": "https://www.youtube.com/shorts/xOlA4Vyxcbk"
+      "title": "The MUST-HAVE iPhone 17 Car Mount🚗 365° Rotatable MagSafe Holder",
+      "views": 398000,
+      "url": "https://www.youtube.com/shorts/tVWMnqc_Jbs"
+     },
+     {
+      "title": "Amazon Magnetic Car Phone Holder  Ultra Vacuum Suction  Secure and Convenient Mount",
+      "views": 338000,
+      "url": "https://www.youtube.com/shorts/VkSjcGiYJaE"
      }
     ],
     "status": "LIVE"
@@ -2444,18 +2435,18 @@
    "youtube_status": "LIVE",
    "trends_status": "LIVE",
    "market": {
-    "score": 68,
-    "video_score": 95,
+    "score": 72,
+    "video_score": 93,
     "trend_score": 40,
-    "crowding": "media",
+    "crowding": "baja",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 384K vistas (el mayor, 7.2M)",
-     "Competencia media: 2 Shorts pasan el millón de vistas",
+     "Shorts: los 10 más vistos tienen una mediana de 332K vistas (el mayor, 6.5M)",
+     "Competencia baja: casi nadie pasa el millón de vistas todavía",
      "Google (EE. UU.): baja -15% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-11-28 14:38:18 UTC",
+   "measured_at": "2026-11-30 04:42:00 UTC",
    "trends": {
     "momentum_pct": -14.6,
     "low_volume": false,
@@ -2490,7 +2481,7 @@
     18,
     16
    ],
-   "trends_at": "2026-11-28 14:38:15 UTC",
+   "trends_at": "2026-11-28 14:38 UTC",
    "rising": [
     {
      "query": "phone mount in car",
@@ -2510,25 +2501,15 @@
   "magnetic-power-bank": {
    "youtube": {
     "keyword": "magnetic power bank",
-    "shorts_found": 37,
-    "median_views_top10": 201000,
-    "max_views": 1700000,
-    "over_100k": 9,
-    "over_1m": 2,
+    "shorts_found": 32,
+    "median_views_top10": 147000,
+    "max_views": 668000,
+    "over_100k": 6,
+    "over_1m": 0,
     "top": [
      {
-      "title": "Mobile Cover That Works as a Power Bank! #shorts #shortvideo #viral #trending #ytshorts #fyp #yt",
-      "views": 1700000,
-      "url": "https://www.youtube.com/shorts/5fU0ShWEmac"
-     },
-     {
-      "title": "Ugreen Magnetic PowerBank #bidzph #bidzphunbox #Ugreen #ugreenph #powerbank",
-      "views": 1500000,
-      "url": "https://www.youtube.com/shorts/mFlcu2-gk9E"
-     },
-     {
       "title": "This magnetic power bank changed how I charge forever#magneticpowerbank #magsafecharger #wireless",
-      "views": 663000,
+      "views": 668000,
       "url": "https://www.youtube.com/shorts/18OYm7Qf2Js"
      },
      {
@@ -2537,9 +2518,19 @@
       "url": "https://www.youtube.com/shorts/e2WvQ9epYMo"
      },
      {
-      "title": "Fast Charging Magnetic Wireless Power Bank -10000mAh PD 20W",
-      "views": 216000,
-      "url": "https://www.youtube.com/shorts/cGfDusWqbH0"
+      "title": "Ultra-thin wireless magnetic Power Bank Unboxing! #shorts",
+      "views": 186000,
+      "url": "https://www.youtube.com/shorts/y_1XoEK_XKQ"
+     },
+     {
+      "title": "Slim 10,000 mAh MagSafe Power Bank – Fast Wireless Charging on the Go!",
+      "views": 163000,
+      "url": "https://www.youtube.com/shorts/F-khvJGXLaI"
+     },
+     {
+      "title": "MagSafe Battery Bank! Anker 622 #shorts #tech #iphone #cooltech",
+      "views": 163000,
+      "url": "https://www.youtube.com/shorts/dUgzpv81-kQ"
      }
     ],
     "status": "LIVE"
@@ -2547,18 +2538,18 @@
    "youtube_status": "LIVE",
    "trends_status": "LIVE",
    "market": {
-    "score": 74,
-    "video_score": 88,
+    "score": 76,
+    "video_score": 84,
     "trend_score": 65,
-    "crowding": "media",
+    "crowding": "baja",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 201K vistas (el mayor, 1.7M)",
-     "Competencia media: 2 Shorts pasan el millón de vistas",
+     "Shorts: los 10 más vistos tienen una mediana de 147K vistas (el mayor, 668K)",
+     "Competencia baja: casi nadie pasa el millón de vistas todavía",
      "Google (EE. UU.): estable +5% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-11-28 14:38:27 UTC",
+   "measured_at": "2026-11-30 04:42:03 UTC",
    "trends": {
     "momentum_pct": 4.7,
     "low_volume": false,
@@ -2593,7 +2584,7 @@
     11,
     11
    ],
-   "trends_at": "2026-11-28 14:38:25 UTC",
+   "trends_at": "2026-11-28 14:38 UTC",
    "rising": [
     {
      "query": "xiaomi ultrathin magnetic power bank",
@@ -2625,10 +2616,10 @@
   "sunset-lamp": {
    "youtube": {
     "keyword": "sunset lamp",
-    "shorts_found": 38,
-    "median_views_top10": 335500,
+    "shorts_found": 30,
+    "median_views_top10": 228000,
     "max_views": 1000000,
-    "over_100k": 14,
+    "over_100k": 11,
     "over_1m": 1,
     "top": [
      {
@@ -2637,24 +2628,24 @@
       "url": "https://www.youtube.com/shorts/0tOLg5smoZ8"
      },
      {
-      "title": "aesthetic 😭🤌🏻 #shorts #sunsetlamp",
-      "views": 818000,
-      "url": "https://www.youtube.com/shorts/gtmhtOjbFBg"
-     },
-     {
       "title": "Viral Sunset Lamp | Amazon Finds | Unboxing #amazon #amazonfinds #sunsetlamp #shorts",
-      "views": 544000,
+      "views": 545000,
       "url": "https://www.youtube.com/shorts/2UeqENAoNQw"
-     },
-     {
-      "title": "Sunset Lamp!☀️ | Meesho Finds | #sunsetlamp #meesho #aesthetic #sunset #viralvideo #shorts #foryou",
-      "views": 489000,
-      "url": "https://www.youtube.com/shorts/KrKBaNSRGEU"
      },
      {
       "title": "✨ Sunset Lamp ✨Golden hour. Anywhere, anytime.",
       "views": 393000,
       "url": "https://www.youtube.com/shorts/zXWI3We2Y54"
+     },
+     {
+      "title": "Trying the sunset lamp filter 🫶🏻✨ #shorts | Nicky Champa #NiPi",
+      "views": 278000,
+      "url": "https://www.youtube.com/shorts/yMd1qpGyCw8"
+     },
+     {
+      "title": "OMG I love my Sunset Lamp!",
+      "views": 241000,
+      "url": "https://www.youtube.com/shorts/Gdp7i9Zbl_Y"
      }
     ],
     "status": "LIVE"
@@ -2662,18 +2653,18 @@
    "youtube_status": "LIVE",
    "trends_status": "LIVE",
    "market": {
-    "score": 82,
-    "video_score": 93,
+    "score": 79,
+    "video_score": 89,
     "trend_score": 65,
     "crowding": "baja",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 336K vistas (el mayor, 1M)",
+     "Shorts: los 10 más vistos tienen una mediana de 228K vistas (el mayor, 1M)",
      "Competencia baja: casi nadie pasa el millón de vistas todavía",
      "Google (EE. UU.): estable +2% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-11-28 14:38:33 UTC",
+   "measured_at": "2026-11-30 04:42:06 UTC",
    "trends": {
     "momentum_pct": 2.3,
     "low_volume": false,
@@ -2708,7 +2699,7 @@
     35,
     33
    ],
-   "trends_at": "2026-11-28 14:38:33 UTC",
+   "trends_at": "2026-11-28 14:38 UTC",
    "rising": [
     {
      "query": "what time is sunset in la",
@@ -2741,25 +2732,15 @@
    "youtube": {
     "keyword": "galaxy projector",
     "shorts_found": 34,
-    "median_views_top10": 3500000,
-    "max_views": 12000000,
-    "over_100k": 14,
-    "over_1m": 10,
+    "median_views_top10": 1600000,
+    "max_views": 8400000,
+    "over_100k": 10,
+    "over_1m": 6,
     "top": [
      {
-      "title": "Every ADHD girl need this 🥹✨🌌 #starprojector #relaxing #galaxy #cozyroom #night",
-      "views": 12000000,
-      "url": "https://www.youtube.com/shorts/lviS-hwlQMc"
-     },
-     {
       "title": "Galaxy Projector 🌌✨",
-      "views": 8100000,
+      "views": 8400000,
       "url": "https://www.youtube.com/shorts/gYBHT0DxwFQ"
-     },
-     {
-      "title": "I bought a galaxy projector in 2026… #c#carterpcstech #galaxylamps #roomvibes",
-      "views": 5700000,
-      "url": "https://www.youtube.com/shorts/tYr7n4lmAwA"
      },
      {
       "title": "Woah.. my room actually looks like outer space now?! 🌌✨ #projectorgalaxy #starprojector",
@@ -2770,6 +2751,16 @@
       "title": "Astronaut galaxy projector",
       "views": 3700000,
       "url": "https://www.youtube.com/shorts/kjzNqzZD_A4"
+     },
+     {
+      "title": "⭐ Product Link in Comments ⭐360 Galaxy Night Light Projector⁠ #gift #shorts #viral",
+      "views": 3300000,
+      "url": "https://www.youtube.com/shorts/H8vxFGcPVfI"
+     },
+     {
+      "title": "High Quality 3D Visual Wireless Galaxy Star Projector Ultra Clear Focus  Planetarium Projector",
+      "views": 2200000,
+      "url": "https://www.youtube.com/shorts/8A7cSZrqnEA"
      }
     ],
     "status": "LIVE"
@@ -2783,12 +2774,12 @@
     "crowding": "alta",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 3.5M vistas (el mayor, 12M)",
-     "Competencia alta: 10 Shorts pasan el millón de vistas",
+     "Shorts: los 10 más vistos tienen una mediana de 1.6M vistas (el mayor, 8.4M)",
+     "Competencia alta: 6 Shorts pasan el millón de vistas",
      "Google (EE. UU.): estable -3% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-11-28 14:38:39 UTC",
+   "measured_at": "2026-11-30 04:42:11 UTC",
    "trends": {
     "momentum_pct": -2.6,
     "low_volume": false,
@@ -2823,7 +2814,7 @@
     24,
     25
    ],
-   "trends_at": "2026-11-28 14:38:39 UTC",
+   "trends_at": "2026-11-28 14:38 UTC",
    "rising": [
     {
      "query": "samsung galaxy s26",
