@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-02 09:35:59 UTC",
+ "updated_at": "2026-12-03 13:58:52 UTC",
  "ideas": {
   "cat-water-fountain": {
    "youtube": {
@@ -1105,11 +1105,11 @@
   "oil-sprayer": {
    "youtube": {
     "keyword": "oil sprayer for cooking",
-    "shorts_found": 28,
-    "median_views_top10": 100500,
+    "shorts_found": 35,
+    "median_views_top10": 165000,
     "max_views": 2000000,
-    "over_100k": 5,
-    "over_1m": 1,
+    "over_100k": 7,
+    "over_1m": 2,
     "top": [
      {
       "title": "Testing a 2 in 1 Oil Dispenser and Sprayer from Amazon!",
@@ -1117,24 +1117,24 @@
       "url": "https://www.youtube.com/shorts/d6SRz7v1KCg"
      },
      {
+      "title": "olive oil spray & dispenser online shopping finds 🛍️🛒 #oildispenser #oliveoil #utilityproducts",
+      "views": 1700000,
+      "url": "https://www.youtube.com/shorts/UgXlrSlRKNY"
+     },
+     {
       "title": "Oil bottle. Cooking oil spray #temu #temuproducts #amazon #amazonfinds #amazonproducts",
-      "views": 281000,
+      "views": 283000,
       "url": "https://www.youtube.com/shorts/wtNoU2NCGRI"
      },
      {
       "title": "This oil sprayer is a kitchen must have!",
-      "views": 195000,
+      "views": 196000,
       "url": "https://www.youtube.com/shorts/vf0SyHgKJe4"
      },
      {
-      "title": "Olive oil cooking spray 👉 Could save you thousands of calories in a week",
-      "views": 163000,
-      "url": "https://www.youtube.com/shorts/ymhjkwt8GIM"
-     },
-     {
-      "title": "We Tried 6 Oil Sprayers for Prime Day",
-      "views": 107000,
-      "url": "https://www.youtube.com/shorts/w8a9WZP3L6c"
+      "title": "Cute Oil Dispenser with Silicone Brush 😍 | 2-in-1 Kitchen Gadget Unboxing #unboxing #shorts",
+      "views": 166000,
+      "url": "https://www.youtube.com/shorts/2IdixDgcNx8"
      }
     ],
     "status": "LIVE"
@@ -1142,18 +1142,18 @@
    "youtube_status": "LIVE",
    "trends_status": "LIVE",
    "market": {
-    "score": 64,
-    "video_score": 80,
+    "score": 62,
+    "video_score": 85,
     "trend_score": 40,
-    "crowding": "baja",
+    "crowding": "media",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 100K vistas (el mayor, 2M)",
-     "Competencia baja: casi nadie pasa el millón de vistas todavía",
+     "Shorts: los 10 más vistos tienen una mediana de 165K vistas (el mayor, 2M)",
+     "Competencia media: 2 Shorts pasan el millón de vistas",
      "Google (EE. UU.): baja -12% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-11-29 14:39:27 UTC",
+   "measured_at": "2026-12-03 13:58:34 UTC",
    "trends": {
     "momentum_pct": -12.1,
     "low_volume": false,
@@ -1204,36 +1204,36 @@
   "milk-frother": {
    "youtube": {
     "keyword": "electric milk frother",
-    "shorts_found": 33,
-    "median_views_top10": 372000,
-    "max_views": 2100000,
-    "over_100k": 8,
-    "over_1m": 1,
+    "shorts_found": 37,
+    "median_views_top10": 493000,
+    "max_views": 1500000,
+    "over_100k": 10,
+    "over_1m": 3,
     "top": [
      {
-      "title": "How To Make Delicious Frothy Coffee With Milk Frother | Super Easy! #shorts",
-      "views": 2100000,
-      "url": "https://www.youtube.com/shorts/GF1HPf29OaY"
+      "title": "Philips LatteGo 5400 - Latte Macchiatto Short",
+      "views": 1500000,
+      "url": "https://www.youtube.com/shorts/DhUTHKn4Tas"
+     },
+     {
+      "title": "Make your coffee cream or cold milk foam using a handheld milk frother",
+      "views": 1200000,
+      "url": "https://www.youtube.com/shorts/c2k2k92cjHg"
+     },
+     {
+      "title": "$10 vs $38 Frother",
+      "views": 1100000,
+      "url": "https://www.youtube.com/shorts/BcIK82_nfkg"
+     },
+     {
+      "title": "milk frothing tutorial on the breville barista express",
+      "views": 620000,
+      "url": "https://www.youtube.com/shorts/AmwWQQ8VMD8"
      },
      {
       "title": "Zulay FrothMate Milk Frother-Café-Style Foam at Home in Seconds! #coffee #linkinbio  #latte",
       "views": 501000,
       "url": "https://www.youtube.com/shorts/qpERPoVyYfQ"
-     },
-     {
-      "title": "Milk Frother vs NanoFoamer Comparison",
-      "views": 483000,
-      "url": "https://www.youtube.com/shorts/QVztPX-KgQg"
-     },
-     {
-      "title": "Best Handheld Milk Frothers for Coffee Lovers – Buyer’s Guide",
-      "views": 474000,
-      "url": "https://www.youtube.com/shorts/RXTOnRtgcoM"
-     },
-     {
-      "title": "Electric Milk Frother - Effortless Barista-Style Froth - Durable & Non-Battery Operated",
-      "views": 423000,
-      "url": "https://www.youtube.com/shorts/U7xJwL3hREA"
      }
     ],
     "status": "LIVE"
@@ -1241,18 +1241,18 @@
    "youtube_status": "LIVE",
    "trends_status": "LIVE",
    "market": {
-    "score": 90,
-    "video_score": 94,
+    "score": 87,
+    "video_score": 97,
     "trend_score": 85,
-    "crowding": "baja",
+    "crowding": "media",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 372K vistas (el mayor, 2.1M)",
-     "Competencia baja: casi nadie pasa el millón de vistas todavía",
+     "Shorts: los 10 más vistos tienen una mediana de 493K vistas (el mayor, 1.5M)",
+     "Competencia media: 3 Shorts pasan el millón de vistas",
      "Google (EE. UU.): sube +24% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-11-29 14:39:30 UTC",
+   "measured_at": "2026-12-03 13:58:38 UTC",
    "trends": {
     "momentum_pct": 24.2,
     "low_volume": false,
@@ -1319,36 +1319,36 @@
   "red-light-wand": {
    "youtube": {
     "keyword": "red light therapy wand",
-    "shorts_found": 31,
-    "median_views_top10": 7200,
-    "max_views": 81000,
-    "over_100k": 0,
-    "over_1m": 0,
+    "shorts_found": 36,
+    "median_views_top10": 44000,
+    "max_views": 2300000,
+    "over_100k": 2,
+    "over_1m": 1,
     "top": [
+     {
+      "title": "How to use Red Light Therapy Mask for dark spots #skincare",
+      "views": 2300000,
+      "url": "https://www.youtube.com/shorts/YgmuhhUdubM"
+     },
+     {
+      "title": "This FDA Approved Red Light Therapy Changed My LIFE!",
+      "views": 147000,
+      "url": "https://www.youtube.com/shorts/R5POhcY24AQ"
+     },
      {
       "title": "Better than retinol? Solawave test & review 2 week results",
       "views": 81000,
       "url": "https://www.youtube.com/shorts/kRtbiDYc0-M"
      },
      {
-      "title": "Using  the Sola Wave Wand Red Light Therapy & the Activating Serum #solawavewand #shorts",
-      "views": 30000,
-      "url": "https://www.youtube.com/shorts/T-6rB7NqWs0"
+      "title": "Red-Light-Therapy-for-Face and Neck, Red Light Therapy Wand, 7 Color Led Face Neck",
+      "views": 78000,
+      "url": "https://www.youtube.com/shorts/7R581NGCnSs"
      },
      {
-      "title": "Which red light therapy wand benefits are you most excited about? ✨ #solawavewand #solawave",
-      "views": 24000,
-      "url": "https://www.youtube.com/shorts/g0E7ZIQa5Qk"
-     },
-     {
-      "title": "Red Light Therapy Face Wand - What Each Color's Function Is #skincare #redlighttherapy",
-      "views": 10000,
-      "url": "https://www.youtube.com/shorts/GiyBgEH85uw"
-     },
-     {
-      "title": "Red light therapy facial wand from Vanilla🫶 #skincare #darkspots #texturedskin #facialwand",
-      "views": 7500,
-      "url": "https://www.youtube.com/shorts/8pptsTTIIZA"
+      "title": "Viral LED Hair Regrowth Therapy Comb #shorts",
+      "views": 53000,
+      "url": "https://www.youtube.com/shorts/8Oqjx87CEsY"
      }
     ],
     "status": "LIVE"
@@ -1356,18 +1356,18 @@
    "youtube_status": "LIVE",
    "trends_status": "LIVE",
    "market": {
-    "score": 71,
-    "video_score": 51,
+    "score": 83,
+    "video_score": 71,
     "trend_score": 100,
     "crowding": "baja",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 7K vistas (el mayor, 81K)",
+     "Shorts: los 10 más vistos tienen una mediana de 44K vistas (el mayor, 2.3M)",
      "Competencia baja: casi nadie pasa el millón de vistas todavía",
      "Google (EE. UU.): sube +48% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-11-29 23:25:29 UTC",
+   "measured_at": "2026-12-03 13:58:41 UTC",
    "trends": {
     "momentum_pct": 47.5,
     "low_volume": false,
@@ -1434,21 +1434,26 @@
   "scalp-massager": {
    "youtube": {
     "keyword": "electric scalp massager",
-    "shorts_found": 29,
-    "median_views_top10": 1600000,
-    "max_views": 52000000,
-    "over_100k": 13,
-    "over_1m": 7,
+    "shorts_found": 33,
+    "median_views_top10": 4700000,
+    "max_views": 68000000,
+    "over_100k": 19,
+    "over_1m": 10,
     "top": [
      {
-      "title": "📦Order yours from the link in our Bio #shorts",
-      "views": 52000000,
-      "url": "https://www.youtube.com/shorts/sgTH-M5sgpI"
+      "title": "Best Gift for Dad♥️",
+      "views": 68000000,
+      "url": "https://www.youtube.com/shorts/F5iKlb7BbZc"
      },
      {
       "title": "This Hair Massager Is Surprisingly Satisfying 😍✨ #Shorts",
       "views": 27000000,
       "url": "https://www.youtube.com/shorts/itEvK4cKG9s"
+     },
+     {
+      "title": "😍 Hair Growth Secret Gadget! 2-in-1 Scalp Massager & Hair Oil Applicator #meeshofinds #shortsfeed",
+      "views": 26000000,
+      "url": "https://www.youtube.com/shorts/Jt50j_4ux8A"
      },
      {
       "title": "This head massager changed my life💆🏻‍♀️✨ #migraine #massager #headache #migrainerelief",
@@ -1459,11 +1464,6 @@
       "title": "Head Massager 🧠✨ This Scalp Massage Is So Satisfying! #shorts",
       "views": 5200000,
       "url": "https://www.youtube.com/shorts/E1u2JtxYfUA"
-     },
-     {
-      "title": "Testing an Electric Head Massager from Amazon!",
-      "views": 1600000,
-      "url": "https://www.youtube.com/shorts/RVkzbtZB2NU"
      }
     ],
     "status": "LIVE"
@@ -1477,12 +1477,12 @@
     "crowding": "alta",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 1.6M vistas (el mayor, 52M)",
-     "Competencia alta: 7 Shorts pasan el millón de vistas",
+     "Shorts: los 10 más vistos tienen una mediana de 4.7M vistas (el mayor, 68M)",
+     "Competencia alta: 10 Shorts pasan el millón de vistas",
      "Google (EE. UU.): estable -8% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-11-29 23:25:37 UTC",
+   "measured_at": "2026-12-03 13:58:45 UTC",
    "trends": {
     "momentum_pct": -7.8,
     "low_volume": false,
@@ -1750,8 +1750,8 @@
   "neck-stretcher": {
    "youtube": {
     "keyword": "neck stretcher cervical traction",
-    "shorts_found": 30,
-    "median_views_top10": 156000,
+    "shorts_found": 27,
+    "median_views_top10": 208000,
     "max_views": 5900000,
     "over_100k": 8,
     "over_1m": 1,
@@ -1763,7 +1763,7 @@
      },
      {
       "title": "Ever Seen This Neck-Stretching Machine?",
-      "views": 543000,
+      "views": 546000,
       "url": "https://www.youtube.com/shorts/2hrRnffV2c4"
      },
      {
@@ -1772,14 +1772,14 @@
       "url": "https://www.youtube.com/shorts/NZ9iampU0Fs"
      },
      {
-      "title": "Slow & Controlled: Neck Traction Thera #shorts #neckpain #chiropractic #tractiontherapy #drrelax",
-      "views": 181000,
-      "url": "https://www.youtube.com/shorts/YBkbZb8Hp-k"
+      "title": "Door-Mounted Cervical Traction Device – Relieve Neck Pain at Home!",
+      "views": 365000,
+      "url": "https://www.youtube.com/shorts/H6J7iTuBjjA"
      },
      {
-      "title": "Neck stretcher from Amazon. Is it worth it?",
-      "views": 158000,
-      "url": "https://www.youtube.com/shorts/6TU2ky7d-yA"
+      "title": "I Bought Neck Stretcher on Amazon #amazonfinds #gadgets",
+      "views": 257000,
+      "url": "https://www.youtube.com/shorts/Bpnwae-_UdE"
      }
     ],
     "status": "LIVE"
@@ -1787,18 +1787,18 @@
    "youtube_status": "LIVE",
    "trends_status": "LIVE",
    "market": {
-    "score": 77,
-    "video_score": 85,
+    "score": 79,
+    "video_score": 88,
     "trend_score": 65,
     "crowding": "baja",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 156K vistas (el mayor, 5.9M)",
+     "Shorts: los 10 más vistos tienen una mediana de 208K vistas (el mayor, 5.9M)",
      "Competencia baja: casi nadie pasa el millón de vistas todavía",
      "Google (EE. UU.): estable -6% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-11-29 23:25:41 UTC",
+   "measured_at": "2026-12-03 13:58:48 UTC",
    "trends": {
     "momentum_pct": -5.7,
     "low_volume": false,
@@ -1865,36 +1865,36 @@
   "foot-massager": {
    "youtube": {
     "keyword": "foot massager machine",
-    "shorts_found": 33,
-    "median_views_top10": 3900000,
-    "max_views": 140000000,
-    "over_100k": 13,
+    "shorts_found": 37,
+    "median_views_top10": 1800000,
+    "max_views": 131000000,
+    "over_100k": 14,
     "over_1m": 7,
     "top": [
-     {
-      "title": "Larger Shower Foot Scrubber Mat Non-Slip Suction Cup Exfoliating Massage Cleaner! 🦶🛀",
-      "views": 140000000,
-      "url": "https://www.youtube.com/shorts/MZmDSftP_SM"
-     },
      {
       "title": "Foot Massage Cushion #satisfying #shot",
       "views": 131000000,
       "url": "https://www.youtube.com/shorts/vcEh30GmBEk"
      },
      {
-      "title": "I Tried This Viral Foot Massage Mat… WTF Was That?",
-      "views": 67000000,
-      "url": "https://www.youtube.com/shorts/ClGTbPOyZgA"
-     },
-     {
-      "title": "Product Link in Bio ( # 2581  ) ▶️ Multi-Point Reflexology Stress Relief Foot Massage Mat",
-      "views": 28000000,
-      "url": "https://www.youtube.com/shorts/EmHM-LOfAAI"
+      "title": "This Hair Massager Is Surprisingly Satisfying 😍✨ #Shorts",
+      "views": 27000000,
+      "url": "https://www.youtube.com/shorts/itEvK4cKG9s"
      },
      {
       "title": "Upgrade Your Shower Routine! Ultimate Hands-Free Foot Massage 🧼🦶",
       "views": 5800000,
       "url": "https://www.youtube.com/shorts/Dl09Clz9bxA"
+     },
+     {
+      "title": "Head Massager 🧠✨ This Scalp Massage Is So Satisfying! #shorts",
+      "views": 5200000,
+      "url": "https://www.youtube.com/shorts/E1u2JtxYfUA"
+     },
+     {
+      "title": "Mini Massager Foot Pain Relief Uses Physiotherapy #shorts #shortvideo #physiotherapy",
+      "views": 2000000,
+      "url": "https://www.youtube.com/shorts/muh4awUNlJg"
      }
     ],
     "status": "LIVE"
@@ -1908,12 +1908,12 @@
     "crowding": "alta",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 3.9M vistas (el mayor, 140M)",
+     "Shorts: los 10 más vistos tienen una mediana de 1.8M vistas (el mayor, 131M)",
      "Competencia alta: 7 Shorts pasan el millón de vistas",
      "Google (EE. UU.): sube +27% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-11-29 23:25:45 UTC",
+   "measured_at": "2026-12-03 13:58:52 UTC",
    "trends": {
     "momentum_pct": 26.9,
     "low_volume": false,
