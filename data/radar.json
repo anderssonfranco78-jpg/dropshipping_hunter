@@ -1,128 +1,103 @@
 {
- "updated_at": "2026-12-04 17:44:06 UTC",
+ "updated_at": "2026-12-04 19:59:17 UTC",
  "ideas": {
   "cat-water-fountain": {
    "youtube": {
     "keyword": "cat water fountain",
-    "shorts_found": 30,
-    "median_views_top10": 177500,
-    "max_views": 10000000,
-    "over_100k": 5,
-    "over_1m": 4,
+    "shorts_found": 34,
+    "median_views_top10": 60000,
+    "max_views": 9300000,
+    "over_100k": 4,
+    "over_1m": 2,
     "top": [
      {
-      "title": "We bought Pancake a second water fountain because he flipped the first 😂💦 He saw another challenge",
-      "views": 10000000,
-      "url": "https://www.youtube.com/shorts/ZAIyLMDzr7A"
-     },
-     {
       "title": "Anti-Gravity Water Fountain For Cats #goodtoknow #vet #medicine #educational #funfacts #lifehacks",
-      "views": 8900000,
+      "views": 9300000,
       "url": "https://www.youtube.com/shorts/dKXyh-A32Kk"
      },
      {
-      "title": "I heard this works for cats to drink water. I didn’t believe it, so I got one to try. It performs",
-      "views": 6700000,
-      "url": "https://www.youtube.com/shorts/FG9v2Ea8kfg"
-     },
-     {
-      "title": "I Bought a Water Fountain for My Cats… Now They Won’t Stop Drinking Water! 😂🐱 #catfountain",
-      "views": 1000000,
-      "url": "https://www.youtube.com/shorts/LHKOi1z72RA"
+      "title": "Cat ka Pehla Water Fountain | SUBSCRIBE #shorts #viral #viralshorts #cat #pets #cute #funny",
+      "views": 8100000,
+      "url": "https://www.youtube.com/shorts/lMIZn0b_3gc"
      },
      {
       "title": "Cat water fountain upgrade🐱 linked in bio on Amazon! #catwaterbowl #catwaterfountain #amazongadgets",
-      "views": 274000,
+      "views": 276000,
       "url": "https://www.youtube.com/shorts/NI9oZLyLSL0"
+     },
+     {
+      "title": "Pet water fountain #cat #bestpetsupplies #petcareprovider",
+      "views": 182000,
+      "url": "https://www.youtube.com/shorts/2rNva4yBN9A"
+     },
+     {
+      "title": "Vet Reveals: The Best Cat Fountain On The Market",
+      "views": 81000,
+      "url": "https://www.youtube.com/shorts/y_sGInJ_UNM"
      }
     ],
     "status": "LIVE"
    },
    "youtube_status": "LIVE",
    "trends": {
-    "momentum_pct": 3.8,
+    "momentum_pct": 0.7,
     "low_volume": false,
-    "peak_ratio": 0.39,
-    "mean_recent": 38.8
+    "peak_ratio": 0.37,
+    "mean_recent": 37.2
    },
    "trends_series": [
-    70,
-    94,
+    69,
+    93,
     100,
-    94,
+    93,
     64,
     53,
+    39,
     40,
-    38,
-    40,
+    39,
+    37,
     36,
-    38,
     36,
     33,
     39,
     43,
     39,
     36,
-    39,
-    37,
+    38,
+    36,
     38,
     35,
     35,
-    36,
+    35,
     37,
     36,
-    46
+    41
    ],
    "trends_status": "LIVE",
-   "rising": [
-    {
-     "query": "freshflow cat water fountain",
-     "growth": "Breakout"
-    },
-    {
-     "query": "selene water fountain",
-     "growth": "Breakout"
-    },
-    {
-     "query": "selene cat water fountain",
-     "growth": "Breakout"
-    },
-    {
-     "query": "dog water fountain",
-     "growth": "+250%"
-    },
-    {
-     "query": "cordless cat water fountain",
-     "growth": "+160%"
-    },
-    {
-     "query": "wireless cat water fountain",
-     "growth": "+140%"
-    }
-   ],
-   "rising_at": "2026-12-01 07:59:38 UTC",
+   "rising": [],
+   "rising_at": "2026-12-04 19:59:08 UTC",
    "market": {
-    "score": 63,
-    "video_score": 86,
+    "score": 65,
+    "video_score": 74,
     "trend_score": 65,
-    "crowding": "alta",
+    "crowding": "media",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 178K vistas (el mayor, 10M)",
-     "Competencia alta: 4 Shorts pasan el millón de vistas",
-     "Google (EE. UU.): estable +4% en las últimas 4 semanas vs las 12 anteriores"
+     "Shorts: los 10 más vistos tienen una mediana de 60K vistas (el mayor, 9.3M)",
+     "Competencia media: 2 Shorts pasan el millón de vistas",
+     "Google (EE. UU.): estable +1% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-12-01 07:59:38 UTC",
-   "trends_at": "2026-12-01 07:59:35 UTC"
+   "measured_at": "2026-12-04 19:59:08 UTC",
+   "trends_at": "2026-12-04 19:58:49 UTC"
   },
   "dog-paw-cleaner": {
    "youtube": {
     "keyword": "dog paw cleaner cup",
-    "shorts_found": 31,
-    "median_views_top10": 350000,
+    "shorts_found": 28,
+    "median_views_top10": 200500,
     "max_views": 43000000,
-    "over_100k": 8,
+    "over_100k": 6,
     "over_1m": 2,
     "top": [
      {
@@ -131,24 +106,24 @@
       "url": "https://www.youtube.com/shorts/OsTk6ZC1qyI"
      },
      {
-      "title": "DIY dog paw cleaner 🐶",
-      "views": 4000000,
-      "url": "https://www.youtube.com/shorts/-Xg5y6M8cMw"
-     },
-     {
-      "title": "Pet Paw Washer🐾🤩#layerworks #pet #dog #washing #3dprinting Makerworld model number: 2548249",
-      "views": 758000,
-      "url": "https://www.youtube.com/shorts/P7Ztd7O0iiA"
+      "title": "Automatic dog paw washer cup",
+      "views": 2600000,
+      "url": "https://www.youtube.com/shorts/Tv8VbPnTCd8"
      },
      {
       "title": "An automatic paw cleaner 🙌🐾 #dog #dogs #paw #paws #clean",
-      "views": 689000,
+      "views": 692000,
       "url": "https://www.youtube.com/shorts/j_aMdxdU0IA"
      },
      {
       "title": "Muddy Paws Gone in 10 Seconds 🐾✨ Paw Cleaner Cup",
-      "views": 437000,
+      "views": 473000,
       "url": "https://www.youtube.com/shorts/uuMY522MI4w"
+     },
+     {
+      "title": "Muddy paws on a clean floor? 🐾 #shorts",
+      "views": 291000,
+      "url": "https://www.youtube.com/shorts/pCr7Q5uIt7Q"
      }
     ],
     "status": "LIVE"
@@ -205,19 +180,19 @@
    ],
    "rising_at": "2026-12-01 07:59:44 UTC",
    "market": {
-    "score": 89,
-    "video_score": 94,
+    "score": 83,
+    "video_score": 88,
     "trend_score": null,
     "crowding": "media",
     "partial": true,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 350K vistas (el mayor, 43M)",
+     "Shorts: los 10 más vistos tienen una mediana de 200K vistas (el mayor, 43M)",
      "Competencia media: 2 Shorts pasan el millón de vistas",
      "Google: casi no se busca por nombre (normal en gadgets que se descubren en video)"
     ]
    },
-   "measured_at": "2026-12-01 07:59:44 UTC",
-   "trends_at": "2026-12-01 07:59:43 UTC"
+   "measured_at": "2026-12-04 19:59:12 UTC",
+   "trends_at": "2026-12-01 07:59 UTC"
   },
   "lick-mat": {
    "youtube": {
@@ -670,36 +645,36 @@
   "magnetic-window-cleaner": {
    "youtube": {
     "keyword": "magnetic window cleaner",
-    "shorts_found": 37,
-    "median_views_top10": 15500000,
-    "max_views": 149000000,
-    "over_100k": 13,
-    "over_1m": 9,
+    "shorts_found": 31,
+    "median_views_top10": 5800000,
+    "max_views": 26000000,
+    "over_100k": 10,
+    "over_1m": 7,
     "top": [
      {
-      "title": "Magnetic Window Cleaner Brush for Double-Sided Glass Cleaning⬇️ @MaviGadgets",
-      "views": 149000000,
-      "url": "https://www.youtube.com/shorts/csaYZ223GSs"
-     },
-     {
-      "title": "Product Link in Bio ( 136 ) 🚀 Magnetic Mini Fish Tank Cleaner",
-      "views": 48000000,
-      "url": "https://www.youtube.com/shorts/2oEi31GVukw"
-     },
-     {
       "title": "▶️ Clean both sides easily Double Side Magnetic Window Cleaner Brush Tool ( # 2121 )",
-      "views": 25000000,
+      "views": 26000000,
       "url": "https://www.youtube.com/shorts/KpW-e3zhSbg"
      },
      {
-      "title": "Double Side Magnetic Window Cleaner Brush Tool 🎯Product Link in Description & Comments!🎯",
-      "views": 16000000,
-      "url": "https://www.youtube.com/shorts/gFzvm6zPhiA"
+      "title": "1️⃣ Clean both sides easily Double Side Magnetic Window Cleaner Brush Tool ( # 2121 )",
+      "views": 23000000,
+      "url": "https://www.youtube.com/shorts/TK9xrNzhCqM"
      },
      {
-      "title": "1️⃣ Clean both sides easily Double Side Magnetic Window Cleaner Brush Tool ( # 2121 )",
-      "views": 16000000,
-      "url": "https://www.youtube.com/shorts/TK9xrNzhCqM"
+      "title": "This Magnetic Window Cleaner is My New Favorite Toy! ✨ So CLEVER! #cleaninggadget #windowwashing",
+      "views": 23000000,
+      "url": "https://www.youtube.com/shorts/AJRT9Kuk8mQ"
+     },
+     {
+      "title": "Does this magnetic window cleaner really work?",
+      "views": 15000000,
+      "url": "https://www.youtube.com/shorts/-CW9PIm3XJI"
+     },
+     {
+      "title": "▶️ Clean both sides easily Double Side Magnetic Window Cleaner Brush Tool ( # 2121 )",
+      "views": 7800000,
+      "url": "https://www.youtube.com/shorts/ejgjv9bU8qE"
      }
     ],
     "status": "LIVE"
@@ -707,53 +682,53 @@
    "youtube_status": "LIVE",
    "trends_status": "LIVE",
    "market": {
-    "score": 71,
+    "score": 61,
     "video_score": 100,
-    "trend_score": 65,
+    "trend_score": 40,
     "crowding": "alta",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 15.5M vistas (el mayor, 149M)",
-     "Competencia alta: 9 Shorts pasan el millón de vistas",
-     "Google (EE. UU.): estable -10% en las últimas 4 semanas vs las 12 anteriores"
+     "Shorts: los 10 más vistos tienen una mediana de 5.8M vistas (el mayor, 26M)",
+     "Competencia alta: 7 Shorts pasan el millón de vistas",
+     "Google (EE. UU.): baja -13% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-12-01 07:59:44 UTC",
+   "measured_at": "2026-12-04 19:59:12 UTC",
    "trends": {
-    "momentum_pct": -10.0,
+    "momentum_pct": -12.6,
     "low_volume": false,
-    "peak_ratio": 0.26,
-    "mean_recent": 26.2
+    "peak_ratio": 0.24,
+    "mean_recent": 24.2
    },
    "trends_series": [
+    63,
+    80,
+    67,
     66,
-    84,
-    70,
-    70,
-    40,
-    35,
-    30,
-    28,
+    38,
     33,
-    31,
-    27,
-    25,
     28,
+    27,
     31,
     30,
+    26,
+    24,
     27,
-    28,
-    27,
-    33,
     29,
-    32,
-    33,
+    29,
     26,
     27,
-    29,
-    23
+    26,
+    31,
+    27,
+    30,
+    31,
+    24,
+    26,
+    26,
+    21
    ],
-   "trends_at": "2026-12-01 07:59 UTC",
+   "trends_at": "2026-12-04 19:58 UTC",
    "rising": [
     {
      "query": "easy off oven cleaner on car window",
@@ -785,10 +760,10 @@
   "shower-filter": {
    "youtube": {
     "keyword": "shower head filter",
-    "shorts_found": 37,
-    "median_views_top10": 117000,
+    "shorts_found": 29,
+    "median_views_top10": 188000,
     "max_views": 5200000,
-    "over_100k": 5,
+    "over_100k": 8,
     "over_1m": 2,
     "top": [
      {
@@ -803,7 +778,7 @@
      },
      {
       "title": "Top Amazon Finds You’ll Love, Filtered Shower Head with Handheld #amazonfinds #amazongadgets",
-      "views": 315000,
+      "views": 318000,
       "url": "https://www.youtube.com/shorts/vAcqXZtOzoU"
      },
      {
@@ -812,9 +787,9 @@
       "url": "https://www.youtube.com/shorts/zi1Bw3FjGBI"
      },
      {
-      "title": "Awesome Hard water filter for shower🤩😱/ #shorts #youtubeshorts #showerheads",
-      "views": 158000,
-      "url": "https://www.youtube.com/shorts/p12p27fYjLo"
+      "title": "3 months of using my Jolie filtered shower head and I definitely see the difference in my hair",
+      "views": 244000,
+      "url": "https://www.youtube.com/shorts/yu9DGlba1Xw"
      }
     ],
     "status": "LIVE"
@@ -822,18 +797,18 @@
    "youtube_status": "LIVE",
    "trends_status": "LIVE",
    "market": {
-    "score": 70,
-    "video_score": 82,
+    "score": 73,
+    "video_score": 87,
     "trend_score": 65,
     "crowding": "media",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 117K vistas (el mayor, 5.2M)",
+     "Shorts: los 10 más vistos tienen una mediana de 188K vistas (el mayor, 5.2M)",
      "Competencia media: 2 Shorts pasan el millón de vistas",
      "Google (EE. UU.): estable -5% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-12-01 07:59:49 UTC",
+   "measured_at": "2026-12-04 19:59:17 UTC",
    "trends": {
     "momentum_pct": -5.1,
     "low_volume": false,
@@ -3245,167 +3220,192 @@
   "camping-lantern": {
    "youtube": {
     "keyword": "rechargeable camping lantern",
-    "shorts_found": 29,
-    "median_views_top10": 19500,
-    "max_views": 371000,
-    "over_100k": 1,
-    "over_1m": 0,
+    "shorts_found": 36,
+    "median_views_top10": 68500,
+    "max_views": 1300000,
+    "over_100k": 2,
+    "over_1m": 1,
     "top": [
      {
+      "title": "Best Portable Solar LED Camping Light & Waterproof Emergency Hanging Bulb! ☀️💡 #shorts #light",
+      "views": 1300000,
+      "url": "https://www.youtube.com/shorts/PppOaW4rI8Y"
+     },
+     {
       "title": "Yardwe Led Camping Lantern Solar Panel Hand-Powered Tent 🌐 #solarlight #lamp #campinglife #shorts",
-      "views": 371000,
+      "views": 372000,
       "url": "https://www.youtube.com/shorts/cqSZRf1oIdU"
      },
      {
       "title": "Solar Rechargeable Led Camping Lantern Light | Camping Lantern #shorts",
-      "views": 86000,
+      "views": 87000,
       "url": "https://www.youtube.com/shorts/Al7xj5KgraU"
      },
      {
-      "title": "Solar Camping Lantern 🔥 | Amazing Emergency Light #Shorts",
-      "views": 34000,
-      "url": "https://www.youtube.com/shorts/7YpQ4_l1Mqg"
+      "title": "🔦💡 Best Emergency Light for Home, Study, Shop | Wipro Safari Emergency Rechargeable LED Lantern  🌟",
+      "views": 72000,
+      "url": "https://www.youtube.com/shorts/txkMguMnxJc"
      },
      {
-      "title": "( #Shopee ) Solar Rechargeable camping lantern w/ flashlight #shorts #solar #flashlight",
-      "views": 32000,
-      "url": "https://www.youtube.com/shorts/cYggvD6Cmvc"
-     },
-     {
-      "title": "Testing out our new Energizer Vision Rechargeable LED Lantern.  #camping #emergency #shorts",
-      "views": 20000,
-      "url": "https://www.youtube.com/shorts/jRPyN4m1yhQ"
+      "title": "Refillable Gas Camping Light | Outdoor Lantern #shorts #lantern #gaslight",
+      "views": 69000,
+      "url": "https://www.youtube.com/shorts/TYYkdOo9w24"
      }
     ],
     "status": "LIVE"
    },
    "youtube_status": "LIVE",
    "trends": {
-    "momentum_pct": 13.3,
+    "momentum_pct": 21.0,
     "low_volume": false,
-    "peak_ratio": 0.23,
-    "mean_recent": 22.8
+    "peak_ratio": 0.24,
+    "mean_recent": 24.0
    },
    "trends_series": [
-    72,
-    90,
-    79,
-    72,
+    73,
+    91,
+    80,
+    73,
     42,
-    37,
-    20,
+    38,
+    19,
+    21,
     22,
     21,
-    21,
-    21,
-    20,
-    20,
     20,
     19,
+    19,
+    23,
     16,
-    23,
     17,
-    23,
-    17,
-    23,
-    22,
+    20,
     19,
+    21,
+    18,
+    23,
+    23,
+    20,
     24,
-    24,
+    28,
     24
    ],
    "trends_status": "LIVE",
-   "trends_at": "2026-11-30 17:33:02 UTC",
-   "rising": [],
-   "rising_at": "2026-11-30 17:33:22 UTC",
+   "trends_at": "2026-12-04 19:58:40 UTC",
+   "rising": [
+    {
+     "query": "led camping lantern",
+     "growth": "+170%"
+    },
+    {
+     "query": "rechargeable camping lantern",
+     "growth": "+130%"
+    },
+    {
+     "query": "kids camping lantern",
+     "growth": "+100%"
+    },
+    {
+     "query": "lantern for camping",
+     "growth": "+70%"
+    },
+    {
+     "query": "solar camping lantern",
+     "growth": "+50%"
+    },
+    {
+     "query": "camping lantern near me",
+     "growth": "+40%"
+    }
+   ],
+   "rising_at": "2026-12-04 19:58:43 UTC",
    "market": {
-    "score": 71,
-    "video_score": 62,
+    "score": 80,
+    "video_score": 76,
     "trend_score": 85,
     "crowding": "baja",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 20K vistas (el mayor, 371K)",
+     "Shorts: los 10 más vistos tienen una mediana de 68K vistas (el mayor, 1.3M)",
      "Competencia baja: casi nadie pasa el millón de vistas todavía",
-     "Google (EE. UU.): sube +13% en las últimas 4 semanas vs las 12 anteriores"
+     "Google (EE. UU.): sube +21% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-11-30 17:33:22 UTC"
+   "measured_at": "2026-12-04 19:58:43 UTC"
   },
   "electric-lint-remover": {
    "youtube": {
     "keyword": "fabric shaver lint remover",
-    "shorts_found": 31,
-    "median_views_top10": 82500,
-    "max_views": 1000000,
-    "over_100k": 4,
+    "shorts_found": 38,
+    "median_views_top10": 166000,
+    "max_views": 5200000,
+    "over_100k": 5,
     "over_1m": 1,
     "top": [
      {
-      "title": "Lint remover from clothes Amazon  #shorts Lint remover review lint remover meesho",
-      "views": 1000000,
-      "url": "https://www.youtube.com/shorts/YvCh7nRn4XM"
+      "title": "Depilling Advice & Tools Recommendations",
+      "views": 5200000,
+      "url": "https://www.youtube.com/shorts/m0xqKXx3Ywg"
      },
      {
       "title": "I Tried This Lint Remover… WOW!😲",
-      "views": 675000,
+      "views": 689000,
       "url": "https://www.youtube.com/shorts/GEqxFg0eHJY"
      },
      {
+      "title": "What Is A ‘Fabric Pil’ And How Do You Remove Them?  | A Drycleaner’s Guide #laundry",
+      "views": 457000,
+      "url": "https://www.youtube.com/shorts/mrHhpu_8ZbM"
+     },
+     {
+      "title": "IKEA Lint Roller #ikea #cleanreview",
+      "views": 319000,
+      "url": "https://www.youtube.com/shorts/LvVW2dKQ1XQ"
+     },
+     {
       "title": "Revamp Your Clothes: Fabric Shaver Hack! #fabricshaver #lintremover",
-      "views": 229000,
+      "views": 236000,
       "url": "https://www.youtube.com/shorts/INmi6I7-WMQ"
-     },
-     {
-      "title": "Fabric Shaver Electric Lint Remover, Bobling Remover for ClothesUSB Rechargeable.",
-      "views": 175000,
-      "url": "https://www.youtube.com/shorts/7nYhFh4PQwc"
-     },
-     {
-      "title": "BEAUTURAL Fabric Shaver and Lint Remover Review!",
-      "views": 95000,
-      "url": "https://www.youtube.com/shorts/hYiu7Fa6qUw"
      }
     ],
     "status": "LIVE"
    },
    "youtube_status": "LIVE",
    "trends": {
-    "momentum_pct": 30.6,
+    "momentum_pct": 29.0,
     "low_volume": false,
     "peak_ratio": 0.21,
-    "mean_recent": 21.0
+    "mean_recent": 20.8
    },
    "trends_series": [
     34,
-    47,
+    46,
     42,
-    41,
-    26,
-    17,
-    14,
-    12,
-    14,
-    12,
+    40,
+    24,
+    19,
     15,
+    14,
+    14,
+    11,
+    11,
+    16,
+    14,
+    13,
+    14,
+    13,
+    23,
     16,
     15,
-    13,
-    15,
-    12,
-    23,
-    15,
-    15,
-    18,
-    17,
     19,
     17,
-    21,
     22,
-    24
+    18,
+    20,
+    22,
+    23
    ],
    "trends_status": "LIVE",
-   "trends_at": "2026-11-29 23:24 UTC",
+   "trends_at": "2026-12-04 19:58 UTC",
    "rising": [
     {
      "query": "portable lint remover",
@@ -3434,18 +3434,18 @@
    ],
    "rising_at": "2026-11-03 13:05:36 UTC",
    "market": {
-    "score": 87,
-    "video_score": 78,
+    "score": 92,
+    "video_score": 86,
     "trend_score": 100,
     "crowding": "baja",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 82K vistas (el mayor, 1M)",
+     "Shorts: los 10 más vistos tienen una mediana de 166K vistas (el mayor, 5.2M)",
      "Competencia baja: casi nadie pasa el millón de vistas todavía",
-     "Google (EE. UU.): sube +31% en las últimas 4 semanas vs las 12 anteriores"
+     "Google (EE. UU.): sube +29% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-11-30 17:33:22 UTC"
+   "measured_at": "2026-12-04 19:58:43 UTC"
   }
  }
 }
