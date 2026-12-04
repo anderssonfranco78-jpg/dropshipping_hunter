@@ -38,12 +38,12 @@
       "supplier": "MANUAL"
     },
     "supplier_variant": "green",
-    "supplier_stock": 7111,
+    "supplier_stock": 7100,
     "cost_note": null,
-    "stock_verified_date": "2026-10-27",
-    "stock_status": "EXPIRED",
+    "stock_verified_date": "2026-12-04",
+    "stock_status": "OK",
     "trends_keyword": "cat brush",
-    "notes": "Mapeado y validado en DSers (Unmapped: 0, 2026-10-27). Variante única estrella 'green' (Verde/Mango) con Continue selling when out of stock activo. Costo real DSers $3.45 + envío US $1.99 (AliExpress Choice 7d a EE. UU., 82.9% <= 12d) = $5.44 USD entregado. Stock DSers: 7,111 uds.",
+    "notes": "Mapeado y validado en DSers (Unmapped: 0, re-verificado 2026-12-04). Variante única estrella 'green' (Verde/Mango) con Continue selling when out of stock activo. Costo real DSers $3.45 + envío US $1.99 (AliExpress Choice 7d a EE. UU., 82.9% <= 12d) = $5.44 USD entregado. Stock DSers: 7,100 uds.",
     "trends_series": [
       14,
       12,
@@ -163,15 +163,15 @@
       "mean_prior": 14.8,
       "resolution": "WEEK",
       "measured_at": "2026-12-03 13:57 UTC",
-      "cache": "reciente"
+      "cache": "respaldo"
     },
     "youtube": {
       "keyword": "steamy cat brush",
-      "shorts_found": 32,
-      "median_views_top10": 2200,
+      "shorts_found": 30,
+      "median_views_top10": 157000,
       "max_views": 3800000,
-      "over_100k": 2,
-      "over_1m": 1,
+      "over_100k": 6,
+      "over_1m": 2,
       "top": [
         {
           "title": "🐶 Why Is Everyone Switching to This Steam Pet Brush?! 👀🔥",
@@ -179,24 +179,24 @@
           "url": "https://www.youtube.com/shorts/n-GflRw0sXI"
         },
         {
+          "title": "I Tried a Steam Brush on my Feisty Cat 😳",
+          "views": 2800000,
+          "url": "https://www.youtube.com/shorts/0kU6kGTG0Q8"
+        },
+        {
+          "title": "Steam Grooming Brush: For Cats and Dogs",
+          "views": 816000,
+          "url": "https://www.youtube.com/shorts/-OKLMmMRIhY"
+        },
+        {
           "title": "Cat Steam Brush",
           "views": 217000,
           "url": "https://www.youtube.com/shorts/YlfjnUmavs8"
         },
         {
-          "title": "The Steam Brush Every Pet Owner Needs 🐾🔥 #petsupplies  #PetGrooming #shorts #DogBrush #PetCare",
-          "views": 64000,
-          "url": "https://www.youtube.com/shorts/smgcTnQQ83s"
-        },
-        {
-          "title": "Steam Brush for Cats & Dogs🐱! #shorts #productreview #gadgets #NextFinds",
-          "views": 10000,
-          "url": "https://www.youtube.com/shorts/gHLPyDFgYsM"
-        },
-        {
-          "title": "2 Brushes in 1?! 😱 This Steam Cat Brush Is Genius! #cats #cat #catlover #catgrooming #shorts",
-          "views": 2200,
-          "url": "https://www.youtube.com/shorts/wKDIWWZkjjw"
+          "title": "My Cat Tries The Viral Steam Cat Brush | The Dodo",
+          "views": 185000,
+          "url": "https://www.youtube.com/shorts/bFgsR8xpyOw"
         }
       ],
       "status": "LIVE"
@@ -206,13 +206,13 @@
     "candidate_id": "prosmile-ultrasonic",
     "name": "UltraSmile Pro™ — Smart 37kHz Plaque & Calculus Scaler",
     "category": "Dental Health & Personal Care",
-    "description": "Home dental hygiene scaler (37 kHz acoustic resonance, 5 modes & 9 intensity levels, UV sterilizer cap, LED spotlight, Smart Gum-Protection Chip). Standard Kit ($34.99) & Pro Kit with 4 surgical steel tools ($44.99).",
-    "supplier_cost": 11.15,
-    "shipping_cost": 0.0,
-    "suggested_price": 34.99,
+    "description": "Home dental hygiene scaler (37 kHz acoustic resonance, 5 modes & 9 intensity levels, UV sterilizer cap, LED spotlight, Smart Gum-Protection Chip). White More Tools kit with extra heads and dental mirror ($44.99).",
+    "supplier_cost": 14.59,
+    "shipping_cost": 1.99,
+    "suggested_price": 44.99,
     "shipping_days_min": 7,
     "shipping_days_max": 12,
-    "shipping_carrier": "AliExpress Choice / USPS (7-12 Business Days)",
+    "shipping_carrier": "AliExpress Selection Standard / USPS (7-12 Business Days)",
     "has_fragile_material": false,
     "has_sizing_requirements": false,
     "demo_visual_speed_sec": 1.5,
@@ -221,7 +221,7 @@
     "ad_active_days": 42,
     "competitor_ad_count": 48,
     "google_trends_momentum": -15.1,
-    "source_url": "https://www.aliexpress.com/item/1005005236582798.html",
+    "source_url": "https://www.aliexpress.us/item/3256812408628459.html",
     "target_demographics": {
       "age": "22-58",
       "gender": "all",
@@ -240,13 +240,13 @@
       "freight": "UNAVAILABLE",
       "supplier": "MANUAL"
     },
-    "supplier_variant": "WHITE (Standard $34.99) / add tool (Pro Kit $44.99)",
-    "supplier_stock": 154,
+    "supplier_variant": "White More Tools (5 modos + cabezales + espejo dental)",
+    "supplier_stock": 1995,
     "cost_note": null,
-    "stock_verified_date": "2026-10-27",
-    "stock_status": "EXPIRED",
+    "stock_verified_date": "2026-12-04",
+    "stock_status": "OK",
     "trends_keyword": "plaque remover",
-    "notes": "Mapeado y activo en DSers (Unmapped: 0, 2026-10-27) con proveedor 4.8★ Choice (entrega 7d US, sin límite de 1 unidad) y 154 uds en stock (respaldo secundario tienda CMH 73 uds). Standard Kit ($34.99) -> variante 'WHITE' ($11.15 USD); Pro Kit ($44.99) -> variante 'add tool' ($15.45 USD con estuche de 4 herramientas de acero). Plantilla dedicada 'ultrasmile-pro' en Sense OS 2.0, Continue selling when out of stock activo en ambas variantes y 15 reseñas con foto (4.7★) en Judge.me.",
+    "notes": "Reemplazado y validado en DSers vía Supplier Optimizer/Mapping (Unmapped: 0, 2026-12-04). Proveedor: Shop1102733355 Store (AliExpress Selection Standard US). Variante 'White More Tools' (5 modos + cabezales + espejo dental). Costo $14.59 + envío $1.99 = $16.58 USD puesto. Stock DSers: 1,995 uds (998 disponibles por pedido directo). PVP objetivo en Shopify: $44.99 USD (+$25.91-$26.35 netos). Descartado proveedor 'Tienda de belleza mágica' (3 modos, $32.47).",
     "trends_series": [
       22,
       19,
@@ -370,11 +370,11 @@
     },
     "youtube": {
       "keyword": "ultrasonic tooth cleaner",
-      "shorts_found": 33,
-      "median_views_top10": 914000,
+      "shorts_found": 32,
+      "median_views_top10": 2250000,
       "max_views": 162000000,
-      "over_100k": 11,
-      "over_1m": 5,
+      "over_100k": 13,
+      "over_1m": 6,
       "top": [
         {
           "title": "Toothbrush from France 🇫🇷  #shorts",
@@ -392,14 +392,14 @@
           "url": "https://www.youtube.com/shorts/sbLkVniGnhE"
         },
         {
+          "title": "cleaning teeth with ultrasonic scaler #shorts #dentist #teethcleaning",
+          "views": 5300000,
+          "url": "https://www.youtube.com/shorts/REL8d-UV-pI"
+        },
+        {
           "title": "Smile Therapy- Ultrasonic Tooth Cleaner",
           "views": 3100000,
           "url": "https://www.youtube.com/shorts/MKD6ZfFwqyk"
-        },
-        {
-          "title": "Scaling teeth to remove tartar and calculus #shorts",
-          "views": 1400000,
-          "url": "https://www.youtube.com/shorts/1RWeozzKyos"
         }
       ],
       "status": "LIVE"
@@ -410,12 +410,12 @@
     "name": "SpineRelief Pro™ — Clinical Air-Traction Lumbar Decompression Belt",
     "category": "Health & Ergonomics",
     "description": "100% mechanical H-column pneumatic lumbar traction belt (116x13cm, fits 29\"-49\" waists with included extension belt, PU leather + TPU air core + breathable cotton lining, manual pressure-gauge air pump) for L1-L5 disc decompression and sciatic relief.",
-    "supplier_cost": 18.99,
+    "supplier_cost": 26.79,
     "shipping_cost": 0.0,
     "suggested_price": 54.99,
     "shipping_days_min": 7,
     "shipping_days_max": 12,
-    "shipping_carrier": "AliExpress Choice / USPS (7-12 Business Days)",
+    "shipping_carrier": "AliExpress Standard / USPS (7-12 Business Days)",
     "has_fragile_material": false,
     "has_sizing_requirements": false,
     "demo_visual_speed_sec": 1.5,
@@ -424,7 +424,7 @@
     "ad_active_days": 34,
     "competitor_ad_count": 38,
     "google_trends_momentum": -3.9,
-    "source_url": "https://www.aliexpress.com/item/3256809646946050.html",
+    "source_url": "https://www.aliexpress.com/item/1005007419053159.html",
     "target_demographics": {
       "age": "35-65",
       "gender": "all",
@@ -447,13 +447,13 @@
       "freight": "UNAVAILABLE",
       "supplier": "MANUAL"
     },
-    "supplier_variant": "Bundle -> Standard Kit (SKU: 14:29#Version A)",
-    "supplier_stock": 105,
+    "supplier_variant": "Bundle -> Standard Kit (AliExpress 1005007419053159)",
+    "supplier_stock": 2635,
     "cost_note": null,
-    "stock_verified_date": "2026-10-28",
-    "stock_status": "EXPIRED",
+    "stock_verified_date": "2026-12-04",
+    "stock_status": "OK",
     "trends_keyword": "lumbar traction",
-    "notes": "100% ACTIVO en Shopify y DSers (2026-10-28, ID: 3256809646946050, Stock: 105 uds, Costo DSers: $18.99 USD). Variante única 'Bundle' -> 'Standard Kit' (SKU intacto 14:29#Version A, sin impuestos, vender sin existencias activado). Plantilla Sense 'spinerelief-pro' conectada y 14 reseñas activas (4.9★) en Judge.me editadas sin duplicados.",
+    "notes": "Actualizado y validado en DSers (Unmapped: 0, 2026-12-04, AliExpress ID: 1005007419053159). Costo producto $26.79 + envío $0.00 = $26.79 USD puesto. Stock verificado: 2,635 uds. PVP actual Shopify: $54.99 USD (ganancia neta normal +$25.70 USD; nota: 2.05x activa alerta KO-2 en Hunter si no se sube a $59.99-$69.99).",
     "trends_series": [
       29,
       31,
@@ -577,36 +577,36 @@
     },
     "youtube": {
       "keyword": "lumbar traction belt",
-      "shorts_found": 34,
-      "median_views_top10": 73500,
-      "max_views": 1400000,
-      "over_100k": 4,
-      "over_1m": 2,
+      "shorts_found": 29,
+      "median_views_top10": 96500,
+      "max_views": 14000000,
+      "over_100k": 5,
+      "over_1m": 3,
       "top": [
+        {
+          "title": "Stretch Your Spine Automatically",
+          "views": 14000000,
+          "url": "https://www.youtube.com/shorts/IK9sl-o50d0"
+        },
+        {
+          "title": "Easy Way to Decompress Your Back #Shorts",
+          "views": 9600000,
+          "url": "https://www.youtube.com/shorts/PNFvCw3uygY"
+        },
         {
           "title": "Need a quick and easy way to decompress your lower back?! Try this banded Lumbar Traction technique",
           "views": 1400000,
           "url": "https://www.youtube.com/shorts/Kn0jW9VBxXA"
         },
         {
-          "title": "Decompression back relief belt | flipkart finds #shorts",
-          "views": 1100000,
-          "url": "https://www.youtube.com/shorts/5kTpIVpGTPA"
-        },
-        {
-          "title": "Traction Treatment For Sciatica| Sciatica Treatment #sciatica #shorts",
-          "views": 248000,
-          "url": "https://www.youtube.com/shorts/oq1nC0LObDE"
+          "title": "Lumbar Traction",
+          "views": 179000,
+          "url": "https://www.youtube.com/shorts/C45Q3xecf6I"
         },
         {
           "title": "Spine and back traction using Lamber Belt at #yogapeacesansthan",
           "views": 128000,
           "url": "https://www.youtube.com/shorts/bdHrn9_9vj4"
-        },
-        {
-          "title": "Lumber pain treatment with Traction machine @#careorthophysiotherapy",
-          "views": 82000,
-          "url": "https://www.youtube.com/shorts/mMxQi55qfrE"
         }
       ],
       "status": "LIVE"
@@ -617,12 +617,12 @@
     "name": "AeroForce X3™ — 130,000 RPM Cordless Jet Turbo Blower",
     "category": "Automotive & Tactical Tools",
     "description": "Handheld micro-turbine jet fan with 130,000 RPM brushless motor, 3 adjustable speed gears + Violent Turbo mode, detachable concentrator nozzle, and USB-C charging (CE/FCC/RoHS).",
-    "supplier_cost": 17.45,
+    "supplier_cost": 15.55,
     "shipping_cost": 1.99,
     "suggested_price": 59.99,
     "shipping_days_min": 7,
     "shipping_days_max": 12,
-    "shipping_carrier": "AliExpress Selection Standard / USPS (7-12 Business Days)",
+    "shipping_carrier": "AliExpress Selection Standard / USPS (~8 Business Days)",
     "has_fragile_material": false,
     "has_sizing_requirements": false,
     "demo_visual_speed_sec": 1.2,
@@ -631,7 +631,7 @@
     "ad_active_days": 28,
     "competitor_ad_count": 42,
     "google_trends_momentum": 19.0,
-    "source_url": "https://www.aliexpress.com/item/1005009719197258.html",
+    "source_url": "https://www.aliexpress.us/item/3256810301124414.html",
     "target_demographics": {
       "age": "20-48",
       "gender": "male",
@@ -650,13 +650,13 @@
       "freight": "UNAVAILABLE",
       "supplier": "MANUAL"
     },
-    "supplier_variant": "Bundle -> Standard Kit (SKU: 14:173#Black Upgrades;200007763:201336100)",
-    "supplier_stock": 9996,
+    "supplier_variant": "X6 violent fan",
+    "supplier_stock": 1418,
     "cost_note": null,
-    "stock_verified_date": "2026-10-28",
-    "stock_status": "EXPIRED",
+    "stock_verified_date": "2026-12-04",
+    "stock_status": "OK",
     "trends_keyword": "air duster",
-    "notes": "Conectado en DSers (2026-10-28): Costo producto $17.45 + envío AliExpress Selection Standard 7d US $1.99 = $19.44 USD total. Stock real: 9,996 unidades. SKU exacto intacto: 14:173#Black Upgrades;200007763:201336100. Motor Brushless 130,000 RPM, 3 velocidades + modo Violent Turbo, carga USB-C, boquilla concentradora desmontable, CE/FCC/RoHS. Donante Judge.me: https://www.aliexpress.us/item/3256808855793882.html (4.7★, 217 reseñas, +1,000 vendidos).",
+    "notes": "Reemplazado y validado en DSers tras caída del stock anterior a 8 uds (Unmapped: 0, 2026-12-04). Nuevo proveedor: OBAME Shop Store (AliExpress Selection Standard - 8 días US). Variante 'X6 violent fan'. Costo $15.55 + envío $1.99 = $17.54 USD puesto (Ahorro vs $19.44 anterior). Stock verificado: 1,418 uds. PVP mantenido en $59.99 USD (+$39.87-$39.95 netos, 3.42x markup).",
     "trends_series": [
       27,
       26,
@@ -780,16 +780,21 @@
     },
     "youtube": {
       "keyword": "turbo jet fan",
-      "shorts_found": 29,
-      "median_views_top10": 662000,
+      "shorts_found": 27,
+      "median_views_top10": 927500,
       "max_views": 80000000,
-      "over_100k": 9,
-      "over_1m": 4,
+      "over_100k": 11,
+      "over_1m": 5,
       "top": [
         {
           "title": "Metal Jet Fan from Electric Turbochargers | The H Lab #shorts",
           "views": 80000000,
           "url": "https://www.youtube.com/shorts/XnfuuZndsSA"
+        },
+        {
+          "title": "Viral Jet Blower 😍⚡️ #gadgets #shorts",
+          "views": 3900000,
+          "url": "https://www.youtube.com/shorts/9ksItmxawD0"
         },
         {
           "title": "This Turbo Jet Fan From Amazon is🔥",
@@ -805,11 +810,6 @@
           "title": "Mini Turbo Jet Fan Powerful Blower | Air Blower #shorts #airblower",
           "views": 1000000,
           "url": "https://www.youtube.com/shorts/LEDdRGg_HU4"
-        },
-        {
-          "title": "Mini Turbo Jet Fan Air Blower 110000RPM Turbo Violent Fan #jetfan #airblower #coolgadgets",
-          "views": 854000,
-          "url": "https://www.youtube.com/shorts/guqeVY5p8OE"
         }
       ],
       "status": "LIVE"
@@ -856,10 +856,10 @@
     "supplier_variant": "Default Title (SKU: <empty>)",
     "supplier_stock": 9999,
     "cost_note": null,
-    "stock_verified_date": "2026-10-29",
-    "stock_status": "EXPIRED",
+    "stock_verified_date": "2026-12-04",
+    "stock_status": "OK",
     "trends_keyword": "baby nail trimmer",
-    "notes": "100% ACTIVO en Shopify y DSers via Alibaba Dropshipping (2026-10-29, Shenzhen Zetongji E-Commerce Co., Ltd., Intertek verified). Costo producto $3.24 + envío US Standard $9.99 = $13.23 USD total (~10d US). Stock en tienda: 9,999 uds (stock real de fábrica ilimitado 999,999,999+). Variante única 'Default Title' con SKU vacío intacto, sin impuestos, vender sin existencias activo. Edición Soft Pastel Pink recargable USB, 3 velocidades, luz LED frontal nocturna. 3 imágenes limpias (eliminada Imagen 4 B2B OEM). Plantilla Sense 'babyhalo-pro' asignada y 7 reseñas 5.0★ verificadas con 3 fotos coherentes en Judge.me.",
+    "notes": "100% ACTIVO en Shopify y DSers via Alibaba Dropshipping (re-verificado 2026-12-04, Shenzhen Zetongji E-Commerce Co., Ltd., Intertek verified). Costo producto $3.24 + envío US Standard $9.99 = $13.23 USD total (~10d US). Stock en tienda: 9,999 uds (stock real de fábrica ilimitado 999,999,999+). Variante única 'Default Title' con SKU vacío intacto, sin impuestos, vender sin existencias activo. Edición Soft Pastel Pink recargable USB, 3 velocidades, luz LED frontal nocturna. 3 imágenes limpias (eliminada Imagen 4 B2B OEM). Plantilla Sense 'babyhalo-pro' asignada y 7 reseñas 5.0★ verificadas con 3 fotos coherentes en Judge.me.",
     "trends_series": [
       15,
       13,
@@ -984,35 +984,35 @@
     "youtube": {
       "keyword": "baby nail trimmer electric",
       "shorts_found": 32,
-      "median_views_top10": 1250000,
-      "max_views": 2500000,
-      "over_100k": 12,
-      "over_1m": 7,
+      "median_views_top10": 2400000,
+      "max_views": 7000000,
+      "over_100k": 16,
+      "over_1m": 12,
       "top": [
+        {
+          "title": "The best tool to trim baby's nails #shorts #baby",
+          "views": 7000000,
+          "url": "https://www.youtube.com/shorts/LYZp2gFloWw"
+        },
+        {
+          "title": "360° Rotating Nail Clipper | Meesho Sale | #meesho #shorts",
+          "views": 6700000,
+          "url": "https://www.youtube.com/shorts/0md_dJ1hVDA"
+        },
+        {
+          "title": "Baby Nail Trimmer That Made Life Easier 👶✨",
+          "views": 3000000,
+          "url": "https://www.youtube.com/shorts/tMd94sgbRzU"
+        },
+        {
+          "title": "How Can You Trim Your Baby's Nails Safely? Try Baby Nail Trimmer Electric!#Shorts",
+          "views": 2800000,
+          "url": "https://www.youtube.com/shorts/sKgphzfiJ00"
+        },
         {
           "title": "Electric nail trimmer for babies #babyproducts #newbornmusthaves #bangladeshivlogger",
           "views": 2500000,
           "url": "https://www.youtube.com/shorts/4ZctAdBdstw"
-        },
-        {
-          "title": "Baby Nail Cutter | Best Product Baby | Baby stuff #shorts #viral",
-          "views": 2300000,
-          "url": "https://www.youtube.com/shorts/BSrKZKBtFWI"
-        },
-        {
-          "title": "Baby Nail Trimmer Kit: Gentle Care Designed for Delicate Newborn Nails #Baby",
-          "views": 1800000,
-          "url": "https://www.youtube.com/shorts/ds9mrTv-JQk"
-        },
-        {
-          "title": "Baby Nail Trimmer #baby  #shorts",
-          "views": 1500000,
-          "url": "https://www.youtube.com/shorts/jgv97XpKHng"
-        },
-        {
-          "title": "How to Safely Trim Your Baby's Nails? Baby Electric Nail Trimmer Unveiled!  #cutebaby",
-          "views": 1400000,
-          "url": "https://www.youtube.com/shorts/N3bTTBu7v90"
         }
       ],
       "status": "LIVE"
@@ -1059,10 +1059,10 @@
     "supplier_variant": "Bundle -> Standard Kit (SKU: 19283:-2#5v)",
     "supplier_stock": 9999,
     "cost_note": null,
-    "stock_verified_date": "2026-10-29",
-    "stock_status": "EXPIRED",
+    "stock_verified_date": "2026-12-04",
+    "stock_status": "OK",
     "trends_keyword": "lint remover",
-    "notes": "100% ACTIVO en Shopify y DSers via Alibaba Dropshipping (2026-10-29, Henan Zlovy Enterprise Co., Ltd.). Costo producto $3.18 + envío US Standard $10.34 = $13.52 USD total (~17d US). Stock en tienda: 9,999 uds (stock real de fábrica 999,999). Opción 'Bundle: Standard Kit' con SKU intacto '19283:-2#5v', sin impuestos, vender sin existencias activo. Edición Pearl White / Rose Gold con pantalla LED digital ('88'), 5W, 5V USB, malla acero inoxidable 304. 4 imágenes uniformadas en color blanco perla con IA (Nano Banana). Plantilla Sense 'luxeweave-pro' asignada y 25 reseñas 5.0★ en inglés en Judge.me.",
+    "notes": "100% ACTIVO en Shopify y DSers via Alibaba Dropshipping (re-verificado 2026-12-04, Henan Zlovy Enterprise Co., Ltd.). Costo producto $3.18 + envío US Standard $10.34 = $13.52 USD total (~17d US). Stock en tienda: 9,999 uds (stock real de fábrica 999,999). Opción 'Bundle: Standard Kit' con SKU intacto '19283:-2#5v', sin impuestos, vender sin existencias activo. Edición Pearl White / Rose Gold con pantalla LED digital ('88'), 5W, 5V USB, malla acero inoxidable 304. 4 imágenes uniformadas en color blanco perla con IA (Nano Banana). Plantilla Sense 'luxeweave-pro' asignada y 25 reseñas 5.0★ en inglés en Judge.me.",
     "trends_series": [
       35,
       36,
@@ -1186,11 +1186,11 @@
     },
     "youtube": {
       "keyword": "fabric shaver lint remover",
-      "shorts_found": 41,
-      "median_views_top10": 205500,
+      "shorts_found": 39,
+      "median_views_top10": 165500,
       "max_views": 5200000,
-      "over_100k": 6,
-      "over_1m": 2,
+      "over_100k": 5,
+      "over_1m": 1,
       "top": [
         {
           "title": "Depilling Advice & Tools Recommendations",
@@ -1198,9 +1198,9 @@
           "url": "https://www.youtube.com/shorts/m0xqKXx3Ywg"
         },
         {
-          "title": "Lint remover from clothes Amazon  #shorts Lint remover review lint remover meesho",
-          "views": 1000000,
-          "url": "https://www.youtube.com/shorts/YvCh7nRn4XM"
+          "title": "I Tried This Lint Remover… WOW!😲",
+          "views": 688000,
+          "url": "https://www.youtube.com/shorts/GEqxFg0eHJY"
         },
         {
           "title": "What Is A ‘Fabric Pil’ And How Do You Remove Them?  | A Drycleaner’s Guide #laundry",
@@ -1209,7 +1209,7 @@
         },
         {
           "title": "IKEA Lint Roller #ikea #cleanreview",
-          "views": 318000,
+          "views": 319000,
           "url": "https://www.youtube.com/shorts/LvVW2dKQ1XQ"
         },
         {
@@ -1226,12 +1226,12 @@
     "name": "SolarFirefly Pro™ — 10-LED Swaying Solar Firefly Garden Stake Light",
     "category": "Garden & Outdoor Lighting",
     "description": "10-LED swaying solar firefly garden stake light in Warm Golden White with flexible wind-responsive stems, IP65 all-weather waterproof rating, and automatic 8-12h dusk-to-dawn illumination.",
-    "supplier_cost": 5.29,
+    "supplier_cost": 10.48,
     "shipping_cost": 1.99,
-    "suggested_price": 29.99,
+    "suggested_price": 39.99,
     "shipping_days_min": 7,
     "shipping_days_max": 12,
-    "shipping_carrier": "AliExpress Selection Standard / USPS (~8 Business Days)",
+    "shipping_carrier": "AliExpress Selection Standard / USPS (~9 Business Days)",
     "has_fragile_material": false,
     "has_sizing_requirements": false,
     "demo_visual_speed_sec": 1.5,
@@ -1240,7 +1240,7 @@
     "ad_active_days": 40,
     "competitor_ad_count": 28,
     "google_trends_momentum": 24.2,
-    "source_url": "https://www.aliexpress.us/item/3256805511371035.html",
+    "source_url": "https://www.aliexpress.us/item/3256809548020754.html",
     "target_demographics": {
       "age": "28-68",
       "gender": "all",
@@ -1259,13 +1259,13 @@
       "freight": "UNAVAILABLE",
       "supplier": "MANUAL"
     },
-    "supplier_variant": "Light Color: Warm White / Style: 10-LED Stake",
-    "supplier_stock": 991,
+    "supplier_variant": "Warm White - 10 LEDs",
+    "supplier_stock": 5988,
     "cost_note": null,
-    "stock_verified_date": "2026-10-29",
-    "stock_status": "EXPIRED",
+    "stock_verified_date": "2026-12-04",
+    "stock_status": "OK",
     "trends_keyword": "solar lights",
-    "notes": "100% ACTIVO en Shopify y DSers via AliExpress (2026-10-29, Super Sparkling Lighting Store 4.9★, Shopify ID: 10393798082675). Costo producto $5.29 + envío AliExpress Selection Standard US $1.99 = $7.28 USD total (~8d US). Stock real: 991 uds. Variante única 'Light Color: Warm White / Style: 10-LED Stake' con miniatura Warm White asignada y SKU intacto, sin impuestos, vender sin existencias activo. 5 imágenes limpias Warm White, IP65 Waterproof, CE/RoHS/UL. Plantilla Sense 'solarfirefly-pro' asignada y 15 reseñas 5.0★ con 13 fotos reales de jardines en Judge.me.",
+    "notes": "Reemplazado y validado en DSers vía Supplier Optimizer/Mapping (Unmapped: 0, 2026-12-04). Nuevo proveedor: FULLEVER Official Store (AliExpress Selection Standard - 9 días US). Variante 'Warm White - 10 LEDs'. Costo $10.48 + envío $1.99 = $12.47 USD puesto. Stock DSers: 5,988 uds (993 por pedido directo). PVP actualizado a $39.99 (Opción B recomendada: 3.21x markup, +$25.02-$25.63 netos, evita KO-2 que dispararía $29.99 a 2.40x).",
     "trends_series": [
       48,
       45,
@@ -1389,11 +1389,11 @@
     },
     "youtube": {
       "keyword": "solar garden lights",
-      "shorts_found": 37,
-      "median_views_top10": 671000,
+      "shorts_found": 34,
+      "median_views_top10": 650000,
       "max_views": 48000000,
-      "over_100k": 15,
-      "over_1m": 4,
+      "over_100k": 16,
+      "over_1m": 3,
       "top": [
         {
           "title": "Solar garden lamp street lamp #solarcharging",
@@ -1406,11 +1406,6 @@
           "url": "https://www.youtube.com/shorts/tbv-J6axspk"
         },
         {
-          "title": "Best Portable Solar LED Camping Light & Waterproof Emergency Hanging Bulb! ☀️💡 #shorts #light",
-          "views": 1300000,
-          "url": "https://www.youtube.com/shorts/PppOaW4rI8Y"
-        },
-        {
           "title": "Product Link in Bio ( 414 ) ▶️ Solar-Powered Floating Jellyfish Garden Lights⁠",
           "views": 1100000,
           "url": "https://www.youtube.com/shorts/HcWUfkm2BBM"
@@ -1419,6 +1414,11 @@
           "title": "☀️🌌💡 Solar Interaction Wall Lamp Unboxing | xf-8818 | bk-888 | Outdoor Solar Light #shorts",
           "views": 674000,
           "url": "https://www.youtube.com/shorts/01PrJvPg0bQ"
+        },
+        {
+          "title": "Try this Solar lights hack to decorate any outdoor space 🤩 super easy and affordable",
+          "views": 664000,
+          "url": "https://www.youtube.com/shorts/aHZVZEP1siU"
         }
       ],
       "status": "LIVE"
@@ -1463,12 +1463,12 @@
       "supplier": "MANUAL"
     },
     "supplier_variant": "Edition & Glass Thickness -> Blue — Standard Glass (3–8mm) [7 variantes activas]",
-    "supplier_stock": 6930,
+    "supplier_stock": 6923,
     "cost_note": null,
-    "stock_verified_date": "2026-10-29",
-    "stock_status": "EXPIRED",
+    "stock_verified_date": "2026-12-04",
+    "stock_status": "OK",
     "trends_keyword": "window cleaner",
-    "notes": "100% ACTIVO en Shopify y DSers via AliExpress (2026-10-29, Item ID: 3256808888648441, Shopify ID: 10394138312819). 7 variantes activas reordenadas (#1 Blue Standard 3-8mm a $49.99 / costo $22.13 -> margen +$27.86; Pro Grip 3-8mm a $52.99 / costo $22.97 -> margen +$30.02; Heavy-Duty 3-10mm a $54.99 / costo $25.47 -> margen +$29.52; #7 30x Replacement Cotton Pads Refill a $24.99 / costo $12.07 -> margen +$12.92). Stock total: 6,930 uds. SKUs intactos, sin impuestos, vender sin existencias activo. Plantilla Sense 'magneglide-pro' asignada y reseñas en Judge.me activas.",
+    "notes": "100% ACTIVO en Shopify y DSers via AliExpress (re-verificado 2026-12-04, Item ID: 3256808888648441, Shopify ID: 10394138312819). 7 variantes activas reordenadas (#1 Blue Standard 3-8mm a $49.99 / costo $22.13 -> margen +$27.86; Pro Grip 3-8mm a $52.99 / costo $22.97 -> margen +$30.02; Heavy-Duty 3-10mm a $54.99 / costo $25.47 -> margen +$29.52; #7 30x Replacement Cotton Pads Refill a $24.99 / costo $12.07 -> margen +$12.92). Stock total: 6,923 uds. SKUs intactos, sin impuestos, vender sin existencias activo. Plantilla Sense 'magneglide-pro' asignada y reseñas en Judge.me activas.",
     "trends_series": [
       20,
       19,
@@ -1592,8 +1592,8 @@
     },
     "youtube": {
       "keyword": "magnetic window cleaner",
-      "shorts_found": 33,
-      "median_views_top10": 2352500,
+      "shorts_found": 29,
+      "median_views_top10": 7952500,
       "max_views": 26000000,
       "over_100k": 8,
       "over_1m": 5,
@@ -1604,24 +1604,24 @@
           "url": "https://www.youtube.com/shorts/KpW-e3zhSbg"
         },
         {
+          "title": "1️⃣ Clean both sides easily Double Side Magnetic Window Cleaner Brush Tool ( # 2121 )",
+          "views": 23000000,
+          "url": "https://www.youtube.com/shorts/TK9xrNzhCqM"
+        },
+        {
           "title": "This Magnetic Window Cleaner is My New Favorite Toy! ✨ So CLEVER! #cleaninggadget #windowwashing",
           "views": 23000000,
           "url": "https://www.youtube.com/shorts/AJRT9Kuk8mQ"
         },
         {
+          "title": "Double Side Magnetic Window Cleaner Brush Tool 🎯Product Link in Description & Comments!🎯",
+          "views": 16000000,
+          "url": "https://www.youtube.com/shorts/gFzvm6zPhiA"
+        },
+        {
           "title": "Does this magnetic window cleaner really work?",
           "views": 15000000,
           "url": "https://www.youtube.com/shorts/-CW9PIm3XJI"
-        },
-        {
-          "title": "Product Link in Description▶️ Double Side Magnetic Window Cleaner Brush Tool",
-          "views": 12000000,
-          "url": "https://www.youtube.com/shorts/_nuEJyjeZng"
-        },
-        {
-          "title": "Meesho Magnetic Window Cleaners #youtubeshorts #meeshofinds #cleaning",
-          "views": 3800000,
-          "url": "https://www.youtube.com/shorts/029B5lMhWUc"
         }
       ],
       "status": "LIVE"
@@ -1631,13 +1631,13 @@
     "candidate_id": "rapiddice-pro",
     "name": "RapidDice Pro™ — 16-in-1 Stainless Steel Vegetable Chopper & Mandoline Slicer",
     "category": "Kitchen & Meal Prep",
-    "description": "16-piece multifunctional vegetable chopper, press dicer, and mandoline slicer with 7 interchangeable 420 stainless steel blades, BPA-free catch container, inner colander basket, and safety hand guard.",
-    "supplier_cost": 20.62,
-    "shipping_cost": 1.99,
+    "description": "15/16-piece multifunctional vegetable chopper, press dicer, and mandoline slicer with interchangeable stainless steel blades, BPA-free catch container, inner colander basket, and safety hand guard.",
+    "supplier_cost": 6.03,
+    "shipping_cost": 17.89,
     "suggested_price": 49.99,
-    "shipping_days_min": 7,
-    "shipping_days_max": 12,
-    "shipping_carrier": "AliExpress Selection Standard / USPS (~7-8 Business Days)",
+    "shipping_days_min": 8,
+    "shipping_days_max": 15,
+    "shipping_carrier": "Alibaba Dropshipping Standard / USPS",
     "has_fragile_material": false,
     "has_sizing_requirements": false,
     "demo_visual_speed_sec": 1.2,
@@ -1646,7 +1646,7 @@
     "ad_active_days": 42,
     "competitor_ad_count": 30,
     "google_trends_momentum": 23.3,
-    "source_url": "https://www.aliexpress.us/item/3256812837954949.html",
+    "source_url": "https://www.alibaba.com/product-detail/_1601375763259.html",
     "target_demographics": {
       "age": "24-65",
       "gender": "all",
@@ -1665,13 +1665,13 @@
       "freight": "UNAVAILABLE",
       "supplier": "MANUAL"
     },
-    "supplier_variant": "Bundle -> 16-Piece Deluxe Kit (SKU: 14:200006152#16pcs-B)",
-    "supplier_stock": 1552,
+    "supplier_variant": "15 in 1 green",
+    "supplier_stock": 300,
     "cost_note": null,
-    "stock_verified_date": "2026-10-29",
-    "stock_status": "EXPIRED",
+    "stock_verified_date": "2026-12-04",
+    "stock_status": "OK",
     "trends_keyword": "vegetable chopper",
-    "notes": "100% ACTIVO en Shopify y DSers via AliExpress (2026-10-29, Item ID: 3256812837954949, supplyId: 159831080, Shopify ID: 10394456555635). Costo producto $20.62 + envío US AliExpress Selection Standard $1.99 = $22.61 USD total (~7-8d US). Stock real: 1,552 uds. Variante única 'Bundle: 16-Piece Deluxe Kit' con SKU intacto '14:200006152#16pcs-B', sin impuestos, vender sin existencias activo. 7 imágenes limpias en inglés (CE/EU & FCM BPA-Free, 7 cuchillas acero inoxidable 420). Plantilla Sense 'rapiddice-pro' asignada y 9 reseñas 4.9★ con 7 fotos reales en Judge.me.",
+    "notes": "Reemplazado y validado en DSers vía Alibaba Dropshipping (Unmapped: 0, 2026-12-04). Nuevo proveedor: Taizhou Hongmei Home Co., Ltd (Alibaba Standard US). Variante '15 in 1 green'. Costo $6.03 + envío $17.89 = $23.92 USD puesto. Stock verificado: 300 uds. Mantenido solo en catálogo orgánico a $49.99 USD (+$23.57-$23.84 netos; descalificado por KO-2 en Hunter). Descartados: Alibaba 1601856717568 (marítimo 17-24d, MOQ 50kg, 0 reseñas) y AliExpress 378/883 uds (límite 1 ud/cliente).",
     "trends_series": [
       57,
       52,
@@ -1795,10 +1795,10 @@
     },
     "youtube": {
       "keyword": "vegetable chopper",
-      "shorts_found": 35,
-      "median_views_top10": 1238500,
+      "shorts_found": 33,
+      "median_views_top10": 1242500,
       "max_views": 47000000,
-      "over_100k": 11,
+      "over_100k": 15,
       "over_1m": 5,
       "top": [
         {

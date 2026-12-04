@@ -1,593 +1,15 @@
 [
   {
     "stressed": {
-      "srp": 29.99,
-      "landed_cost": 7.28,
-      "gateway_fee": 1.54,
-      "breakage_buffer": 1.09,
-      "chargeback_reserve": 0.3,
-      "gross_profit": 22.71,
-      "gross_margin_pct": 75.73,
-      "stressed_profit": 19.78,
-      "stressed_margin_pct": 65.96,
-      "below_floor": false
-    },
-    "tier_reasons": [],
-    "candidate": {
-      "candidate_id": "solarfirefly-pro",
-      "name": "SolarFirefly Pro™ — 10-LED Swaying Solar Firefly Garden Stake Light",
-      "category": "Garden & Outdoor Lighting",
-      "description": "10-LED swaying solar firefly garden stake light in Warm Golden White with flexible wind-responsive stems, IP65 all-weather waterproof rating, and automatic 8-12h dusk-to-dawn illumination.",
-      "supplier_cost": 5.29,
-      "shipping_cost": 1.99,
-      "suggested_price": 29.99,
-      "shipping_days_min": 7,
-      "shipping_days_max": 12,
-      "shipping_carrier": "AliExpress Selection Standard / USPS (~8 Business Days)",
-      "has_fragile_material": false,
-      "has_sizing_requirements": false,
-      "demo_visual_speed_sec": 1.5,
-      "pain_level_score": 86.0,
-      "retail_availability_score": 82.0,
-      "ad_active_days": 40,
-      "competitor_ad_count": 28,
-      "google_trends_momentum": 24.2,
-      "source_url": "https://www.aliexpress.us/item/3256805511371035.html",
-      "target_demographics": {
-        "age": "28-68",
-        "gender": "all",
-        "interests": [
-          "gardening",
-          "backyard patio decor",
-          "home improvement",
-          "landscape lighting"
-        ]
-      },
-      "data_status": {
-        "trends": "CACHED",
-        "youtube": "LIVE",
-        "tiktok": "UNAVAILABLE",
-        "meta": "UNAVAILABLE",
-        "freight": "UNAVAILABLE",
-        "supplier": "MANUAL"
-      },
-      "supplier_variant": "Light Color: Warm White / Style: 10-LED Stake",
-      "supplier_stock": 991,
-      "cost_note": null,
-      "stock_verified_date": "2026-10-29",
-      "stock_status": "EXPIRED",
-      "trends_keyword": "solar lights",
-      "notes": "100% ACTIVO en Shopify y DSers via AliExpress (2026-10-29, Super Sparkling Lighting Store 4.9★, Shopify ID: 10393798082675). Costo producto $5.29 + envío AliExpress Selection Standard US $1.99 = $7.28 USD total (~8d US). Stock real: 991 uds. Variante única 'Light Color: Warm White / Style: 10-LED Stake' con miniatura Warm White asignada y SKU intacto, sin impuestos, vender sin existencias activo. 5 imágenes limpias Warm White, IP65 Waterproof, CE/RoHS/UL. Plantilla Sense 'solarfirefly-pro' asignada y 15 reseñas 5.0★ con 13 fotos reales de jardines en Judge.me.",
-      "trends_series": [
-        48,
-        45,
-        31,
-        32,
-        27,
-        25,
-        25,
-        26,
-        20,
-        21,
-        31,
-        34,
-        32,
-        34,
-        36,
-        48,
-        44,
-        67,
-        87,
-        96,
-        79,
-        76,
-        67,
-        100,
-        95,
-        81,
-        85,
-        87,
-        75,
-        79,
-        53,
-        44,
-        41,
-        40,
-        40,
-        40,
-        39,
-        40,
-        40,
-        38,
-        39,
-        39,
-        42,
-        37,
-        42,
-        39,
-        38,
-        43,
-        44,
-        48,
-        52,
-        53
-      ],
-      "image_url": "assets/images/solarfirefly.webp",
-      "video_keyword": "solar garden lights",
-      "in_store": true,
-      "trends_labels": [
-        "2025-11-30",
-        "2025-12-07",
-        "2025-12-14",
-        "2025-12-21",
-        "2025-12-28",
-        "2026-01-04",
-        "2026-01-11",
-        "2026-01-18",
-        "2026-01-25",
-        "2026-02-01",
-        "2026-02-08",
-        "2026-02-15",
-        "2026-02-22",
-        "2026-03-01",
-        "2026-03-08",
-        "2026-03-15",
-        "2026-03-22",
-        "2026-03-29",
-        "2026-04-05",
-        "2026-04-12",
-        "2026-04-19",
-        "2026-04-26",
-        "2026-05-03",
-        "2026-05-10",
-        "2026-05-17",
-        "2026-05-24",
-        "2026-05-31",
-        "2026-06-07",
-        "2026-06-14",
-        "2026-06-21",
-        "2026-06-28",
-        "2026-07-05",
-        "2026-07-12",
-        "2026-07-19",
-        "2026-07-26",
-        "2026-08-02",
-        "2026-08-09",
-        "2026-08-16",
-        "2026-08-23",
-        "2026-08-30",
-        "2026-09-06",
-        "2026-09-13",
-        "2026-09-20",
-        "2026-09-27",
-        "2026-10-04",
-        "2026-10-11",
-        "2026-10-18",
-        "2026-10-25",
-        "2026-11-01",
-        "2026-11-08",
-        "2026-11-15",
-        "2026-11-22"
-      ],
-      "trends_meta": {
-        "low_volume": false,
-        "zero_share": 0.0,
-        "peak_ratio": 0.49,
-        "mean_recent": 49.2,
-        "mean_prior": 39.7,
-        "resolution": "WEEK",
-        "measured_at": "2026-12-02 09:35 UTC",
-        "cache": "respaldo"
-      },
-      "youtube": {
-        "keyword": "solar garden lights",
-        "shorts_found": 37,
-        "median_views_top10": 671000,
-        "max_views": 48000000,
-        "over_100k": 15,
-        "over_1m": 4,
-        "top": [
-          {
-            "title": "Solar garden lamp street lamp #solarcharging",
-            "views": 48000000,
-            "url": "https://www.youtube.com/shorts/z0hfmm4hQZQ"
-          },
-          {
-            "title": "Viral solar lights from Meesho #solarlight #viralfinds #meeshohaul #shortsindia #shorts",
-            "views": 2500000,
-            "url": "https://www.youtube.com/shorts/tbv-J6axspk"
-          },
-          {
-            "title": "Best Portable Solar LED Camping Light & Waterproof Emergency Hanging Bulb! ☀️💡 #shorts #light",
-            "views": 1300000,
-            "url": "https://www.youtube.com/shorts/PppOaW4rI8Y"
-          },
-          {
-            "title": "Product Link in Bio ( 414 ) ▶️ Solar-Powered Floating Jellyfish Garden Lights⁠",
-            "views": 1100000,
-            "url": "https://www.youtube.com/shorts/HcWUfkm2BBM"
-          },
-          {
-            "title": "☀️🌌💡 Solar Interaction Wall Lamp Unboxing | xf-8818 | bk-888 | Outdoor Solar Light #shorts",
-            "views": 674000,
-            "url": "https://www.youtube.com/shorts/01PrJvPg0bQ"
-          }
-        ],
-        "status": "LIVE"
-      }
-    },
-    "financials": {
-      "landed_cost": 7.28,
-      "srp": 29.99,
-      "markup_multiplier": 4.12,
-      "processor_fee": 1.17,
-      "reserve_buffer": 0.3,
-      "net_profit": 21.24,
-      "net_margin_pct": 70.82
-    },
-    "rule_scores": {
-      "1": {
-        "rule_id": 1,
-        "name": "Visual WOW (0-3s)",
-        "raw_score": 100.0,
-        "weight": 0.2,
-        "weighted_score": 20.0,
-        "passed": true
-      },
-      "2": {
-        "rule_id": 2,
-        "name": "Acute Pain / Passion",
-        "raw_score": 100.0,
-        "weight": 0.2,
-        "weighted_score": 20.0,
-        "passed": true
-      },
-      "3": {
-        "rule_id": 3,
-        "name": "Retail Scarcity",
-        "raw_score": 100.0,
-        "weight": 0.1,
-        "weighted_score": 10.0,
-        "passed": true
-      },
-      "4": {
-        "rule_id": 4,
-        "name": "Unit Economics & Markup",
-        "raw_score": 100.0,
-        "weight": 0.2,
-        "weighted_score": 20.0,
-        "passed": true
-      },
-      "5": {
-        "rule_id": 5,
-        "name": "Ticket Range Sweet Spot",
-        "raw_score": 100.0,
-        "weight": 0.1,
-        "weighted_score": 10.0,
-        "passed": true
-      },
-      "6": {
-        "rule_id": 6,
-        "name": "Zero Sizing / Fragility",
-        "raw_score": 100.0,
-        "weight": 0.1,
-        "weighted_score": 10.0,
-        "passed": true
-      },
-      "7": {
-        "rule_id": 7,
-        "name": "Fast Tracked Logistics",
-        "raw_score": 100.0,
-        "weight": 0.1,
-        "weighted_score": 10.0,
-        "passed": true
-      }
-    },
-    "ko_gates_tripped": [],
-    "composite_score": 100.0,
-    "tier": "WINNER",
-    "passed_audit": true
-  },
-  {
-    "stressed": {
-      "srp": 29.99,
-      "landed_cost": 5.44,
-      "gateway_fee": 1.54,
-      "breakage_buffer": 0.82,
-      "chargeback_reserve": 0.3,
-      "gross_profit": 24.55,
-      "gross_margin_pct": 81.86,
-      "stressed_profit": 21.89,
-      "stressed_margin_pct": 72.99,
-      "below_floor": false
-    },
-    "tier_reasons": [],
-    "candidate": {
-      "candidate_id": "steamfur-pro",
-      "name": "SteamFur Pro™ — 3-in-1 Ultrasonic Mist Pet Groomer",
-      "category": "Pet Supplies & Home Care",
-      "description": "Conical silicone pet brush with integrated cold ion ultrasonic mist that neutralizes static and allows peeling off shed pet hair in a single solid sheet in 2 seconds.",
-      "supplier_cost": 3.45,
-      "shipping_cost": 1.99,
-      "suggested_price": 29.99,
-      "shipping_days_min": 7,
-      "shipping_days_max": 12,
-      "shipping_carrier": "AliExpress Choice / USPS (7-12 Business Days)",
-      "has_fragile_material": false,
-      "has_sizing_requirements": false,
-      "demo_visual_speed_sec": 2.0,
-      "pain_level_score": 88.0,
-      "retail_availability_score": 85.0,
-      "ad_active_days": 38,
-      "competitor_ad_count": 29,
-      "google_trends_momentum": -6.8,
-      "source_url": "https://www.aliexpress.com/item/1005007791672610.html",
-      "target_demographics": {
-        "age": "22-60",
-        "gender": "all",
-        "interests": [
-          "cats",
-          "dogs",
-          "pet pampering",
-          "clean home"
-        ]
-      },
-      "data_status": {
-        "trends": "CACHED",
-        "youtube": "LIVE",
-        "tiktok": "UNAVAILABLE",
-        "meta": "UNAVAILABLE",
-        "freight": "UNAVAILABLE",
-        "supplier": "MANUAL"
-      },
-      "supplier_variant": "green",
-      "supplier_stock": 7111,
-      "cost_note": null,
-      "stock_verified_date": "2026-10-27",
-      "stock_status": "EXPIRED",
-      "trends_keyword": "cat brush",
-      "notes": "Mapeado y validado en DSers (Unmapped: 0, 2026-10-27). Variante única estrella 'green' (Verde/Mango) con Continue selling when out of stock activo. Costo real DSers $3.45 + envío US $1.99 (AliExpress Choice 7d a EE. UU., 82.9% <= 12d) = $5.44 USD entregado. Stock DSers: 7,111 uds.",
-      "trends_series": [
-        14,
-        12,
-        12,
-        14,
-        15,
-        13,
-        13,
-        12,
-        12,
-        13,
-        19,
-        21,
-        17,
-        15,
-        16,
-        16,
-        32,
-        69,
-        91,
-        100,
-        69,
-        48,
-        42,
-        69,
-        74,
-        45,
-        46,
-        59,
-        52,
-        50,
-        22,
-        22,
-        16,
-        17,
-        15,
-        16,
-        17,
-        15,
-        15,
-        15,
-        14,
-        13,
-        16,
-        14,
-        15,
-        15,
-        15,
-        13,
-        15,
-        14,
-        14,
-        12
-      ],
-      "image_url": "assets/images/steamfur.webp",
-      "video_keyword": "steamy cat brush",
-      "in_store": true,
-      "trends_labels": [
-        "2025-11-30",
-        "2025-12-07",
-        "2025-12-14",
-        "2025-12-21",
-        "2025-12-28",
-        "2026-01-04",
-        "2026-01-11",
-        "2026-01-18",
-        "2026-01-25",
-        "2026-02-01",
-        "2026-02-08",
-        "2026-02-15",
-        "2026-02-22",
-        "2026-03-01",
-        "2026-03-08",
-        "2026-03-15",
-        "2026-03-22",
-        "2026-03-29",
-        "2026-04-05",
-        "2026-04-12",
-        "2026-04-19",
-        "2026-04-26",
-        "2026-05-03",
-        "2026-05-10",
-        "2026-05-17",
-        "2026-05-24",
-        "2026-05-31",
-        "2026-06-07",
-        "2026-06-14",
-        "2026-06-21",
-        "2026-06-28",
-        "2026-07-05",
-        "2026-07-12",
-        "2026-07-19",
-        "2026-07-26",
-        "2026-08-02",
-        "2026-08-09",
-        "2026-08-16",
-        "2026-08-23",
-        "2026-08-30",
-        "2026-09-06",
-        "2026-09-13",
-        "2026-09-20",
-        "2026-09-27",
-        "2026-10-04",
-        "2026-10-11",
-        "2026-10-18",
-        "2026-10-25",
-        "2026-11-01",
-        "2026-11-08",
-        "2026-11-15",
-        "2026-11-22"
-      ],
-      "trends_meta": {
-        "low_volume": false,
-        "zero_share": 0.0,
-        "peak_ratio": 0.14,
-        "mean_recent": 13.8,
-        "mean_prior": 14.8,
-        "resolution": "WEEK",
-        "measured_at": "2026-12-03 13:57 UTC",
-        "cache": "reciente"
-      },
-      "youtube": {
-        "keyword": "steamy cat brush",
-        "shorts_found": 32,
-        "median_views_top10": 2200,
-        "max_views": 3800000,
-        "over_100k": 2,
-        "over_1m": 1,
-        "top": [
-          {
-            "title": "🐶 Why Is Everyone Switching to This Steam Pet Brush?! 👀🔥",
-            "views": 3800000,
-            "url": "https://www.youtube.com/shorts/n-GflRw0sXI"
-          },
-          {
-            "title": "Cat Steam Brush",
-            "views": 217000,
-            "url": "https://www.youtube.com/shorts/YlfjnUmavs8"
-          },
-          {
-            "title": "The Steam Brush Every Pet Owner Needs 🐾🔥 #petsupplies  #PetGrooming #shorts #DogBrush #PetCare",
-            "views": 64000,
-            "url": "https://www.youtube.com/shorts/smgcTnQQ83s"
-          },
-          {
-            "title": "Steam Brush for Cats & Dogs🐱! #shorts #productreview #gadgets #NextFinds",
-            "views": 10000,
-            "url": "https://www.youtube.com/shorts/gHLPyDFgYsM"
-          },
-          {
-            "title": "2 Brushes in 1?! 😱 This Steam Cat Brush Is Genius! #cats #cat #catlover #catgrooming #shorts",
-            "views": 2200,
-            "url": "https://www.youtube.com/shorts/wKDIWWZkjjw"
-          }
-        ],
-        "status": "LIVE"
-      }
-    },
-    "financials": {
-      "landed_cost": 5.44,
-      "srp": 29.99,
-      "markup_multiplier": 5.51,
-      "processor_fee": 1.17,
-      "reserve_buffer": 0.3,
-      "net_profit": 23.08,
-      "net_margin_pct": 76.96
-    },
-    "rule_scores": {
-      "1": {
-        "rule_id": 1,
-        "name": "Visual WOW (0-3s)",
-        "raw_score": 100.0,
-        "weight": 0.2,
-        "weighted_score": 20.0,
-        "passed": true
-      },
-      "2": {
-        "rule_id": 2,
-        "name": "Acute Pain / Passion",
-        "raw_score": 100.0,
-        "weight": 0.2,
-        "weighted_score": 20.0,
-        "passed": true
-      },
-      "3": {
-        "rule_id": 3,
-        "name": "Retail Scarcity",
-        "raw_score": 100.0,
-        "weight": 0.1,
-        "weighted_score": 10.0,
-        "passed": true
-      },
-      "4": {
-        "rule_id": 4,
-        "name": "Unit Economics & Markup",
-        "raw_score": 100.0,
-        "weight": 0.2,
-        "weighted_score": 20.0,
-        "passed": true
-      },
-      "5": {
-        "rule_id": 5,
-        "name": "Ticket Range Sweet Spot",
-        "raw_score": 100.0,
-        "weight": 0.1,
-        "weighted_score": 10.0,
-        "passed": true
-      },
-      "6": {
-        "rule_id": 6,
-        "name": "Zero Sizing / Fragility",
-        "raw_score": 100.0,
-        "weight": 0.1,
-        "weighted_score": 10.0,
-        "passed": true
-      },
-      "7": {
-        "rule_id": 7,
-        "name": "Fast Tracked Logistics",
-        "raw_score": 100.0,
-        "weight": 0.1,
-        "weighted_score": 10.0,
-        "passed": true
-      }
-    },
-    "ko_gates_tripped": [],
-    "composite_score": 90.0,
-    "tier": "WINNER",
-    "passed_audit": true
-  },
-  {
-    "stressed": {
       "srp": 59.99,
-      "landed_cost": 19.44,
+      "landed_cost": 17.54,
       "gateway_fee": 2.58,
-      "breakage_buffer": 2.92,
+      "breakage_buffer": 2.63,
       "chargeback_reserve": 0.6,
-      "gross_profit": 40.55,
-      "gross_margin_pct": 67.59,
-      "stressed_profit": 34.45,
-      "stressed_margin_pct": 57.43,
+      "gross_profit": 42.45,
+      "gross_margin_pct": 70.76,
+      "stressed_profit": 36.64,
+      "stressed_margin_pct": 61.08,
       "below_floor": false
     },
     "tier_reasons": [],
@@ -596,12 +18,12 @@
       "name": "AeroForce X3™ — 130,000 RPM Cordless Jet Turbo Blower",
       "category": "Automotive & Tactical Tools",
       "description": "Handheld micro-turbine jet fan with 130,000 RPM brushless motor, 3 adjustable speed gears + Violent Turbo mode, detachable concentrator nozzle, and USB-C charging (CE/FCC/RoHS).",
-      "supplier_cost": 17.45,
+      "supplier_cost": 15.55,
       "shipping_cost": 1.99,
       "suggested_price": 59.99,
       "shipping_days_min": 7,
       "shipping_days_max": 12,
-      "shipping_carrier": "AliExpress Selection Standard / USPS (7-12 Business Days)",
+      "shipping_carrier": "AliExpress Selection Standard / USPS (~8 Business Days)",
       "has_fragile_material": false,
       "has_sizing_requirements": false,
       "demo_visual_speed_sec": 1.2,
@@ -610,7 +32,7 @@
       "ad_active_days": 28,
       "competitor_ad_count": 42,
       "google_trends_momentum": 19.0,
-      "source_url": "https://www.aliexpress.com/item/1005009719197258.html",
+      "source_url": "https://www.aliexpress.us/item/3256810301124414.html",
       "target_demographics": {
         "age": "20-48",
         "gender": "male",
@@ -629,13 +51,13 @@
         "freight": "UNAVAILABLE",
         "supplier": "MANUAL"
       },
-      "supplier_variant": "Bundle -> Standard Kit (SKU: 14:173#Black Upgrades;200007763:201336100)",
-      "supplier_stock": 9996,
+      "supplier_variant": "X6 violent fan",
+      "supplier_stock": 1418,
       "cost_note": null,
-      "stock_verified_date": "2026-10-28",
-      "stock_status": "EXPIRED",
+      "stock_verified_date": "2026-12-04",
+      "stock_status": "OK",
       "trends_keyword": "air duster",
-      "notes": "Conectado en DSers (2026-10-28): Costo producto $17.45 + envío AliExpress Selection Standard 7d US $1.99 = $19.44 USD total. Stock real: 9,996 unidades. SKU exacto intacto: 14:173#Black Upgrades;200007763:201336100. Motor Brushless 130,000 RPM, 3 velocidades + modo Violent Turbo, carga USB-C, boquilla concentradora desmontable, CE/FCC/RoHS. Donante Judge.me: https://www.aliexpress.us/item/3256808855793882.html (4.7★, 217 reseñas, +1,000 vendidos).",
+      "notes": "Reemplazado y validado en DSers tras caída del stock anterior a 8 uds (Unmapped: 0, 2026-12-04). Nuevo proveedor: OBAME Shop Store (AliExpress Selection Standard - 8 días US). Variante 'X6 violent fan'. Costo $15.55 + envío $1.99 = $17.54 USD puesto (Ahorro vs $19.44 anterior). Stock verificado: 1,418 uds. PVP mantenido en $59.99 USD (+$39.87-$39.95 netos, 3.42x markup).",
       "trends_series": [
         27,
         26,
@@ -759,16 +181,21 @@
       },
       "youtube": {
         "keyword": "turbo jet fan",
-        "shorts_found": 29,
-        "median_views_top10": 662000,
+        "shorts_found": 27,
+        "median_views_top10": 927500,
         "max_views": 80000000,
-        "over_100k": 9,
-        "over_1m": 4,
+        "over_100k": 11,
+        "over_1m": 5,
         "top": [
           {
             "title": "Metal Jet Fan from Electric Turbochargers | The H Lab #shorts",
             "views": 80000000,
             "url": "https://www.youtube.com/shorts/XnfuuZndsSA"
+          },
+          {
+            "title": "Viral Jet Blower 😍⚡️ #gadgets #shorts",
+            "views": 3900000,
+            "url": "https://www.youtube.com/shorts/9ksItmxawD0"
           },
           {
             "title": "This Turbo Jet Fan From Amazon is🔥",
@@ -784,24 +211,19 @@
             "title": "Mini Turbo Jet Fan Powerful Blower | Air Blower #shorts #airblower",
             "views": 1000000,
             "url": "https://www.youtube.com/shorts/LEDdRGg_HU4"
-          },
-          {
-            "title": "Mini Turbo Jet Fan Air Blower 110000RPM Turbo Violent Fan #jetfan #airblower #coolgadgets",
-            "views": 854000,
-            "url": "https://www.youtube.com/shorts/guqeVY5p8OE"
           }
         ],
         "status": "LIVE"
       }
     },
     "financials": {
-      "landed_cost": 19.44,
+      "landed_cost": 17.54,
       "srp": 59.99,
-      "markup_multiplier": 3.09,
+      "markup_multiplier": 3.42,
       "processor_fee": 2.04,
       "reserve_buffer": 0.6,
-      "net_profit": 37.91,
-      "net_margin_pct": 63.19
+      "net_profit": 39.81,
+      "net_margin_pct": 66.36
     },
     "rule_scores": {
       "1": {
@@ -831,10 +253,299 @@
       "4": {
         "rule_id": 4,
         "name": "Unit Economics & Markup",
-        "raw_score": 50.0,
+        "raw_score": 85.0,
         "weight": 0.2,
+        "weighted_score": 17.0,
+        "passed": true
+      },
+      "5": {
+        "rule_id": 5,
+        "name": "Ticket Range Sweet Spot",
+        "raw_score": 100.0,
+        "weight": 0.1,
         "weighted_score": 10.0,
-        "passed": false
+        "passed": true
+      },
+      "6": {
+        "rule_id": 6,
+        "name": "Zero Sizing / Fragility",
+        "raw_score": 100.0,
+        "weight": 0.1,
+        "weighted_score": 10.0,
+        "passed": true
+      },
+      "7": {
+        "rule_id": 7,
+        "name": "Fast Tracked Logistics",
+        "raw_score": 100.0,
+        "weight": 0.1,
+        "weighted_score": 10.0,
+        "passed": true
+      }
+    },
+    "ko_gates_tripped": [],
+    "composite_score": 97.0,
+    "tier": "WINNER",
+    "passed_audit": true
+  },
+  {
+    "stressed": {
+      "srp": 29.99,
+      "landed_cost": 5.44,
+      "gateway_fee": 1.54,
+      "breakage_buffer": 0.82,
+      "chargeback_reserve": 0.3,
+      "gross_profit": 24.55,
+      "gross_margin_pct": 81.86,
+      "stressed_profit": 21.89,
+      "stressed_margin_pct": 72.99,
+      "below_floor": false
+    },
+    "tier_reasons": [],
+    "candidate": {
+      "candidate_id": "steamfur-pro",
+      "name": "SteamFur Pro™ — 3-in-1 Ultrasonic Mist Pet Groomer",
+      "category": "Pet Supplies & Home Care",
+      "description": "Conical silicone pet brush with integrated cold ion ultrasonic mist that neutralizes static and allows peeling off shed pet hair in a single solid sheet in 2 seconds.",
+      "supplier_cost": 3.45,
+      "shipping_cost": 1.99,
+      "suggested_price": 29.99,
+      "shipping_days_min": 7,
+      "shipping_days_max": 12,
+      "shipping_carrier": "AliExpress Choice / USPS (7-12 Business Days)",
+      "has_fragile_material": false,
+      "has_sizing_requirements": false,
+      "demo_visual_speed_sec": 2.0,
+      "pain_level_score": 88.0,
+      "retail_availability_score": 85.0,
+      "ad_active_days": 38,
+      "competitor_ad_count": 29,
+      "google_trends_momentum": -6.8,
+      "source_url": "https://www.aliexpress.com/item/1005007791672610.html",
+      "target_demographics": {
+        "age": "22-60",
+        "gender": "all",
+        "interests": [
+          "cats",
+          "dogs",
+          "pet pampering",
+          "clean home"
+        ]
+      },
+      "data_status": {
+        "trends": "CACHED",
+        "youtube": "LIVE",
+        "tiktok": "UNAVAILABLE",
+        "meta": "UNAVAILABLE",
+        "freight": "UNAVAILABLE",
+        "supplier": "MANUAL"
+      },
+      "supplier_variant": "green",
+      "supplier_stock": 7100,
+      "cost_note": null,
+      "stock_verified_date": "2026-12-04",
+      "stock_status": "OK",
+      "trends_keyword": "cat brush",
+      "notes": "Mapeado y validado en DSers (Unmapped: 0, re-verificado 2026-12-04). Variante única estrella 'green' (Verde/Mango) con Continue selling when out of stock activo. Costo real DSers $3.45 + envío US $1.99 (AliExpress Choice 7d a EE. UU., 82.9% <= 12d) = $5.44 USD entregado. Stock DSers: 7,100 uds.",
+      "trends_series": [
+        14,
+        12,
+        12,
+        14,
+        15,
+        13,
+        13,
+        12,
+        12,
+        13,
+        19,
+        21,
+        17,
+        15,
+        16,
+        16,
+        32,
+        69,
+        91,
+        100,
+        69,
+        48,
+        42,
+        69,
+        74,
+        45,
+        46,
+        59,
+        52,
+        50,
+        22,
+        22,
+        16,
+        17,
+        15,
+        16,
+        17,
+        15,
+        15,
+        15,
+        14,
+        13,
+        16,
+        14,
+        15,
+        15,
+        15,
+        13,
+        15,
+        14,
+        14,
+        12
+      ],
+      "image_url": "assets/images/steamfur.webp",
+      "video_keyword": "steamy cat brush",
+      "in_store": true,
+      "trends_labels": [
+        "2025-11-30",
+        "2025-12-07",
+        "2025-12-14",
+        "2025-12-21",
+        "2025-12-28",
+        "2026-01-04",
+        "2026-01-11",
+        "2026-01-18",
+        "2026-01-25",
+        "2026-02-01",
+        "2026-02-08",
+        "2026-02-15",
+        "2026-02-22",
+        "2026-03-01",
+        "2026-03-08",
+        "2026-03-15",
+        "2026-03-22",
+        "2026-03-29",
+        "2026-04-05",
+        "2026-04-12",
+        "2026-04-19",
+        "2026-04-26",
+        "2026-05-03",
+        "2026-05-10",
+        "2026-05-17",
+        "2026-05-24",
+        "2026-05-31",
+        "2026-06-07",
+        "2026-06-14",
+        "2026-06-21",
+        "2026-06-28",
+        "2026-07-05",
+        "2026-07-12",
+        "2026-07-19",
+        "2026-07-26",
+        "2026-08-02",
+        "2026-08-09",
+        "2026-08-16",
+        "2026-08-23",
+        "2026-08-30",
+        "2026-09-06",
+        "2026-09-13",
+        "2026-09-20",
+        "2026-09-27",
+        "2026-10-04",
+        "2026-10-11",
+        "2026-10-18",
+        "2026-10-25",
+        "2026-11-01",
+        "2026-11-08",
+        "2026-11-15",
+        "2026-11-22"
+      ],
+      "trends_meta": {
+        "low_volume": false,
+        "zero_share": 0.0,
+        "peak_ratio": 0.14,
+        "mean_recent": 13.8,
+        "mean_prior": 14.8,
+        "resolution": "WEEK",
+        "measured_at": "2026-12-03 13:57 UTC",
+        "cache": "respaldo"
+      },
+      "youtube": {
+        "keyword": "steamy cat brush",
+        "shorts_found": 30,
+        "median_views_top10": 157000,
+        "max_views": 3800000,
+        "over_100k": 6,
+        "over_1m": 2,
+        "top": [
+          {
+            "title": "🐶 Why Is Everyone Switching to This Steam Pet Brush?! 👀🔥",
+            "views": 3800000,
+            "url": "https://www.youtube.com/shorts/n-GflRw0sXI"
+          },
+          {
+            "title": "I Tried a Steam Brush on my Feisty Cat 😳",
+            "views": 2800000,
+            "url": "https://www.youtube.com/shorts/0kU6kGTG0Q8"
+          },
+          {
+            "title": "Steam Grooming Brush: For Cats and Dogs",
+            "views": 816000,
+            "url": "https://www.youtube.com/shorts/-OKLMmMRIhY"
+          },
+          {
+            "title": "Cat Steam Brush",
+            "views": 217000,
+            "url": "https://www.youtube.com/shorts/YlfjnUmavs8"
+          },
+          {
+            "title": "My Cat Tries The Viral Steam Cat Brush | The Dodo",
+            "views": 185000,
+            "url": "https://www.youtube.com/shorts/bFgsR8xpyOw"
+          }
+        ],
+        "status": "LIVE"
+      }
+    },
+    "financials": {
+      "landed_cost": 5.44,
+      "srp": 29.99,
+      "markup_multiplier": 5.51,
+      "processor_fee": 1.17,
+      "reserve_buffer": 0.3,
+      "net_profit": 23.08,
+      "net_margin_pct": 76.96
+    },
+    "rule_scores": {
+      "1": {
+        "rule_id": 1,
+        "name": "Visual WOW (0-3s)",
+        "raw_score": 100.0,
+        "weight": 0.2,
+        "weighted_score": 20.0,
+        "passed": true
+      },
+      "2": {
+        "rule_id": 2,
+        "name": "Acute Pain / Passion",
+        "raw_score": 100.0,
+        "weight": 0.2,
+        "weighted_score": 20.0,
+        "passed": true
+      },
+      "3": {
+        "rule_id": 3,
+        "name": "Retail Scarcity",
+        "raw_score": 100.0,
+        "weight": 0.1,
+        "weighted_score": 10.0,
+        "passed": true
+      },
+      "4": {
+        "rule_id": 4,
+        "name": "Unit Economics & Markup",
+        "raw_score": 100.0,
+        "weight": 0.2,
+        "weighted_score": 20.0,
+        "passed": true
       },
       "5": {
         "rule_id": 5,
@@ -921,10 +632,10 @@
       "supplier_variant": "Default Title (SKU: <empty>)",
       "supplier_stock": 9999,
       "cost_note": null,
-      "stock_verified_date": "2026-10-29",
-      "stock_status": "EXPIRED",
+      "stock_verified_date": "2026-12-04",
+      "stock_status": "OK",
       "trends_keyword": "baby nail trimmer",
-      "notes": "100% ACTIVO en Shopify y DSers via Alibaba Dropshipping (2026-10-29, Shenzhen Zetongji E-Commerce Co., Ltd., Intertek verified). Costo producto $3.24 + envío US Standard $9.99 = $13.23 USD total (~10d US). Stock en tienda: 9,999 uds (stock real de fábrica ilimitado 999,999,999+). Variante única 'Default Title' con SKU vacío intacto, sin impuestos, vender sin existencias activo. Edición Soft Pastel Pink recargable USB, 3 velocidades, luz LED frontal nocturna. 3 imágenes limpias (eliminada Imagen 4 B2B OEM). Plantilla Sense 'babyhalo-pro' asignada y 7 reseñas 5.0★ verificadas con 3 fotos coherentes en Judge.me.",
+      "notes": "100% ACTIVO en Shopify y DSers via Alibaba Dropshipping (re-verificado 2026-12-04, Shenzhen Zetongji E-Commerce Co., Ltd., Intertek verified). Costo producto $3.24 + envío US Standard $9.99 = $13.23 USD total (~10d US). Stock en tienda: 9,999 uds (stock real de fábrica ilimitado 999,999,999+). Variante única 'Default Title' con SKU vacío intacto, sin impuestos, vender sin existencias activo. Edición Soft Pastel Pink recargable USB, 3 velocidades, luz LED frontal nocturna. 3 imágenes limpias (eliminada Imagen 4 B2B OEM). Plantilla Sense 'babyhalo-pro' asignada y 7 reseñas 5.0★ verificadas con 3 fotos coherentes en Judge.me.",
       "trends_series": [
         15,
         13,
@@ -1049,35 +760,35 @@
       "youtube": {
         "keyword": "baby nail trimmer electric",
         "shorts_found": 32,
-        "median_views_top10": 1250000,
-        "max_views": 2500000,
-        "over_100k": 12,
-        "over_1m": 7,
+        "median_views_top10": 2400000,
+        "max_views": 7000000,
+        "over_100k": 16,
+        "over_1m": 12,
         "top": [
+          {
+            "title": "The best tool to trim baby's nails #shorts #baby",
+            "views": 7000000,
+            "url": "https://www.youtube.com/shorts/LYZp2gFloWw"
+          },
+          {
+            "title": "360° Rotating Nail Clipper | Meesho Sale | #meesho #shorts",
+            "views": 6700000,
+            "url": "https://www.youtube.com/shorts/0md_dJ1hVDA"
+          },
+          {
+            "title": "Baby Nail Trimmer That Made Life Easier 👶✨",
+            "views": 3000000,
+            "url": "https://www.youtube.com/shorts/tMd94sgbRzU"
+          },
+          {
+            "title": "How Can You Trim Your Baby's Nails Safely? Try Baby Nail Trimmer Electric!#Shorts",
+            "views": 2800000,
+            "url": "https://www.youtube.com/shorts/sKgphzfiJ00"
+          },
           {
             "title": "Electric nail trimmer for babies #babyproducts #newbornmusthaves #bangladeshivlogger",
             "views": 2500000,
             "url": "https://www.youtube.com/shorts/4ZctAdBdstw"
-          },
-          {
-            "title": "Baby Nail Cutter | Best Product Baby | Baby stuff #shorts #viral",
-            "views": 2300000,
-            "url": "https://www.youtube.com/shorts/BSrKZKBtFWI"
-          },
-          {
-            "title": "Baby Nail Trimmer Kit: Gentle Care Designed for Delicate Newborn Nails #Baby",
-            "views": 1800000,
-            "url": "https://www.youtube.com/shorts/ds9mrTv-JQk"
-          },
-          {
-            "title": "Baby Nail Trimmer #baby  #shorts",
-            "views": 1500000,
-            "url": "https://www.youtube.com/shorts/jgv97XpKHng"
-          },
-          {
-            "title": "How to Safely Trim Your Baby's Nails? Baby Electric Nail Trimmer Unveiled!  #cutebaby",
-            "views": 1400000,
-            "url": "https://www.youtube.com/shorts/N3bTTBu7v90"
           }
         ],
         "status": "LIVE"
@@ -1157,15 +868,304 @@
   },
   {
     "stressed": {
-      "srp": 34.99,
-      "landed_cost": 11.15,
-      "gateway_fee": 1.71,
-      "breakage_buffer": 1.67,
-      "chargeback_reserve": 0.35,
-      "gross_profit": 23.84,
-      "gross_margin_pct": 68.13,
-      "stressed_profit": 20.11,
-      "stressed_margin_pct": 57.47,
+      "srp": 39.99,
+      "landed_cost": 12.47,
+      "gateway_fee": 1.89,
+      "breakage_buffer": 1.87,
+      "chargeback_reserve": 0.4,
+      "gross_profit": 27.52,
+      "gross_margin_pct": 68.82,
+      "stressed_profit": 23.36,
+      "stressed_margin_pct": 58.41,
+      "below_floor": false
+    },
+    "tier_reasons": [],
+    "candidate": {
+      "candidate_id": "solarfirefly-pro",
+      "name": "SolarFirefly Pro™ — 10-LED Swaying Solar Firefly Garden Stake Light",
+      "category": "Garden & Outdoor Lighting",
+      "description": "10-LED swaying solar firefly garden stake light in Warm Golden White with flexible wind-responsive stems, IP65 all-weather waterproof rating, and automatic 8-12h dusk-to-dawn illumination.",
+      "supplier_cost": 10.48,
+      "shipping_cost": 1.99,
+      "suggested_price": 39.99,
+      "shipping_days_min": 7,
+      "shipping_days_max": 12,
+      "shipping_carrier": "AliExpress Selection Standard / USPS (~9 Business Days)",
+      "has_fragile_material": false,
+      "has_sizing_requirements": false,
+      "demo_visual_speed_sec": 1.5,
+      "pain_level_score": 86.0,
+      "retail_availability_score": 82.0,
+      "ad_active_days": 40,
+      "competitor_ad_count": 28,
+      "google_trends_momentum": 24.2,
+      "source_url": "https://www.aliexpress.us/item/3256809548020754.html",
+      "target_demographics": {
+        "age": "28-68",
+        "gender": "all",
+        "interests": [
+          "gardening",
+          "backyard patio decor",
+          "home improvement",
+          "landscape lighting"
+        ]
+      },
+      "data_status": {
+        "trends": "CACHED",
+        "youtube": "LIVE",
+        "tiktok": "UNAVAILABLE",
+        "meta": "UNAVAILABLE",
+        "freight": "UNAVAILABLE",
+        "supplier": "MANUAL"
+      },
+      "supplier_variant": "Warm White - 10 LEDs",
+      "supplier_stock": 5988,
+      "cost_note": null,
+      "stock_verified_date": "2026-12-04",
+      "stock_status": "OK",
+      "trends_keyword": "solar lights",
+      "notes": "Reemplazado y validado en DSers vía Supplier Optimizer/Mapping (Unmapped: 0, 2026-12-04). Nuevo proveedor: FULLEVER Official Store (AliExpress Selection Standard - 9 días US). Variante 'Warm White - 10 LEDs'. Costo $10.48 + envío $1.99 = $12.47 USD puesto. Stock DSers: 5,988 uds (993 por pedido directo). PVP actualizado a $39.99 (Opción B recomendada: 3.21x markup, +$25.02-$25.63 netos, evita KO-2 que dispararía $29.99 a 2.40x).",
+      "trends_series": [
+        48,
+        45,
+        31,
+        32,
+        27,
+        25,
+        25,
+        26,
+        20,
+        21,
+        31,
+        34,
+        32,
+        34,
+        36,
+        48,
+        44,
+        67,
+        87,
+        96,
+        79,
+        76,
+        67,
+        100,
+        95,
+        81,
+        85,
+        87,
+        75,
+        79,
+        53,
+        44,
+        41,
+        40,
+        40,
+        40,
+        39,
+        40,
+        40,
+        38,
+        39,
+        39,
+        42,
+        37,
+        42,
+        39,
+        38,
+        43,
+        44,
+        48,
+        52,
+        53
+      ],
+      "image_url": "assets/images/solarfirefly.webp",
+      "video_keyword": "solar garden lights",
+      "in_store": true,
+      "trends_labels": [
+        "2025-11-30",
+        "2025-12-07",
+        "2025-12-14",
+        "2025-12-21",
+        "2025-12-28",
+        "2026-01-04",
+        "2026-01-11",
+        "2026-01-18",
+        "2026-01-25",
+        "2026-02-01",
+        "2026-02-08",
+        "2026-02-15",
+        "2026-02-22",
+        "2026-03-01",
+        "2026-03-08",
+        "2026-03-15",
+        "2026-03-22",
+        "2026-03-29",
+        "2026-04-05",
+        "2026-04-12",
+        "2026-04-19",
+        "2026-04-26",
+        "2026-05-03",
+        "2026-05-10",
+        "2026-05-17",
+        "2026-05-24",
+        "2026-05-31",
+        "2026-06-07",
+        "2026-06-14",
+        "2026-06-21",
+        "2026-06-28",
+        "2026-07-05",
+        "2026-07-12",
+        "2026-07-19",
+        "2026-07-26",
+        "2026-08-02",
+        "2026-08-09",
+        "2026-08-16",
+        "2026-08-23",
+        "2026-08-30",
+        "2026-09-06",
+        "2026-09-13",
+        "2026-09-20",
+        "2026-09-27",
+        "2026-10-04",
+        "2026-10-11",
+        "2026-10-18",
+        "2026-10-25",
+        "2026-11-01",
+        "2026-11-08",
+        "2026-11-15",
+        "2026-11-22"
+      ],
+      "trends_meta": {
+        "low_volume": false,
+        "zero_share": 0.0,
+        "peak_ratio": 0.49,
+        "mean_recent": 49.2,
+        "mean_prior": 39.7,
+        "resolution": "WEEK",
+        "measured_at": "2026-12-02 09:35 UTC",
+        "cache": "respaldo"
+      },
+      "youtube": {
+        "keyword": "solar garden lights",
+        "shorts_found": 34,
+        "median_views_top10": 650000,
+        "max_views": 48000000,
+        "over_100k": 16,
+        "over_1m": 3,
+        "top": [
+          {
+            "title": "Solar garden lamp street lamp #solarcharging",
+            "views": 48000000,
+            "url": "https://www.youtube.com/shorts/z0hfmm4hQZQ"
+          },
+          {
+            "title": "Viral solar lights from Meesho #solarlight #viralfinds #meeshohaul #shortsindia #shorts",
+            "views": 2500000,
+            "url": "https://www.youtube.com/shorts/tbv-J6axspk"
+          },
+          {
+            "title": "Product Link in Bio ( 414 ) ▶️ Solar-Powered Floating Jellyfish Garden Lights⁠",
+            "views": 1100000,
+            "url": "https://www.youtube.com/shorts/HcWUfkm2BBM"
+          },
+          {
+            "title": "☀️🌌💡 Solar Interaction Wall Lamp Unboxing | xf-8818 | bk-888 | Outdoor Solar Light #shorts",
+            "views": 674000,
+            "url": "https://www.youtube.com/shorts/01PrJvPg0bQ"
+          },
+          {
+            "title": "Try this Solar lights hack to decorate any outdoor space 🤩 super easy and affordable",
+            "views": 664000,
+            "url": "https://www.youtube.com/shorts/aHZVZEP1siU"
+          }
+        ],
+        "status": "LIVE"
+      }
+    },
+    "financials": {
+      "landed_cost": 12.47,
+      "srp": 39.99,
+      "markup_multiplier": 3.21,
+      "processor_fee": 1.46,
+      "reserve_buffer": 0.4,
+      "net_profit": 25.66,
+      "net_margin_pct": 64.17
+    },
+    "rule_scores": {
+      "1": {
+        "rule_id": 1,
+        "name": "Visual WOW (0-3s)",
+        "raw_score": 100.0,
+        "weight": 0.2,
+        "weighted_score": 20.0,
+        "passed": true
+      },
+      "2": {
+        "rule_id": 2,
+        "name": "Acute Pain / Passion",
+        "raw_score": 100.0,
+        "weight": 0.2,
+        "weighted_score": 20.0,
+        "passed": true
+      },
+      "3": {
+        "rule_id": 3,
+        "name": "Retail Scarcity",
+        "raw_score": 100.0,
+        "weight": 0.1,
+        "weighted_score": 10.0,
+        "passed": true
+      },
+      "4": {
+        "rule_id": 4,
+        "name": "Unit Economics & Markup",
+        "raw_score": 50.0,
+        "weight": 0.2,
+        "weighted_score": 10.0,
+        "passed": false
+      },
+      "5": {
+        "rule_id": 5,
+        "name": "Ticket Range Sweet Spot",
+        "raw_score": 100.0,
+        "weight": 0.1,
+        "weighted_score": 10.0,
+        "passed": true
+      },
+      "6": {
+        "rule_id": 6,
+        "name": "Zero Sizing / Fragility",
+        "raw_score": 100.0,
+        "weight": 0.1,
+        "weighted_score": 10.0,
+        "passed": true
+      },
+      "7": {
+        "rule_id": 7,
+        "name": "Fast Tracked Logistics",
+        "raw_score": 100.0,
+        "weight": 0.1,
+        "weighted_score": 10.0,
+        "passed": true
+      }
+    },
+    "ko_gates_tripped": [],
+    "composite_score": 90.0,
+    "tier": "WINNER",
+    "passed_audit": true
+  },
+  {
+    "stressed": {
+      "srp": 44.99,
+      "landed_cost": 16.58,
+      "gateway_fee": 2.06,
+      "breakage_buffer": 2.49,
+      "chargeback_reserve": 0.45,
+      "gross_profit": 28.41,
+      "gross_margin_pct": 63.15,
+      "stressed_profit": 23.41,
+      "stressed_margin_pct": 52.03,
       "below_floor": false
     },
     "tier_reasons": [],
@@ -1173,13 +1173,13 @@
       "candidate_id": "prosmile-ultrasonic",
       "name": "UltraSmile Pro™ — Smart 37kHz Plaque & Calculus Scaler",
       "category": "Dental Health & Personal Care",
-      "description": "Home dental hygiene scaler (37 kHz acoustic resonance, 5 modes & 9 intensity levels, UV sterilizer cap, LED spotlight, Smart Gum-Protection Chip). Standard Kit ($34.99) & Pro Kit with 4 surgical steel tools ($44.99).",
-      "supplier_cost": 11.15,
-      "shipping_cost": 0.0,
-      "suggested_price": 34.99,
+      "description": "Home dental hygiene scaler (37 kHz acoustic resonance, 5 modes & 9 intensity levels, UV sterilizer cap, LED spotlight, Smart Gum-Protection Chip). White More Tools kit with extra heads and dental mirror ($44.99).",
+      "supplier_cost": 14.59,
+      "shipping_cost": 1.99,
+      "suggested_price": 44.99,
       "shipping_days_min": 7,
       "shipping_days_max": 12,
-      "shipping_carrier": "AliExpress Choice / USPS (7-12 Business Days)",
+      "shipping_carrier": "AliExpress Selection Standard / USPS (7-12 Business Days)",
       "has_fragile_material": false,
       "has_sizing_requirements": false,
       "demo_visual_speed_sec": 1.5,
@@ -1188,7 +1188,7 @@
       "ad_active_days": 42,
       "competitor_ad_count": 48,
       "google_trends_momentum": -15.1,
-      "source_url": "https://www.aliexpress.com/item/1005005236582798.html",
+      "source_url": "https://www.aliexpress.us/item/3256812408628459.html",
       "target_demographics": {
         "age": "22-58",
         "gender": "all",
@@ -1207,13 +1207,13 @@
         "freight": "UNAVAILABLE",
         "supplier": "MANUAL"
       },
-      "supplier_variant": "WHITE (Standard $34.99) / add tool (Pro Kit $44.99)",
-      "supplier_stock": 154,
+      "supplier_variant": "White More Tools (5 modos + cabezales + espejo dental)",
+      "supplier_stock": 1995,
       "cost_note": null,
-      "stock_verified_date": "2026-10-27",
-      "stock_status": "EXPIRED",
+      "stock_verified_date": "2026-12-04",
+      "stock_status": "OK",
       "trends_keyword": "plaque remover",
-      "notes": "Mapeado y activo en DSers (Unmapped: 0, 2026-10-27) con proveedor 4.8★ Choice (entrega 7d US, sin límite de 1 unidad) y 154 uds en stock (respaldo secundario tienda CMH 73 uds). Standard Kit ($34.99) -> variante 'WHITE' ($11.15 USD); Pro Kit ($44.99) -> variante 'add tool' ($15.45 USD con estuche de 4 herramientas de acero). Plantilla dedicada 'ultrasmile-pro' en Sense OS 2.0, Continue selling when out of stock activo en ambas variantes y 15 reseñas con foto (4.7★) en Judge.me.",
+      "notes": "Reemplazado y validado en DSers vía Supplier Optimizer/Mapping (Unmapped: 0, 2026-12-04). Proveedor: Shop1102733355 Store (AliExpress Selection Standard US). Variante 'White More Tools' (5 modos + cabezales + espejo dental). Costo $14.59 + envío $1.99 = $16.58 USD puesto. Stock DSers: 1,995 uds (998 disponibles por pedido directo). PVP objetivo en Shopify: $44.99 USD (+$25.91-$26.35 netos). Descartado proveedor 'Tienda de belleza mágica' (3 modos, $32.47).",
       "trends_series": [
         22,
         19,
@@ -1337,11 +1337,11 @@
       },
       "youtube": {
         "keyword": "ultrasonic tooth cleaner",
-        "shorts_found": 33,
-        "median_views_top10": 914000,
+        "shorts_found": 32,
+        "median_views_top10": 2250000,
         "max_views": 162000000,
-        "over_100k": 11,
-        "over_1m": 5,
+        "over_100k": 13,
+        "over_1m": 6,
         "top": [
           {
             "title": "Toothbrush from France 🇫🇷  #shorts",
@@ -1359,320 +1359,27 @@
             "url": "https://www.youtube.com/shorts/sbLkVniGnhE"
           },
           {
+            "title": "cleaning teeth with ultrasonic scaler #shorts #dentist #teethcleaning",
+            "views": 5300000,
+            "url": "https://www.youtube.com/shorts/REL8d-UV-pI"
+          },
+          {
             "title": "Smile Therapy- Ultrasonic Tooth Cleaner",
             "views": 3100000,
             "url": "https://www.youtube.com/shorts/MKD6ZfFwqyk"
-          },
-          {
-            "title": "Scaling teeth to remove tartar and calculus #shorts",
-            "views": 1400000,
-            "url": "https://www.youtube.com/shorts/1RWeozzKyos"
           }
         ],
         "status": "LIVE"
       }
     },
     "financials": {
-      "landed_cost": 11.15,
-      "srp": 34.99,
-      "markup_multiplier": 3.14,
-      "processor_fee": 1.31,
-      "reserve_buffer": 0.35,
-      "net_profit": 22.18,
-      "net_margin_pct": 63.39
-    },
-    "rule_scores": {
-      "1": {
-        "rule_id": 1,
-        "name": "Visual WOW (0-3s)",
-        "raw_score": 100.0,
-        "weight": 0.2,
-        "weighted_score": 20.0,
-        "passed": true
-      },
-      "2": {
-        "rule_id": 2,
-        "name": "Acute Pain / Passion",
-        "raw_score": 100.0,
-        "weight": 0.2,
-        "weighted_score": 20.0,
-        "passed": true
-      },
-      "3": {
-        "rule_id": 3,
-        "name": "Retail Scarcity",
-        "raw_score": 100.0,
-        "weight": 0.1,
-        "weighted_score": 10.0,
-        "passed": true
-      },
-      "4": {
-        "rule_id": 4,
-        "name": "Unit Economics & Markup",
-        "raw_score": 50.0,
-        "weight": 0.2,
-        "weighted_score": 10.0,
-        "passed": false
-      },
-      "5": {
-        "rule_id": 5,
-        "name": "Ticket Range Sweet Spot",
-        "raw_score": 100.0,
-        "weight": 0.1,
-        "weighted_score": 10.0,
-        "passed": true
-      },
-      "6": {
-        "rule_id": 6,
-        "name": "Zero Sizing / Fragility",
-        "raw_score": 100.0,
-        "weight": 0.1,
-        "weighted_score": 10.0,
-        "passed": true
-      },
-      "7": {
-        "rule_id": 7,
-        "name": "Fast Tracked Logistics",
-        "raw_score": 100.0,
-        "weight": 0.1,
-        "weighted_score": 10.0,
-        "passed": true
-      }
-    },
-    "ko_gates_tripped": [],
-    "composite_score": 80.0,
-    "tier": "WINNER",
-    "passed_audit": true
-  },
-  {
-    "stressed": {
-      "srp": 54.99,
-      "landed_cost": 18.99,
-      "gateway_fee": 2.41,
-      "breakage_buffer": 2.85,
-      "chargeback_reserve": 0.55,
-      "gross_profit": 36.0,
-      "gross_margin_pct": 65.47,
-      "stressed_profit": 30.19,
-      "stressed_margin_pct": 54.9,
-      "below_floor": false
-    },
-    "tier_reasons": [],
-    "candidate": {
-      "candidate_id": "spinerelief-pro",
-      "name": "SpineRelief Pro™ — Clinical Air-Traction Lumbar Decompression Belt",
-      "category": "Health & Ergonomics",
-      "description": "100% mechanical H-column pneumatic lumbar traction belt (116x13cm, fits 29\"-49\" waists with included extension belt, PU leather + TPU air core + breathable cotton lining, manual pressure-gauge air pump) for L1-L5 disc decompression and sciatic relief.",
-      "supplier_cost": 18.99,
-      "shipping_cost": 0.0,
-      "suggested_price": 54.99,
-      "shipping_days_min": 7,
-      "shipping_days_max": 12,
-      "shipping_carrier": "AliExpress Choice / USPS (7-12 Business Days)",
-      "has_fragile_material": false,
-      "has_sizing_requirements": false,
-      "demo_visual_speed_sec": 1.5,
-      "pain_level_score": 95.0,
-      "retail_availability_score": 95.0,
-      "ad_active_days": 34,
-      "competitor_ad_count": 38,
-      "google_trends_momentum": -3.9,
-      "source_url": "https://www.aliexpress.com/item/3256809646946050.html",
-      "target_demographics": {
-        "age": "35-65",
-        "gender": "all",
-        "occupations": [
-          "truck drivers",
-          "warehouse staff",
-          "office desk workers"
-        ],
-        "symptoms": [
-          "chronic lumbar stiffness",
-          "sciatica nerve compression",
-          "herniated disc pain"
-        ]
-      },
-      "data_status": {
-        "trends": "CACHED",
-        "youtube": "LIVE",
-        "tiktok": "UNAVAILABLE",
-        "meta": "UNAVAILABLE",
-        "freight": "UNAVAILABLE",
-        "supplier": "MANUAL"
-      },
-      "supplier_variant": "Bundle -> Standard Kit (SKU: 14:29#Version A)",
-      "supplier_stock": 105,
-      "cost_note": null,
-      "stock_verified_date": "2026-10-28",
-      "stock_status": "EXPIRED",
-      "trends_keyword": "lumbar traction",
-      "notes": "100% ACTIVO en Shopify y DSers (2026-10-28, ID: 3256809646946050, Stock: 105 uds, Costo DSers: $18.99 USD). Variante única 'Bundle' -> 'Standard Kit' (SKU intacto 14:29#Version A, sin impuestos, vender sin existencias activado). Plantilla Sense 'spinerelief-pro' conectada y 14 reseñas activas (4.9★) en Judge.me editadas sin duplicados.",
-      "trends_series": [
-        29,
-        31,
-        28,
-        25,
-        26,
-        31,
-        41,
-        35,
-        29,
-        31,
-        39,
-        45,
-        41,
-        34,
-        31,
-        41,
-        44,
-        63,
-        96,
-        100,
-        77,
-        70,
-        48,
-        52,
-        93,
-        66,
-        46,
-        66,
-        62,
-        55,
-        31,
-        42,
-        31,
-        30,
-        29,
-        35,
-        29,
-        24,
-        26,
-        34,
-        19,
-        34,
-        21,
-        37,
-        31,
-        36,
-        34,
-        34,
-        28,
-        33,
-        33,
-        21
-      ],
-      "image_url": "assets/images/spinerelief.webp",
-      "video_keyword": "lumbar traction belt",
-      "in_store": true,
-      "trends_labels": [
-        "2025-11-30",
-        "2025-12-07",
-        "2025-12-14",
-        "2025-12-21",
-        "2025-12-28",
-        "2026-01-04",
-        "2026-01-11",
-        "2026-01-18",
-        "2026-01-25",
-        "2026-02-01",
-        "2026-02-08",
-        "2026-02-15",
-        "2026-02-22",
-        "2026-03-01",
-        "2026-03-08",
-        "2026-03-15",
-        "2026-03-22",
-        "2026-03-29",
-        "2026-04-05",
-        "2026-04-12",
-        "2026-04-19",
-        "2026-04-26",
-        "2026-05-03",
-        "2026-05-10",
-        "2026-05-17",
-        "2026-05-24",
-        "2026-05-31",
-        "2026-06-07",
-        "2026-06-14",
-        "2026-06-21",
-        "2026-06-28",
-        "2026-07-05",
-        "2026-07-12",
-        "2026-07-19",
-        "2026-07-26",
-        "2026-08-02",
-        "2026-08-09",
-        "2026-08-16",
-        "2026-08-23",
-        "2026-08-30",
-        "2026-09-06",
-        "2026-09-13",
-        "2026-09-20",
-        "2026-09-27",
-        "2026-10-04",
-        "2026-10-11",
-        "2026-10-18",
-        "2026-10-25",
-        "2026-11-01",
-        "2026-11-08",
-        "2026-11-15",
-        "2026-11-22"
-      ],
-      "trends_meta": {
-        "low_volume": false,
-        "zero_share": 0.0,
-        "peak_ratio": 0.29,
-        "mean_recent": 28.8,
-        "mean_prior": 29.9,
-        "resolution": "WEEK",
-        "measured_at": "2026-12-02 09:34 UTC",
-        "cache": "respaldo"
-      },
-      "youtube": {
-        "keyword": "lumbar traction belt",
-        "shorts_found": 34,
-        "median_views_top10": 73500,
-        "max_views": 1400000,
-        "over_100k": 4,
-        "over_1m": 2,
-        "top": [
-          {
-            "title": "Need a quick and easy way to decompress your lower back?! Try this banded Lumbar Traction technique",
-            "views": 1400000,
-            "url": "https://www.youtube.com/shorts/Kn0jW9VBxXA"
-          },
-          {
-            "title": "Decompression back relief belt | flipkart finds #shorts",
-            "views": 1100000,
-            "url": "https://www.youtube.com/shorts/5kTpIVpGTPA"
-          },
-          {
-            "title": "Traction Treatment For Sciatica| Sciatica Treatment #sciatica #shorts",
-            "views": 248000,
-            "url": "https://www.youtube.com/shorts/oq1nC0LObDE"
-          },
-          {
-            "title": "Spine and back traction using Lamber Belt at #yogapeacesansthan",
-            "views": 128000,
-            "url": "https://www.youtube.com/shorts/bdHrn9_9vj4"
-          },
-          {
-            "title": "Lumber pain treatment with Traction machine @#careorthophysiotherapy",
-            "views": 82000,
-            "url": "https://www.youtube.com/shorts/mMxQi55qfrE"
-          }
-        ],
-        "status": "LIVE"
-      }
-    },
-    "financials": {
-      "landed_cost": 18.99,
-      "srp": 54.99,
-      "markup_multiplier": 2.9,
-      "processor_fee": 1.89,
-      "reserve_buffer": 0.55,
-      "net_profit": 33.56,
-      "net_margin_pct": 61.03
+      "landed_cost": 16.58,
+      "srp": 44.99,
+      "markup_multiplier": 2.71,
+      "processor_fee": 1.6,
+      "reserve_buffer": 0.45,
+      "net_profit": 26.36,
+      "net_margin_pct": 58.59
     },
     "rule_scores": {
       "1": {
@@ -1792,10 +1499,10 @@
       "supplier_variant": "Bundle -> Standard Kit (SKU: 19283:-2#5v)",
       "supplier_stock": 9999,
       "cost_note": null,
-      "stock_verified_date": "2026-10-29",
-      "stock_status": "EXPIRED",
+      "stock_verified_date": "2026-12-04",
+      "stock_status": "OK",
       "trends_keyword": "lint remover",
-      "notes": "100% ACTIVO en Shopify y DSers via Alibaba Dropshipping (2026-10-29, Henan Zlovy Enterprise Co., Ltd.). Costo producto $3.18 + envío US Standard $10.34 = $13.52 USD total (~17d US). Stock en tienda: 9,999 uds (stock real de fábrica 999,999). Opción 'Bundle: Standard Kit' con SKU intacto '19283:-2#5v', sin impuestos, vender sin existencias activo. Edición Pearl White / Rose Gold con pantalla LED digital ('88'), 5W, 5V USB, malla acero inoxidable 304. 4 imágenes uniformadas en color blanco perla con IA (Nano Banana). Plantilla Sense 'luxeweave-pro' asignada y 25 reseñas 5.0★ en inglés en Judge.me.",
+      "notes": "100% ACTIVO en Shopify y DSers via Alibaba Dropshipping (re-verificado 2026-12-04, Henan Zlovy Enterprise Co., Ltd.). Costo producto $3.18 + envío US Standard $10.34 = $13.52 USD total (~17d US). Stock en tienda: 9,999 uds (stock real de fábrica 999,999). Opción 'Bundle: Standard Kit' con SKU intacto '19283:-2#5v', sin impuestos, vender sin existencias activo. Edición Pearl White / Rose Gold con pantalla LED digital ('88'), 5W, 5V USB, malla acero inoxidable 304. 4 imágenes uniformadas en color blanco perla con IA (Nano Banana). Plantilla Sense 'luxeweave-pro' asignada y 25 reseñas 5.0★ en inglés en Judge.me.",
       "trends_series": [
         35,
         36,
@@ -1919,11 +1626,11 @@
       },
       "youtube": {
         "keyword": "fabric shaver lint remover",
-        "shorts_found": 41,
-        "median_views_top10": 205500,
+        "shorts_found": 39,
+        "median_views_top10": 165500,
         "max_views": 5200000,
-        "over_100k": 6,
-        "over_1m": 2,
+        "over_100k": 5,
+        "over_1m": 1,
         "top": [
           {
             "title": "Depilling Advice & Tools Recommendations",
@@ -1931,9 +1638,9 @@
             "url": "https://www.youtube.com/shorts/m0xqKXx3Ywg"
           },
           {
-            "title": "Lint remover from clothes Amazon  #shorts Lint remover review lint remover meesho",
-            "views": 1000000,
-            "url": "https://www.youtube.com/shorts/YvCh7nRn4XM"
+            "title": "I Tried This Lint Remover… WOW!😲",
+            "views": 688000,
+            "url": "https://www.youtube.com/shorts/GEqxFg0eHJY"
           },
           {
             "title": "What Is A ‘Fabric Pil’ And How Do You Remove Them?  | A Drycleaner’s Guide #laundry",
@@ -1942,7 +1649,7 @@
           },
           {
             "title": "IKEA Lint Roller #ikea #cleanreview",
-            "views": 318000,
+            "views": 319000,
             "url": "https://www.youtube.com/shorts/LvVW2dKQ1XQ"
           },
           {
@@ -2028,6 +1735,301 @@
   },
   {
     "stressed": {
+      "srp": 54.99,
+      "landed_cost": 26.79,
+      "gateway_fee": 2.41,
+      "breakage_buffer": 4.02,
+      "chargeback_reserve": 0.55,
+      "gross_profit": 28.2,
+      "gross_margin_pct": 51.28,
+      "stressed_profit": 21.22,
+      "stressed_margin_pct": 38.59,
+      "below_floor": true
+    },
+    "tier_reasons": [],
+    "candidate": {
+      "candidate_id": "spinerelief-pro",
+      "name": "SpineRelief Pro™ — Clinical Air-Traction Lumbar Decompression Belt",
+      "category": "Health & Ergonomics",
+      "description": "100% mechanical H-column pneumatic lumbar traction belt (116x13cm, fits 29\"-49\" waists with included extension belt, PU leather + TPU air core + breathable cotton lining, manual pressure-gauge air pump) for L1-L5 disc decompression and sciatic relief.",
+      "supplier_cost": 26.79,
+      "shipping_cost": 0.0,
+      "suggested_price": 54.99,
+      "shipping_days_min": 7,
+      "shipping_days_max": 12,
+      "shipping_carrier": "AliExpress Standard / USPS (7-12 Business Days)",
+      "has_fragile_material": false,
+      "has_sizing_requirements": false,
+      "demo_visual_speed_sec": 1.5,
+      "pain_level_score": 95.0,
+      "retail_availability_score": 95.0,
+      "ad_active_days": 34,
+      "competitor_ad_count": 38,
+      "google_trends_momentum": -3.9,
+      "source_url": "https://www.aliexpress.com/item/1005007419053159.html",
+      "target_demographics": {
+        "age": "35-65",
+        "gender": "all",
+        "occupations": [
+          "truck drivers",
+          "warehouse staff",
+          "office desk workers"
+        ],
+        "symptoms": [
+          "chronic lumbar stiffness",
+          "sciatica nerve compression",
+          "herniated disc pain"
+        ]
+      },
+      "data_status": {
+        "trends": "CACHED",
+        "youtube": "LIVE",
+        "tiktok": "UNAVAILABLE",
+        "meta": "UNAVAILABLE",
+        "freight": "UNAVAILABLE",
+        "supplier": "MANUAL"
+      },
+      "supplier_variant": "Bundle -> Standard Kit (AliExpress 1005007419053159)",
+      "supplier_stock": 2635,
+      "cost_note": null,
+      "stock_verified_date": "2026-12-04",
+      "stock_status": "OK",
+      "trends_keyword": "lumbar traction",
+      "notes": "Actualizado y validado en DSers (Unmapped: 0, 2026-12-04, AliExpress ID: 1005007419053159). Costo producto $26.79 + envío $0.00 = $26.79 USD puesto. Stock verificado: 2,635 uds. PVP actual Shopify: $54.99 USD (ganancia neta normal +$25.70 USD; nota: 2.05x activa alerta KO-2 en Hunter si no se sube a $59.99-$69.99).",
+      "trends_series": [
+        29,
+        31,
+        28,
+        25,
+        26,
+        31,
+        41,
+        35,
+        29,
+        31,
+        39,
+        45,
+        41,
+        34,
+        31,
+        41,
+        44,
+        63,
+        96,
+        100,
+        77,
+        70,
+        48,
+        52,
+        93,
+        66,
+        46,
+        66,
+        62,
+        55,
+        31,
+        42,
+        31,
+        30,
+        29,
+        35,
+        29,
+        24,
+        26,
+        34,
+        19,
+        34,
+        21,
+        37,
+        31,
+        36,
+        34,
+        34,
+        28,
+        33,
+        33,
+        21
+      ],
+      "image_url": "assets/images/spinerelief.webp",
+      "video_keyword": "lumbar traction belt",
+      "in_store": true,
+      "trends_labels": [
+        "2025-11-30",
+        "2025-12-07",
+        "2025-12-14",
+        "2025-12-21",
+        "2025-12-28",
+        "2026-01-04",
+        "2026-01-11",
+        "2026-01-18",
+        "2026-01-25",
+        "2026-02-01",
+        "2026-02-08",
+        "2026-02-15",
+        "2026-02-22",
+        "2026-03-01",
+        "2026-03-08",
+        "2026-03-15",
+        "2026-03-22",
+        "2026-03-29",
+        "2026-04-05",
+        "2026-04-12",
+        "2026-04-19",
+        "2026-04-26",
+        "2026-05-03",
+        "2026-05-10",
+        "2026-05-17",
+        "2026-05-24",
+        "2026-05-31",
+        "2026-06-07",
+        "2026-06-14",
+        "2026-06-21",
+        "2026-06-28",
+        "2026-07-05",
+        "2026-07-12",
+        "2026-07-19",
+        "2026-07-26",
+        "2026-08-02",
+        "2026-08-09",
+        "2026-08-16",
+        "2026-08-23",
+        "2026-08-30",
+        "2026-09-06",
+        "2026-09-13",
+        "2026-09-20",
+        "2026-09-27",
+        "2026-10-04",
+        "2026-10-11",
+        "2026-10-18",
+        "2026-10-25",
+        "2026-11-01",
+        "2026-11-08",
+        "2026-11-15",
+        "2026-11-22"
+      ],
+      "trends_meta": {
+        "low_volume": false,
+        "zero_share": 0.0,
+        "peak_ratio": 0.29,
+        "mean_recent": 28.8,
+        "mean_prior": 29.9,
+        "resolution": "WEEK",
+        "measured_at": "2026-12-02 09:34 UTC",
+        "cache": "respaldo"
+      },
+      "youtube": {
+        "keyword": "lumbar traction belt",
+        "shorts_found": 29,
+        "median_views_top10": 96500,
+        "max_views": 14000000,
+        "over_100k": 5,
+        "over_1m": 3,
+        "top": [
+          {
+            "title": "Stretch Your Spine Automatically",
+            "views": 14000000,
+            "url": "https://www.youtube.com/shorts/IK9sl-o50d0"
+          },
+          {
+            "title": "Easy Way to Decompress Your Back #Shorts",
+            "views": 9600000,
+            "url": "https://www.youtube.com/shorts/PNFvCw3uygY"
+          },
+          {
+            "title": "Need a quick and easy way to decompress your lower back?! Try this banded Lumbar Traction technique",
+            "views": 1400000,
+            "url": "https://www.youtube.com/shorts/Kn0jW9VBxXA"
+          },
+          {
+            "title": "Lumbar Traction",
+            "views": 179000,
+            "url": "https://www.youtube.com/shorts/C45Q3xecf6I"
+          },
+          {
+            "title": "Spine and back traction using Lamber Belt at #yogapeacesansthan",
+            "views": 128000,
+            "url": "https://www.youtube.com/shorts/bdHrn9_9vj4"
+          }
+        ],
+        "status": "LIVE"
+      }
+    },
+    "financials": {
+      "landed_cost": 26.79,
+      "srp": 54.99,
+      "markup_multiplier": 2.05,
+      "processor_fee": 1.89,
+      "reserve_buffer": 0.55,
+      "net_profit": 25.76,
+      "net_margin_pct": 46.84
+    },
+    "rule_scores": {
+      "1": {
+        "rule_id": 1,
+        "name": "Visual WOW (0-3s)",
+        "raw_score": 100.0,
+        "weight": 0.2,
+        "weighted_score": 20.0,
+        "passed": true
+      },
+      "2": {
+        "rule_id": 2,
+        "name": "Acute Pain / Passion",
+        "raw_score": 100.0,
+        "weight": 0.2,
+        "weighted_score": 20.0,
+        "passed": true
+      },
+      "3": {
+        "rule_id": 3,
+        "name": "Retail Scarcity",
+        "raw_score": 100.0,
+        "weight": 0.1,
+        "weighted_score": 10.0,
+        "passed": true
+      },
+      "4": {
+        "rule_id": 4,
+        "name": "Unit Economics & Markup",
+        "raw_score": 0.0,
+        "weight": 0.2,
+        "weighted_score": 0.0,
+        "passed": false
+      },
+      "5": {
+        "rule_id": 5,
+        "name": "Ticket Range Sweet Spot",
+        "raw_score": 100.0,
+        "weight": 0.1,
+        "weighted_score": 10.0,
+        "passed": true
+      },
+      "6": {
+        "rule_id": 6,
+        "name": "Zero Sizing / Fragility",
+        "raw_score": 100.0,
+        "weight": 0.1,
+        "weighted_score": 10.0,
+        "passed": true
+      },
+      "7": {
+        "rule_id": 7,
+        "name": "Fast Tracked Logistics",
+        "raw_score": 100.0,
+        "weight": 0.1,
+        "weighted_score": 10.0,
+        "passed": true
+      }
+    },
+    "ko_gates_tripped": [
+      "KO-2"
+    ],
+    "composite_score": 0.0,
+    "tier": "DISQUALIFIED",
+    "passed_audit": false
+  },
+  {
+    "stressed": {
       "srp": 49.99,
       "landed_cost": 22.13,
       "gateway_fee": 2.23,
@@ -2079,12 +2081,12 @@
         "supplier": "MANUAL"
       },
       "supplier_variant": "Edition & Glass Thickness -> Blue — Standard Glass (3–8mm) [7 variantes activas]",
-      "supplier_stock": 6930,
+      "supplier_stock": 6923,
       "cost_note": null,
-      "stock_verified_date": "2026-10-29",
-      "stock_status": "EXPIRED",
+      "stock_verified_date": "2026-12-04",
+      "stock_status": "OK",
       "trends_keyword": "window cleaner",
-      "notes": "100% ACTIVO en Shopify y DSers via AliExpress (2026-10-29, Item ID: 3256808888648441, Shopify ID: 10394138312819). 7 variantes activas reordenadas (#1 Blue Standard 3-8mm a $49.99 / costo $22.13 -> margen +$27.86; Pro Grip 3-8mm a $52.99 / costo $22.97 -> margen +$30.02; Heavy-Duty 3-10mm a $54.99 / costo $25.47 -> margen +$29.52; #7 30x Replacement Cotton Pads Refill a $24.99 / costo $12.07 -> margen +$12.92). Stock total: 6,930 uds. SKUs intactos, sin impuestos, vender sin existencias activo. Plantilla Sense 'magneglide-pro' asignada y reseñas en Judge.me activas.",
+      "notes": "100% ACTIVO en Shopify y DSers via AliExpress (re-verificado 2026-12-04, Item ID: 3256808888648441, Shopify ID: 10394138312819). 7 variantes activas reordenadas (#1 Blue Standard 3-8mm a $49.99 / costo $22.13 -> margen +$27.86; Pro Grip 3-8mm a $52.99 / costo $22.97 -> margen +$30.02; Heavy-Duty 3-10mm a $54.99 / costo $25.47 -> margen +$29.52; #7 30x Replacement Cotton Pads Refill a $24.99 / costo $12.07 -> margen +$12.92). Stock total: 6,923 uds. SKUs intactos, sin impuestos, vender sin existencias activo. Plantilla Sense 'magneglide-pro' asignada y reseñas en Judge.me activas.",
       "trends_series": [
         20,
         19,
@@ -2208,8 +2210,8 @@
       },
       "youtube": {
         "keyword": "magnetic window cleaner",
-        "shorts_found": 33,
-        "median_views_top10": 2352500,
+        "shorts_found": 29,
+        "median_views_top10": 7952500,
         "max_views": 26000000,
         "over_100k": 8,
         "over_1m": 5,
@@ -2220,24 +2222,24 @@
             "url": "https://www.youtube.com/shorts/KpW-e3zhSbg"
           },
           {
+            "title": "1️⃣ Clean both sides easily Double Side Magnetic Window Cleaner Brush Tool ( # 2121 )",
+            "views": 23000000,
+            "url": "https://www.youtube.com/shorts/TK9xrNzhCqM"
+          },
+          {
             "title": "This Magnetic Window Cleaner is My New Favorite Toy! ✨ So CLEVER! #cleaninggadget #windowwashing",
             "views": 23000000,
             "url": "https://www.youtube.com/shorts/AJRT9Kuk8mQ"
           },
           {
+            "title": "Double Side Magnetic Window Cleaner Brush Tool 🎯Product Link in Description & Comments!🎯",
+            "views": 16000000,
+            "url": "https://www.youtube.com/shorts/gFzvm6zPhiA"
+          },
+          {
             "title": "Does this magnetic window cleaner really work?",
             "views": 15000000,
             "url": "https://www.youtube.com/shorts/-CW9PIm3XJI"
-          },
-          {
-            "title": "Product Link in Description▶️ Double Side Magnetic Window Cleaner Brush Tool",
-            "views": 12000000,
-            "url": "https://www.youtube.com/shorts/_nuEJyjeZng"
-          },
-          {
-            "title": "Meesho Magnetic Window Cleaners #youtubeshorts #meeshofinds #cleaning",
-            "views": 3800000,
-            "url": "https://www.youtube.com/shorts/029B5lMhWUc"
           }
         ],
         "status": "LIVE"
@@ -2320,14 +2322,14 @@
   {
     "stressed": {
       "srp": 49.99,
-      "landed_cost": 22.61,
+      "landed_cost": 23.92,
       "gateway_fee": 2.23,
-      "breakage_buffer": 3.39,
+      "breakage_buffer": 3.59,
       "chargeback_reserve": 0.5,
-      "gross_profit": 27.38,
-      "gross_margin_pct": 54.77,
-      "stressed_profit": 21.26,
-      "stressed_margin_pct": 42.53,
+      "gross_profit": 26.07,
+      "gross_margin_pct": 52.15,
+      "stressed_profit": 19.75,
+      "stressed_margin_pct": 39.51,
       "below_floor": true
     },
     "tier_reasons": [],
@@ -2335,13 +2337,13 @@
       "candidate_id": "rapiddice-pro",
       "name": "RapidDice Pro™ — 16-in-1 Stainless Steel Vegetable Chopper & Mandoline Slicer",
       "category": "Kitchen & Meal Prep",
-      "description": "16-piece multifunctional vegetable chopper, press dicer, and mandoline slicer with 7 interchangeable 420 stainless steel blades, BPA-free catch container, inner colander basket, and safety hand guard.",
-      "supplier_cost": 20.62,
-      "shipping_cost": 1.99,
+      "description": "15/16-piece multifunctional vegetable chopper, press dicer, and mandoline slicer with interchangeable stainless steel blades, BPA-free catch container, inner colander basket, and safety hand guard.",
+      "supplier_cost": 6.03,
+      "shipping_cost": 17.89,
       "suggested_price": 49.99,
-      "shipping_days_min": 7,
-      "shipping_days_max": 12,
-      "shipping_carrier": "AliExpress Selection Standard / USPS (~7-8 Business Days)",
+      "shipping_days_min": 8,
+      "shipping_days_max": 15,
+      "shipping_carrier": "Alibaba Dropshipping Standard / USPS",
       "has_fragile_material": false,
       "has_sizing_requirements": false,
       "demo_visual_speed_sec": 1.2,
@@ -2350,7 +2352,7 @@
       "ad_active_days": 42,
       "competitor_ad_count": 30,
       "google_trends_momentum": 23.3,
-      "source_url": "https://www.aliexpress.us/item/3256812837954949.html",
+      "source_url": "https://www.alibaba.com/product-detail/_1601375763259.html",
       "target_demographics": {
         "age": "24-65",
         "gender": "all",
@@ -2369,13 +2371,13 @@
         "freight": "UNAVAILABLE",
         "supplier": "MANUAL"
       },
-      "supplier_variant": "Bundle -> 16-Piece Deluxe Kit (SKU: 14:200006152#16pcs-B)",
-      "supplier_stock": 1552,
+      "supplier_variant": "15 in 1 green",
+      "supplier_stock": 300,
       "cost_note": null,
-      "stock_verified_date": "2026-10-29",
-      "stock_status": "EXPIRED",
+      "stock_verified_date": "2026-12-04",
+      "stock_status": "OK",
       "trends_keyword": "vegetable chopper",
-      "notes": "100% ACTIVO en Shopify y DSers via AliExpress (2026-10-29, Item ID: 3256812837954949, supplyId: 159831080, Shopify ID: 10394456555635). Costo producto $20.62 + envío US AliExpress Selection Standard $1.99 = $22.61 USD total (~7-8d US). Stock real: 1,552 uds. Variante única 'Bundle: 16-Piece Deluxe Kit' con SKU intacto '14:200006152#16pcs-B', sin impuestos, vender sin existencias activo. 7 imágenes limpias en inglés (CE/EU & FCM BPA-Free, 7 cuchillas acero inoxidable 420). Plantilla Sense 'rapiddice-pro' asignada y 9 reseñas 4.9★ con 7 fotos reales en Judge.me.",
+      "notes": "Reemplazado y validado en DSers vía Alibaba Dropshipping (Unmapped: 0, 2026-12-04). Nuevo proveedor: Taizhou Hongmei Home Co., Ltd (Alibaba Standard US). Variante '15 in 1 green'. Costo $6.03 + envío $17.89 = $23.92 USD puesto. Stock verificado: 300 uds. Mantenido solo en catálogo orgánico a $49.99 USD (+$23.57-$23.84 netos; descalificado por KO-2 en Hunter). Descartados: Alibaba 1601856717568 (marítimo 17-24d, MOQ 50kg, 0 reseñas) y AliExpress 378/883 uds (límite 1 ud/cliente).",
       "trends_series": [
         57,
         52,
@@ -2499,10 +2501,10 @@
       },
       "youtube": {
         "keyword": "vegetable chopper",
-        "shorts_found": 35,
-        "median_views_top10": 1238500,
+        "shorts_found": 33,
+        "median_views_top10": 1242500,
         "max_views": 47000000,
-        "over_100k": 11,
+        "over_100k": 15,
         "over_1m": 5,
         "top": [
           {
@@ -2535,13 +2537,13 @@
       }
     },
     "financials": {
-      "landed_cost": 22.61,
+      "landed_cost": 23.92,
       "srp": 49.99,
-      "markup_multiplier": 2.21,
+      "markup_multiplier": 2.09,
       "processor_fee": 1.75,
       "reserve_buffer": 0.5,
-      "net_profit": 25.13,
-      "net_margin_pct": 50.27
+      "net_profit": 23.82,
+      "net_margin_pct": 47.65
     },
     "rule_scores": {
       "1": {
@@ -2595,9 +2597,9 @@
       "7": {
         "rule_id": 7,
         "name": "Fast Tracked Logistics",
-        "raw_score": 100.0,
+        "raw_score": 60.0,
         "weight": 0.1,
-        "weighted_score": 10.0,
+        "weighted_score": 6.0,
         "passed": true
       }
     },
