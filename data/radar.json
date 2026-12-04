@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-03 13:58:52 UTC",
+ "updated_at": "2026-12-04 09:21:22 UTC",
  "ideas": {
   "cat-water-fountain": {
    "youtube": {
@@ -1980,21 +1980,21 @@
   "heated-eye-massager": {
    "youtube": {
     "keyword": "heated eye massager",
-    "shorts_found": 30,
-    "median_views_top10": 2800,
-    "max_views": 29000,
-    "over_100k": 0,
+    "shorts_found": 33,
+    "median_views_top10": 3050,
+    "max_views": 197000,
+    "over_100k": 1,
     "over_1m": 0,
     "top": [
+     {
+      "title": "The Best Eye Massager Ever 😍",
+      "views": 197000,
+      "url": "https://www.youtube.com/shorts/thdjBqLyFNc"
+     },
      {
       "title": "BAGS BE GONE WITH THE STYLPRO HEATED EYE MASSAGER🤍 #shorts",
       "views": 29000,
       "url": "https://www.youtube.com/shorts/glNxtxq6TJE"
-     },
-     {
-      "title": "Testing out the VIRAL EYE MASSAGE technique 👀 #shorts",
-      "views": 25000,
-      "url": "https://www.youtube.com/shorts/otht78Ss-cQ"
      },
      {
       "title": "STYLPRO Bags Be Gone Heated Eye Massager #shorts",
@@ -2018,17 +2018,17 @@
    "trends_status": "LIVE",
    "market": {
     "score": 65,
-    "video_score": 41,
+    "video_score": 42,
     "trend_score": 100,
     "crowding": "baja",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 3K vistas (el mayor, 29K)",
+     "Shorts: los 10 más vistos tienen una mediana de 3K vistas (el mayor, 197K)",
      "Competencia baja: casi nadie pasa el millón de vistas todavía",
      "Google (EE. UU.): sube +34% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-11-29 23:25:49 UTC",
+   "measured_at": "2026-12-04 09:21:04 UTC",
    "trends": {
     "momentum_pct": 34.1,
     "low_volume": false,
@@ -2095,36 +2095,36 @@
   "mini-massage-gun": {
    "youtube": {
     "keyword": "mini massage gun",
-    "shorts_found": 35,
-    "median_views_top10": 53500,
-    "max_views": 1000000,
-    "over_100k": 3,
-    "over_1m": 1,
+    "shorts_found": 43,
+    "median_views_top10": 980000,
+    "max_views": 4800000,
+    "over_100k": 11,
+    "over_1m": 5,
     "top": [
+     {
+      "title": "UltraGun - A Powerful Massage Gun | UltraCare PRO",
+      "views": 4800000,
+      "url": "https://www.youtube.com/shorts/-iTaF26yQ_Q"
+     },
+     {
+      "title": "Using a Mini Massage Gun for Foot and Ankle Rehab",
+      "views": 1600000,
+      "url": "https://www.youtube.com/shorts/WLWkx2V__kU"
+     },
+     {
+      "title": "Best Massager Gun",
+      "views": 1500000,
+      "url": "https://www.youtube.com/shorts/3ugPEzWqrFQ"
+     },
      {
       "title": "⭐ Product Link in Comments ⭐Mini Electric Body Neck Relief Massager",
       "views": 1000000,
       "url": "https://www.youtube.com/shorts/7g1YOuh2aW4"
      },
      {
-      "title": "Mini Massage Gun | Say Goodbye to Back Pain: How a Massage Gun Can Help",
-      "views": 950000,
-      "url": "https://www.youtube.com/shorts/1lxcxe8DzyM"
-     },
-     {
-      "title": "2 Ta Rechargeable Body Massage Gun Small & Big Unboxing😱",
-      "views": 492000,
-      "url": "https://www.youtube.com/shorts/jw_H7TeXYJg"
-     },
-     {
-      "title": "2 Ta Rechargeable Body Massage Gun Small & Big Unboxing",
-      "views": 70000,
-      "url": "https://www.youtube.com/shorts/CbPgNKhes64"
-     },
-     {
-      "title": "New Mini Duita Massage Gun Usb charging Full Body massage Unboxing Deko 🔥",
-      "views": 67000,
-      "url": "https://www.youtube.com/shorts/jhRNFHHdo2k"
+      "title": "Back Pain Relief With Massage Gun  #shorts",
+      "views": 1000000,
+      "url": "https://www.youtube.com/shorts/DjZU_haCNGc"
      }
     ],
     "status": "LIVE"
@@ -2132,18 +2132,18 @@
    "youtube_status": "LIVE",
    "trends_status": "LIVE",
    "market": {
-    "score": 70,
-    "video_score": 73,
+    "score": 71,
+    "video_score": 100,
     "trend_score": 65,
-    "crowding": "baja",
+    "crowding": "alta",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 54K vistas (el mayor, 1M)",
-     "Competencia baja: casi nadie pasa el millón de vistas todavía",
+     "Shorts: los 10 más vistos tienen una mediana de 980K vistas (el mayor, 4.8M)",
+     "Competencia alta: 5 Shorts pasan el millón de vistas",
      "Google (EE. UU.): estable +3% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-11-29 23:25:52 UTC",
+   "measured_at": "2026-12-04 09:21:07 UTC",
    "trends": {
     "momentum_pct": 2.9,
     "low_volume": false,
@@ -2185,17 +2185,12 @@
   "car-gap-filler": {
    "youtube": {
     "keyword": "car seat gap filler",
-    "shorts_found": 36,
-    "median_views_top10": 79000,
-    "max_views": 9700000,
-    "over_100k": 4,
-    "over_1m": 3,
+    "shorts_found": 34,
+    "median_views_top10": 28000,
+    "max_views": 3000000,
+    "over_100k": 2,
+    "over_1m": 2,
     "top": [
-     {
-      "title": "Product Link in Bio ( 258 ) ▶️Auto Seat Gap Organizer with Wireless Charger",
-      "views": 9700000,
-      "url": "https://www.youtube.com/shorts/1lTLQjdKeQk"
-     },
      {
       "title": "Seat Gap Filler: Stop Losing Things Between Your Seats in 2024! #shorts",
       "views": 3000000,
@@ -2203,18 +2198,23 @@
      },
      {
       "title": "Things keep falling into car seat gap？#CarHacks #SeatGapFiller #shorts",
-      "views": 1000000,
+      "views": 1100000,
       "url": "https://www.youtube.com/shorts/yTRkWJaoajw"
      },
      {
-      "title": "Car seat gap filler|Blazexel#car #cargadgets #cargoodthing",
-      "views": 148000,
-      "url": "https://www.youtube.com/shorts/FdIrF5J6KeY"
+      "title": "Seatseal car seat gap filler, super convenient and cheap!",
+      "views": 85000,
+      "url": "https://www.youtube.com/shorts/L8bdjHkhIUE"
      },
      {
-      "title": "Seatseal car seat gap filler, super convenient and cheap!",
-      "views": 84000,
-      "url": "https://www.youtube.com/shorts/L8bdjHkhIUE"
+      "title": "Never standing in a long line again with this wearable chair #shorts",
+      "views": 30000,
+      "url": "https://www.youtube.com/shorts/bUZiQIohD_g"
+     },
+     {
+      "title": "Never scraping my knuckles under the car seat rails again #shorts",
+      "views": 28000,
+      "url": "https://www.youtube.com/shorts/xy62J_j4Tkg"
      }
     ],
     "status": "LIVE"
@@ -2222,18 +2222,18 @@
    "youtube_status": "LIVE",
    "trends_status": "LIVE",
    "market": {
-    "score": 75,
-    "video_score": 77,
+    "score": 69,
+    "video_score": 66,
     "trend_score": 85,
     "crowding": "media",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 79K vistas (el mayor, 9.7M)",
-     "Competencia media: 3 Shorts pasan el millón de vistas",
+     "Shorts: los 10 más vistos tienen una mediana de 28K vistas (el mayor, 3M)",
+     "Competencia media: 2 Shorts pasan el millón de vistas",
      "Google (EE. UU.): sube +12% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-11-30 04:41:51 UTC",
+   "measured_at": "2026-12-04 09:21:10 UTC",
    "trends": {
     "momentum_pct": 12.1,
     "low_volume": false,
@@ -2275,36 +2275,36 @@
   "cordless-car-vacuum": {
    "youtube": {
     "keyword": "cordless car vacuum",
-    "shorts_found": 30,
-    "median_views_top10": 319000,
-    "max_views": 2800000,
-    "over_100k": 10,
-    "over_1m": 2,
+    "shorts_found": 38,
+    "median_views_top10": 1800000,
+    "max_views": 13000000,
+    "over_100k": 18,
+    "over_1m": 7,
     "top": [
+     {
+      "title": "Mini Car Vacuum, Clean Fine Car Dust In One Click #creative #viral #shorts #amazing",
+      "views": 13000000,
+      "url": "https://www.youtube.com/shorts/IJ6-PMq_sRk"
+     },
+     {
+      "title": "Product Link in Bio ( # 2333 ) ▶️  Hyper Clean Wireless Portable Vacuum Cleaner",
+      "views": 7900000,
+      "url": "https://www.youtube.com/shorts/YMCH2IdMJ0g"
+     },
      {
       "title": "Portable TEXUM TVC Vacuum Cleaner Unboxing🔥",
       "views": 2800000,
       "url": "https://www.youtube.com/shorts/Z-OTg4-VbEM"
      },
      {
-      "title": "Portable Wireless Car Vacuum Cleaner: Powerful Suction & Dual-Purpose",
-      "views": 1700000,
-      "url": "https://www.youtube.com/shorts/0thQ7EHn7zQ"
+      "title": "Rechargeable Turbo Blower VS 2in1 Vacuum Cleaner Machine Unboxing",
+      "views": 2200000,
+      "url": "https://www.youtube.com/shorts/NRGieFg9kS8"
      },
      {
-      "title": "Portable vacuum cleaner and blower that can be used both indoors and in car!",
-      "views": 939000,
-      "url": "https://www.youtube.com/shorts/NGibBMV44nI"
-     },
-     {
-      "title": "Portable Wireless Car Vacuum Cleaner Powerful Suction & Dual-Purpose #vacuumcleaner #shorts #gadgets",
-      "views": 546000,
-      "url": "https://www.youtube.com/shorts/SKvUmY4igaM"
-     },
-     {
-      "title": "The best mobile detailing vac set up😎 #detailing #cardetailing #shorts",
-      "views": 329000,
-      "url": "https://www.youtube.com/shorts/QiIOPn4Mjn4"
+      "title": "Perfect for daily car cleaning without the bulk. This is HOTO AutoCare Vacuum. #hototools",
+      "views": 1900000,
+      "url": "https://www.youtube.com/shorts/hcdKBEYQqtA"
      }
     ],
     "status": "LIVE"
@@ -2312,18 +2312,18 @@
    "youtube_status": "LIVE",
    "trends_status": "LIVE",
    "market": {
-    "score": 67,
-    "video_score": 93,
+    "score": 61,
+    "video_score": 100,
     "trend_score": 40,
-    "crowding": "media",
+    "crowding": "alta",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 319K vistas (el mayor, 2.8M)",
-     "Competencia media: 2 Shorts pasan el millón de vistas",
+     "Shorts: los 10 más vistos tienen una mediana de 1.8M vistas (el mayor, 13M)",
+     "Competencia alta: 7 Shorts pasan el millón de vistas",
      "Google (EE. UU.): baja -22% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-11-30 04:41:56 UTC",
+   "measured_at": "2026-12-04 09:21:14 UTC",
    "trends": {
     "momentum_pct": -22.1,
     "low_volume": false,
@@ -2390,36 +2390,36 @@
   "magsafe-car-mount": {
    "youtube": {
     "keyword": "magnetic phone car mount",
-    "shorts_found": 29,
-    "median_views_top10": 331500,
-    "max_views": 6500000,
-    "over_100k": 12,
-    "over_1m": 1,
+    "shorts_found": 44,
+    "median_views_top10": 509500,
+    "max_views": 7200000,
+    "over_100k": 14,
+    "over_1m": 2,
     "top": [
      {
-      "title": "Product Link in Comments ▶️ Metal Magnetic Secure Drive Car Phone Holder",
-      "views": 6500000,
-      "url": "https://www.youtube.com/shorts/ghnYxwHbxEs"
+      "title": "Magnetic phone car mount magnet cell phone holder for dashboard| By Amazon ProBox",
+      "views": 7200000,
+      "url": "https://www.youtube.com/shorts/02-PNHwELa4"
+     },
+     {
+      "title": "Portronics Hold X Magnetic Vacuum Suction Mobile Holder",
+      "views": 1200000,
+      "url": "https://www.youtube.com/shorts/_xdih3hEhj4"
+     },
+     {
+      "title": "Best Car Phone Holder in 2024 - Must Watch Before Buying!",
+      "views": 987000,
+      "url": "https://www.youtube.com/shorts/RHIle89glL0"
      },
      {
       "title": "Vacuum Magnetic Phone Holder, 360° 📱 #shorts #youtubeshorts #fyp",
-      "views": 967000,
+      "views": 976000,
       "url": "https://www.youtube.com/shorts/Qv7yQ8GBP-Y"
      },
      {
-      "title": "How to Mount a Phone in Car | Magnetic Phone Holder #magnet #phoneholdercar",
-      "views": 499000,
-      "url": "https://www.youtube.com/shorts/sMwd-SMZ9ME"
-     },
-     {
-      "title": "The MUST-HAVE iPhone 17 Car Mount🚗 365° Rotatable MagSafe Holder",
-      "views": 398000,
-      "url": "https://www.youtube.com/shorts/tVWMnqc_Jbs"
-     },
-     {
-      "title": "Amazon Magnetic Car Phone Holder  Ultra Vacuum Suction  Secure and Convenient Mount",
-      "views": 338000,
-      "url": "https://www.youtube.com/shorts/VkSjcGiYJaE"
+      "title": "Link-in-Bio. Car Phone Holder with Enhanced Vacuum Suction Cup, Strong N52 Magnets #CarPhoneHolder",
+      "views": 527000,
+      "url": "https://www.youtube.com/shorts/XoUgQvJoVxI"
      }
     ],
     "status": "LIVE"
@@ -2427,18 +2427,18 @@
    "youtube_status": "LIVE",
    "trends_status": "LIVE",
    "market": {
-    "score": 72,
-    "video_score": 93,
+    "score": 70,
+    "video_score": 98,
     "trend_score": 40,
-    "crowding": "baja",
+    "crowding": "media",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 332K vistas (el mayor, 6.5M)",
-     "Competencia baja: casi nadie pasa el millón de vistas todavía",
+     "Shorts: los 10 más vistos tienen una mediana de 510K vistas (el mayor, 7.2M)",
+     "Competencia media: 2 Shorts pasan el millón de vistas",
      "Google (EE. UU.): baja -15% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-11-30 04:42:00 UTC",
+   "measured_at": "2026-12-04 09:21:18 UTC",
    "trends": {
     "momentum_pct": -14.6,
     "low_volume": false,
@@ -2493,36 +2493,36 @@
   "magnetic-power-bank": {
    "youtube": {
     "keyword": "magnetic power bank",
-    "shorts_found": 32,
-    "median_views_top10": 147000,
-    "max_views": 668000,
-    "over_100k": 6,
-    "over_1m": 0,
+    "shorts_found": 39,
+    "median_views_top10": 673000,
+    "max_views": 2300000,
+    "over_100k": 11,
+    "over_1m": 3,
     "top": [
      {
+      "title": "Anker’s MagSafe PowerBank has HOW MUCH power!? ⚡️ 5,000 mAh of pure bliss (link in description)",
+      "views": 2300000,
+      "url": "https://www.youtube.com/shorts/LlYPE7vSiRc"
+     },
+     {
+      "title": "Ugreen Magnetic PowerBank #bidzph #bidzphunbox #Ugreen #ugreenph #powerbank",
+      "views": 1500000,
+      "url": "https://www.youtube.com/shorts/mFlcu2-gk9E"
+     },
+     {
+      "title": "Ambrane Aerosync PB 11 Wireless Powerbank Unboxing #shorts",
+      "views": 1300000,
+      "url": "https://www.youtube.com/shorts/k1oZgmGfd3Y"
+     },
+     {
+      "title": "Portronics Boosty 10K PowerBank with 15W Wireless Magnetic Charging #Unboxing #Shorts #Gadgets",
+      "views": 827000,
+      "url": "https://www.youtube.com/shorts/MUEd_qCx4s4"
+     },
+     {
       "title": "This magnetic power bank changed how I charge forever#magneticpowerbank #magsafecharger #wireless",
-      "views": 668000,
+      "views": 679000,
       "url": "https://www.youtube.com/shorts/18OYm7Qf2Js"
-     },
-     {
-      "title": "MAGNETIC Power Bank SECRETS REVEALED!",
-      "views": 249000,
-      "url": "https://www.youtube.com/shorts/e2WvQ9epYMo"
-     },
-     {
-      "title": "Ultra-thin wireless magnetic Power Bank Unboxing! #shorts",
-      "views": 186000,
-      "url": "https://www.youtube.com/shorts/y_1XoEK_XKQ"
-     },
-     {
-      "title": "Slim 10,000 mAh MagSafe Power Bank – Fast Wireless Charging on the Go!",
-      "views": 163000,
-      "url": "https://www.youtube.com/shorts/F-khvJGXLaI"
-     },
-     {
-      "title": "MagSafe Battery Bank! Anker 622 #shorts #tech #iphone #cooltech",
-      "views": 163000,
-      "url": "https://www.youtube.com/shorts/dUgzpv81-kQ"
      }
     ],
     "status": "LIVE"
@@ -2530,18 +2530,18 @@
    "youtube_status": "LIVE",
    "trends_status": "LIVE",
    "market": {
-    "score": 76,
-    "video_score": 84,
+    "score": 81,
+    "video_score": 100,
     "trend_score": 65,
-    "crowding": "baja",
+    "crowding": "media",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 147K vistas (el mayor, 668K)",
-     "Competencia baja: casi nadie pasa el millón de vistas todavía",
+     "Shorts: los 10 más vistos tienen una mediana de 673K vistas (el mayor, 2.3M)",
+     "Competencia media: 3 Shorts pasan el millón de vistas",
      "Google (EE. UU.): estable +5% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-11-30 04:42:03 UTC",
+   "measured_at": "2026-12-04 09:21:22 UTC",
    "trends": {
     "momentum_pct": 4.7,
     "low_volume": false,

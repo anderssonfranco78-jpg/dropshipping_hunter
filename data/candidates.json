@@ -30,7 +30,7 @@
       ]
     },
     "data_status": {
-      "trends": "LIVE",
+      "trends": "CACHED",
       "youtube": "LIVE",
       "tiktok": "UNAVAILABLE",
       "meta": "UNAVAILABLE",
@@ -161,15 +161,17 @@
       "peak_ratio": 0.14,
       "mean_recent": 13.8,
       "mean_prior": 14.8,
-      "resolution": "WEEK"
+      "resolution": "WEEK",
+      "measured_at": "2026-12-03 13:57 UTC",
+      "cache": "reciente"
     },
     "youtube": {
       "keyword": "steamy cat brush",
-      "shorts_found": 29,
-      "median_views_top10": 157000,
+      "shorts_found": 32,
+      "median_views_top10": 2200,
       "max_views": 3800000,
-      "over_100k": 6,
-      "over_1m": 2,
+      "over_100k": 2,
+      "over_1m": 1,
       "top": [
         {
           "title": "🐶 Why Is Everyone Switching to This Steam Pet Brush?! 👀🔥",
@@ -177,24 +179,24 @@
           "url": "https://www.youtube.com/shorts/n-GflRw0sXI"
         },
         {
-          "title": "I Tried a Steam Brush on my Feisty Cat 😳",
-          "views": 2800000,
-          "url": "https://www.youtube.com/shorts/0kU6kGTG0Q8"
-        },
-        {
-          "title": "Steam Grooming Brush: For Cats and Dogs",
-          "views": 815000,
-          "url": "https://www.youtube.com/shorts/-OKLMmMRIhY"
-        },
-        {
           "title": "Cat Steam Brush",
-          "views": 216000,
+          "views": 217000,
           "url": "https://www.youtube.com/shorts/YlfjnUmavs8"
         },
         {
-          "title": "My Cat Tries The Viral Steam Cat Brush | The Dodo",
-          "views": 185000,
-          "url": "https://www.youtube.com/shorts/bFgsR8xpyOw"
+          "title": "The Steam Brush Every Pet Owner Needs 🐾🔥 #petsupplies  #PetGrooming #shorts #DogBrush #PetCare",
+          "views": 64000,
+          "url": "https://www.youtube.com/shorts/smgcTnQQ83s"
+        },
+        {
+          "title": "Steam Brush for Cats & Dogs🐱! #shorts #productreview #gadgets #NextFinds",
+          "views": 10000,
+          "url": "https://www.youtube.com/shorts/gHLPyDFgYsM"
+        },
+        {
+          "title": "2 Brushes in 1?! 😱 This Steam Cat Brush Is Genius! #cats #cat #catlover #catgrooming #shorts",
+          "views": 2200,
+          "url": "https://www.youtube.com/shorts/wKDIWWZkjjw"
         }
       ],
       "status": "LIVE"
@@ -368,21 +370,16 @@
     },
     "youtube": {
       "keyword": "ultrasonic tooth cleaner",
-      "shorts_found": 34,
-      "median_views_top10": 2500000,
+      "shorts_found": 33,
+      "median_views_top10": 914000,
       "max_views": 162000000,
-      "over_100k": 14,
-      "over_1m": 7,
+      "over_100k": 11,
+      "over_1m": 5,
       "top": [
         {
           "title": "Toothbrush from France 🇫🇷  #shorts",
           "views": 162000000,
           "url": "https://www.youtube.com/shorts/L_8uNmiLW70"
-        },
-        {
-          "title": "Deep Cleaning Teeth Wipe! #shorts",
-          "views": 25000000,
-          "url": "https://www.youtube.com/shorts/VGoIoW8Nq68"
         },
         {
           "title": "The Best Oral-B Electric Toothbrush!? #shorts",
@@ -398,6 +395,11 @@
           "title": "Smile Therapy- Ultrasonic Tooth Cleaner",
           "views": 3100000,
           "url": "https://www.youtube.com/shorts/MKD6ZfFwqyk"
+        },
+        {
+          "title": "Scaling teeth to remove tartar and calculus #shorts",
+          "views": 1400000,
+          "url": "https://www.youtube.com/shorts/1RWeozzKyos"
         }
       ],
       "status": "LIVE"
@@ -575,36 +577,36 @@
     },
     "youtube": {
       "keyword": "lumbar traction belt",
-      "shorts_found": 31,
-      "median_views_top10": 105000,
-      "max_views": 14000000,
-      "over_100k": 5,
-      "over_1m": 3,
+      "shorts_found": 34,
+      "median_views_top10": 73500,
+      "max_views": 1400000,
+      "over_100k": 4,
+      "over_1m": 2,
       "top": [
-        {
-          "title": "Stretch Your Spine Automatically",
-          "views": 14000000,
-          "url": "https://www.youtube.com/shorts/IK9sl-o50d0"
-        },
-        {
-          "title": "Easy Way to Decompress Your Back #Shorts",
-          "views": 9600000,
-          "url": "https://www.youtube.com/shorts/PNFvCw3uygY"
-        },
         {
           "title": "Need a quick and easy way to decompress your lower back?! Try this banded Lumbar Traction technique",
           "views": 1400000,
           "url": "https://www.youtube.com/shorts/Kn0jW9VBxXA"
         },
         {
-          "title": "Lumbar Traction",
-          "views": 179000,
-          "url": "https://www.youtube.com/shorts/C45Q3xecf6I"
+          "title": "Decompression back relief belt | flipkart finds #shorts",
+          "views": 1100000,
+          "url": "https://www.youtube.com/shorts/5kTpIVpGTPA"
+        },
+        {
+          "title": "Traction Treatment For Sciatica| Sciatica Treatment #sciatica #shorts",
+          "views": 248000,
+          "url": "https://www.youtube.com/shorts/oq1nC0LObDE"
         },
         {
           "title": "Spine and back traction using Lamber Belt at #yogapeacesansthan",
           "views": 128000,
           "url": "https://www.youtube.com/shorts/bdHrn9_9vj4"
+        },
+        {
+          "title": "Lumber pain treatment with Traction machine @#careorthophysiotherapy",
+          "views": 82000,
+          "url": "https://www.youtube.com/shorts/mMxQi55qfrE"
         }
       ],
       "status": "LIVE"
@@ -779,9 +781,9 @@
     "youtube": {
       "keyword": "turbo jet fan",
       "shorts_found": 29,
-      "median_views_top10": 661500,
+      "median_views_top10": 662000,
       "max_views": 80000000,
-      "over_100k": 10,
+      "over_100k": 9,
       "over_1m": 4,
       "top": [
         {
@@ -981,27 +983,12 @@
     },
     "youtube": {
       "keyword": "baby nail trimmer electric",
-      "shorts_found": 33,
-      "median_views_top10": 1900000,
-      "max_views": 7000000,
-      "over_100k": 17,
-      "over_1m": 10,
+      "shorts_found": 32,
+      "median_views_top10": 1250000,
+      "max_views": 2500000,
+      "over_100k": 12,
+      "over_1m": 7,
       "top": [
-        {
-          "title": "The best tool to trim baby's nails #shorts #baby",
-          "views": 7000000,
-          "url": "https://www.youtube.com/shorts/LYZp2gFloWw"
-        },
-        {
-          "title": "360° Rotating Nail Clipper | Meesho Sale | #meesho #shorts",
-          "views": 6700000,
-          "url": "https://www.youtube.com/shorts/0md_dJ1hVDA"
-        },
-        {
-          "title": "Baby Nail Trimmer That Made Life Easier 👶✨",
-          "views": 3000000,
-          "url": "https://www.youtube.com/shorts/tMd94sgbRzU"
-        },
         {
           "title": "Electric nail trimmer for babies #babyproducts #newbornmusthaves #bangladeshivlogger",
           "views": 2500000,
@@ -1011,6 +998,21 @@
           "title": "Baby Nail Cutter | Best Product Baby | Baby stuff #shorts #viral",
           "views": 2300000,
           "url": "https://www.youtube.com/shorts/BSrKZKBtFWI"
+        },
+        {
+          "title": "Baby Nail Trimmer Kit: Gentle Care Designed for Delicate Newborn Nails #Baby",
+          "views": 1800000,
+          "url": "https://www.youtube.com/shorts/ds9mrTv-JQk"
+        },
+        {
+          "title": "Baby Nail Trimmer #baby  #shorts",
+          "views": 1500000,
+          "url": "https://www.youtube.com/shorts/jgv97XpKHng"
+        },
+        {
+          "title": "How to Safely Trim Your Baby's Nails? Baby Electric Nail Trimmer Unveiled!  #cutebaby",
+          "views": 1400000,
+          "url": "https://www.youtube.com/shorts/N3bTTBu7v90"
         }
       ],
       "status": "LIVE"
@@ -1184,10 +1186,10 @@
     },
     "youtube": {
       "keyword": "fabric shaver lint remover",
-      "shorts_found": 39,
-      "median_views_top10": 387500,
+      "shorts_found": 41,
+      "median_views_top10": 205500,
       "max_views": 5200000,
-      "over_100k": 8,
+      "over_100k": 6,
       "over_1m": 2,
       "top": [
         {
@@ -1201,19 +1203,19 @@
           "url": "https://www.youtube.com/shorts/YvCh7nRn4XM"
         },
         {
-          "title": "I Tried This Lint Remover… WOW!😲",
-          "views": 684000,
-          "url": "https://www.youtube.com/shorts/GEqxFg0eHJY"
-        },
-        {
-          "title": "Clothes Lint Remover Gadget! #shorts #unboxing",
-          "views": 577000,
-          "url": "https://www.youtube.com/shorts/BHXnzpKhlhs"
-        },
-        {
           "title": "What Is A ‘Fabric Pil’ And How Do You Remove Them?  | A Drycleaner’s Guide #laundry",
           "views": 457000,
           "url": "https://www.youtube.com/shorts/mrHhpu_8ZbM"
+        },
+        {
+          "title": "IKEA Lint Roller #ikea #cleanreview",
+          "views": 318000,
+          "url": "https://www.youtube.com/shorts/LvVW2dKQ1XQ"
+        },
+        {
+          "title": "Revamp Your Clothes: Fabric Shaver Hack! #fabricshaver #lintremover",
+          "views": 235000,
+          "url": "https://www.youtube.com/shorts/INmi6I7-WMQ"
         }
       ],
       "status": "LIVE"
@@ -1387,16 +1389,26 @@
     },
     "youtube": {
       "keyword": "solar garden lights",
-      "shorts_found": 33,
-      "median_views_top10": 434500,
-      "max_views": 2500000,
+      "shorts_found": 37,
+      "median_views_top10": 671000,
+      "max_views": 48000000,
       "over_100k": 15,
-      "over_1m": 2,
+      "over_1m": 4,
       "top": [
+        {
+          "title": "Solar garden lamp street lamp #solarcharging",
+          "views": 48000000,
+          "url": "https://www.youtube.com/shorts/z0hfmm4hQZQ"
+        },
         {
           "title": "Viral solar lights from Meesho #solarlight #viralfinds #meeshohaul #shortsindia #shorts",
           "views": 2500000,
           "url": "https://www.youtube.com/shorts/tbv-J6axspk"
+        },
+        {
+          "title": "Best Portable Solar LED Camping Light & Waterproof Emergency Hanging Bulb! ☀️💡 #shorts #light",
+          "views": 1300000,
+          "url": "https://www.youtube.com/shorts/PppOaW4rI8Y"
         },
         {
           "title": "Product Link in Bio ( 414 ) ▶️ Solar-Powered Floating Jellyfish Garden Lights⁠",
@@ -1405,18 +1417,8 @@
         },
         {
           "title": "☀️🌌💡 Solar Interaction Wall Lamp Unboxing | xf-8818 | bk-888 | Outdoor Solar Light #shorts",
-          "views": 673000,
+          "views": 674000,
           "url": "https://www.youtube.com/shorts/01PrJvPg0bQ"
-        },
-        {
-          "title": "Solar garden light 💡 #solarlight #viralvideo #gardenlight #solarpower #ecofriendly #amazonfinds",
-          "views": 635000,
-          "url": "https://www.youtube.com/shorts/6-QlpIBCGcg"
-        },
-        {
-          "title": "⚡Solar Powered Wall Light #walllights #solarlight  #lighting",
-          "views": 499000,
-          "url": "https://www.youtube.com/shorts/y8UnY40K-0I"
         }
       ],
       "status": "LIVE"
@@ -1590,15 +1592,15 @@
     },
     "youtube": {
       "keyword": "magnetic window cleaner",
-      "shorts_found": 30,
-      "median_views_top10": 13500000,
-      "max_views": 25000000,
-      "over_100k": 10,
-      "over_1m": 7,
+      "shorts_found": 33,
+      "median_views_top10": 2352500,
+      "max_views": 26000000,
+      "over_100k": 8,
+      "over_1m": 5,
       "top": [
         {
           "title": "▶️ Clean both sides easily Double Side Magnetic Window Cleaner Brush Tool ( # 2121 )",
-          "views": 25000000,
+          "views": 26000000,
           "url": "https://www.youtube.com/shorts/KpW-e3zhSbg"
         },
         {
@@ -1607,19 +1609,19 @@
           "url": "https://www.youtube.com/shorts/AJRT9Kuk8mQ"
         },
         {
-          "title": "1️⃣ Clean both sides easily Double Side Magnetic Window Cleaner Brush Tool ( # 2121 )",
-          "views": 21000000,
-          "url": "https://www.youtube.com/shorts/TK9xrNzhCqM"
-        },
-        {
-          "title": "Double Side Magnetic Window Cleaner Brush Tool 🎯Product Link in Description & Comments!🎯",
-          "views": 16000000,
-          "url": "https://www.youtube.com/shorts/gFzvm6zPhiA"
-        },
-        {
           "title": "Does this magnetic window cleaner really work?",
           "views": 15000000,
           "url": "https://www.youtube.com/shorts/-CW9PIm3XJI"
+        },
+        {
+          "title": "Product Link in Description▶️ Double Side Magnetic Window Cleaner Brush Tool",
+          "views": 12000000,
+          "url": "https://www.youtube.com/shorts/_nuEJyjeZng"
+        },
+        {
+          "title": "Meesho Magnetic Window Cleaners #youtubeshorts #meeshofinds #cleaning",
+          "views": 3800000,
+          "url": "https://www.youtube.com/shorts/029B5lMhWUc"
         }
       ],
       "status": "LIVE"
@@ -1793,15 +1795,15 @@
     },
     "youtube": {
       "keyword": "vegetable chopper",
-      "shorts_found": 32,
-      "median_views_top10": 1234500,
-      "max_views": 46000000,
-      "over_100k": 15,
+      "shorts_found": 35,
+      "median_views_top10": 1238500,
+      "max_views": 47000000,
+      "over_100k": 11,
       "over_1m": 5,
       "top": [
         {
           "title": "Viral Vegetable Slicer Test 🥕",
-          "views": 46000000,
+          "views": 47000000,
           "url": "https://www.youtube.com/shorts/s7W-fLzgfaA"
         },
         {
