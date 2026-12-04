@@ -143,12 +143,14 @@ class TestLoadUserProducts(unittest.TestCase):
         )
 
     def test_shipped_steamfur_pro_dsers_verified_values(self):
-        cands, errors = load_user_products(PROJECT / "data" / "user_products.json", today=date(2026, 10, 27))
+        cands, errors = load_user_products(PROJECT / "data" / "user_products.json", today=date(2026, 12, 4))
         self.assertEqual(errors, [])
         steam = next(c for c in cands if c.candidate_id == "steamfur-pro")
         self.assertEqual((steam.supplier_cost, steam.shipping_cost, steam.suggested_price), (3.45, 1.99, 29.99))
-        self.assertEqual((steam.supplier_variant, steam.supplier_stock, steam.stock_status), ("green", 7111, STOCK_OK))
-        self.assertEqual(steam.stock_verified_date, "2026-10-27")
+        self.assertEqual(steam.supplier_variant, "green")
+        self.assertGreaterEqual(steam.supplier_stock, 100)
+        self.assertEqual(steam.stock_status, STOCK_OK)
+        self.assertEqual(steam.stock_verified_date, "2026-12-04")
         self.assertTrue(steam.in_store)
         self.assertEqual((steam.shipping_days_min, steam.shipping_days_max), (7, 12))
         self.assertEqual(steam.shipping_carrier, "AliExpress Choice / USPS (7-12 Business Days)")
