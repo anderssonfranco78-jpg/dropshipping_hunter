@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05 14:47:49 UTC",
+ "updated_at": "2026-12-05 23:32:42 UTC",
  "ideas": {
   "cat-water-fountain": {
    "youtube": {
@@ -1776,11 +1776,16 @@
    "youtube": {
     "keyword": "neck stretcher cervical traction",
     "shorts_found": 27,
-    "median_views_top10": 208000,
-    "max_views": 5900000,
-    "over_100k": 8,
-    "over_1m": 1,
+    "median_views_top10": 210500,
+    "max_views": 11000000,
+    "over_100k": 11,
+    "over_1m": 2,
     "top": [
+     {
+      "title": "Stop living with neck stiffness: Try this decompression move #chiropractic #relief #shorts",
+      "views": 11000000,
+      "url": "https://www.youtube.com/shorts/bhLS0E7wY7w"
+     },
      {
       "title": "Cervical Traction in Action – Easing Neck Pressure One Click at a Time 🪑💆",
       "views": 5900000,
@@ -1788,18 +1793,13 @@
      },
      {
       "title": "Ever Seen This Neck-Stretching Machine?",
-      "views": 546000,
+      "views": 548000,
       "url": "https://www.youtube.com/shorts/2hrRnffV2c4"
      },
      {
       "title": "Most Satisfying Neck Stretch 😱 #shorts",
-      "views": 417000,
+      "views": 418000,
       "url": "https://www.youtube.com/shorts/NZ9iampU0Fs"
-     },
-     {
-      "title": "Door-Mounted Cervical Traction Device – Relieve Neck Pain at Home!",
-      "views": 365000,
-      "url": "https://www.youtube.com/shorts/H6J7iTuBjjA"
      },
      {
       "title": "I Bought Neck Stretcher on Amazon #amazonfinds #gadgets",
@@ -1812,18 +1812,18 @@
    "youtube_status": "LIVE",
    "trends_status": "LIVE",
    "market": {
-    "score": 79,
+    "score": 74,
     "video_score": 88,
     "trend_score": 65,
-    "crowding": "baja",
+    "crowding": "media",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 208K vistas (el mayor, 5.9M)",
-     "Competencia baja: casi nadie pasa el millón de vistas todavía",
+     "Shorts: los 10 más vistos tienen una mediana de 210K vistas (el mayor, 11M)",
+     "Competencia media: 2 Shorts pasan el millón de vistas",
      "Google (EE. UU.): estable -6% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-12-03 13:58:48 UTC",
+   "measured_at": "2026-12-05 23:32:23 UTC",
    "trends": {
     "momentum_pct": -5.7,
     "low_volume": false,
@@ -1890,16 +1890,21 @@
   "foot-massager": {
    "youtube": {
     "keyword": "foot massager machine",
-    "shorts_found": 37,
-    "median_views_top10": 1800000,
+    "shorts_found": 41,
+    "median_views_top10": 4300000,
     "max_views": 131000000,
-    "over_100k": 14,
-    "over_1m": 7,
+    "over_100k": 20,
+    "over_1m": 12,
     "top": [
      {
       "title": "Foot Massage Cushion #satisfying #shot",
       "views": 131000000,
       "url": "https://www.youtube.com/shorts/vcEh30GmBEk"
+     },
+     {
+      "title": "I Tried This Viral Foot Massage Mat… WTF Was That?",
+      "views": 69000000,
+      "url": "https://www.youtube.com/shorts/ClGTbPOyZgA"
      },
      {
       "title": "This Hair Massager Is Surprisingly Satisfying 😍✨ #Shorts",
@@ -1915,11 +1920,6 @@
       "title": "Head Massager 🧠✨ This Scalp Massage Is So Satisfying! #shorts",
       "views": 5200000,
       "url": "https://www.youtube.com/shorts/E1u2JtxYfUA"
-     },
-     {
-      "title": "Mini Massager Foot Pain Relief Uses Physiotherapy #shorts #shortvideo #physiotherapy",
-      "views": 2000000,
-      "url": "https://www.youtube.com/shorts/muh4awUNlJg"
      }
     ],
     "status": "LIVE"
@@ -1933,12 +1933,12 @@
     "crowding": "alta",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 1.8M vistas (el mayor, 131M)",
-     "Competencia alta: 7 Shorts pasan el millón de vistas",
+     "Shorts: los 10 más vistos tienen una mediana de 4.3M vistas (el mayor, 131M)",
+     "Competencia alta: 12 Shorts pasan el millón de vistas",
      "Google (EE. UU.): sube +27% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-12-03 13:58:52 UTC",
+   "measured_at": "2026-12-05 23:32:28 UTC",
    "trends": {
     "momentum_pct": 26.9,
     "low_volume": false,
@@ -2005,36 +2005,36 @@
   "heated-eye-massager": {
    "youtube": {
     "keyword": "heated eye massager",
-    "shorts_found": 33,
-    "median_views_top10": 3050,
-    "max_views": 197000,
-    "over_100k": 1,
-    "over_1m": 0,
+    "shorts_found": 38,
+    "median_views_top10": 27000,
+    "max_views": 5400000,
+    "over_100k": 2,
+    "over_1m": 1,
     "top": [
      {
-      "title": "The Best Eye Massager Ever 😍",
-      "views": 197000,
-      "url": "https://www.youtube.com/shorts/thdjBqLyFNc"
+      "title": "Trying Heat Therapy for Dry Eye",
+      "views": 5400000,
+      "url": "https://www.youtube.com/shorts/U402fVIk__k"
+     },
+     {
+      "title": "The Best Eye Massager?",
+      "views": 167000,
+      "url": "https://www.youtube.com/shorts/DBtiyUcxgw4"
+     },
+     {
+      "title": "Tired eyes from scrolling? These Japanese self heating eye masks come in clutch! #shorts",
+      "views": 50000,
+      "url": "https://www.youtube.com/shorts/lGzki0TCXCg"
+     },
+     {
+      "title": "This Eye Massager does wonders for your self-care routine!",
+      "views": 44000,
+      "url": "https://www.youtube.com/shorts/oz0hXuyg1dc"
      },
      {
       "title": "BAGS BE GONE WITH THE STYLPRO HEATED EYE MASSAGER🤍 #shorts",
       "views": 29000,
       "url": "https://www.youtube.com/shorts/glNxtxq6TJE"
-     },
-     {
-      "title": "STYLPRO Bags Be Gone Heated Eye Massager #shorts",
-      "views": 11000,
-      "url": "https://www.youtube.com/shorts/PAP-VurAzIw"
-     },
-     {
-      "title": "LENA Heating/Cooling/Vibration Eye Massager | Remove Puffiness and Wrinkles! #shorts",
-      "views": 6000,
-      "url": "https://www.youtube.com/shorts/Qu_xfr15ctM"
-     },
-     {
-      "title": "LENA Heating/Cooling/Vibration Eye Massager | Relieve Eye Fatigue | Eliminates Edema #shorts",
-      "views": 4100,
-      "url": "https://www.youtube.com/shorts/wQ9qm93BVBA"
      }
     ],
     "status": "LIVE"
@@ -2042,18 +2042,18 @@
    "youtube_status": "LIVE",
    "trends_status": "LIVE",
    "market": {
-    "score": 65,
-    "video_score": 42,
+    "score": 80,
+    "video_score": 66,
     "trend_score": 100,
     "crowding": "baja",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 3K vistas (el mayor, 197K)",
+     "Shorts: los 10 más vistos tienen una mediana de 27K vistas (el mayor, 5.4M)",
      "Competencia baja: casi nadie pasa el millón de vistas todavía",
      "Google (EE. UU.): sube +34% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-12-04 09:21:04 UTC",
+   "measured_at": "2026-12-05 23:32:31 UTC",
    "trends": {
     "momentum_pct": 34.1,
     "low_volume": false,
@@ -2120,11 +2120,11 @@
   "mini-massage-gun": {
    "youtube": {
     "keyword": "mini massage gun",
-    "shorts_found": 43,
-    "median_views_top10": 980000,
+    "shorts_found": 48,
+    "median_views_top10": 1600000,
     "max_views": 4800000,
-    "over_100k": 11,
-    "over_1m": 5,
+    "over_100k": 16,
+    "over_1m": 8,
     "top": [
      {
       "title": "UltraGun - A Powerful Massage Gun | UltraCare PRO",
@@ -2132,24 +2132,24 @@
       "url": "https://www.youtube.com/shorts/-iTaF26yQ_Q"
      },
      {
-      "title": "Using a Mini Massage Gun for Foot and Ankle Rehab",
+      "title": "The Vibration of this will blow your mind 🤯Massage gun | Honest product reviews episode 13 #shorts",
+      "views": 3500000,
+      "url": "https://www.youtube.com/shorts/8sXb_onx338"
+     },
+     {
+      "title": "My massage gun hack for emptying out bottles",
+      "views": 2400000,
+      "url": "https://www.youtube.com/shorts/bX05kY2hbek"
+     },
+     {
+      "title": "Heated Head Massage Gun by Best Chiropractor in Beverly Hills for Neck Pain Headaches",
+      "views": 1900000,
+      "url": "https://www.youtube.com/shorts/XVOGyyrYirs"
+     },
+     {
+      "title": "What you need to know about massage guns! #shorts",
       "views": 1600000,
-      "url": "https://www.youtube.com/shorts/WLWkx2V__kU"
-     },
-     {
-      "title": "Best Massager Gun",
-      "views": 1500000,
-      "url": "https://www.youtube.com/shorts/3ugPEzWqrFQ"
-     },
-     {
-      "title": "⭐ Product Link in Comments ⭐Mini Electric Body Neck Relief Massager",
-      "views": 1000000,
-      "url": "https://www.youtube.com/shorts/7g1YOuh2aW4"
-     },
-     {
-      "title": "Back Pain Relief With Massage Gun  #shorts",
-      "views": 1000000,
-      "url": "https://www.youtube.com/shorts/DjZU_haCNGc"
+      "url": "https://www.youtube.com/shorts/4DqNTpV2lcc"
      }
     ],
     "status": "LIVE"
@@ -2163,12 +2163,12 @@
     "crowding": "alta",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 980K vistas (el mayor, 4.8M)",
-     "Competencia alta: 5 Shorts pasan el millón de vistas",
+     "Shorts: los 10 más vistos tienen una mediana de 1.6M vistas (el mayor, 4.8M)",
+     "Competencia alta: 8 Shorts pasan el millón de vistas",
      "Google (EE. UU.): estable +3% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-12-04 09:21:07 UTC",
+   "measured_at": "2026-12-05 23:32:35 UTC",
    "trends": {
     "momentum_pct": 2.9,
     "low_volume": false,
@@ -2210,8 +2210,8 @@
   "car-gap-filler": {
    "youtube": {
     "keyword": "car seat gap filler",
-    "shorts_found": 34,
-    "median_views_top10": 28000,
+    "shorts_found": 32,
+    "median_views_top10": 27000,
     "max_views": 3000000,
     "over_100k": 2,
     "over_1m": 2,
@@ -2227,19 +2227,19 @@
       "url": "https://www.youtube.com/shorts/yTRkWJaoajw"
      },
      {
-      "title": "Seatseal car seat gap filler, super convenient and cheap!",
-      "views": 85000,
-      "url": "https://www.youtube.com/shorts/L8bdjHkhIUE"
+      "title": "How to DIY car seat gap filler #shorts #car #hacks",
+      "views": 74000,
+      "url": "https://www.youtube.com/shorts/AX1wbOPyWgQ"
      },
      {
-      "title": "Never standing in a long line again with this wearable chair #shorts",
-      "views": 30000,
-      "url": "https://www.youtube.com/shorts/bUZiQIohD_g"
+      "title": "Car Seat Gap Filler Link in bio Trendly.pk! #shorts #viral",
+      "views": 43000,
+      "url": "https://www.youtube.com/shorts/bcd1gZDuNa0"
      },
      {
-      "title": "Never scraping my knuckles under the car seat rails again #shorts",
+      "title": "Car Seat Gap Filler Universal for Car Truck to Block The Gap Between Seat Stop Things from Dropping",
       "views": 28000,
-      "url": "https://www.youtube.com/shorts/xy62J_j4Tkg"
+      "url": "https://www.youtube.com/shorts/USBqrSrLNeY"
      }
     ],
     "status": "LIVE"
@@ -2253,12 +2253,12 @@
     "crowding": "media",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 28K vistas (el mayor, 3M)",
+     "Shorts: los 10 más vistos tienen una mediana de 27K vistas (el mayor, 3M)",
      "Competencia media: 2 Shorts pasan el millón de vistas",
      "Google (EE. UU.): sube +12% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-12-04 09:21:10 UTC",
+   "measured_at": "2026-12-05 23:32:38 UTC",
    "trends": {
     "momentum_pct": 12.1,
     "low_volume": false,
@@ -2300,11 +2300,11 @@
   "cordless-car-vacuum": {
    "youtube": {
     "keyword": "cordless car vacuum",
-    "shorts_found": 38,
-    "median_views_top10": 1800000,
+    "shorts_found": 36,
+    "median_views_top10": 2150000,
     "max_views": 13000000,
-    "over_100k": 18,
-    "over_1m": 7,
+    "over_100k": 23,
+    "over_1m": 10,
     "top": [
      {
       "title": "Mini Car Vacuum, Clean Fine Car Dust In One Click #creative #viral #shorts #amazing",
@@ -2317,6 +2317,11 @@
       "url": "https://www.youtube.com/shorts/YMCH2IdMJ0g"
      },
      {
+      "title": "I tested Cheap Vs Expensive Vacuum! #car #viral #shorts",
+      "views": 3600000,
+      "url": "https://www.youtube.com/shorts/e0KQ31K5S-A"
+     },
+     {
       "title": "Portable TEXUM TVC Vacuum Cleaner Unboxing🔥",
       "views": 2800000,
       "url": "https://www.youtube.com/shorts/Z-OTg4-VbEM"
@@ -2325,11 +2330,6 @@
       "title": "Rechargeable Turbo Blower VS 2in1 Vacuum Cleaner Machine Unboxing",
       "views": 2200000,
       "url": "https://www.youtube.com/shorts/NRGieFg9kS8"
-     },
-     {
-      "title": "Perfect for daily car cleaning without the bulk. This is HOTO AutoCare Vacuum. #hototools",
-      "views": 1900000,
-      "url": "https://www.youtube.com/shorts/hcdKBEYQqtA"
      }
     ],
     "status": "LIVE"
@@ -2343,12 +2343,12 @@
     "crowding": "alta",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 1.8M vistas (el mayor, 13M)",
-     "Competencia alta: 7 Shorts pasan el millón de vistas",
+     "Shorts: los 10 más vistos tienen una mediana de 2.1M vistas (el mayor, 13M)",
+     "Competencia alta: 10 Shorts pasan el millón de vistas",
      "Google (EE. UU.): baja -22% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-12-04 09:21:14 UTC",
+   "measured_at": "2026-12-05 23:32:42 UTC",
    "trends": {
     "momentum_pct": -22.1,
     "low_volume": false,
