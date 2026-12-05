@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05 04:52:55 UTC",
+ "updated_at": "2026-12-05 14:47:49 UTC",
  "ideas": {
   "cat-water-fountain": {
    "youtube": {
@@ -197,111 +197,111 @@
   "lick-mat": {
    "youtube": {
     "keyword": "dog lick mat",
-    "shorts_found": 34,
-    "median_views_top10": 45500,
-    "max_views": 443000,
+    "shorts_found": 31,
+    "median_views_top10": 19500,
+    "max_views": 20000000,
     "over_100k": 2,
-    "over_1m": 0,
+    "over_1m": 1,
     "top": [
      {
+      "title": "Enrichment Mat ASMR 🤍🎧 #ragdollcat #asmr #asmrsounds #catfeeding #catfood #enrichment #cats",
+      "views": 20000000,
+      "url": "https://www.youtube.com/shorts/isbwu_PjG7g"
+     },
+     {
       "title": "*ASMR* PUPPY LICK MAT! #asmr #restock #dog #petproducts #amazonstorefront",
-      "views": 443000,
+      "views": 444000,
       "url": "https://www.youtube.com/shorts/MYuszDwVx7A"
-     },
-     {
-      "title": "Lick mat recipe for your dog 🐶🧩🍓 #shorts",
-      "views": 125000,
-      "url": "https://www.youtube.com/shorts/ddD0U_o2wec"
-     },
-     {
-      "title": "Pride enrichment lickmat asmr🌈 #catasmr #catenrichment #asmr #asmrsounds",
-      "views": 86000,
-      "url": "https://www.youtube.com/shorts/QV7Z3oP9rvI"
-     },
-     {
-      "title": "Slow Feeder + Lick Mat: The Secret to a Calm, Happy pet #slowfeeder #catlick #bestpetsupplies #cat",
-      "views": 60000,
-      "url": "https://www.youtube.com/shorts/yiBwNShMNRQ"
      },
      {
       "title": "Lick mats are great brain games for dogs and cats 🥰🐾 #thebkshop #lickmat #lickmatrecipe",
       "views": 48000,
       "url": "https://www.youtube.com/shorts/rJkXG9tY1Lo"
+     },
+     {
+      "title": "Lick Mats For Your Dog",
+      "views": 43000,
+      "url": "https://www.youtube.com/shorts/Gb8mqM4Tjxc"
+     },
+     {
+      "title": "Lick mat for my puppy 🤎🐶 #puppy #dogtreats #dogparents #lickmat",
+      "views": 20000,
+      "url": "https://www.youtube.com/shorts/xjBhfVQ1Km0"
      }
     ],
     "status": "LIVE"
    },
    "youtube_status": "LIVE",
    "trends": {
-    "momentum_pct": 9.3,
+    "momentum_pct": -4.0,
     "low_volume": false,
-    "peak_ratio": 0.33,
-    "mean_recent": 33.2
+    "peak_ratio": 0.3,
+    "mean_recent": 29.8
    },
    "trends_series": [
-    50,
     48,
-    49,
-    51,
     52,
-    49,
-    39,
-    33,
-    34,
-    23,
-    33,
-    35,
-    31,
-    33,
-    27,
-    28,
-    35,
-    28,
-    28,
-    27,
-    31,
-    29,
-    34,
-    43,
+    51,
+    53,
+    48,
+    37,
+    37,
+    37,
     26,
-    30
+    31,
+    34,
+    30,
+    33,
+    28,
+    32,
+    34,
+    27,
+    30,
+    28,
+    32,
+    29,
+    35,
+    37,
+    24,
+    29,
+    29
    ],
    "trends_status": "LIVE",
    "market": {
-    "score": 69,
-    "video_score": 71,
+    "score": 63,
+    "video_score": 62,
     "trend_score": 65,
     "crowding": "baja",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 46K vistas (el mayor, 443K)",
+     "Shorts: los 10 más vistos tienen una mediana de 20K vistas (el mayor, 20M)",
      "Competencia baja: casi nadie pasa el millón de vistas todavía",
-     "Google (EE. UU.): estable +9% en las últimas 4 semanas vs las 12 anteriores"
+     "Google (EE. UU.): estable -4% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-12-02 09:35:56 UTC",
-   "trends_at": "2026-11-27 15:42 UTC",
+   "measured_at": "2026-12-05 14:47:16 UTC",
+   "trends_at": "2026-12-05 14:47:15 UTC",
    "rising": [
     {
      "query": "stainless steel lick mat",
-     "growth": "+170%"
+     "growth": "+190%"
     },
     {
      "query": "lick mat for cats",
-     "growth": "+50%"
+     "growth": "+70%"
     },
     {
      "query": "snuffle mat",
      "growth": "+50%"
     }
    ],
-   "rising_at": "2026-11-27 15:42:18 UTC"
+   "rising_at": "2026-12-05 14:47:16 UTC"
   },
   "laser-cat-toy": {
    "youtube": {
     "keyword": "automatic laser cat toy",
-    "shorts_found": 29,
-    "median_views_top10": 47000,
+    "shorts_found": 30,
+    "median_views_top10": 23500,
     "max_views": 20000000,
     "over_100k": 4,
     "over_1m": 1,
@@ -313,38 +313,37 @@
      },
      {
       "title": "Comment \"ADD\" for the ultimate indoor cat laser toy! #Shorts #Cats #Pets #Gadgets",
-      "views": 392000,
+      "views": 536000,
       "url": "https://www.youtube.com/shorts/j4p9Icsn18Y"
      },
      {
       "title": "The best cat toy | interactive cat laser toy 😹🐭",
-      "views": 208000,
+      "views": 211000,
       "url": "https://www.youtube.com/shorts/JYYnj8VQJLQ"
      },
      {
       "title": "Watch Your Cat Chase the Laser! | Cat Collar Laser Light Toy  #cat",
-      "views": 124000,
+      "views": 125000,
       "url": "https://www.youtube.com/shorts/xskoPNHf0qg"
      },
      {
-      "title": "The best cat toy | interactive cat laser toy 😹🐭",
-      "views": 69000,
-      "url": "https://www.youtube.com/shorts/NISqyjAakp8"
+      "title": "Cat is obsessed with this automatic laser toy. 🐈 #amazonfinds #cattoys #laserpointer",
+      "views": 25000,
+      "url": "https://www.youtube.com/shorts/vxGaDmFDJ5U"
      }
     ],
     "status": "LIVE"
    },
    "youtube_status": "LIVE",
    "trends": {
-    "momentum_pct": 19.5,
+    "momentum_pct": 47.6,
     "low_volume": false,
-    "peak_ratio": 0.37,
-    "mean_recent": 37.2
+    "peak_ratio": 0.46,
+    "mean_recent": 46.0
    },
    "trends_series": [
     51,
-    52,
-    64,
+    63,
     56,
     58,
     40,
@@ -352,7 +351,7 @@
     33,
     34,
     33,
-    31,
+    32,
     32,
     31,
     33,
@@ -360,57 +359,58 @@
     31,
     28,
     32,
-    31,
-    30,
     32,
+    30,
     31,
     31,
-    34,
-    38,
-    46
+    31,
+    33,
+    40,
+    50,
+    61
    ],
    "trends_status": "LIVE",
    "market": {
-    "score": 77,
-    "video_score": 72,
-    "trend_score": 85,
+    "score": 78,
+    "video_score": 64,
+    "trend_score": 100,
     "crowding": "baja",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 47K vistas (el mayor, 20M)",
+     "Shorts: los 10 más vistos tienen una mediana de 24K vistas (el mayor, 20M)",
      "Competencia baja: casi nadie pasa el millón de vistas todavía",
-     "Google (EE. UU.): sube +20% en las últimas 4 semanas vs las 12 anteriores"
+     "Google (EE. UU.): sube +48% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-12-02 09:35:59 UTC",
-   "trends_at": "2026-11-27 15:42 UTC",
+   "measured_at": "2026-12-05 14:47:26 UTC",
+   "trends_at": "2026-12-05 14:47:22 UTC",
    "rising": [
     {
-     "query": "lizzie the lizard cat toy",
-     "growth": "Breakout"
-    },
-    {
-     "query": "pounce beam cat toy",
-     "growth": "Breakout"
-    },
-    {
-     "query": "giant q tip cat toy",
-     "growth": "Breakout"
-    },
-    {
      "query": "gecko rush cat toy",
-     "growth": "Breakout"
+     "growth": "+4,850%"
     },
     {
      "query": "pawnch cat toy",
-     "growth": "+4,150%"
+     "growth": "+3,450%"
     },
     {
-     "query": "bouncy tails cat toy",
-     "growth": "+950%"
+     "query": "cat wash toy",
+     "growth": "+550%"
+    },
+    {
+     "query": "cat toy for kids",
+     "growth": "+170%"
+    },
+    {
+     "query": "cat piano toy",
+     "growth": "+170%"
+    },
+    {
+     "query": "cat toy box",
+     "growth": "+160%"
     }
    ],
-   "rising_at": "2026-11-27 15:42:28 UTC"
+   "rising_at": "2026-12-05 14:47:26 UTC"
   },
   "pet-hair-roller": {
    "youtube": {
@@ -1105,10 +1105,10 @@
   "oil-sprayer": {
    "youtube": {
     "keyword": "oil sprayer for cooking",
-    "shorts_found": 35,
-    "median_views_top10": 165000,
+    "shorts_found": 40,
+    "median_views_top10": 136500,
     "max_views": 2000000,
-    "over_100k": 7,
+    "over_100k": 6,
     "over_1m": 2,
     "top": [
      {
@@ -1122,9 +1122,9 @@
       "url": "https://www.youtube.com/shorts/UgXlrSlRKNY"
      },
      {
-      "title": "Oil bottle. Cooking oil spray #temu #temuproducts #amazon #amazonfinds #amazonproducts",
-      "views": 283000,
-      "url": "https://www.youtube.com/shorts/wtNoU2NCGRI"
+      "title": "Viral Oil Dispenser And Sprayer In One #shorts",
+      "views": 379000,
+      "url": "https://www.youtube.com/shorts/F0MuOfuyvGk"
      },
      {
       "title": "This oil sprayer is a kitchen must have!",
@@ -1132,9 +1132,9 @@
       "url": "https://www.youtube.com/shorts/vf0SyHgKJe4"
      },
      {
-      "title": "Cute Oil Dispenser with Silicone Brush 😍 | 2-in-1 Kitchen Gadget Unboxing #unboxing #shorts",
-      "views": 166000,
-      "url": "https://www.youtube.com/shorts/2IdixDgcNx8"
+      "title": "Olive oil cooking spray 👉 Could save you thousands of calories in a week",
+      "views": 164000,
+      "url": "https://www.youtube.com/shorts/ymhjkwt8GIM"
      }
     ],
     "status": "LIVE"
@@ -1142,53 +1142,53 @@
    "youtube_status": "LIVE",
    "trends_status": "LIVE",
    "market": {
-    "score": 62,
-    "video_score": 85,
-    "trend_score": 40,
+    "score": 71,
+    "video_score": 83,
+    "trend_score": 65,
     "crowding": "media",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 165K vistas (el mayor, 2M)",
+     "Shorts: los 10 más vistos tienen una mediana de 136K vistas (el mayor, 2M)",
      "Competencia media: 2 Shorts pasan el millón de vistas",
-     "Google (EE. UU.): baja -12% en las últimas 4 semanas vs las 12 anteriores"
+     "Google (EE. UU.): estable -6% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-12-03 13:58:34 UTC",
+   "measured_at": "2026-12-05 14:47:32 UTC",
    "trends": {
-    "momentum_pct": -12.1,
+    "momentum_pct": -6.5,
     "low_volume": false,
     "peak_ratio": 0.12,
-    "mean_recent": 11.5
+    "mean_recent": 12.0
    },
    "trends_series": [
-    56,
     59,
-    68,
-    60,
+    64,
+    59,
     51,
     26,
-    17,
-    17,
+    16,
+    18,
+    16,
     15,
-    15,
-    14,
     14,
     13,
+    13,
     15,
-    14,
+    13,
     13,
     13,
     13,
     11,
     13,
     11,
-    13,
+    14,
     12,
-    11,
+    12,
+    13,
     12,
     11
    ],
-   "trends_at": "2026-11-27 15:42 UTC",
+   "trends_at": "2026-12-05 14:47:32 UTC",
    "rising": [
     {
      "query": "kitchen oil sprayer",
@@ -1204,11 +1204,11 @@
   "milk-frother": {
    "youtube": {
     "keyword": "electric milk frother",
-    "shorts_found": 37,
-    "median_views_top10": 493000,
+    "shorts_found": 43,
+    "median_views_top10": 561500,
     "max_views": 1500000,
     "over_100k": 10,
-    "over_1m": 3,
+    "over_1m": 4,
     "top": [
      {
       "title": "Philips LatteGo 5400 - Latte Macchiatto Short",
@@ -1216,24 +1216,24 @@
       "url": "https://www.youtube.com/shorts/DhUTHKn4Tas"
      },
      {
+      "title": "$10 vs $38 Frother",
+      "views": 1200000,
+      "url": "https://www.youtube.com/shorts/BcIK82_nfkg"
+     },
+     {
       "title": "Make your coffee cream or cold milk foam using a handheld milk frother",
       "views": 1200000,
       "url": "https://www.youtube.com/shorts/c2k2k92cjHg"
      },
      {
-      "title": "$10 vs $38 Frother",
+      "title": "Travel frother Review after 1 month of use | Coffee and milk frother #coffee",
       "views": 1100000,
-      "url": "https://www.youtube.com/shorts/BcIK82_nfkg"
+      "url": "https://www.youtube.com/shorts/jXxacgLeUFc"
      },
      {
       "title": "milk frothing tutorial on the breville barista express",
-      "views": 620000,
+      "views": 622000,
       "url": "https://www.youtube.com/shorts/AmwWQQ8VMD8"
-     },
-     {
-      "title": "Zulay FrothMate Milk Frother-Café-Style Foam at Home in Seconds! #coffee #linkinbio  #latte",
-      "views": 501000,
-      "url": "https://www.youtube.com/shorts/qpERPoVyYfQ"
      }
     ],
     "status": "LIVE"
@@ -1241,29 +1241,28 @@
    "youtube_status": "LIVE",
    "trends_status": "LIVE",
    "market": {
-    "score": 87,
-    "video_score": 97,
-    "trend_score": 85,
-    "crowding": "media",
+    "score": 84,
+    "video_score": 99,
+    "trend_score": 100,
+    "crowding": "alta",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 493K vistas (el mayor, 1.5M)",
-     "Competencia media: 3 Shorts pasan el millón de vistas",
-     "Google (EE. UU.): sube +24% en las últimas 4 semanas vs las 12 anteriores"
+     "Shorts: los 10 más vistos tienen una mediana de 562K vistas (el mayor, 1.5M)",
+     "Competencia alta: 4 Shorts pasan el millón de vistas",
+     "Google (EE. UU.): sube +52% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-12-03 13:58:38 UTC",
+   "measured_at": "2026-12-05 14:47:38 UTC",
    "trends": {
-    "momentum_pct": 24.2,
+    "momentum_pct": 52.5,
     "low_volume": false,
-    "peak_ratio": 0.37,
-    "mean_recent": 36.8
+    "peak_ratio": 0.46,
+    "mean_recent": 45.8
    },
    "trends_series": [
-    59,
-    62,
-    73,
-    77,
+    63,
+    74,
+    76,
     84,
     38,
     33,
@@ -1272,22 +1271,23 @@
     27,
     26,
     29,
-    27,
+    26,
     29,
     30,
     31,
-    25,
+    26,
     30,
-    30,
+    31,
     34,
     32,
+    31,
+    31,
     32,
-    31,
-    31,
-    38,
-    47
+    40,
+    50,
+    61
    ],
-   "trends_at": "2026-11-27 15:42 UTC",
+   "trends_at": "2026-12-05 14:47:38 UTC",
    "rising": [
     {
      "query": "rechargeable milk frother",
@@ -1319,8 +1319,8 @@
   "red-light-wand": {
    "youtube": {
     "keyword": "red light therapy wand",
-    "shorts_found": 36,
-    "median_views_top10": 44000,
+    "shorts_found": 38,
+    "median_views_top10": 33000,
     "max_views": 2300000,
     "over_100k": 2,
     "over_1m": 1,
@@ -1337,18 +1337,18 @@
      },
      {
       "title": "Better than retinol? Solawave test & review 2 week results",
-      "views": 81000,
+      "views": 82000,
       "url": "https://www.youtube.com/shorts/kRtbiDYc0-M"
-     },
-     {
-      "title": "Red-Light-Therapy-for-Face and Neck, Red Light Therapy Wand, 7 Color Led Face Neck",
-      "views": 78000,
-      "url": "https://www.youtube.com/shorts/7R581NGCnSs"
      },
      {
       "title": "Viral LED Hair Regrowth Therapy Comb #shorts",
       "views": 53000,
       "url": "https://www.youtube.com/shorts/8Oqjx87CEsY"
+     },
+     {
+      "title": "Red Therapy Mask Buying Guide (from a Derm) #redlight #redlighttherapybenefits #derm #guide #ledmask",
+      "views": 35000,
+      "url": "https://www.youtube.com/shorts/wVooaimdrJk"
      }
     ],
     "status": "LIVE"
@@ -1356,53 +1356,53 @@
    "youtube_status": "LIVE",
    "trends_status": "LIVE",
    "market": {
-    "score": 83,
-    "video_score": 71,
+    "score": 81,
+    "video_score": 68,
     "trend_score": 100,
     "crowding": "baja",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 44K vistas (el mayor, 2.3M)",
+     "Shorts: los 10 más vistos tienen una mediana de 33K vistas (el mayor, 2.3M)",
      "Competencia baja: casi nadie pasa el millón de vistas todavía",
-     "Google (EE. UU.): sube +48% en las últimas 4 semanas vs las 12 anteriores"
+     "Google (EE. UU.): sube +50% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-12-03 13:58:41 UTC",
+   "measured_at": "2026-12-05 14:47:44 UTC",
    "trends": {
-    "momentum_pct": 47.5,
+    "momentum_pct": 50.4,
     "low_volume": false,
     "peak_ratio": 0.52,
-    "mean_recent": 51.8
+    "mean_recent": 52.2
    },
    "trends_series": [
-    71,
-    71,
-    71,
-    84,
-    53,
-    47,
-    42,
-    41,
+    72,
+    66,
+    69,
+    79,
+    50,
+    49,
     39,
-    38,
-    36,
+    44,
+    40,
+    35,
+    35,
+    35,
+    34,
+    35,
     35,
     32,
+    35,
+    34,
     37,
     36,
     34,
-    33,
     35,
-    39,
-    36,
-    34,
-    34,
-    38,
-    47,
-    51,
+    37,
+    48,
+    53,
     71
    ],
-   "trends_at": "2026-11-29 23:25:17 UTC",
+   "trends_at": "2026-12-05 14:47:44 UTC",
    "rising": [
     {
      "query": "nuvio red light therapy",
@@ -1434,16 +1434,21 @@
   "scalp-massager": {
    "youtube": {
     "keyword": "electric scalp massager",
-    "shorts_found": 33,
-    "median_views_top10": 4700000,
-    "max_views": 68000000,
+    "shorts_found": 35,
+    "median_views_top10": 5550000,
+    "max_views": 70000000,
     "over_100k": 19,
-    "over_1m": 10,
+    "over_1m": 12,
     "top": [
      {
       "title": "Best Gift for Dad♥️",
-      "views": 68000000,
+      "views": 70000000,
       "url": "https://www.youtube.com/shorts/F5iKlb7BbZc"
+     },
+     {
+      "title": "📦Order yours from the link in our Bio #shorts",
+      "views": 52000000,
+      "url": "https://www.youtube.com/shorts/sgTH-M5sgpI"
      },
      {
       "title": "This Hair Massager Is Surprisingly Satisfying 😍✨ #Shorts",
@@ -1459,11 +1464,6 @@
       "title": "This head massager changed my life💆🏻‍♀️✨ #migraine #massager #headache #migrainerelief",
       "views": 5900000,
       "url": "https://www.youtube.com/shorts/-ISS-xDWhu0"
-     },
-     {
-      "title": "Head Massager 🧠✨ This Scalp Massage Is So Satisfying! #shorts",
-      "views": 5200000,
-      "url": "https://www.youtube.com/shorts/E1u2JtxYfUA"
      }
     ],
     "status": "LIVE"
@@ -1477,47 +1477,47 @@
     "crowding": "alta",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 4.7M vistas (el mayor, 68M)",
-     "Competencia alta: 10 Shorts pasan el millón de vistas",
-     "Google (EE. UU.): estable -8% en las últimas 4 semanas vs las 12 anteriores"
+     "Shorts: los 10 más vistos tienen una mediana de 5.5M vistas (el mayor, 70M)",
+     "Competencia alta: 12 Shorts pasan el millón de vistas",
+     "Google (EE. UU.): estable -4% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-12-03 13:58:45 UTC",
+   "measured_at": "2026-12-05 14:47:49 UTC",
    "trends": {
-    "momentum_pct": -7.8,
+    "momentum_pct": -3.6,
     "low_volume": false,
-    "peak_ratio": 0.26,
-    "mean_recent": 25.5
+    "peak_ratio": 0.27,
+    "mean_recent": 26.8
    },
    "trends_series": [
-    59,
+    57,
     73,
-    62,
+    61,
     55,
     30,
     25,
     19,
-    22,
-    23,
     21,
-    18,
-    74,
+    23,
+    20,
+    19,
+    75,
     20,
     22,
     44,
-    20,
-    25,
-    22,
+    21,
     23,
+    23,
+    22,
     21,
     21,
     22,
     24,
     25,
-    24,
-    29
+    27,
+    31
    ],
-   "trends_at": "2026-11-29 23:25:35 UTC",
+   "trends_at": "2026-12-05 14:47:49 UTC",
    "rising": [
     {
      "query": "hair scalp massager shampoo brush",
