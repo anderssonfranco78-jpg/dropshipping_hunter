@@ -1,18 +1,18 @@
 {
- "updated_at": "2026-12-06 04:28:35 UTC",
+ "updated_at": "2026-12-06 14:46:48 UTC",
  "ideas": {
   "cat-water-fountain": {
    "youtube": {
     "keyword": "cat water fountain",
-    "shorts_found": 34,
-    "median_views_top10": 60000,
-    "max_views": 9300000,
+    "shorts_found": 30,
+    "median_views_top10": 30500,
+    "max_views": 9700000,
     "over_100k": 4,
     "over_1m": 2,
     "top": [
      {
       "title": "Anti-Gravity Water Fountain For Cats #goodtoknow #vet #medicine #educational #funfacts #lifehacks",
-      "views": 9300000,
+      "views": 9700000,
       "url": "https://www.youtube.com/shorts/dKXyh-A32Kk"
      },
      {
@@ -22,7 +22,7 @@
      },
      {
       "title": "Cat water fountain upgrade🐱 linked in bio on Amazon! #catwaterbowl #catwaterfountain #amazongadgets",
-      "views": 276000,
+      "views": 277000,
       "url": "https://www.youtube.com/shorts/NI9oZLyLSL0"
      },
      {
@@ -31,9 +31,9 @@
       "url": "https://www.youtube.com/shorts/2rNva4yBN9A"
      },
      {
-      "title": "Vet Reveals: The Best Cat Fountain On The Market",
-      "views": 81000,
-      "url": "https://www.youtube.com/shorts/y_sGInJ_UNM"
+      "title": "Cat Tries out Cat Water Fountain #shorts",
+      "views": 32000,
+      "url": "https://www.youtube.com/shorts/UTwfYUkT3wg"
      }
     ],
     "status": "LIVE"
@@ -77,27 +77,27 @@
    "rising": [],
    "rising_at": "2026-12-04 19:59:08 UTC",
    "market": {
-    "score": 65,
-    "video_score": 74,
+    "score": 61,
+    "video_score": 67,
     "trend_score": 65,
     "crowding": "media",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 60K vistas (el mayor, 9.3M)",
+     "Shorts: los 10 más vistos tienen una mediana de 30K vistas (el mayor, 9.7M)",
      "Competencia media: 2 Shorts pasan el millón de vistas",
      "Google (EE. UU.): estable +1% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-12-04 19:59:08 UTC",
-   "trends_at": "2026-12-04 19:58:49 UTC"
+   "measured_at": "2026-12-06 14:46:41 UTC",
+   "trends_at": "2026-12-04 19:58 UTC"
   },
   "dog-paw-cleaner": {
    "youtube": {
     "keyword": "dog paw cleaner cup",
-    "shorts_found": 28,
-    "median_views_top10": 200500,
+    "shorts_found": 31,
+    "median_views_top10": 43500,
     "max_views": 43000000,
-    "over_100k": 6,
+    "over_100k": 4,
     "over_1m": 2,
     "top": [
      {
@@ -112,87 +112,87 @@
      },
      {
       "title": "An automatic paw cleaner 🙌🐾 #dog #dogs #paw #paws #clean",
-      "views": 692000,
+      "views": 694000,
       "url": "https://www.youtube.com/shorts/j_aMdxdU0IA"
      },
      {
       "title": "Muddy Paws Gone in 10 Seconds 🐾✨ Paw Cleaner Cup",
-      "views": 473000,
+      "views": 487000,
       "url": "https://www.youtube.com/shorts/uuMY522MI4w"
      },
      {
-      "title": "Muddy paws on a clean floor? 🐾 #shorts",
-      "views": 291000,
-      "url": "https://www.youtube.com/shorts/pCr7Q5uIt7Q"
+      "title": "PetPals Automatic Dog Paw Cleaner, USB Rechargeable Silicone Portable Pet Paw Washer for Small to",
+      "views": 49000,
+      "url": "https://www.youtube.com/shorts/8XFwns9dxxA"
      }
     ],
     "status": "LIVE"
    },
    "youtube_status": "LIVE",
    "trends": {
-    "momentum_pct": 90.1,
-    "low_volume": true,
-    "peak_ratio": 0.11,
-    "mean_recent": 11.2
+    "momentum_pct": 56.8,
+    "low_volume": false,
+    "peak_ratio": 0.12,
+    "mean_recent": 11.5
    },
    "trends_series": [
-    31,
-    36,
-    31,
-    41,
+    39,
+    33,
+    48,
     12,
-    20,
-    11,
-    10,
-    11,
-    10,
-    12,
-    0,
-    0,
-    7,
-    9,
-    0,
-    0,
-    0,
-    9,
-    12,
-    10,
-    12,
-    10,
     16,
-    7,
-    12
+    0,
+    10,
+    10,
+    10,
+    0,
+    8,
+    0,
+    8,
+    0,
+    0,
+    0,
+    9,
+    14,
+    15,
+    11,
+    15,
+    8,
+    11,
+    12,
+    12,
+    11
    ],
    "trends_status": "LIVE",
    "rising": [
     {
      "query": "dexas mudbuster dog paw cleaner",
-     "growth": "+350%"
-    },
-    {
-     "query": "mudbuster dog paw cleaner",
-     "growth": "+70%"
+     "growth": "+250%"
     },
     {
      "query": "automatic dog paw cleaner",
+     "growth": "+60%"
+    },
+    {
+     "query": "mudbuster dog paw cleaner",
      "growth": "+50%"
     }
    ],
-   "rising_at": "2026-12-01 07:59:44 UTC",
+   "rising_at": "2026-12-06 14:46:48 UTC",
    "market": {
-    "score": 83,
-    "video_score": 88,
-    "trend_score": null,
+    "score": 78,
+    "video_score": 71,
+    "trend_score": 100,
     "crowding": "media",
-    "partial": true,
+    "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 200K vistas (el mayor, 43M)",
+     "Shorts: los 10 más vistos tienen una mediana de 44K vistas (el mayor, 43M)",
      "Competencia media: 2 Shorts pasan el millón de vistas",
-     "Google: casi no se busca por nombre (normal en gadgets que se descubren en video)"
+     "Google (EE. UU.): sube +57% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-12-04 19:59:12 UTC",
-   "trends_at": "2026-12-01 07:59 UTC"
+   "measured_at": "2026-12-06 14:46:48 UTC",
+   "trends_at": "2026-12-06 14:46:47 UTC"
   },
   "lick-mat": {
    "youtube": {
@@ -3066,53 +3066,53 @@
    "youtube_status": "LIVE",
    "trends_status": "LIVE",
    "market": {
-    "score": 87,
-    "video_score": 78,
+    "score": 80,
+    "video_score": 75,
     "trend_score": 100,
-    "crowding": "baja",
+    "crowding": "media",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 86K vistas (el mayor, 1.4M)",
-     "Competencia baja: casi nadie pasa el millón de vistas todavía",
-     "Google (EE. UU.): sube +34% en las últimas 4 semanas vs las 12 anteriores"
+     "Shorts: los 10 más vistos tienen una mediana de 66K vistas (el mayor, 9.3M)",
+     "Competencia media: 2 Shorts pasan el millón de vistas",
+     "Google (EE. UU.): sube +44% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-12-04 17:44:06 UTC",
+   "measured_at": "2026-12-06 14:46:33 UTC",
    "trends": {
-    "momentum_pct": 34.4,
+    "momentum_pct": 44.3,
     "low_volume": false,
-    "peak_ratio": 0.17,
-    "mean_recent": 17.2
+    "peak_ratio": 0.19,
+    "mean_recent": 19.0
    },
    "trends_series": [
-    46,
-    43,
-    53,
-    40,
+    42,
     34,
-    26,
-    19,
-    21,
-    0,
-    13,
-    18,
-    0,
-    16,
-    11,
+    32,
+    25,
     19,
     17,
+    0,
+    11,
+    24,
+    11,
+    13,
+    14,
+    15,
+    14,
     14,
     0,
-    14,
-    23,
-    11,
-    11,
-    14,
-    16,
+    15,
     18,
-    21
+    11,
+    11,
+    17,
+    16,
+    15,
+    19,
+    20,
+    22
    ],
-   "trends_at": "2026-11-28 23:01 UTC",
+   "trends_at": "2026-12-06 14:46:32 UTC",
    "rising": [
     {
      "query": "lcd panel colorful writing tablet",
@@ -3120,34 +3120,39 @@
     },
     {
      "query": "lcd panel writing tablet",
-     "growth": "+300%"
-    },
-    {
-     "query": "bravokids lcd writing tablet",
      "growth": "+250%"
     },
     {
-     "query": "richgv lcd writing tablet",
-     "growth": "+150%"
+     "query": "lcd writing tablet 10 inch",
+     "growth": "+110%"
     },
     {
-     "query": "8.5 lcd writing tablet",
+     "query": "bravokids lcd writing tablet",
+     "growth": "+80%"
+    },
+    {
+     "query": "8.5 inch lcd writing tablet",
      "growth": "+60%"
     },
     {
-     "query": "boogie board lcd writing tablet",
-     "growth": "+50%"
+     "query": "best lcd writing tablet for kids",
+     "growth": "+60%"
     }
    ],
-   "rising_at": "2026-11-28 23:01:48 UTC",
+   "rising_at": "2026-12-06 14:46:33 UTC",
    "youtube": {
     "keyword": "lcd writing tablet kids",
-    "shorts_found": 9,
-    "median_views_top10": 86000,
-    "max_views": 1400000,
+    "shorts_found": 10,
+    "median_views_top10": 66000,
+    "max_views": 9300000,
     "over_100k": 4,
-    "over_1m": 1,
+    "over_1m": 2,
     "top": [
+     {
+      "title": "20-Inch LCD Drawing Tablet! ✏️ Labubu Drawing – What Should I Draw Next? Comment",
+      "views": 9300000,
+      "url": "https://www.youtube.com/shorts/jwuXgon5F9E"
+     },
      {
       "title": "LCD Panel Writing 🖍️Tablet Unboxing Testing 🔥",
       "views": 1400000,
@@ -3160,17 +3165,12 @@
      },
      {
       "title": "Unboxing LCD Writing Tablet 🤪",
-      "views": 374000,
+      "views": 375000,
       "url": "https://www.youtube.com/shorts/lHyJrk6kgF8"
      },
      {
-      "title": "LCD writing pad for drawing😱✌️#shorts #short",
-      "views": 105000,
-      "url": "https://www.youtube.com/shorts/o8Qosl62HGM"
-     },
-     {
       "title": "Kids LCD Writing Tablet 🐷 | Yellow Pig Drawing Pad with Stylus Pen",
-      "views": 86000,
+      "views": 92000,
       "url": "https://www.youtube.com/shorts/X8BbipwaMs4"
      }
     ],
@@ -3180,21 +3180,16 @@
   "solar-garden-lights": {
    "youtube": {
     "keyword": "solar garden lights",
-    "shorts_found": 34,
-    "median_views_top10": 650000,
-    "max_views": 48000000,
-    "over_100k": 16,
-    "over_1m": 3,
+    "shorts_found": 36,
+    "median_views_top10": 335000,
+    "max_views": 1300000,
+    "over_100k": 12,
+    "over_1m": 2,
     "top": [
      {
-      "title": "Solar garden lamp street lamp #solarcharging",
-      "views": 48000000,
-      "url": "https://www.youtube.com/shorts/z0hfmm4hQZQ"
-     },
-     {
-      "title": "Viral solar lights from Meesho #solarlight #viralfinds #meeshohaul #shortsindia #shorts",
-      "views": 2500000,
-      "url": "https://www.youtube.com/shorts/tbv-J6axspk"
+      "title": "Best Portable Solar LED Camping Light & Waterproof Emergency Hanging Bulb! ☀️💡 #shorts #light",
+      "views": 1300000,
+      "url": "https://www.youtube.com/shorts/PppOaW4rI8Y"
      },
      {
       "title": "Product Link in Bio ( 414 ) ▶️ Solar-Powered Floating Jellyfish Garden Lights⁠",
@@ -3203,13 +3198,18 @@
      },
      {
       "title": "☀️🌌💡 Solar Interaction Wall Lamp Unboxing | xf-8818 | bk-888 | Outdoor Solar Light #shorts",
-      "views": 674000,
+      "views": 677000,
       "url": "https://www.youtube.com/shorts/01PrJvPg0bQ"
      },
      {
-      "title": "Try this Solar lights hack to decorate any outdoor space 🤩 super easy and affordable",
-      "views": 664000,
-      "url": "https://www.youtube.com/shorts/aHZVZEP1siU"
+      "title": "Best Outdoor Solar String Lights for Your Backyard #shorts",
+      "views": 357000,
+      "url": "https://www.youtube.com/shorts/BIwqKXGyJ88"
+     },
+     {
+      "title": "Unbelievable! See What These Solar Ground Lights Can Do!",
+      "views": 350000,
+      "url": "https://www.youtube.com/shorts/Bff61Is_TPA"
      }
     ],
     "status": "LIVE"
@@ -3217,61 +3217,61 @@
    "youtube_status": "LIVE",
    "trends_status": "LIVE",
    "market": {
-    "score": 95,
-    "video_score": 100,
-    "trend_score": 100,
+    "score": 85,
+    "video_score": 93,
+    "trend_score": 85,
     "crowding": "media",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 650K vistas (el mayor, 48M)",
-     "Competencia media: 3 Shorts pasan el millón de vistas",
-     "Google (EE. UU.): sube +28% en las últimas 4 semanas vs las 12 anteriores"
+     "Shorts: los 10 más vistos tienen una mediana de 335K vistas (el mayor, 1.3M)",
+     "Competencia media: 2 Shorts pasan el millón de vistas",
+     "Google (EE. UU.): sube +24% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-12-04 17:44:06 UTC",
+   "measured_at": "2026-12-06 14:46:33 UTC",
    "trends": {
-    "momentum_pct": 27.7,
+    "momentum_pct": 24.1,
     "low_volume": false,
-    "peak_ratio": 0.52,
-    "mean_recent": 51.5
+    "peak_ratio": 0.5,
+    "mean_recent": 50.2
    },
    "trends_series": [
-    88,
-    83,
-    70,
-    80,
-    53,
-    42,
-    40,
-    40,
-    37,
-    39,
-    39,
-    37,
-    39,
-    39,
-    41,
-    39,
+    84,
+    74,
+    77,
+    49,
     42,
     39,
-    47,
     39,
-    40,
-    43,
+    38,
+    38,
+    37,
+    37,
+    39,
+    38,
     44,
+    38,
+    41,
+    37,
+    46,
+    41,
+    37,
+    45,
+    43,
+    49,
+    46,
     53,
-    55,
-    54
+    53
    ],
-   "trends_at": "2026-11-29 23:24 UTC",
+   "trends_at": "2026-12-06 04:27 UTC",
    "rising": [],
    "rising_at": "2026-11-10 13:51:37 UTC"
   },
   "camping-lantern": {
    "youtube": {
     "keyword": "rechargeable camping lantern",
-    "shorts_found": 36,
-    "median_views_top10": 68500,
+    "shorts_found": 38,
+    "median_views_top10": 51000,
     "max_views": 1300000,
     "over_100k": 2,
     "over_1m": 1,
@@ -3282,9 +3282,9 @@
       "url": "https://www.youtube.com/shorts/PppOaW4rI8Y"
      },
      {
-      "title": "Yardwe Led Camping Lantern Solar Panel Hand-Powered Tent 🌐 #solarlight #lamp #campinglife #shorts",
-      "views": 372000,
-      "url": "https://www.youtube.com/shorts/cqSZRf1oIdU"
+      "title": "🤯 2-in-1 Solar Lantern + Torch! Amazing Gadget! | Led Light 🔥 |",
+      "views": 167000,
+      "url": "https://www.youtube.com/shorts/NYXtninvYRc"
      },
      {
       "title": "Solar Rechargeable Led Camping Lantern Light | Camping Lantern #shorts",
@@ -3292,14 +3292,14 @@
       "url": "https://www.youtube.com/shorts/Al7xj5KgraU"
      },
      {
-      "title": "🔦💡 Best Emergency Light for Home, Study, Shop | Wipro Safari Emergency Rechargeable LED Lantern  🌟",
-      "views": 72000,
-      "url": "https://www.youtube.com/shorts/txkMguMnxJc"
-     },
-     {
       "title": "Refillable Gas Camping Light | Outdoor Lantern #shorts #lantern #gaslight",
       "views": 69000,
       "url": "https://www.youtube.com/shorts/TYYkdOo9w24"
+     },
+     {
+      "title": "Classic Bushcraft Lantern #shorts",
+      "views": 68000,
+      "url": "https://www.youtube.com/shorts/Zy8Z3GydtNc"
      }
     ],
     "status": "LIVE"
@@ -3340,7 +3340,7 @@
     24
    ],
    "trends_status": "LIVE",
-   "trends_at": "2026-12-04 19:58:40 UTC",
+   "trends_at": "2026-12-04 19:58 UTC",
    "rising": [
     {
      "query": "led camping lantern",
@@ -3369,26 +3369,26 @@
    ],
    "rising_at": "2026-12-04 19:58:43 UTC",
    "market": {
-    "score": 80,
-    "video_score": 76,
+    "score": 78,
+    "video_score": 73,
     "trend_score": 85,
     "crowding": "baja",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 68K vistas (el mayor, 1.3M)",
+     "Shorts: los 10 más vistos tienen una mediana de 51K vistas (el mayor, 1.3M)",
      "Competencia baja: casi nadie pasa el millón de vistas todavía",
      "Google (EE. UU.): sube +21% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-12-04 19:58:43 UTC"
+   "measured_at": "2026-12-06 14:46:37 UTC"
   },
   "electric-lint-remover": {
    "youtube": {
     "keyword": "fabric shaver lint remover",
-    "shorts_found": 38,
-    "median_views_top10": 166000,
+    "shorts_found": 45,
+    "median_views_top10": 43500,
     "max_views": 5200000,
-    "over_100k": 5,
+    "over_100k": 2,
     "over_1m": 1,
     "top": [
      {
@@ -3397,65 +3397,65 @@
       "url": "https://www.youtube.com/shorts/m0xqKXx3Ywg"
      },
      {
-      "title": "I Tried This Lint Remover… WOW!😲",
-      "views": 689000,
-      "url": "https://www.youtube.com/shorts/GEqxFg0eHJY"
-     },
-     {
-      "title": "What Is A ‘Fabric Pil’ And How Do You Remove Them?  | A Drycleaner’s Guide #laundry",
-      "views": 457000,
-      "url": "https://www.youtube.com/shorts/mrHhpu_8ZbM"
-     },
-     {
-      "title": "IKEA Lint Roller #ikea #cleanreview",
-      "views": 319000,
-      "url": "https://www.youtube.com/shorts/LvVW2dKQ1XQ"
-     },
-     {
       "title": "Revamp Your Clothes: Fabric Shaver Hack! #fabricshaver #lintremover",
-      "views": 236000,
+      "views": 239000,
       "url": "https://www.youtube.com/shorts/INmi6I7-WMQ"
+     },
+     {
+      "title": "Remove Lint easily from your woollen Clothing | Fabric Shaver for Woollen clothes | waysheblushes",
+      "views": 86000,
+      "url": "https://www.youtube.com/shorts/rKCKZrMY1Ik"
+     },
+     {
+      "title": "How to Use a Rechargeable Fabric Shaver👕 #Shorts #LintRemover #AmazonFinds #CleaningHack #GadgetDemo",
+      "views": 50000,
+      "url": "https://www.youtube.com/shorts/3nhqBT-ky0o"
+     },
+     {
+      "title": "Essential Gadget: Fabric Shaver & Lint Remover for Clothes & Furniture",
+      "views": 47000,
+      "url": "https://www.youtube.com/shorts/QC5Dj1v4Fqw"
      }
     ],
     "status": "LIVE"
    },
    "youtube_status": "LIVE",
    "trends": {
-    "momentum_pct": 29.0,
+    "momentum_pct": 41.5,
     "low_volume": false,
-    "peak_ratio": 0.21,
-    "mean_recent": 20.8
+    "peak_ratio": 0.23,
+    "mean_recent": 22.8
    },
    "trends_series": [
-    34,
-    46,
+    48,
     42,
-    40,
+    41,
     24,
-    19,
-    15,
-    14,
-    14,
-    11,
-    11,
+    17,
     16,
     14,
     13,
+    11,
+    14,
+    13,
+    13,
+    14,
     14,
     13,
     23,
-    16,
-    15,
-    19,
     17,
-    22,
-    18,
+    15,
     20,
-    22,
+    17,
+    18,
+    16,
+    21,
+    24,
+    23,
     23
    ],
    "trends_status": "LIVE",
-   "trends_at": "2026-12-04 19:58 UTC",
+   "trends_at": "2026-12-06 04:27 UTC",
    "rising": [
     {
      "query": "portable lint remover",
@@ -3484,18 +3484,18 @@
    ],
    "rising_at": "2026-11-03 13:05:36 UTC",
    "market": {
-    "score": 92,
-    "video_score": 86,
+    "score": 83,
+    "video_score": 71,
     "trend_score": 100,
     "crowding": "baja",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 166K vistas (el mayor, 5.2M)",
+     "Shorts: los 10 más vistos tienen una mediana de 44K vistas (el mayor, 5.2M)",
      "Competencia baja: casi nadie pasa el millón de vistas todavía",
-     "Google (EE. UU.): sube +29% en las últimas 4 semanas vs las 12 anteriores"
+     "Google (EE. UU.): sube +42% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-12-04 19:58:43 UTC"
+   "measured_at": "2026-12-06 14:46:37 UTC"
   }
  }
 }
