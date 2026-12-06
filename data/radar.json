@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-06 14:46:48 UTC",
+ "updated_at": "2026-12-06 23:41:56 UTC",
  "ideas": {
   "cat-water-fountain": {
    "youtube": {
@@ -645,36 +645,36 @@
   "magnetic-window-cleaner": {
    "youtube": {
     "keyword": "magnetic window cleaner",
-    "shorts_found": 31,
-    "median_views_top10": 5800000,
-    "max_views": 26000000,
+    "shorts_found": 35,
+    "median_views_top10": 13500000,
+    "max_views": 149000000,
     "over_100k": 10,
     "over_1m": 7,
     "top": [
+     {
+      "title": "Magnetic Window Cleaner Brush for Double-Sided Glass Cleaning⬇️ @MaviGadgets",
+      "views": 149000000,
+      "url": "https://www.youtube.com/shorts/csaYZ223GSs"
+     },
+     {
+      "title": "Product Link in Bio ( 136 ) 🚀 Magnetic Mini Fish Tank Cleaner",
+      "views": 48000000,
+      "url": "https://www.youtube.com/shorts/2oEi31GVukw"
+     },
      {
       "title": "▶️ Clean both sides easily Double Side Magnetic Window Cleaner Brush Tool ( # 2121 )",
       "views": 26000000,
       "url": "https://www.youtube.com/shorts/KpW-e3zhSbg"
      },
      {
-      "title": "1️⃣ Clean both sides easily Double Side Magnetic Window Cleaner Brush Tool ( # 2121 )",
-      "views": 23000000,
-      "url": "https://www.youtube.com/shorts/TK9xrNzhCqM"
-     },
-     {
-      "title": "This Magnetic Window Cleaner is My New Favorite Toy! ✨ So CLEVER! #cleaninggadget #windowwashing",
-      "views": 23000000,
-      "url": "https://www.youtube.com/shorts/AJRT9Kuk8mQ"
+      "title": "Double Side Magnetic Window Cleaner Brush Tool 🎯Product Link in Description & Comments!🎯",
+      "views": 16000000,
+      "url": "https://www.youtube.com/shorts/gFzvm6zPhiA"
      },
      {
       "title": "Does this magnetic window cleaner really work?",
       "views": 15000000,
       "url": "https://www.youtube.com/shorts/-CW9PIm3XJI"
-     },
-     {
-      "title": "▶️ Clean both sides easily Double Side Magnetic Window Cleaner Brush Tool ( # 2121 )",
-      "views": 7800000,
-      "url": "https://www.youtube.com/shorts/ejgjv9bU8qE"
      }
     ],
     "status": "LIVE"
@@ -688,47 +688,47 @@
     "crowding": "alta",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 5.8M vistas (el mayor, 26M)",
+     "Shorts: los 10 más vistos tienen una mediana de 13.5M vistas (el mayor, 149M)",
      "Competencia alta: 7 Shorts pasan el millón de vistas",
-     "Google (EE. UU.): baja -13% en las últimas 4 semanas vs las 12 anteriores"
+     "Google (EE. UU.): baja -15% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-12-04 19:59:12 UTC",
+   "measured_at": "2026-12-06 23:41:35 UTC",
    "trends": {
-    "momentum_pct": -12.6,
+    "momentum_pct": -15.4,
     "low_volume": false,
-    "peak_ratio": 0.24,
-    "mean_recent": 24.2
+    "peak_ratio": 0.23,
+    "mean_recent": 22.5
    },
    "trends_series": [
-    63,
     80,
-    67,
-    66,
-    38,
-    33,
+    64,
+    64,
+    37,
+    31,
+    27,
+    26,
+    31,
+    29,
+    25,
+    23,
+    25,
     28,
-    27,
-    31,
+    28,
+    25,
+    26,
+    25,
     30,
     26,
-    24,
-    27,
-    29,
-    29,
-    26,
-    27,
-    26,
-    31,
-    27,
     30,
-    31,
+    30,
+    23,
+    25,
     24,
-    26,
-    26,
-    21
+    21,
+    20
    ],
-   "trends_at": "2026-12-04 19:58 UTC",
+   "trends_at": "2026-12-06 04:27 UTC",
    "rising": [
     {
      "query": "easy off oven cleaner on car window",
@@ -761,7 +761,7 @@
    "youtube": {
     "keyword": "shower head filter",
     "shorts_found": 29,
-    "median_views_top10": 188000,
+    "median_views_top10": 174500,
     "max_views": 5200000,
     "over_100k": 8,
     "over_1m": 2,
@@ -778,18 +778,18 @@
      },
      {
       "title": "Top Amazon Finds You’ll Love, Filtered Shower Head with Handheld #amazonfinds #amazongadgets",
-      "views": 318000,
+      "views": 320000,
       "url": "https://www.youtube.com/shorts/vAcqXZtOzoU"
      },
      {
-      "title": "Best rain shower head #shorts #trending",
-      "views": 277000,
-      "url": "https://www.youtube.com/shorts/zi1Bw3FjGBI"
+      "title": "3 months of using my Jolie filtered shower head and I definitely see the difference in my hair",
+      "views": 245000,
+      "url": "https://www.youtube.com/shorts/yu9DGlba1Xw"
      },
      {
-      "title": "3 months of using my Jolie filtered shower head and I definitely see the difference in my hair",
-      "views": 244000,
-      "url": "https://www.youtube.com/shorts/yu9DGlba1Xw"
+      "title": "Should your shower have a water filter too?",
+      "views": 216000,
+      "url": "https://www.youtube.com/shorts/bPkMK6Gr6sw"
      }
     ],
     "status": "LIVE"
@@ -798,52 +798,52 @@
    "trends_status": "LIVE",
    "market": {
     "score": 73,
-    "video_score": 87,
+    "video_score": 86,
     "trend_score": 65,
     "crowding": "media",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 188K vistas (el mayor, 5.2M)",
+     "Shorts: los 10 más vistos tienen una mediana de 174K vistas (el mayor, 5.2M)",
      "Competencia media: 2 Shorts pasan el millón de vistas",
-     "Google (EE. UU.): estable -5% en las últimas 4 semanas vs las 12 anteriores"
+     "Google (EE. UU.): estable +7% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-12-04 19:59:17 UTC",
+   "measured_at": "2026-12-06 23:41:42 UTC",
    "trends": {
-    "momentum_pct": -5.1,
+    "momentum_pct": 7.0,
     "low_volume": false,
-    "peak_ratio": 0.18,
-    "mean_recent": 18.5
+    "peak_ratio": 0.2,
+    "mean_recent": 20.5
    },
    "trends_series": [
-    57,
     70,
     58,
-    63,
+    67,
     37,
     33,
     23,
     23,
-    24,
-    23,
-    26,
     25,
     23,
+    26,
+    26,
+    24,
     21,
+    19,
     18,
-    17,
     19,
     18,
     18,
-    16,
+    17,
     17,
     16,
-    16,
+    17,
     17,
     19,
+    24,
     22
    ],
-   "trends_at": "2026-11-29 04:07 UTC",
+   "trends_at": "2026-12-06 23:41:40 UTC",
    "rising": [
     {
      "query": "shower filter replacement cartridge",
@@ -859,27 +859,23 @@
     },
     {
      "query": "sprite shower filter",
-     "growth": "+60%"
+     "growth": "+70%"
     },
     {
      "query": "shower filter for hair",
-     "growth": "+60%"
-    },
-    {
-     "query": "aquabliss shower filter",
      "growth": "+50%"
     }
    ],
-   "rising_at": "2026-11-29 04:07:29 UTC"
+   "rising_at": "2026-12-06 23:41:42 UTC"
   },
   "portable-blender": {
    "youtube": {
     "keyword": "portable blender",
-    "shorts_found": 43,
+    "shorts_found": 39,
     "median_views_top10": 2200000,
     "max_views": 587000000,
-    "over_100k": 15,
-    "over_1m": 8,
+    "over_100k": 11,
+    "over_1m": 6,
     "top": [
      {
       "title": "Orange in portable Blender",
@@ -887,24 +883,24 @@
       "url": "https://www.youtube.com/shorts/r6R7VzXvxNo"
      },
      {
-      "title": "The Fastest Way To Make Fresh Juice!",
-      "views": 307000000,
-      "url": "https://www.youtube.com/shorts/IXJYL3IyNTs"
-     },
-     {
-      "title": "What should we blend next? 🍓🫐 #freshjuice #smoothie #milkshake #portableblender #foryoupage",
-      "views": 14000000,
-      "url": "https://www.youtube.com/shorts/eE4IzQwbHk4"
-     },
-     {
       "title": "⚡ Tiny Blender, Big Power! 🔥 400ML USB Rechargeable Portable Blender Smoothie & Juice Maker",
       "views": 2600000,
       "url": "https://www.youtube.com/shorts/pyquKvPNnrA"
      },
      {
-      "title": "Portable Blender Smoothies Personal Blender Mini Shakes Juicer Cup USB Rechargeable.#shorts",
+      "title": "Oreo 🍪 milkshake 🧋 in Portable Blender  #shorts #shortvideo",
+      "views": 2400000,
+      "url": "https://www.youtube.com/shorts/VI0ZqkO1zhs"
+     },
+     {
+      "title": "Oreo Cookie Shake in Portable Blender 🍪✨️ #shorts #asmr",
+      "views": 2400000,
+      "url": "https://www.youtube.com/shorts/HGaLjWKiuh4"
+     },
+     {
+      "title": "Check the portable blender!Perfect for shakes and smoothies.Compact 600ML design for on-the-go use.",
       "views": 2200000,
-      "url": "https://www.youtube.com/shorts/aW55pWnvifU"
+      "url": "https://www.youtube.com/shorts/wG6Ris7oVp8"
      }
     ],
     "status": "LIVE"
@@ -919,11 +915,11 @@
     "partial": false,
     "reasons": [
      "Shorts: los 10 más vistos tienen una mediana de 2.2M vistas (el mayor, 587M)",
-     "Competencia alta: 8 Shorts pasan el millón de vistas",
+     "Competencia alta: 6 Shorts pasan el millón de vistas",
      "Google (EE. UU.): estable +8% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-12-05 04:52:13 UTC",
+   "measured_at": "2026-12-06 23:41:45 UTC",
    "trends": {
     "momentum_pct": 8.3,
     "low_volume": false,
@@ -958,7 +954,7 @@
     3,
     4
    ],
-   "trends_at": "2026-12-05 04:52:09 UTC",
+   "trends_at": "2026-12-05 04:52 UTC",
    "rising": [
     {
      "query": "handy gourmet revmix portable blender",
@@ -990,11 +986,11 @@
   "veggie-chopper": {
    "youtube": {
     "keyword": "vegetable chopper",
-    "shorts_found": 36,
-    "median_views_top10": 823500,
+    "shorts_found": 30,
+    "median_views_top10": 1900000,
     "max_views": 47000000,
-    "over_100k": 13,
-    "over_1m": 4,
+    "over_100k": 15,
+    "over_1m": 7,
     "top": [
      {
       "title": "Viral Vegetable Slicer Test 🥕",
@@ -1002,24 +998,24 @@
       "url": "https://www.youtube.com/shorts/s7W-fLzgfaA"
      },
      {
+      "title": "Vegetable Cutter Peeler #shorts #gadgets #vegetablecutter #products",
+      "views": 16000000,
+      "url": "https://www.youtube.com/shorts/Kx7kRNKrr8Y"
+     },
+     {
+      "title": "Electric Mini Vegetables Chopper Grinder #shorts #products #gadgets",
+      "views": 7100000,
+      "url": "https://www.youtube.com/shorts/9fLRRaQuc8Y"
+     },
+     {
       "title": "Handpress Vegetable Chopper || Viral chopper Review #shortsfeed #shorts #viral",
-      "views": 2800000,
+      "views": 2900000,
       "url": "https://www.youtube.com/shorts/DCMlBk3hUps"
      },
      {
       "title": "Premium Manual Pull Food Chopper | Multi-Function Kitchen Chopper #shorts",
-      "views": 2200000,
+      "views": 2300000,
       "url": "https://www.youtube.com/shorts/DFJ_lX16p5w"
-     },
-     {
-      "title": "This veggie chopper is a game changer for your kitchen.",
-      "views": 1500000,
-      "url": "https://www.youtube.com/shorts/8yZju_vk_CY"
-     },
-     {
-      "title": "Multipurpose Vegetable Chopper 🤩 #vegetables #chopper #vegetable #cutter #shorts",
-      "views": 991000,
-      "url": "https://www.youtube.com/shorts/QqgiTDk9jfQ"
      }
     ],
     "status": "LIVE"
@@ -1027,53 +1023,53 @@
    "youtube_status": "LIVE",
    "trends_status": "LIVE",
    "market": {
-    "score": 79,
+    "score": 85,
     "video_score": 100,
-    "trend_score": 85,
+    "trend_score": 100,
     "crowding": "alta",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 824K vistas (el mayor, 47M)",
-     "Competencia alta: 4 Shorts pasan el millón de vistas",
-     "Google (EE. UU.): sube +25% en las últimas 4 semanas vs las 12 anteriores"
+     "Shorts: los 10 más vistos tienen una mediana de 1.9M vistas (el mayor, 47M)",
+     "Competencia alta: 7 Shorts pasan el millón de vistas",
+     "Google (EE. UU.): sube +46% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-12-05 04:52:13 UTC",
+   "measured_at": "2026-12-06 23:41:45 UTC",
    "trends": {
-    "momentum_pct": 24.9,
+    "momentum_pct": 46.1,
     "low_volume": false,
-    "peak_ratio": 0.38,
-    "mean_recent": 38.0
+    "peak_ratio": 0.42,
+    "mean_recent": 42.2
    },
    "trends_series": [
-    68,
-    76,
-    72,
+    74,
+    71,
     85,
-    40,
-    38,
+    39,
+    39,
     35,
-    36,
     34,
-    28,
-    33,
     32,
-    29,
+    27,
     34,
+    32,
+    30,
+    34,
+    23,
     27,
     26,
     27,
-    28,
-    41,
+    39,
     29,
     25,
     34,
-    22,
-    32,
-    34,
-    64
+    21,
+    35,
+    35,
+    55,
+    44
    ],
-   "trends_at": "2026-12-04 19:58 UTC",
+   "trends_at": "2026-12-06 04:27 UTC",
    "rising": [
     {
      "query": "oxo good grips vegetable chopper",
@@ -1549,10 +1545,10 @@
   "ice-roller": {
    "youtube": {
     "keyword": "ice roller face",
-    "shorts_found": 41,
-    "median_views_top10": 788000,
+    "shorts_found": 40,
+    "median_views_top10": 838000,
     "max_views": 16000000,
-    "over_100k": 9,
+    "over_100k": 11,
     "over_1m": 5,
     "top": [
      {
@@ -1566,18 +1562,18 @@
       "url": "https://www.youtube.com/shorts/izz_xMm9V9c"
      },
      {
+      "title": "Cucumber ice facials = skincare magic! Try blending 🥒 in your next Contour Cube ice facial!",
+      "views": 2600000,
+      "url": "https://www.youtube.com/shorts/4bpC3ZxJhvo"
+     },
+     {
       "title": "Beetroot Ice Roller💗✨ #shorts #ytshorts #trending #viralvideo #skincare #explore #youtubeshorts",
       "views": 1400000,
       "url": "https://www.youtube.com/shorts/G_61ctN4Ye8"
      },
      {
-      "title": "I Tried Viral Ice Roller 🧊 🤩 | Meesho Finds #shubnandufamily #shorts",
-      "views": 1200000,
-      "url": "https://www.youtube.com/shorts/w-sCcYMx1i0"
-     },
-     {
       "title": "🥺 The only skincare I can afford right now 😭✨ #iceroller #ice #icebowl #morningroutine #ytshorts #fs",
-      "views": 1100000,
+      "views": 1200000,
       "url": "https://www.youtube.com/shorts/e12UcuLk_XQ"
      }
     ],
@@ -1592,89 +1588,88 @@
     "crowding": "alta",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 788K vistas (el mayor, 16M)",
+     "Shorts: los 10 más vistos tienen una mediana de 838K vistas (el mayor, 16M)",
      "Competencia alta: 5 Shorts pasan el millón de vistas",
-     "Google (EE. UU.): sube +33% en las últimas 4 semanas vs las 12 anteriores"
+     "Google (EE. UU.): sube +56% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-12-05 04:52:17 UTC",
+   "measured_at": "2026-12-06 23:41:53 UTC",
    "trends": {
-    "momentum_pct": 33.1,
+    "momentum_pct": 55.8,
     "low_volume": false,
-    "peak_ratio": 0.34,
-    "mean_recent": 34.5
+    "peak_ratio": 0.4,
+    "mean_recent": 40.2
    },
    "trends_series": [
-    55,
-    77,
+    76,
     60,
-    59,
+    58,
     36,
-    28,
+    29,
     26,
     30,
     24,
     24,
     26,
     25,
-    24,
-    27,
+    23,
+    28,
     29,
-    26,
+    25,
     28,
     24,
-    24,
     25,
-    27,
+    26,
+    26,
     26,
     25,
     34,
-    35,
-    44
+    36,
+    48,
+    43
    ],
-   "trends_at": "2026-12-02 09:35 UTC",
+   "trends_at": "2026-12-06 23:41:51 UTC",
    "rising": [
     {
-     "query": "ice or roller cookie jam",
-     "growth": "+550%"
+     "query": "2026 winter olympics ice hockey",
+     "growth": "Breakout"
     },
     {
-     "query": "shark ice roller",
+     "query": "roborock qrevo curv 2 flow robot vacuum and mop real-time self-cleaning roller mop",
+     "growth": "Breakout"
+    },
+    {
+     "query": "ice or roller cookie jam",
      "growth": "+500%"
+    },
+    {
+     "query": "foam roller",
+     "growth": "+350%"
+    },
+    {
+     "query": "roller bag",
+     "growth": "+350%"
     },
     {
      "query": "ice cream roller maker",
      "growth": "+250%"
-    },
-    {
-     "query": "ice cream roller",
-     "growth": "+80%"
-    },
-    {
-     "query": "facial ice roller",
-     "growth": "+40%"
     }
    ],
-   "rising_at": "2026-12-02 09:35:24 UTC"
+   "rising_at": "2026-12-06 23:41:53 UTC"
   },
   "posture-corrector": {
    "youtube": {
     "keyword": "posture corrector",
     "shorts_found": 29,
-    "median_views_top10": 1700000,
+    "median_views_top10": 635000,
     "max_views": 90000000,
-    "over_100k": 10,
-    "over_1m": 6,
+    "over_100k": 11,
+    "over_1m": 4,
     "top": [
      {
       "title": "Posture corrector",
       "views": 90000000,
       "url": "https://www.youtube.com/shorts/U4__0IRP31s"
-     },
-     {
-      "title": "Cross Back Adjustable Supportive Bra Posture Corrector ( # 2565  ) 1️⃣",
-      "views": 74000000,
-      "url": "https://www.youtube.com/shorts/XLZooRAuxIQ"
      },
      {
       "title": "To keep my back straight, We made this...",
@@ -1690,6 +1685,11 @@
       "title": "You need a Posture Corrector!",
       "views": 2100000,
       "url": "https://www.youtube.com/shorts/WafjXjYEyn4"
+     },
+     {
+      "title": "How to use the posture corrector #brace #posture #back #shoulders",
+      "views": 750000,
+      "url": "https://www.youtube.com/shorts/y6WesM5-1jc"
      }
     ],
     "status": "LIVE"
@@ -1703,12 +1703,12 @@
     "crowding": "alta",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 1.7M vistas (el mayor, 90M)",
-     "Competencia alta: 6 Shorts pasan el millón de vistas",
+     "Shorts: los 10 más vistos tienen una mediana de 635K vistas (el mayor, 90M)",
+     "Competencia alta: 4 Shorts pasan el millón de vistas",
      "Google (EE. UU.): estable -6% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-12-05 04:52:27 UTC",
+   "measured_at": "2026-12-06 23:41:56 UTC",
    "trends": {
     "momentum_pct": -6.0,
     "low_volume": false,
@@ -1743,7 +1743,7 @@
     21,
     20
    ],
-   "trends_at": "2026-12-05 04:52:22 UTC",
+   "trends_at": "2026-12-05 04:52 UTC",
    "rising": [
     {
      "query": "vortalex posture corrector",
