@@ -1,10 +1,10 @@
 {
   "mode": "LIVE",
-  "generated_at": "2026-12-06 23:41:56 UTC",
+  "generated_at": "2026-12-07 04:49:30 UTC",
   "sources": {
     "trends": {
-      "LIVE": 1,
-      "CACHED": 8,
+      "LIVE": 8,
+      "CACHED": 1,
       "NO_LIVE_DATA": 0,
       "MANUAL": 0,
       "MOCK": 0,
