@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08 05:51:04 UTC",
+ "updated_at": "2026-12-08 17:18:15 UTC",
  "ideas": {
   "cat-water-fountain": {
    "youtube": {
@@ -2863,36 +2863,36 @@
   "sleep-headband": {
    "youtube": {
     "keyword": "sleep headphones headband",
-    "shorts_found": 32,
-    "median_views_top10": 73000,
-    "max_views": 968000,
-    "over_100k": 2,
+    "shorts_found": 31,
+    "median_views_top10": 23400,
+    "max_views": 98000,
+    "over_100k": 0,
     "over_1m": 0,
     "top": [
      {
-      "title": "This Headband Calms Crying Babies Instantly",
-      "views": 968000,
-      "url": "https://www.youtube.com/shorts/1U_YjYRs3Zw"
-     },
-     {
-      "title": "Sleep Mask Headphones Review | the Best Bluetooth Headphones for Sleeping! 💤",
-      "views": 103000,
-      "url": "https://www.youtube.com/shorts/yRWJD1z-reU"
-     },
-     {
       "title": "MUSICOZY Sleep Headphones Review: The Ultimate Sleep Aid for Insomnia Relief #shorts #shortvideo",
-      "views": 97000,
+      "views": 98000,
       "url": "https://www.youtube.com/shorts/Q0uAcTAPQO8"
      },
      {
+      "title": "Would you try sleeping headphones?",
+      "views": 98000,
+      "url": "https://www.youtube.com/shorts/gnHIGw6E6cc"
+     },
+     {
       "title": "Sleep & Train Like a Pro 🔥 2025 Bluetooth Headband Earphones Unboxed #techgadgets",
-      "views": 84000,
+      "views": 85000,
       "url": "https://www.youtube.com/shorts/qiOqRUph9oY"
      },
      {
-      "title": "FINALLY SLEEP With These Game Changing Sleep Headband!",
-      "views": 81000,
-      "url": "https://www.youtube.com/shorts/r5TuFvwWGZQ"
+      "title": "headband headphones  sleep headphon bluetooth sleep sport music  meditation",
+      "views": 65000,
+      "url": "https://www.youtube.com/shorts/OJWpFbquXzk"
+     },
+     {
+      "title": "Headband Bluetooth Sleeping Headphones 🌐 #bluetooth #sleepmusic #shorts #headband #headphones",
+      "views": 45000,
+      "url": "https://www.youtube.com/shorts/0OIeDrSR0oQ"
      }
     ],
     "status": "LIVE"
@@ -2900,18 +2900,18 @@
    "youtube_status": "LIVE",
    "trends_status": "LIVE",
    "market": {
-    "score": 86,
-    "video_score": 77,
+    "score": 78,
+    "video_score": 64,
     "trend_score": 100,
     "crowding": "baja",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 73K vistas (el mayor, 968K)",
+     "Shorts: los 10 más vistos tienen una mediana de 23K vistas (el mayor, 98K)",
      "Competencia baja: casi nadie pasa el millón de vistas todavía",
      "Google (EE. UU.): sube +38% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-12-06 04:28:35 UTC",
+   "measured_at": "2026-12-08 17:18:03 UTC",
    "trends": {
     "momentum_pct": 37.6,
     "low_volume": false,
@@ -2946,7 +2946,7 @@
     10,
     10
    ],
-   "trends_at": "2026-12-06 04:28:35 UTC",
+   "trends_at": "2026-12-06 04:28 UTC",
    "rising": [
     {
      "query": "bluetooth sleep headphones",
@@ -2966,11 +2966,11 @@
   "baby-nail-trimmer": {
    "youtube": {
     "keyword": "baby nail trimmer electric",
-    "shorts_found": 32,
-    "median_views_top10": 2050000,
+    "shorts_found": 36,
+    "median_views_top10": 1450000,
     "max_views": 7000000,
-    "over_100k": 17,
-    "over_1m": 12,
+    "over_100k": 15,
+    "over_1m": 9,
     "top": [
      {
       "title": "The best tool to trim baby's nails #shorts #baby",
@@ -2978,24 +2978,24 @@
       "url": "https://www.youtube.com/shorts/LYZp2gFloWw"
      },
      {
-      "title": "बड़े काम की चीज  #pregnancy #postpartum #babynailcutter  #newborn #newmom",
-      "views": 3300000,
-      "url": "https://www.youtube.com/shorts/3_wXtvzNVgs"
-     },
-     {
-      "title": "Baby Nail Trimmer That Made Life Easier 👶✨",
-      "views": 3000000,
-      "url": "https://www.youtube.com/shorts/tMd94sgbRzU"
-     },
-     {
-      "title": "Electric nail trimmer for babies #babyproducts #newbornmusthaves #bangladeshivlogger",
-      "views": 2500000,
-      "url": "https://www.youtube.com/shorts/4ZctAdBdstw"
+      "title": "How Can You Trim Your Baby's Nails Safely? Try Baby Nail Trimmer Electric!#Shorts",
+      "views": 2800000,
+      "url": "https://www.youtube.com/shorts/sKgphzfiJ00"
      },
      {
       "title": "Baby Nail Cutter | Best Product Baby | Baby stuff #shorts #viral",
       "views": 2300000,
       "url": "https://www.youtube.com/shorts/BSrKZKBtFWI"
+     },
+     {
+      "title": "Baby Nail Trimmer Kit: Gentle Care Designed for Delicate Newborn Nails #Baby",
+      "views": 1800000,
+      "url": "https://www.youtube.com/shorts/ds9mrTv-JQk"
+     },
+     {
+      "title": "Baby Nail Trimmer #baby  #shorts",
+      "views": 1500000,
+      "url": "https://www.youtube.com/shorts/jgv97XpKHng"
      }
     ],
     "status": "LIVE"
@@ -3003,53 +3003,53 @@
    "youtube_status": "LIVE",
    "trends_status": "LIVE",
    "market": {
-    "score": 85,
+    "score": 61,
     "video_score": 100,
-    "trend_score": null,
+    "trend_score": 40,
     "crowding": "alta",
-    "partial": true,
+    "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 2M vistas (el mayor, 7M)",
-     "Competencia alta: 12 Shorts pasan el millón de vistas",
-     "Google: casi no se busca por nombre (normal en gadgets que se descubren en video)"
+     "Shorts: los 10 más vistos tienen una mediana de 1.4M vistas (el mayor, 7M)",
+     "Competencia alta: 9 Shorts pasan el millón de vistas",
+     "Google (EE. UU.): baja -13% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-12-06 04:28:35 UTC",
+   "measured_at": "2026-12-08 17:18:03 UTC",
    "trends": {
-    "momentum_pct": 71.0,
-    "low_volume": true,
-    "peak_ratio": 0.14,
-    "mean_recent": 14.2
+    "momentum_pct": -12.9,
+    "low_volume": false,
+    "peak_ratio": 0.11,
+    "mean_recent": 11.2
    },
    "trends_series": [
-    80,
-    59,
-    61,
+    73,
+    55,
+    63,
+    15,
+    21,
+    14,
+    0,
+    0,
+    0,
+    16,
+    16,
     15,
     18,
-    13,
     0,
-    25,
-    0,
-    14,
-    15,
-    14,
-    22,
-    0,
-    0,
-    0,
-    12,
-    14,
-    0,
-    0,
-    0,
-    23,
     17,
-    18,
+    17,
+    16,
+    13,
+    15,
+    0,
     12,
-    10
+    16,
+    13,
+    14,
+    7,
+    11
    ],
-   "trends_at": "2026-12-06 04:27 UTC",
+   "trends_at": "2026-12-08 17:17 UTC",
    "rising": [
     {
      "query": "nail snail baby nail trimmer",
@@ -3066,18 +3066,18 @@
    "youtube_status": "LIVE",
    "trends_status": "LIVE",
    "market": {
-    "score": 80,
-    "video_score": 75,
+    "score": 83,
+    "video_score": 80,
     "trend_score": 100,
     "crowding": "media",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 66K vistas (el mayor, 9.3M)",
+     "Shorts: los 10 más vistos tienen una mediana de 97K vistas (el mayor, 9.5M)",
      "Competencia media: 2 Shorts pasan el millón de vistas",
      "Google (EE. UU.): sube +44% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-12-06 14:46:33 UTC",
+   "measured_at": "2026-12-08 17:18:07 UTC",
    "trends": {
     "momentum_pct": 44.3,
     "low_volume": false,
@@ -3112,7 +3112,7 @@
     20,
     22
    ],
-   "trends_at": "2026-12-06 14:46:32 UTC",
+   "trends_at": "2026-12-06 14:46 UTC",
    "rising": [
     {
      "query": "lcd panel colorful writing tablet",
@@ -3142,35 +3142,35 @@
    "rising_at": "2026-12-06 14:46:33 UTC",
    "youtube": {
     "keyword": "lcd writing tablet kids",
-    "shorts_found": 10,
-    "median_views_top10": 66000,
-    "max_views": 9300000,
+    "shorts_found": 9,
+    "median_views_top10": 97000,
+    "max_views": 9500000,
     "over_100k": 4,
     "over_1m": 2,
     "top": [
      {
       "title": "20-Inch LCD Drawing Tablet! ✏️ Labubu Drawing – What Should I Draw Next? Comment",
-      "views": 9300000,
+      "views": 9500000,
       "url": "https://www.youtube.com/shorts/jwuXgon5F9E"
      },
      {
       "title": "LCD Panel Writing 🖍️Tablet Unboxing Testing 🔥",
-      "views": 1400000,
+      "views": 1500000,
       "url": "https://www.youtube.com/shorts/P2AG63NeqAA"
      },
      {
       "title": "Amazing LCD Writing Tablet📳🤩✨ #funny #sprunki",
-      "views": 764000,
+      "views": 765000,
       "url": "https://www.youtube.com/shorts/ozY7DJzogYQ"
      },
      {
       "title": "Unboxing LCD Writing Tablet 🤪",
-      "views": 375000,
+      "views": 376000,
       "url": "https://www.youtube.com/shorts/lHyJrk6kgF8"
      },
      {
       "title": "Kids LCD Writing Tablet 🐷 | Yellow Pig Drawing Pad with Stylus Pen",
-      "views": 92000,
+      "views": 97000,
       "url": "https://www.youtube.com/shorts/X8BbipwaMs4"
      }
     ],
@@ -3180,26 +3180,21 @@
   "solar-garden-lights": {
    "youtube": {
     "keyword": "solar garden lights",
-    "shorts_found": 36,
-    "median_views_top10": 335000,
-    "max_views": 1300000,
-    "over_100k": 12,
+    "shorts_found": 37,
+    "median_views_top10": 282000,
+    "max_views": 2500000,
+    "over_100k": 11,
     "over_1m": 2,
     "top": [
      {
-      "title": "Best Portable Solar LED Camping Light & Waterproof Emergency Hanging Bulb! ☀️💡 #shorts #light",
-      "views": 1300000,
-      "url": "https://www.youtube.com/shorts/PppOaW4rI8Y"
+      "title": "Viral solar lights from Meesho #solarlight #viralfinds #meeshohaul #shortsindia #shorts",
+      "views": 2500000,
+      "url": "https://www.youtube.com/shorts/tbv-J6axspk"
      },
      {
       "title": "Product Link in Bio ( 414 ) ▶️ Solar-Powered Floating Jellyfish Garden Lights⁠",
       "views": 1100000,
       "url": "https://www.youtube.com/shorts/HcWUfkm2BBM"
-     },
-     {
-      "title": "☀️🌌💡 Solar Interaction Wall Lamp Unboxing | xf-8818 | bk-888 | Outdoor Solar Light #shorts",
-      "views": 677000,
-      "url": "https://www.youtube.com/shorts/01PrJvPg0bQ"
      },
      {
       "title": "Best Outdoor Solar String Lights for Your Backyard #shorts",
@@ -3208,8 +3203,13 @@
      },
      {
       "title": "Unbelievable! See What These Solar Ground Lights Can Do!",
-      "views": 350000,
+      "views": 351000,
       "url": "https://www.youtube.com/shorts/Bff61Is_TPA"
+     },
+     {
+      "title": "Amazon Solar Lights for Your Backyard Deck Patio Garden! #amazonstyle",
+      "views": 321000,
+      "url": "https://www.youtube.com/shorts/yy6Czrz9sTk"
      }
     ],
     "status": "LIVE"
@@ -3217,63 +3217,63 @@
    "youtube_status": "LIVE",
    "trends_status": "LIVE",
    "market": {
-    "score": 85,
-    "video_score": 93,
-    "trend_score": 85,
+    "score": 90,
+    "video_score": 91,
+    "trend_score": 100,
     "crowding": "media",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 335K vistas (el mayor, 1.3M)",
+     "Shorts: los 10 más vistos tienen una mediana de 282K vistas (el mayor, 2.5M)",
      "Competencia media: 2 Shorts pasan el millón de vistas",
-     "Google (EE. UU.): sube +24% en las últimas 4 semanas vs las 12 anteriores"
+     "Google (EE. UU.): sube +27% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-12-06 14:46:33 UTC",
+   "measured_at": "2026-12-08 17:18:07 UTC",
    "trends": {
-    "momentum_pct": 24.1,
+    "momentum_pct": 26.7,
     "low_volume": false,
     "peak_ratio": 0.5,
     "mean_recent": 50.2
    },
    "trends_series": [
-    84,
-    74,
+    83,
     77,
-    49,
+    78,
+    51,
     42,
     39,
     39,
-    38,
+    37,
+    40,
     38,
     37,
+    38,
     37,
+    42,
     39,
-    38,
+    41,
+    39,
+    42,
+    40,
+    37,
+    40,
     44,
-    38,
-    41,
-    37,
-    46,
-    41,
-    37,
     45,
-    43,
-    49,
-    46,
-    53,
-    53
+    50,
+    52,
+    54
    ],
-   "trends_at": "2026-12-06 04:27 UTC",
+   "trends_at": "2026-12-08 17:17 UTC",
    "rising": [],
    "rising_at": "2026-11-10 13:51:37 UTC"
   },
   "camping-lantern": {
    "youtube": {
     "keyword": "rechargeable camping lantern",
-    "shorts_found": 38,
-    "median_views_top10": 51000,
+    "shorts_found": 36,
+    "median_views_top10": 59500,
     "max_views": 1300000,
-    "over_100k": 2,
+    "over_100k": 3,
     "over_1m": 1,
     "top": [
      {
@@ -3282,77 +3282,77 @@
       "url": "https://www.youtube.com/shorts/PppOaW4rI8Y"
      },
      {
+      "title": "Rechargeable Portable Lantern | Long Battery + Dimming #PortableLantern #UsefulGadgets #shorts",
+      "views": 626000,
+      "url": "https://www.youtube.com/shorts/B1yWBsFIIm0"
+     },
+     {
       "title": "🤯 2-in-1 Solar Lantern + Torch! Amazing Gadget! | Led Light 🔥 |",
-      "views": 167000,
+      "views": 170000,
       "url": "https://www.youtube.com/shorts/NYXtninvYRc"
      },
      {
       "title": "Solar Rechargeable Led Camping Lantern Light | Camping Lantern #shorts",
-      "views": 87000,
+      "views": 88000,
       "url": "https://www.youtube.com/shorts/Al7xj5KgraU"
      },
      {
       "title": "Refillable Gas Camping Light | Outdoor Lantern #shorts #lantern #gaslight",
-      "views": 69000,
+      "views": 70000,
       "url": "https://www.youtube.com/shorts/TYYkdOo9w24"
-     },
-     {
-      "title": "Classic Bushcraft Lantern #shorts",
-      "views": 68000,
-      "url": "https://www.youtube.com/shorts/Zy8Z3GydtNc"
      }
     ],
     "status": "LIVE"
    },
    "youtube_status": "LIVE",
    "trends": {
-    "momentum_pct": 21.0,
+    "momentum_pct": 25.4,
     "low_volume": false,
-    "peak_ratio": 0.24,
-    "mean_recent": 24.0
+    "peak_ratio": 0.26,
+    "mean_recent": 25.5
    },
    "trends_series": [
-    73,
-    91,
-    80,
-    73,
-    42,
-    38,
-    19,
-    21,
+    92,
+    81,
+    75,
+    44,
+    39,
+    20,
     22,
-    21,
+    22,
+    22,
     20,
-    19,
-    19,
-    23,
-    16,
-    17,
-    20,
-    19,
     21,
     18,
-    23,
-    23,
-    20,
+    21,
+    18,
+    17,
     24,
-    28,
-    24
+    20,
+    23,
+    15,
+    24,
+    22,
+    21,
+    24,
+    31,
+    27,
+    20
    ],
    "trends_status": "LIVE",
-   "trends_at": "2026-12-04 19:58 UTC",
+   "trends_at": "2026-12-08 17:18:13 UTC",
    "rising": [
     {
      "query": "led camping lantern",
-     "growth": "+170%"
-    },
-    {
-     "query": "rechargeable camping lantern",
-     "growth": "+130%"
+     "growth": "+160%"
     },
     {
      "query": "kids camping lantern",
-     "growth": "+100%"
+     "growth": "+150%"
+    },
+    {
+     "query": "rechargeable camping lantern",
+     "growth": "+150%"
     },
     {
      "query": "lantern for camping",
@@ -3367,28 +3367,28 @@
      "growth": "+40%"
     }
    ],
-   "rising_at": "2026-12-04 19:58:43 UTC",
+   "rising_at": "2026-12-08 17:18:15 UTC",
    "market": {
-    "score": 78,
-    "video_score": 73,
-    "trend_score": 85,
+    "score": 84,
+    "video_score": 74,
+    "trend_score": 100,
     "crowding": "baja",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 51K vistas (el mayor, 1.3M)",
+     "Shorts: los 10 más vistos tienen una mediana de 60K vistas (el mayor, 1.3M)",
      "Competencia baja: casi nadie pasa el millón de vistas todavía",
-     "Google (EE. UU.): sube +21% en las últimas 4 semanas vs las 12 anteriores"
+     "Google (EE. UU.): sube +25% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-12-06 14:46:37 UTC"
+   "measured_at": "2026-12-08 17:18:15 UTC"
   },
   "electric-lint-remover": {
    "youtube": {
     "keyword": "fabric shaver lint remover",
-    "shorts_found": 45,
-    "median_views_top10": 43500,
+    "shorts_found": 38,
+    "median_views_top10": 49000,
     "max_views": 5200000,
-    "over_100k": 2,
+    "over_100k": 3,
     "over_1m": 1,
     "top": [
      {
@@ -3397,65 +3397,65 @@
       "url": "https://www.youtube.com/shorts/m0xqKXx3Ywg"
      },
      {
+      "title": "Clothes Lint Remover Gadget! #shorts #unboxing",
+      "views": 615000,
+      "url": "https://www.youtube.com/shorts/BHXnzpKhlhs"
+     },
+     {
       "title": "Revamp Your Clothes: Fabric Shaver Hack! #fabricshaver #lintremover",
-      "views": 239000,
+      "views": 243000,
       "url": "https://www.youtube.com/shorts/INmi6I7-WMQ"
      },
      {
-      "title": "Remove Lint easily from your woollen Clothing | Fabric Shaver for Woollen clothes | waysheblushes",
-      "views": 86000,
-      "url": "https://www.youtube.com/shorts/rKCKZrMY1Ik"
+      "title": "most viral electric woolen lint remover😍viral#trending #shorts #fyp",
+      "views": 71000,
+      "url": "https://www.youtube.com/shorts/K8diKjmimUY"
      },
      {
       "title": "How to Use a Rechargeable Fabric Shaver👕 #Shorts #LintRemover #AmazonFinds #CleaningHack #GadgetDemo",
-      "views": 50000,
+      "views": 51000,
       "url": "https://www.youtube.com/shorts/3nhqBT-ky0o"
-     },
-     {
-      "title": "Essential Gadget: Fabric Shaver & Lint Remover for Clothes & Furniture",
-      "views": 47000,
-      "url": "https://www.youtube.com/shorts/QC5Dj1v4Fqw"
      }
     ],
     "status": "LIVE"
    },
    "youtube_status": "LIVE",
    "trends": {
-    "momentum_pct": 41.5,
+    "momentum_pct": 40.8,
     "low_volume": false,
     "peak_ratio": 0.23,
-    "mean_recent": 22.8
+    "mean_recent": 23.0
    },
    "trends_series": [
-    48,
+    47,
     42,
-    41,
-    24,
-    17,
-    16,
-    14,
+    40,
+    25,
+    18,
+    13,
+    12,
     13,
     11,
     14,
-    13,
-    13,
-    14,
-    14,
-    13,
-    23,
     17,
-    15,
-    20,
-    17,
-    18,
+    14,
     16,
-    21,
+    15,
+    13,
+    22,
+    13,
+    15,
+    17,
+    17,
+    19,
+    18,
+    20,
     24,
-    23,
+    25,
     23
    ],
    "trends_status": "LIVE",
-   "trends_at": "2026-12-06 04:27 UTC",
+   "trends_at": "2026-12-08 17:17 UTC",
    "rising": [
     {
      "query": "portable lint remover",
@@ -3485,17 +3485,17 @@
    "rising_at": "2026-11-03 13:05:36 UTC",
    "market": {
     "score": 83,
-    "video_score": 71,
+    "video_score": 72,
     "trend_score": 100,
     "crowding": "baja",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 44K vistas (el mayor, 5.2M)",
+     "Shorts: los 10 más vistos tienen una mediana de 49K vistas (el mayor, 5.2M)",
      "Competencia baja: casi nadie pasa el millón de vistas todavía",
-     "Google (EE. UU.): sube +42% en las últimas 4 semanas vs las 12 anteriores"
+     "Google (EE. UU.): sube +41% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-12-06 14:46:37 UTC"
+   "measured_at": "2026-12-08 17:18:15 UTC"
   }
  }
 }
