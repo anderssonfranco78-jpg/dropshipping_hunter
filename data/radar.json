@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09 02:58:19 UTC",
+ "updated_at": "2026-12-09 19:31:54 UTC",
  "ideas": {
   "cat-water-fountain": {
    "youtube": {
@@ -222,8 +222,8 @@
   "lick-mat": {
    "youtube": {
     "keyword": "dog lick mat",
-    "shorts_found": 28,
-    "median_views_top10": 20000,
+    "shorts_found": 32,
+    "median_views_top10": 30000,
     "max_views": 20000000,
     "over_100k": 2,
     "over_1m": 1,
@@ -235,8 +235,13 @@
      },
      {
       "title": "*ASMR* PUPPY LICK MAT! #asmr #restock #dog #petproducts #amazonstorefront",
-      "views": 444000,
+      "views": 445000,
       "url": "https://www.youtube.com/shorts/MYuszDwVx7A"
+     },
+     {
+      "title": "Slow Feeder + Lick Mat: The Secret to a Calm, Happy pet #slowfeeder #catlick #bestpetsupplies #cat",
+      "views": 61000,
+      "url": "https://www.youtube.com/shorts/yiBwNShMNRQ"
      },
      {
       "title": "Lick Mats For Your Dog",
@@ -247,11 +252,6 @@
       "title": "How to use a Lickmat (the right way)",
       "views": 34000,
       "url": "https://www.youtube.com/shorts/1rm4J3cMB_I"
-     },
-     {
-      "title": "Lick mat for my puppy 🤎🐶 #puppy #dogtreats #dogparents #lickmat",
-      "views": 21000,
-      "url": "https://www.youtube.com/shorts/xjBhfVQ1Km0"
      }
     ],
     "status": "LIVE"
@@ -293,18 +293,18 @@
    ],
    "trends_status": "LIVE",
    "market": {
-    "score": 64,
-    "video_score": 63,
+    "score": 66,
+    "video_score": 67,
     "trend_score": 65,
     "crowding": "baja",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 20K vistas (el mayor, 20M)",
+     "Shorts: los 10 más vistos tienen una mediana de 30K vistas (el mayor, 20M)",
      "Competencia baja: casi nadie pasa el millón de vistas todavía",
      "Google (EE. UU.): estable -4% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-12-07 04:49:21 UTC",
+   "measured_at": "2026-12-09 19:31:50 UTC",
    "trends_at": "2026-12-05 14:47 UTC",
    "rising": [
     {
@@ -326,35 +326,35 @@
    "youtube": {
     "keyword": "automatic laser cat toy",
     "shorts_found": 29,
-    "median_views_top10": 26000,
-    "max_views": 21000000,
-    "over_100k": 4,
+    "median_views_top10": 170000,
+    "max_views": 22000000,
+    "over_100k": 6,
     "over_1m": 2,
     "top": [
      {
       "title": "The best cat toy | interactive cat laser toy 😹🐭",
-      "views": 21000000,
+      "views": 22000000,
       "url": "https://www.youtube.com/shorts/HDtMFiuLKmY"
      },
      {
       "title": "The best cat toy | interactive cat laser toy 😹🐭",
-      "views": 4100000,
+      "views": 4400000,
       "url": "https://www.youtube.com/shorts/0_EF_HP5HTU"
      },
      {
+      "title": "Comment \"CAT\" for more info 🐱👇#cattoy #catmom #indoorcat #catorange #usa",
+      "views": 967000,
+      "url": "https://www.youtube.com/shorts/3daYakI01CI"
+     },
+     {
       "title": "Comment \"ADD\" for the ultimate indoor cat laser toy! #Shorts #Cats #Pets #Gadgets",
-      "views": 592000,
+      "views": 757000,
       "url": "https://www.youtube.com/shorts/j4p9Icsn18Y"
      },
      {
       "title": "The best cat toy | interactive cat laser toy 😹🐭",
-      "views": 213000,
+      "views": 215000,
       "url": "https://www.youtube.com/shorts/JYYnj8VQJLQ"
-     },
-     {
-      "title": "Cat Laser Mouse Projector Toy 🐭🔴 Cats Go Crazy for This! #shorts",
-      "views": 27000,
-      "url": "https://www.youtube.com/shorts/dXi8Oi6uL-U"
      }
     ],
     "status": "LIVE"
@@ -396,18 +396,18 @@
    ],
    "trends_status": "LIVE",
    "market": {
-    "score": 74,
-    "video_score": 65,
+    "score": 87,
+    "video_score": 86,
     "trend_score": 100,
     "crowding": "media",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 26K vistas (el mayor, 21M)",
+     "Shorts: los 10 más vistos tienen una mediana de 170K vistas (el mayor, 22M)",
      "Competencia media: 2 Shorts pasan el millón de vistas",
      "Google (EE. UU.): sube +48% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-12-07 04:49:24 UTC",
+   "measured_at": "2026-12-09 19:31:54 UTC",
    "trends_at": "2026-12-05 14:47 UTC",
    "rising": [
     {
@@ -440,10 +440,10 @@
   "pet-hair-roller": {
    "youtube": {
     "keyword": "pet hair remover roller",
-    "shorts_found": 35,
-    "median_views_top10": 172500,
+    "shorts_found": 36,
+    "median_views_top10": 115500,
     "max_views": 389000000,
-    "over_100k": 7,
+    "over_100k": 5,
     "over_1m": 1,
     "top": [
      {
@@ -452,13 +452,13 @@
       "url": "https://www.youtube.com/shorts/sdNKcmKzcko"
      },
      {
-      "title": "Genius Tool For Removing Pet Hair! #shorts",
-      "views": 610000,
-      "url": "https://www.youtube.com/shorts/I7lfXDHI8rA"
+      "title": "🐾 Tired of pet hair everywhere? Meet the ultimate pet hair removal brush!",
+      "views": 370000,
+      "url": "https://www.youtube.com/shorts/4_Lne4sQ2Q8"
      },
      {
       "title": "IKEA Lint Roller #ikea #cleanreview",
-      "views": 322000,
+      "views": 325000,
       "url": "https://www.youtube.com/shorts/LvVW2dKQ1XQ"
      },
      {
@@ -468,7 +468,7 @@
      },
      {
       "title": "Testing the world’s most popular fur removing product! #bestpetsupplies #amazonfinds",
-      "views": 187000,
+      "views": 188000,
       "url": "https://www.youtube.com/shorts/7nCh3gGMlcg"
      }
     ],
@@ -511,18 +511,18 @@
    ],
    "trends_status": "LIVE",
    "market": {
-    "score": 78,
-    "video_score": 86,
+    "score": 75,
+    "video_score": 82,
     "trend_score": 65,
     "crowding": "baja",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 172K vistas (el mayor, 389M)",
+     "Shorts: los 10 más vistos tienen una mediana de 116K vistas (el mayor, 389M)",
      "Competencia baja: casi nadie pasa el millón de vistas todavía",
      "Google (EE. UU.): estable +0% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-12-07 04:49:11 UTC",
+   "measured_at": "2026-12-09 19:31:44 UTC",
    "trends_at": "2026-12-05 04:52 UTC",
    "rising": [
     {
@@ -555,10 +555,10 @@
   "spin-scrubber": {
    "youtube": {
     "keyword": "electric spin scrubber",
-    "shorts_found": 44,
-    "median_views_top10": 502000,
+    "shorts_found": 42,
+    "median_views_top10": 266500,
     "max_views": 2400000,
-    "over_100k": 7,
+    "over_100k": 6,
     "over_1m": 3,
     "top": [
      {
@@ -578,13 +578,13 @@
      },
      {
       "title": "Home Cleaning Hacks | Easy Home Cleaning Tools | Agaro Spin Scrubber 🥳 #homefinds #finds #flipkart",
-      "views": 901000,
+      "views": 907000,
       "url": "https://www.youtube.com/shorts/_tBx4F-4DBg"
      },
      {
-      "title": "AGARO Royal Electric Spin Scrubber,Cleaning Brush Scrubber for Home, 350RPM Mins 8 Replaceable Brush",
-      "views": 589000,
-      "url": "https://www.youtube.com/shorts/NI4Sm6_dFzE"
+      "title": "Electric Spin Scrubber AMAZON FINDS",
+      "views": 416000,
+      "url": "https://www.youtube.com/shorts/1wNm9y-8-7A"
      }
     ],
     "status": "LIVE"
@@ -626,18 +626,18 @@
    ],
    "trends_status": "LIVE",
    "market": {
-    "score": 80,
-    "video_score": 98,
+    "score": 76,
+    "video_score": 91,
     "trend_score": 65,
     "crowding": "media",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 502K vistas (el mayor, 2.4M)",
+     "Shorts: los 10 más vistos tienen una mediana de 266K vistas (el mayor, 2.4M)",
      "Competencia media: 3 Shorts pasan el millón de vistas",
      "Google (EE. UU.): estable +3% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-12-07 04:49:17 UTC",
+   "measured_at": "2026-12-09 19:31:48 UTC",
    "trends_at": "2026-12-07 04:49:16 UTC",
    "rising": [
     {
@@ -1570,21 +1570,16 @@
   "ice-roller": {
    "youtube": {
     "keyword": "ice roller face",
-    "shorts_found": 40,
-    "median_views_top10": 838000,
+    "shorts_found": 38,
+    "median_views_top10": 888500,
     "max_views": 16000000,
-    "over_100k": 11,
+    "over_100k": 10,
     "over_1m": 5,
     "top": [
      {
       "title": "Best skincare hacks for bright & glowing skin✨*Ice Rollers*#skincare #homeremedies #glowingskin#tips",
       "views": 16000000,
       "url": "https://www.youtube.com/shorts/nX6DXcLlDKY"
-     },
-     {
-      "title": "❄️ Aloe Vera Ice Cubes for Pimples & Acne #skincare #shorts #youtubeshorts",
-      "views": 4700000,
-      "url": "https://www.youtube.com/shorts/izz_xMm9V9c"
      },
      {
       "title": "Cucumber ice facials = skincare magic! Try blending 🥒 in your next Contour Cube ice facial!",
@@ -1598,8 +1593,13 @@
      },
      {
       "title": "🥺 The only skincare I can afford right now 😭✨ #iceroller #ice #icebowl #morningroutine #ytshorts #fs",
-      "views": 1200000,
+      "views": 1300000,
       "url": "https://www.youtube.com/shorts/e12UcuLk_XQ"
+     },
+     {
+      "title": "How to use Ice Roller on face || Ice roller for glowing skin✨ || Cucumber ice facial 🥒",
+      "views": 1300000,
+      "url": "https://www.youtube.com/shorts/G8HEuFZAMYc"
      }
     ],
     "status": "LIVE"
@@ -1613,12 +1613,12 @@
     "crowding": "alta",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 838K vistas (el mayor, 16M)",
+     "Shorts: los 10 más vistos tienen una mediana de 888K vistas (el mayor, 16M)",
      "Competencia alta: 5 Shorts pasan el millón de vistas",
      "Google (EE. UU.): sube +56% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-12-06 23:41:53 UTC",
+   "measured_at": "2026-12-09 19:31:37 UTC",
    "trends": {
     "momentum_pct": 55.8,
     "low_volume": false,
@@ -1685,21 +1685,16 @@
   "posture-corrector": {
    "youtube": {
     "keyword": "posture corrector",
-    "shorts_found": 29,
-    "median_views_top10": 635000,
+    "shorts_found": 28,
+    "median_views_top10": 636000,
     "max_views": 90000000,
-    "over_100k": 11,
+    "over_100k": 10,
     "over_1m": 4,
     "top": [
      {
       "title": "Posture corrector",
       "views": 90000000,
       "url": "https://www.youtube.com/shorts/U4__0IRP31s"
-     },
-     {
-      "title": "To keep my back straight, We made this...",
-      "views": 5100000,
-      "url": "https://www.youtube.com/shorts/jzx-yRPjSUU"
      },
      {
       "title": "Adjustable Back Posture Corrector Slouching Relieve Pain Belt for Women Men #correctposture",
@@ -1712,8 +1707,13 @@
       "url": "https://www.youtube.com/shorts/WafjXjYEyn4"
      },
      {
+      "title": "How To Wear MyBackPal Posture Corrector 2.0 #posturebrace #posturecorrection #backbrace",
+      "views": 1300000,
+      "url": "https://www.youtube.com/shorts/7aqUn_6EYlw"
+     },
+     {
       "title": "How to use the posture corrector #brace #posture #back #shoulders",
-      "views": 750000,
+      "views": 752000,
       "url": "https://www.youtube.com/shorts/y6WesM5-1jc"
      }
     ],
@@ -1728,12 +1728,12 @@
     "crowding": "alta",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 635K vistas (el mayor, 90M)",
+     "Shorts: los 10 más vistos tienen una mediana de 636K vistas (el mayor, 90M)",
      "Competencia alta: 4 Shorts pasan el millón de vistas",
      "Google (EE. UU.): estable -6% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-12-06 23:41:56 UTC",
+   "measured_at": "2026-12-09 19:31:41 UTC",
    "trends": {
     "momentum_pct": -6.0,
     "low_volume": false,
