@@ -1,8 +1,8 @@
 ---
 title: "Dossier Oficial de Productos Ganadores Validados"
 source: "dropshipping_hunter"
-date: "2026-12-09"
-generated_at: "2026-12-10T00:48:36.256454+00:00"
+date: "2026-12-10"
+generated_at: "2026-12-10T11:44:11.445814+00:00"
 evaluation_engine_version: "1.0.0"
 audit_standard: "Antigravity 7 Golden Rules"
 scoring_threshold_approval: 80
@@ -38,7 +38,7 @@ products:
 # DOSSIER OFICIAL: PRODUCTOS GANADORES VALIDADOS (2026)
 
 > **Estándar de Evaluación**: Filtro de Acero de las 7 Reglas de Oro de Antigravity  
-> **Fecha de Generación**: 2026-12-09 | **Entorno**: 100% Programático & Headless  
+> **Fecha de Generación**: 2026-12-10 | **Entorno**: 100% Programático & Headless  
 > **Candidatos Analizados**: 9 | **Ganadores Aprobados**: 5  
 > **Markup Promedio**: 3.57x | **Margen Neto Promedio**: 65.7%
 
@@ -301,7 +301,7 @@ A continuación se detallan los 4 guiones técnicos segundo a segundo bajo la pa
 
 **Categoría / Nicho**: Baby Care & Parenting  
 **ID de Referencia**: `babyhalo-pro`  
-**Puntuación Compuesta**: **80.0 / 100** | **Estado**: `🏆 WINNER`  
+**Puntuación Compuesta**: **90.0 / 100** | **Estado**: `🏆 WINNER`  
 **Descripción**: Whisper-quiet 3-speed USB rechargeable baby nail trimmer with soft cushioned grinding pads and built-in front night LED light for pinch-free newborn, infant, toddler, and adult nail care.
 
 #### Ficha Técnica y Desglose Financiero
