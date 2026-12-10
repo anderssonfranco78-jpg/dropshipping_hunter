@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09 19:31:54 UTC",
+ "updated_at": "2026-12-10 00:48:33 UTC",
  "ideas": {
   "cat-water-fountain": {
    "youtube": {
@@ -2577,198 +2577,82 @@
     ],
     "status": "LIVE"
    },
-   "youtube_status": "LIVE",
+   "youtube_status": "NO_LIVE_DATA",
    "trends_status": "LIVE",
    "market": {
-    "score": 79,
-    "video_score": 100,
+    "score": 85,
+    "video_score": null,
     "trend_score": 85,
-    "crowding": "alta",
-    "partial": false,
+    "crowding": null,
+    "partial": true,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 762K vistas (el mayor, 2.3M)",
-     "Competencia alta: 4 Shorts pasan el millón de vistas",
-     "Google (EE. UU.): sube +19% en las últimas 4 semanas vs las 12 anteriores"
+     "Shorts: sin datos en vivo en esta corrida",
+     "Google (EE. UU.): sube +21% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-12-08 05:50:57 UTC",
+   "measured_at": "2026-12-10 00:48:05 UTC",
    "trends": {
-    "momentum_pct": 18.7,
+    "momentum_pct": 21.3,
     "low_volume": false,
-    "peak_ratio": 0.13,
-    "mean_recent": 13.2
+    "peak_ratio": 0.36,
+    "mean_recent": 36.0
    },
    "trends_series": [
-    79,
-    74,
-    77,
-    24,
-    21,
-    10,
-    10,
-    10,
-    9,
-    9,
-    10,
-    10,
-    11,
-    12,
-    10,
-    13,
-    12,
-    11,
-    11,
-    12,
-    10,
-    12,
-    11,
-    13,
-    15,
-    14
-   ],
-   "trends_at": "2026-12-06 04:28:13 UTC",
-   "rising": [
-    {
-     "query": "xiaomi ultrathin magnetic power bank 5000",
-     "growth": "Breakout"
-    },
-    {
-     "query": "anker maggo 2 pro magnetic power bank",
-     "growth": "Breakout"
-    },
-    {
-     "query": "xiaomi ultrathin magnetic power bank 5000 15w",
-     "growth": "Breakout"
-    },
-    {
-     "query": "ridge power bank",
-     "growth": "+110%"
-    },
-    {
-     "query": "ridge magnetic power bank",
-     "growth": "+110%"
-    },
-    {
-     "query": "belkin magnetic wireless power bank",
-     "growth": "+80%"
-    }
-   ],
-   "rising_at": "2026-12-06 04:28:16 UTC"
-  },
-  "sunset-lamp": {
-   "youtube": {
-    "keyword": "sunset lamp",
-    "shorts_found": 39,
-    "median_views_top10": 370500,
-    "max_views": 1000000,
-    "over_100k": 13,
-    "over_1m": 1,
-    "top": [
-     {
-      "title": "Amazon finds - sunset lamp",
-      "views": 1000000,
-      "url": "https://www.youtube.com/shorts/0tOLg5smoZ8"
-     },
-     {
-      "title": "Viral Sunset Lamp ✨ #viral #sunsetlamp #meesho #ashortaday #sgorts",
-      "views": 997000,
-      "url": "https://www.youtube.com/shorts/hkXUawTNjTo"
-     },
-     {
-      "title": "aesthetic 😭🤌🏻 #shorts #sunsetlamp",
-      "views": 819000,
-      "url": "https://www.youtube.com/shorts/gtmhtOjbFBg"
-     },
-     {
-      "title": "Viral Sunset Lamp | Amazon Finds | Unboxing #amazon #amazonfinds #sunsetlamp #shorts",
-      "views": 549000,
-      "url": "https://www.youtube.com/shorts/2UeqENAoNQw"
-     },
-     {
-      "title": "Sunset Lamp!☀️ | Meesho Finds | #sunsetlamp #meesho #aesthetic #sunset #viralvideo #shorts #foryou",
-      "views": 496000,
-      "url": "https://www.youtube.com/shorts/KrKBaNSRGEU"
-     }
-    ],
-    "status": "LIVE"
-   },
-   "youtube_status": "LIVE",
-   "trends_status": "LIVE",
-   "market": {
-    "score": 90,
-    "video_score": 94,
-    "trend_score": 85,
-    "crowding": "baja",
-    "partial": false,
-    "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 370K vistas (el mayor, 1M)",
-     "Competencia baja: casi nadie pasa el millón de vistas todavía",
-     "Google (EE. UU.): sube +20% en las últimas 4 semanas vs las 12 anteriores"
-    ]
-   },
-   "measured_at": "2026-12-08 05:51:00 UTC",
-   "trends": {
-    "momentum_pct": 20.3,
-    "low_volume": false,
-    "peak_ratio": 0.34,
-    "mean_recent": 34.5
-   },
-   "trends_series": [
-    52,
-    48,
+    51,
+    49,
     46,
-    38,
-    25,
-    27,
+    37,
+    26,
+    28,
     23,
+    24,
+    26,
+    36,
+    43,
+    41,
+    32,
+    37,
+    25,
+    22,
+    23,
+    24,
     26,
     27,
-    35,
-    41,
-    40,
+    25,
+    31,
+    36,
     32,
-    35,
-    28,
-    22,
-    19,
-    24,
-    25,
-    24,
-    25,
-    29,
-    33,
-    30,
-    38,
-    37
+    37,
+    39
    ],
-   "trends_at": "2026-12-06 04:28:22 UTC",
+   "trends_at": "2026-12-10 00:48:04 UTC",
    "rising": [
-    {
-     "query": "what time is sunset in la",
-     "growth": "Breakout"
-    },
     {
      "query": "bauhaus sunset pendant lamp",
      "growth": "Breakout"
     },
     {
      "query": "urban shop sunset lamp",
-     "growth": "+450%"
-    },
-    {
-     "query": "golden hour sunset lamp",
-     "growth": "+200%"
+     "growth": "+400%"
     },
     {
      "query": "led sunset lamp",
      "growth": "+190%"
     },
     {
+     "query": "sunset projector lamp",
+     "growth": "+120%"
+    },
+    {
      "query": "room 2 room sunset lamp",
-     "growth": "+190%"
+     "growth": "+120%"
+    },
+    {
+     "query": "sunset floor lamp",
+     "growth": "+70%"
     }
    ],
-   "rising_at": "2026-11-13 21:00:18 UTC"
+   "rising_at": "2026-12-10 00:48:05 UTC"
   },
   "galaxy-projector": {
    "youtube": {
@@ -2807,61 +2691,56 @@
     ],
     "status": "LIVE"
    },
-   "youtube_status": "LIVE",
+   "youtube_status": "NO_LIVE_DATA",
    "trends_status": "LIVE",
    "market": {
-    "score": 85,
-    "video_score": 100,
+    "score": 100,
+    "video_score": null,
     "trend_score": 100,
-    "crowding": "alta",
-    "partial": false,
+    "crowding": null,
+    "partial": true,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 2.5M vistas (el mayor, 12M)",
-     "Competencia alta: 7 Shorts pasan el millón de vistas",
-     "Google (EE. UU.): sube +28% en las últimas 4 semanas vs las 12 anteriores"
+     "Shorts: sin datos en vivo en esta corrida",
+     "Google (EE. UU.): sube +35% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-12-08 05:51:04 UTC",
+   "measured_at": "2026-12-10 00:48:14 UTC",
    "trends": {
-    "momentum_pct": 28.2,
+    "momentum_pct": 35.4,
     "low_volume": false,
-    "peak_ratio": 0.27,
-    "mean_recent": 27.2
+    "peak_ratio": 0.29,
+    "mean_recent": 29.0
    },
    "trends_series": [
+    89,
     91,
-    92,
     87,
-    37,
-    35,
+    36,
+    36,
     26,
     20,
     19,
     31,
     21,
-    22,
-    20,
-    22,
     23,
-    18,
+    23,
+    23,
+    23,
+    17,
     27,
-    22,
+    21,
     23,
     22,
-    18,
-    18,
-    20,
-    24,
-    26,
-    29,
-    30
+    19,
+    17,
+    19,
+    23,
+    27,
+    33,
+    33
    ],
-   "trends_at": "2026-12-06 04:28:27 UTC",
+   "trends_at": "2026-12-10 00:48:11 UTC",
    "rising": [
-    {
-     "query": "samsung galaxy s26",
-     "growth": "Breakout"
-    },
     {
      "query": "galaxy s26 ultra",
      "growth": "Breakout"
@@ -2871,19 +2750,23 @@
      "growth": "Breakout"
     },
     {
-     "query": "2-in-1 galaxy projector night light",
+     "query": "2 in 1 galaxy projector night light",
      "growth": "Breakout"
     },
     {
-     "query": "samsung galaxy watch8",
+     "query": "comauo ocean & galaxy projector",
      "growth": "Breakout"
     },
     {
-     "query": "samsung galaxy s25 fe",
+     "query": "samsung galaxy tab s10 fe",
+     "growth": "Breakout"
+    },
+    {
+     "query": "samsung galaxy watch8 classic",
      "growth": "Breakout"
     }
    ],
-   "rising_at": "2026-11-13 21:00:25 UTC"
+   "rising_at": "2026-12-10 00:48:14 UTC"
   },
   "sleep-headband": {
    "youtube": {
@@ -2922,56 +2805,55 @@
     ],
     "status": "LIVE"
    },
-   "youtube_status": "LIVE",
+   "youtube_status": "NO_LIVE_DATA",
    "trends_status": "LIVE",
    "market": {
-    "score": 78,
-    "video_score": 64,
+    "score": 100,
+    "video_score": null,
     "trend_score": 100,
-    "crowding": "baja",
-    "partial": false,
+    "crowding": null,
+    "partial": true,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 23K vistas (el mayor, 98K)",
-     "Competencia baja: casi nadie pasa el millón de vistas todavía",
-     "Google (EE. UU.): sube +38% en las últimas 4 semanas vs las 12 anteriores"
+     "Shorts: sin datos en vivo en esta corrida",
+     "Google (EE. UU.): sube +35% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-12-08 17:18:03 UTC",
+   "measured_at": "2026-12-10 00:48:19 UTC",
    "trends": {
-    "momentum_pct": 37.6,
+    "momentum_pct": 34.7,
     "low_volume": false,
-    "peak_ratio": 0.1,
-    "mean_recent": 9.8
+    "peak_ratio": 0.11,
+    "mean_recent": 11.0
    },
    "trends_series": [
-    41,
-    33,
-    38,
-    18,
-    13,
-    9,
-    7,
-    7,
-    8,
-    8,
-    7,
-    8,
-    7,
-    7,
-    8,
-    7,
-    7,
-    8,
-    7,
-    6,
-    6,
-    7,
-    8,
-    11,
+    44,
+    36,
+    42,
+    20,
+    15,
     10,
-    10
+    8,
+    8,
+    9,
+    9,
+    8,
+    9,
+    8,
+    8,
+    9,
+    8,
+    8,
+    9,
+    8,
+    7,
+    8,
+    8,
+    9,
+    12,
+    12,
+    11
    ],
-   "trends_at": "2026-12-06 04:28 UTC",
+   "trends_at": "2026-12-10 00:48:19 UTC",
    "rising": [
     {
      "query": "bluetooth sleep headphones",
@@ -3025,56 +2907,55 @@
     ],
     "status": "LIVE"
    },
-   "youtube_status": "LIVE",
+   "youtube_status": "NO_LIVE_DATA",
    "trends_status": "LIVE",
    "market": {
-    "score": 61,
-    "video_score": 100,
-    "trend_score": 40,
-    "crowding": "alta",
+    "score": null,
+    "video_score": null,
+    "trend_score": null,
+    "crowding": null,
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 1.4M vistas (el mayor, 7M)",
-     "Competencia alta: 9 Shorts pasan el millón de vistas",
-     "Google (EE. UU.): baja -13% en las últimas 4 semanas vs las 12 anteriores"
+     "Shorts: sin datos en vivo en esta corrida",
+     "Google: casi no se busca por nombre (normal en gadgets que se descubren en video)"
     ]
    },
-   "measured_at": "2026-12-08 17:18:03 UTC",
+   "measured_at": "2026-12-10 00:48:24 UTC",
    "trends": {
-    "momentum_pct": -12.9,
-    "low_volume": false,
-    "peak_ratio": 0.11,
-    "mean_recent": 11.2
+    "momentum_pct": 234.1,
+    "low_volume": true,
+    "peak_ratio": 0.12,
+    "mean_recent": 12.2
    },
    "trends_series": [
-    73,
-    55,
-    63,
-    15,
-    21,
+    79,
+    54,
+    64,
+    16,
+    25,
     14,
     0,
-    0,
-    0,
-    16,
-    16,
-    15,
-    18,
-    0,
-    17,
-    17,
-    16,
-    13,
-    15,
-    0,
+    23,
     12,
-    16,
+    19,
     13,
-    14,
-    7,
-    11
+    0,
+    20,
+    11,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    17,
+    17,
+    5,
+    10
    ],
-   "trends_at": "2026-12-08 17:17 UTC",
+   "trends_at": "2026-12-10 00:47 UTC",
    "rising": [
     {
      "query": "nail snail baby nail trimmer",
@@ -3097,47 +2978,46 @@
     "crowding": "media",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 97K vistas (el mayor, 9.5M)",
-     "Competencia media: 2 Shorts pasan el millón de vistas",
-     "Google (EE. UU.): sube +44% en las últimas 4 semanas vs las 12 anteriores"
+     "Shorts: sin datos en vivo en esta corrida",
+     "Google (EE. UU.): sube +64% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-12-08 17:18:07 UTC",
+   "measured_at": "2026-12-10 00:48:29 UTC",
    "trends": {
-    "momentum_pct": 44.3,
+    "momentum_pct": 64.0,
     "low_volume": false,
-    "peak_ratio": 0.19,
-    "mean_recent": 19.0
+    "peak_ratio": 0.2,
+    "mean_recent": 20.5
    },
    "trends_series": [
-    42,
-    34,
-    32,
-    25,
-    19,
-    17,
-    0,
-    11,
-    24,
-    11,
-    13,
-    14,
-    15,
-    14,
-    14,
-    0,
-    15,
+    46,
+    37,
+    31,
+    26,
     18,
-    11,
-    11,
-    17,
+    21,
+    0,
+    13,
+    22,
+    0,
+    14,
+    13,
     16,
+    14,
+    12,
+    0,
+    14,
+    25,
+    11,
+    0,
     15,
+    16,
     19,
-    20,
-    22
+    19,
+    21,
+    23
    ],
-   "trends_at": "2026-12-06 14:46 UTC",
+   "trends_at": "2026-12-10 00:48:29 UTC",
    "rising": [
     {
      "query": "lcd panel colorful writing tablet",
@@ -3239,56 +3119,55 @@
     ],
     "status": "LIVE"
    },
-   "youtube_status": "LIVE",
+   "youtube_status": "NO_LIVE_DATA",
    "trends_status": "LIVE",
    "market": {
-    "score": 90,
-    "video_score": 91,
+    "score": 100,
+    "video_score": null,
     "trend_score": 100,
-    "crowding": "media",
-    "partial": false,
+    "crowding": null,
+    "partial": true,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 282K vistas (el mayor, 2.5M)",
-     "Competencia media: 2 Shorts pasan el millón de vistas",
-     "Google (EE. UU.): sube +27% en las últimas 4 semanas vs las 12 anteriores"
+     "Shorts: sin datos en vivo en esta corrida",
+     "Google (EE. UU.): sube +30% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-12-08 17:18:07 UTC",
+   "measured_at": "2026-12-10 00:48:33 UTC",
    "trends": {
-    "momentum_pct": 26.7,
+    "momentum_pct": 29.5,
     "low_volume": false,
-    "peak_ratio": 0.5,
-    "mean_recent": 50.2
+    "peak_ratio": 0.51,
+    "mean_recent": 51.2
    },
    "trends_series": [
-    83,
+    85,
     77,
-    78,
-    51,
-    42,
-    39,
-    39,
-    37,
+    75,
+    49,
+    43,
     40,
+    40,
+    36,
     38,
-    37,
-    38,
-    37,
-    42,
     39,
+    37,
+    38,
     41,
     39,
-    42,
     40,
+    41,
+    40,
+    41,
+    38,
     37,
     40,
-    44,
-    45,
-    50,
-    52,
-    54
+    43,
+    47,
+    51,
+    54,
+    53
    ],
-   "trends_at": "2026-12-08 17:17 UTC",
+   "trends_at": "2026-12-10 00:47 UTC",
    "rising": [],
    "rising_at": "2026-11-10 13:51:37 UTC"
   },

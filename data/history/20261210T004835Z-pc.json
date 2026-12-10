@@ -1,0 +1,96 @@
+{
+ "generated_at": "2026-12-10 00:48:33 UTC",
+ "source": "pc",
+ "products": {
+  "aeroforce-x3": {
+   "rank": 1,
+   "base": "LANZAR",
+   "code": "MANTENER",
+   "score": 97.0,
+   "market": 100,
+   "overall": 98,
+   "profit": 36.64,
+   "tier": "WINNER"
+  },
+  "solarfirefly-pro": {
+   "rank": 2,
+   "base": "LANZAR",
+   "code": "MANTENER",
+   "score": 90.0,
+   "market": 100,
+   "overall": 95,
+   "profit": 23.36,
+   "tier": "WINNER"
+  },
+  "steamfur-pro": {
+   "rank": 3,
+   "base": "LANZAR",
+   "code": "MANTENER",
+   "score": 90.0,
+   "market": 65,
+   "overall": 78,
+   "profit": 21.89,
+   "tier": "WINNER"
+  },
+  "prosmile-ultrasonic": {
+   "rank": 4,
+   "base": "LANZAR",
+   "code": "MANTENER",
+   "score": 80.0,
+   "market": 65,
+   "overall": 72,
+   "profit": 23.41,
+   "tier": "WINNER"
+  },
+  "luxeweave-pro": {
+   "rank": 5,
+   "base": "PROBAR",
+   "code": "MANTENER",
+   "score": 82.0,
+   "market": 100,
+   "overall": 91,
+   "profit": 22.15,
+   "tier": "CONTENDER"
+  },
+  "babyhalo-pro": {
+   "rank": 6,
+   "base": "VIGILAR",
+   "code": "MANTENER",
+   "score": 90.0,
+   "market": null,
+   "overall": null,
+   "profit": 22.49,
+   "tier": "WINNER"
+  },
+  "spinerelief-pro": {
+   "rank": 7,
+   "base": "DESCARTAR",
+   "code": "RETIRAR",
+   "score": 0.0,
+   "market": 65,
+   "overall": null,
+   "profit": 21.22,
+   "tier": "DISQUALIFIED"
+  },
+  "magneglide-pro": {
+   "rank": 8,
+   "base": "DESCARTAR",
+   "code": "RETIRAR",
+   "score": 0.0,
+   "market": 40,
+   "overall": null,
+   "profit": 21.81,
+   "tier": "DISQUALIFIED"
+  },
+  "rapiddice-pro": {
+   "rank": 9,
+   "base": "DESCARTAR",
+   "code": "RETIRAR",
+   "score": 0.0,
+   "market": 100,
+   "overall": null,
+   "profit": 19.75,
+   "tier": "DISQUALIFIED"
+  }
+ }
+}
