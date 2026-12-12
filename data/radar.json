@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11 22:32:31 UTC",
+ "updated_at": "2026-12-12 12:37:54 UTC",
  "ideas": {
   "cat-water-fountain": {
    "youtube": {
@@ -472,56 +472,55 @@
     ],
     "status": "LIVE"
    },
-   "youtube_status": "LIVE",
+   "youtube_status": "NO_LIVE_DATA",
    "trends": {
-    "momentum_pct": 0.0,
+    "momentum_pct": 3.8,
     "low_volume": false,
     "peak_ratio": 0.14,
-    "mean_recent": 13.8
+    "mean_recent": 13.5
    },
    "trends_series": [
-    40,
     58,
-    53,
-    48,
+    54,
+    49,
     25,
     20,
-    13,
     16,
+    17,
     13,
     12,
     15,
     13,
     12,
-    16,
-    14,
-    12,
     15,
     13,
+    12,
     13,
-    16,
-    12,
+    13,
+    13,
     14,
+    13,
+    13,
     12,
-    14,
+    13,
+    13,
     15,
-    14
+    13
    ],
    "trends_status": "LIVE",
    "market": {
-    "score": 75,
-    "video_score": 82,
+    "score": 65,
+    "video_score": null,
     "trend_score": 65,
-    "crowding": "baja",
-    "partial": false,
+    "crowding": null,
+    "partial": true,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 116K vistas (el mayor, 389M)",
-     "Competencia baja: casi nadie pasa el millón de vistas todavía",
-     "Google (EE. UU.): estable +0% en las últimas 4 semanas vs las 12 anteriores"
+     "Shorts: sin datos en vivo en esta corrida",
+     "Google (EE. UU.): estable +4% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-12-09 19:31:44 UTC",
-   "trends_at": "2026-12-05 04:52 UTC",
+   "measured_at": "2026-12-12 12:37:48 UTC",
+   "trends_at": "2026-12-12 12:37:48 UTC",
    "rising": [
     {
      "query": "odoban pet oxy stain remover",
@@ -587,56 +586,55 @@
     ],
     "status": "LIVE"
    },
-   "youtube_status": "LIVE",
+   "youtube_status": "NO_LIVE_DATA",
    "trends": {
-    "momentum_pct": 2.7,
+    "momentum_pct": -1.7,
     "low_volume": false,
-    "peak_ratio": 0.26,
-    "mean_recent": 25.5
+    "peak_ratio": 0.24,
+    "mean_recent": 24.0
    },
    "trends_series": [
-    71,
+    73,
     72,
-    67,
-    40,
+    69,
     41,
+    42,
     31,
-    29,
+    30,
     32,
     29,
     31,
     34,
-    28,
+    27,
     30,
-    25,
-    16,
-    24,
     22,
+    17,
     26,
-    29,
+    22,
+    24,
+    25,
     24,
     18,
+    24,
     22,
-    23,
-    27,
-    28,
-    24
+    30,
+    19,
+    25
    ],
    "trends_status": "LIVE",
    "market": {
-    "score": 76,
-    "video_score": 91,
+    "score": 65,
+    "video_score": null,
     "trend_score": 65,
-    "crowding": "media",
-    "partial": false,
+    "crowding": null,
+    "partial": true,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 266K vistas (el mayor, 2.4M)",
-     "Competencia media: 3 Shorts pasan el millón de vistas",
-     "Google (EE. UU.): estable +3% en las últimas 4 semanas vs las 12 anteriores"
+     "Shorts: sin datos en vivo en esta corrida",
+     "Google (EE. UU.): estable -2% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-12-09 19:31:48 UTC",
-   "trends_at": "2026-12-07 04:49:16 UTC",
+   "measured_at": "2026-12-12 12:37:54 UTC",
+   "trends_at": "2026-12-12 12:37:54 UTC",
    "rising": [
     {
      "query": "hoto grip cordless spin scrubber",
@@ -926,26 +924,25 @@
     ],
     "status": "LIVE"
    },
-   "youtube_status": "LIVE",
+   "youtube_status": "NO_LIVE_DATA",
    "trends_status": "LIVE",
    "market": {
-    "score": 79,
-    "video_score": 100,
-    "trend_score": 85,
-    "crowding": "alta",
+    "score": null,
+    "video_score": null,
+    "trend_score": null,
+    "crowding": null,
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 2.3M vistas (el mayor, 587M)",
-     "Competencia alta: 7 Shorts pasan el millón de vistas",
-     "Google (EE. UU.): sube +17% en las últimas 4 semanas vs las 12 anteriores"
+     "Shorts: sin datos en vivo en esta corrida",
+     "Google: casi no se busca por nombre (normal en gadgets que se descubren en video)"
     ]
    },
-   "measured_at": "2026-12-09 02:58:19 UTC",
+   "measured_at": "2026-12-12 12:37:27 UTC",
    "trends": {
-    "momentum_pct": 16.7,
-    "low_volume": false,
-    "peak_ratio": 0.04,
-    "mean_recent": 3.5
+    "momentum_pct": 11.4,
+    "low_volume": true,
+    "peak_ratio": 0.03,
+    "mean_recent": 3.2
    },
    "trends_series": [
     19,
@@ -964,7 +961,7 @@
     3,
     3,
     3,
-    3,
+    2,
     3,
     3,
     3,
@@ -973,36 +970,36 @@
     3,
     3,
     4,
-    4
+    3
    ],
-   "trends_at": "2026-12-09 02:58:16 UTC",
+   "trends_at": "2026-12-12 12:37:23 UTC",
    "rising": [
-    {
-     "query": "ninja professional plus blender with auto iq",
-     "growth": "Breakout"
-    },
-    {
-     "query": "breville fresh & furious blender",
-     "growth": "Breakout"
-    },
     {
      "query": "magic bullet essential blender",
      "growth": "Breakout"
     },
     {
-     "query": "handy gourmet revmix portable blender",
-     "growth": "+2,400%"
+     "query": "breville super q blender",
+     "growth": "Breakout"
     },
     {
      "query": "aldi ambiano portable blender",
-     "growth": "+2,300%"
+     "growth": "+2,200%"
     },
     {
-     "query": "ninja professional blender",
-     "growth": "+1,000%"
+     "query": "handy gourmet revmix portable blender",
+     "growth": "+800%"
+    },
+    {
+     "query": "nutribullet flex portable blender",
+     "growth": "+450%"
+    },
+    {
+     "query": "ninja blast max portable blender",
+     "growth": "+190%"
     }
    ],
-   "rising_at": "2026-12-09 02:58:19 UTC"
+   "rising_at": "2026-12-12 12:37:27 UTC"
   },
   "veggie-chopper": {
    "youtube": {
@@ -1041,56 +1038,55 @@
     ],
     "status": "LIVE"
    },
-   "youtube_status": "LIVE",
+   "youtube_status": "NO_LIVE_DATA",
    "trends_status": "LIVE",
    "market": {
-    "score": 85,
-    "video_score": 100,
+    "score": 100,
+    "video_score": null,
     "trend_score": 100,
-    "crowding": "alta",
-    "partial": false,
+    "crowding": null,
+    "partial": true,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 848K vistas (el mayor, 22M)",
-     "Competencia alta: 5 Shorts pasan el millón de vistas",
-     "Google (EE. UU.): sube +47% en las últimas 4 semanas vs las 12 anteriores"
+     "Shorts: sin datos en vivo en esta corrida",
+     "Google (EE. UU.): sube +46% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-12-09 02:58:19 UTC",
+   "measured_at": "2026-12-12 12:37:29 UTC",
    "trends": {
-    "momentum_pct": 47.0,
+    "momentum_pct": 45.7,
     "low_volume": false,
-    "peak_ratio": 0.43,
-    "mean_recent": 43.0
+    "peak_ratio": 0.42,
+    "mean_recent": 42.2
    },
    "trends_series": [
-    76,
-    72,
-    84,
+    75,
+    71,
+    86,
     39,
-    38,
-    34,
-    34,
-    34,
-    27,
-    34,
-    35,
-    31,
-    34,
-    26,
-    27,
-    24,
-    28,
-    40,
-    28,
-    24,
-    32,
-    22,
-    35,
     36,
-    58,
-    43
+    35,
+    34,
+    34,
+    27,
+    33,
+    32,
+    30,
+    34,
+    27,
+    26,
+    26,
+    28,
+    39,
+    27,
+    25,
+    33,
+    21,
+    32,
+    36,
+    59,
+    42
    ],
-   "trends_at": "2026-12-08 17:17 UTC",
+   "trends_at": "2026-12-11 22:31 UTC",
    "rising": [
     {
      "query": "oxo good grips vegetable chopper",
@@ -1604,83 +1600,82 @@
     ],
     "status": "LIVE"
    },
-   "youtube_status": "LIVE",
+   "youtube_status": "NO_LIVE_DATA",
    "trends_status": "LIVE",
    "market": {
-    "score": 85,
-    "video_score": 100,
+    "score": 100,
+    "video_score": null,
     "trend_score": 100,
-    "crowding": "alta",
-    "partial": false,
+    "crowding": null,
+    "partial": true,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 888K vistas (el mayor, 16M)",
-     "Competencia alta: 5 Shorts pasan el millón de vistas",
-     "Google (EE. UU.): sube +56% en las últimas 4 semanas vs las 12 anteriores"
+     "Shorts: sin datos en vivo en esta corrida",
+     "Google (EE. UU.): sube +50% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-12-09 19:31:37 UTC",
+   "measured_at": "2026-12-12 12:37:36 UTC",
    "trends": {
-    "momentum_pct": 55.8,
+    "momentum_pct": 50.0,
     "low_volume": false,
-    "peak_ratio": 0.4,
-    "mean_recent": 40.2
+    "peak_ratio": 0.39,
+    "mean_recent": 38.5
    },
    "trends_series": [
-    76,
-    60,
-    58,
-    36,
-    29,
+    74,
+    59,
+    59,
+    35,
+    28,
     26,
-    30,
-    24,
-    24,
+    29,
+    23,
+    25,
     26,
     25,
     23,
-    28,
+    27,
     29,
-    25,
+    24,
     28,
     24,
     25,
-    26,
-    26,
-    26,
     25,
+    26,
+    26,
+    26,
     34,
     36,
-    48,
-    43
+    42,
+    42
    ],
-   "trends_at": "2026-12-06 23:41:51 UTC",
+   "trends_at": "2026-12-12 12:37:34 UTC",
    "rising": [
     {
-     "query": "2026 winter olympics ice hockey",
+     "query": "triggerpoint grid foam roller",
      "growth": "Breakout"
     },
     {
-     "query": "roborock qrevo curv 2 flow robot vacuum and mop real-time self-cleaning roller mop",
-     "growth": "Breakout"
+     "query": "2026 winter olympics ice hockey",
+     "growth": "+850%"
     },
     {
      "query": "ice or roller cookie jam",
-     "growth": "+500%"
+     "growth": "+550%"
+    },
+    {
+     "query": "shark ice roller",
+     "growth": "+400%"
     },
     {
      "query": "foam roller",
-     "growth": "+350%"
+     "growth": "+400%"
     },
     {
      "query": "roller bag",
-     "growth": "+350%"
-    },
-    {
-     "query": "ice cream roller maker",
-     "growth": "+250%"
+     "growth": "+400%"
     }
    ],
-   "rising_at": "2026-12-06 23:41:53 UTC"
+   "rising_at": "2026-12-12 12:37:36 UTC"
   },
   "posture-corrector": {
    "youtube": {
@@ -1719,56 +1714,55 @@
     ],
     "status": "LIVE"
    },
-   "youtube_status": "LIVE",
+   "youtube_status": "NO_LIVE_DATA",
    "trends_status": "LIVE",
    "market": {
-    "score": 71,
-    "video_score": 100,
+    "score": 65,
+    "video_score": null,
     "trend_score": 65,
-    "crowding": "alta",
-    "partial": false,
+    "crowding": null,
+    "partial": true,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 636K vistas (el mayor, 90M)",
-     "Competencia alta: 4 Shorts pasan el millón de vistas",
-     "Google (EE. UU.): estable -6% en las últimas 4 semanas vs las 12 anteriores"
+     "Shorts: sin datos en vivo en esta corrida",
+     "Google (EE. UU.): estable +5% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-12-09 19:31:41 UTC",
+   "measured_at": "2026-12-12 12:37:42 UTC",
    "trends": {
-    "momentum_pct": -6.0,
+    "momentum_pct": 5.3,
     "low_volume": false,
-    "peak_ratio": 0.2,
-    "mean_recent": 19.8
+    "peak_ratio": 0.21,
+    "mean_recent": 21.5
    },
    "trends_series": [
+    50,
+    46,
     42,
-    51,
-    45,
-    43,
     33,
     32,
     24,
     25,
-    24,
+    23,
     23,
     24,
     23,
     24,
     22,
     21,
-    21,
+    20,
     16,
     18,
-    18,
-    25,
+    19,
+    24,
     22,
-    18,
+    17,
     19,
     19,
-    21,
-    20
+    22,
+    22,
+    23
    ],
-   "trends_at": "2026-12-05 04:52 UTC",
+   "trends_at": "2026-12-12 12:37:42 UTC",
    "rising": [
     {
      "query": "vortalex posture corrector",
