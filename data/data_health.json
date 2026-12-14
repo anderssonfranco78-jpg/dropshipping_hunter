@@ -1,10 +1,10 @@
 {
   "mode": "LIVE",
-  "generated_at": "2026-12-14 02:45:16 UTC",
+  "generated_at": "2026-12-14 23:40:24 UTC",
   "sources": {
     "trends": {
-      "LIVE": 5,
-      "CACHED": 4,
+      "LIVE": 9,
+      "CACHED": 0,
       "NO_LIVE_DATA": 0,
       "MANUAL": 0,
       "MOCK": 0,
@@ -55,9 +55,9 @@
   "alerts_yellow": [
     "AeroForce X3™: YouTube Shorts — Sin datos en vivo",
     "SteamFur Pro™: YouTube Shorts — Sin datos en vivo",
-    "UltraSmile Pro™: YouTube Shorts — Sin datos en vivo",
     "BabyHalo Pro™: YouTube Shorts — Sin datos en vivo",
     "SolarFirefly Pro™: YouTube Shorts — Sin datos en vivo",
+    "UltraSmile Pro™: YouTube Shorts — Sin datos en vivo",
     "LuxeWeave Pro™: YouTube Shorts — Sin datos en vivo",
     "SpineRelief Pro™: YouTube Shorts — Sin datos en vivo",
     "MagneGlide Pro™: YouTube Shorts — Sin datos en vivo",
@@ -66,9 +66,9 @@
   "alerts": [
     "AeroForce X3™: YouTube Shorts — Sin datos en vivo",
     "SteamFur Pro™: YouTube Shorts — Sin datos en vivo",
-    "UltraSmile Pro™: YouTube Shorts — Sin datos en vivo",
     "BabyHalo Pro™: YouTube Shorts — Sin datos en vivo",
     "SolarFirefly Pro™: YouTube Shorts — Sin datos en vivo",
+    "UltraSmile Pro™: YouTube Shorts — Sin datos en vivo",
     "LuxeWeave Pro™: YouTube Shorts — Sin datos en vivo",
     "SpineRelief Pro™: YouTube Shorts — Sin datos en vivo",
     "MagneGlide Pro™: YouTube Shorts — Sin datos en vivo",
