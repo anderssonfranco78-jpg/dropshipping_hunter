@@ -391,7 +391,8 @@ class TestN8nDsersBridge(TempDir):
         self.assertEqual(snap["active_channels"], 27)
         # Ensure index.html points github.io to cuentas.html
         idx_html = index.read_text(encoding="utf-8")
-        self.assertIn("? 'cuentas.html' :", idx_html)
+        self.assertIn("'cuentas.html')", idx_html)
+        self.assertIn("multi_account_hub/index.html", idx_html)
 
     def test_n8n_dsers_bridge_matches_by_aliexpress_item_id(self):
         from hunter.n8n_bridge import get_n8n_bridge_status, sync_dsers_stock_payload

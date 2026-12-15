@@ -1073,8 +1073,15 @@
     var on = !!r.candidate.in_store;
     return '<button type="button" class="sw' + (on ? ' on' : '') + (small ? ' sm' : '') + '" data-store="' + esc(r.candidate.candidate_id) + '" aria-pressed="' + on + '" title="Márcalo cuando ya esté publicado en Shopify: el Hunter te dirá si mantenerlo o pausar su promoción"><span class="knob"></span>' + (small ? 'Tienda' : 'En mi tienda') + '</button>';
   }
+  /* Si multi_account_hub ya es público (GitHub Pages), el botón abre el Hub real; si no, el panel puente cuentas.html */
+  var HUB_PAGES = 'https://anderssonfranco78-jpg.github.io/multi_account_hub/index.html', hubPublic = false;
+  if (/github\.io$/.test(location.hostname)) {
+    fetch('/multi_account_hub/index.html', { method: 'HEAD', cache: 'no-store' }).then(function (r) {
+      if (r.ok) { hubPublic = true; var fid = null; try { fid = localStorage.getItem('antigravity_active_product'); } catch (e) {} syncHubLinks(fid); }
+    }).catch(function () {});
+  }
   function hubUrl(id) {
-    var base = /github\.io$/.test(location.hostname) ? 'cuentas.html' : (location.port === '8765' ? '/multi_account_hub/index.html' : '../multi_account_hub/index.html');
+    var base = /github\.io$/.test(location.hostname) ? (hubPublic ? HUB_PAGES : 'cuentas.html') : (location.port === '8765' ? '/multi_account_hub/index.html' : '../multi_account_hub/index.html');
     return id ? base + '?focus=' + encodeURIComponent(id) : base;
   }
   function syncHubLinks(id) {
