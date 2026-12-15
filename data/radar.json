@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15 20:58:51 UTC",
+ "updated_at": "2026-12-15 22:04:44 UTC",
  "ideas": {
   "cat-water-fountain": {
    "youtube": {
@@ -301,8 +301,8 @@
      "Google (EE. UU.): estable -2% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-12-13 07:07:52 UTC",
-   "trends_at": "2026-12-13 07:07:50 UTC",
+   "measured_at": "2026-12-15 22:04:34 UTC",
+   "trends_at": "2026-12-13 07:07 UTC",
    "rising": [
     {
      "query": "stainless steel lick mat",
@@ -403,8 +403,8 @@
      "Google (EE. UU.): sube +71% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-12-13 07:08:00 UTC",
-   "trends_at": "2026-12-13 07:07:57 UTC",
+   "measured_at": "2026-12-15 22:04:37 UTC",
+   "trends_at": "2026-12-13 07:07 UTC",
    "rising": [
     {
      "query": "gecko rush cat toy",
@@ -472,37 +472,37 @@
    },
    "youtube_status": "NO_LIVE_DATA",
    "trends": {
-    "momentum_pct": 3.8,
+    "momentum_pct": 6.2,
     "low_volume": false,
     "peak_ratio": 0.14,
-    "mean_recent": 13.5
+    "mean_recent": 14.2
    },
    "trends_series": [
-    58,
     54,
     49,
-    25,
+    24,
     20,
-    16,
     17,
+    16,
     13,
-    12,
+    13,
     15,
-    13,
+    14,
+    11,
+    16,
+    14,
     12,
-    15,
-    13,
-    12,
-    13,
-    13,
-    13,
     14,
     13,
+    14,
+    15,
+    13,
     13,
     12,
-    13,
-    13,
-    15,
+    14,
+    14,
+    16,
+    14,
     13
    ],
    "trends_status": "LIVE",
@@ -514,14 +514,18 @@
     "partial": true,
     "reasons": [
      "Shorts: sin datos en vivo en esta corrida",
-     "Google (EE. UU.): estable +4% en las últimas 4 semanas vs las 12 anteriores"
+     "Google (EE. UU.): estable +6% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-12-12 12:37:48 UTC",
-   "trends_at": "2026-12-12 12:37:48 UTC",
+   "measured_at": "2026-12-15 22:04:23 UTC",
+   "trends_at": "2026-12-15 22:04:22 UTC",
    "rising": [
     {
      "query": "odoban pet oxy stain remover",
+     "growth": "Breakout"
+    },
+    {
+     "query": "nair body cream hair remover",
      "growth": "Breakout"
     },
     {
@@ -533,19 +537,15 @@
      "growth": "Breakout"
     },
     {
-     "query": "nair body cream hair remover",
-     "growth": "Breakout"
+     "query": "pure path pet hair remover",
+     "growth": "+500%"
     },
     {
-     "query": "chomchom pet hair remover",
-     "growth": "+190%"
-    },
-    {
-     "query": "uproot pet hair remover",
-     "growth": "+180%"
+     "query": "chomchom roller pet hair remover",
+     "growth": "+250%"
     }
    ],
-   "rising_at": "2026-11-29 14:39:08 UTC"
+   "rising_at": "2026-12-15 22:04:23 UTC"
   },
   "spin-scrubber": {
    "youtube": {
@@ -586,38 +586,38 @@
    },
    "youtube_status": "NO_LIVE_DATA",
    "trends": {
-    "momentum_pct": -1.7,
+    "momentum_pct": -0.3,
     "low_volume": false,
     "peak_ratio": 0.24,
-    "mean_recent": 24.0
+    "mean_recent": 23.8
    },
    "trends_series": [
-    73,
     72,
     69,
     41,
-    42,
+    41,
+    34,
+    28,
     31,
-    30,
-    32,
     29,
     31,
     34,
-    27,
-    30,
-    22,
-    17,
+    28,
+    31,
+    26,
+    18,
+    25,
+    23,
+    24,
     26,
     22,
-    24,
-    25,
-    24,
     18,
-    24,
+    23,
     22,
-    30,
-    19,
-    25
+    25,
+    23,
+    24,
+    23
    ],
    "trends_status": "LIVE",
    "market": {
@@ -628,38 +628,38 @@
     "partial": true,
     "reasons": [
      "Shorts: sin datos en vivo en esta corrida",
-     "Google (EE. UU.): estable -2% en las últimas 4 semanas vs las 12 anteriores"
+     "Google (EE. UU.): estable -0% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-12-12 12:37:54 UTC",
-   "trends_at": "2026-12-12 12:37:54 UTC",
+   "measured_at": "2026-12-15 22:04:30 UTC",
+   "trends_at": "2026-12-15 22:04:28 UTC",
    "rising": [
     {
-     "query": "hoto grip cordless spin scrubber",
-     "growth": "Breakout"
-    },
-    {
      "query": "hoto flexi cordless spin scrubber",
-     "growth": "+1,350%"
+     "growth": "+900%"
     },
     {
      "query": "hoto wand cordless spin scrubber",
-     "growth": "+140%"
-    },
-    {
-     "query": "hoto electric spin scrubber",
      "growth": "+120%"
     },
     {
-     "query": "cordless spin scrubber",
-     "growth": "+70%"
+     "query": "hoto electric spin scrubber",
+     "growth": "+100%"
     },
     {
      "query": "casabella power spin scrubber",
      "growth": "+60%"
+    },
+    {
+     "query": "electric spin scrubber brush",
+     "growth": "+50%"
+    },
+    {
+     "query": "cordless spin scrubber",
+     "growth": "+40%"
     }
    ],
-   "rising_at": "2026-12-07 04:49:17 UTC"
+   "rising_at": "2026-12-15 22:04:30 UTC"
   },
   "magnetic-window-cleaner": {
    "youtube": {
@@ -2566,7 +2566,7 @@
      "Google (EE. UU.): sube +29% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-12-13 07:08:06 UTC",
+   "measured_at": "2026-12-15 22:04:41 UTC",
    "trends": {
     "momentum_pct": 28.6,
     "low_volume": false,
@@ -2601,7 +2601,7 @@
     13,
     13
    ],
-   "trends_at": "2026-12-13 07:08:06 UTC",
+   "trends_at": "2026-12-13 07:08 UTC",
    "rising": [
     {
      "query": "bauhaus sunset pendant lamp",
@@ -2680,7 +2680,7 @@
      "Google (EE. UU.): sube +40% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-12-13 07:08:12 UTC",
+   "measured_at": "2026-12-15 22:04:44 UTC",
    "trends": {
     "momentum_pct": 39.9,
     "low_volume": false,
@@ -2715,7 +2715,7 @@
     31,
     30
    ],
-   "trends_at": "2026-12-13 07:08:12 UTC",
+   "trends_at": "2026-12-13 07:08 UTC",
    "rising": [
     {
      "query": "galaxy s26 ultra",
