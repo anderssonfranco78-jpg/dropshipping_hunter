@@ -30,7 +30,7 @@
       ]
     },
     "data_status": {
-      "trends": "LIVE",
+      "trends": "CACHED",
       "youtube": "NO_LIVE_DATA",
       "tiktok": "UNAVAILABLE",
       "meta": "UNAVAILABLE",
@@ -161,7 +161,9 @@
       "peak_ratio": 0.12,
       "mean_recent": 12.5,
       "mean_prior": 14.0,
-      "resolution": "WEEK"
+      "resolution": "WEEK",
+      "measured_at": "2026-12-14 23:38 UTC",
+      "cache": "reciente"
     },
     "youtube": null
   },
@@ -196,7 +198,7 @@
       ]
     },
     "data_status": {
-      "trends": "LIVE",
+      "trends": "CACHED",
       "youtube": "NO_LIVE_DATA",
       "tiktok": "UNAVAILABLE",
       "meta": "UNAVAILABLE",
@@ -327,7 +329,9 @@
       "peak_ratio": 0.19,
       "mean_recent": 18.8,
       "mean_prior": 20.3,
-      "resolution": "WEEK"
+      "resolution": "WEEK",
+      "measured_at": "2026-12-14 23:39 UTC",
+      "cache": "reciente"
     },
     "youtube": null
   },
@@ -366,7 +370,7 @@
       ]
     },
     "data_status": {
-      "trends": "LIVE",
+      "trends": "CACHED",
       "youtube": "NO_LIVE_DATA",
       "tiktok": "UNAVAILABLE",
       "meta": "UNAVAILABLE",
@@ -497,7 +501,9 @@
       "peak_ratio": 0.29,
       "mean_recent": 29.0,
       "mean_prior": 31.4,
-      "resolution": "WEEK"
+      "resolution": "WEEK",
+      "measured_at": "2026-12-14 23:39 UTC",
+      "cache": "reciente"
     },
     "youtube": null
   },
@@ -532,7 +538,7 @@
       ]
     },
     "data_status": {
-      "trends": "LIVE",
+      "trends": "CACHED",
       "youtube": "NO_LIVE_DATA",
       "tiktok": "UNAVAILABLE",
       "meta": "UNAVAILABLE",
@@ -663,7 +669,9 @@
       "peak_ratio": 0.33,
       "mean_recent": 33.0,
       "mean_prior": 24.3,
-      "resolution": "WEEK"
+      "resolution": "WEEK",
+      "measured_at": "2026-12-14 23:39 UTC",
+      "cache": "reciente"
     },
     "youtube": null
   },
@@ -698,7 +706,7 @@
       ]
     },
     "data_status": {
-      "trends": "LIVE",
+      "trends": "CACHED",
       "youtube": "NO_LIVE_DATA",
       "tiktok": "UNAVAILABLE",
       "meta": "UNAVAILABLE",
@@ -829,7 +837,9 @@
       "peak_ratio": 0.12,
       "mean_recent": 12.2,
       "mean_prior": 9.8,
-      "resolution": "WEEK"
+      "resolution": "WEEK",
+      "measured_at": "2026-12-14 23:39 UTC",
+      "cache": "reciente"
     },
     "youtube": null
   },
@@ -864,7 +874,7 @@
       ]
     },
     "data_status": {
-      "trends": "LIVE",
+      "trends": "CACHED",
       "youtube": "NO_LIVE_DATA",
       "tiktok": "UNAVAILABLE",
       "meta": "UNAVAILABLE",
@@ -995,7 +1005,9 @@
       "peak_ratio": 0.24,
       "mean_recent": 24.5,
       "mean_prior": 17.2,
-      "resolution": "WEEK"
+      "resolution": "WEEK",
+      "measured_at": "2026-12-14 23:39 UTC",
+      "cache": "reciente"
     },
     "youtube": null
   },
@@ -1030,7 +1042,7 @@
       ]
     },
     "data_status": {
-      "trends": "LIVE",
+      "trends": "CACHED",
       "youtube": "NO_LIVE_DATA",
       "tiktok": "UNAVAILABLE",
       "meta": "UNAVAILABLE",
@@ -1161,7 +1173,9 @@
       "peak_ratio": 0.49,
       "mean_recent": 49.5,
       "mean_prior": 40.4,
-      "resolution": "WEEK"
+      "resolution": "WEEK",
+      "measured_at": "2026-12-14 23:39 UTC",
+      "cache": "reciente"
     },
     "youtube": null
   },
@@ -1196,7 +1210,7 @@
       ]
     },
     "data_status": {
-      "trends": "LIVE",
+      "trends": "CACHED",
       "youtube": "NO_LIVE_DATA",
       "tiktok": "UNAVAILABLE",
       "meta": "UNAVAILABLE",
@@ -1327,7 +1341,9 @@
       "peak_ratio": 0.24,
       "mean_recent": 24.2,
       "mean_prior": 28.8,
-      "resolution": "WEEK"
+      "resolution": "WEEK",
+      "measured_at": "2026-12-14 23:39 UTC",
+      "cache": "reciente"
     },
     "youtube": null
   },
@@ -1362,7 +1378,7 @@
       ]
     },
     "data_status": {
-      "trends": "LIVE",
+      "trends": "CACHED",
       "youtube": "NO_LIVE_DATA",
       "tiktok": "UNAVAILABLE",
       "meta": "UNAVAILABLE",
@@ -1493,7 +1509,9 @@
       "peak_ratio": 0.43,
       "mean_recent": 43.0,
       "mean_prior": 28.7,
-      "resolution": "WEEK"
+      "resolution": "WEEK",
+      "measured_at": "2026-12-14 23:39 UTC",
+      "cache": "reciente"
     },
     "youtube": null
   }
