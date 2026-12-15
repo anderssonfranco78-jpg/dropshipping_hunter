@@ -15,7 +15,9 @@ Verdict (what to do with the product), shown in the panel:
     VIGILAR     everything else that is not disqualified (weak/unknown market, or conditional product)
     DESCARTAR   disqualified by the rules / KO gates
 For products the operator already sells (``in_store``):
-    RETIRAR     DESCARTAR now, or VIGILAR in each of the last RETIRE_AFTER_RUNS measured runs
+    PAUSAR      DESCARTAR now, or VIGILAR in each of the last RETIRE_AFTER_RUNS measured runs
+                -> "No hacerle publicidad / Pausar promoción". NEVER delete the product from Shopify
+                   (it keeps its reviews, URL and SEO; promotion resumes if the market comes back).
     MANTENER    otherwise
 No measurement -> no market score (None) -> never LANZAR on a guess.
 """
@@ -29,7 +31,9 @@ LAUNCH_AT = 65
 TRY_AT = 45
 RETIRE_AFTER_RUNS = 3
 
-VERDICTS = ("LANZAR", "PROBAR", "VIGILAR", "DESCARTAR", "MANTENER", "RETIRAR")
+VERDICTS = ("LANZAR", "PROBAR", "VIGILAR", "DESCARTAR", "MANTENER", "PAUSAR")
+# Legacy code stored in old data/history snapshots; treat it exactly like PAUSAR.
+LEGACY_VERDICT_ALIASES = {"RETIRAR": "PAUSAR"}
 
 
 def _fmt_views(n: int) -> str:
@@ -116,7 +120,7 @@ def market_score(youtube: Optional[Dict[str, Any]], trends: Optional[Dict[str, A
 
 def verdict(tier: str, score: Optional[int], in_store: bool = False,
             recent_verdicts: Optional[List[str]] = None) -> Dict[str, str]:
-    """Final call. ``recent_verdicts`` = previous runs' base verdicts, newest first (for RETIRAR)."""
+    """Final call. ``recent_verdicts`` = previous runs' base verdicts, newest first (for PAUSAR)."""
     if tier == "DISQUALIFIED":
         base, why = "DESCARTAR", "No pasa las reglas del producto (margen, logística, fragilidad o WOW)"
     elif score is None:
@@ -133,10 +137,11 @@ def verdict(tier: str, score: Optional[int], in_store: bool = False,
     history = [base] + list(recent_verdicts or [])
     if base == "DESCARTAR" or (len(history) >= RETIRE_AFTER_RUNS
                                and all(v in ("VIGILAR", "DESCARTAR") for v in history[:RETIRE_AFTER_RUNS])):
-        return {"code": "RETIRAR", "base": base,
-                "why": "Está en tu tienda pero sus números ya no son buenos: quítalo (puede volver si sube)"}
+        return {"code": "PAUSAR", "base": base,
+                "why": "No hacerle publicidad / Pausar promoción: sus números ya no son buenos. "
+                       "Déjalo publicado en Shopify (no lo borres); si vuelve a subir, el Hunter te avisa"}
     if base == "VIGILAR":
         left = RETIRE_AFTER_RUNS - next((i for i, v in enumerate(history) if v not in ("VIGILAR", "DESCARTAR")), len(history))
         return {"code": "MANTENER", "base": base,
-                "why": f"Está en tu tienda pero se enfrió: si sigue así {left} corrida(s) más, toca retirarlo"}
+                "why": f"Está en tu tienda pero se enfrió: si sigue así {left} corrida(s) más, toca pausar su promoción"}
     return {"code": "MANTENER", "base": base, "why": "Está en tu tienda y sigue rindiendo: " + why[0].lower() + why[1:]}

@@ -5,7 +5,7 @@ push to the same repository. Unique file names never conflict in git, so no run 
 
 Each snapshot stores, per product: final verdict, base verdict, product score (7 rules), market score,
 overall score, rank and stressed profit. The panel uses it for ▲▼ rank movement, the score sparkline and
-the RETIRAR rule (a product in the store that stays VIGILAR for several runs).
+the PAUSAR rule ("No hacerle publicidad / Pausar promoción") (a product in the store that stays VIGILAR for several runs).
 MOCK runs (--offline) are never written: fixtures must not pollute the real history.
 """
 
@@ -68,6 +68,6 @@ def product_history(runs: List[Dict[str, Any]], product_id: str, points: int = 3
 
 
 def previous_bases(runs: List[Dict[str, Any]], product_id: str) -> List[str]:
-    """Base verdicts of earlier runs, newest first (feeds market.verdict for RETIRAR)."""
+    """Base verdicts of earlier runs, newest first (feeds market.verdict for PAUSAR)."""
     return [run["products"][product_id]["base"] for run in runs
             if product_id in run["products"] and run["products"][product_id].get("base")]

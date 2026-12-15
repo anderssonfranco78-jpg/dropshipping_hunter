@@ -753,9 +753,9 @@ class TestFeature16FinancialEquations(unittest.TestCase):
         self.assertEqual(metrics.markup_multiplier, expected_markup)
 
     def test_f16_processor_fee_formula(self) -> None:
-        """Processor fee = (SRP * 0.029) + $0.30."""
+        """Processor fee = SRP * 3% (Wompi El Salvador)."""
         srp = 39.99
-        expected_fee = round((srp * 0.029) + 0.30, 2)
+        expected_fee = round(srp * 0.03, 2)
         from hunter.models import RawCandidate
         cand = RawCandidate.from_dict(get_canonical_raw_candidate("winner_spinerelief"))
         metrics = cand.compute_financials()
@@ -772,7 +772,7 @@ class TestFeature16FinancialEquations(unittest.TestCase):
         """Exact parity with spec miner numerical example (SRP=$35, Landed=$10)."""
         srp = 35.0
         landed = 10.0
-        fee = round((srp * 0.029) + 0.30, 2)  # $1.32
+        fee = round(srp * 0.03, 2)  # Wompi 3%
         reserve = round(srp * 0.01, 2)        # $0.35
         profit = round(srp - landed - fee - reserve, 2)  # $23.33
         margin = round((profit / srp) * 100.0, 2)       # 66.66%

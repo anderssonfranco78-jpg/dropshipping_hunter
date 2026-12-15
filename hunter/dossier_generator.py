@@ -1687,7 +1687,7 @@ class DossierGenerator:
             f"| **Landed Cost** (Costo Puesto) | ${fin.landed_cost:.2f} USD | CoGS + Flete internacional | ✅ Calculado |",
             f"| **Precio de Venta Sugerido** (SRP) | ${fin.srp:.2f} USD | Sweet spot de impulso ($29 – $69 USD) | ✅ Cumple R5 |",
             f"| **Markup Multiplier** | **{fin.markup_multiplier:.2f}x** | Mínimo requerido: $\\ge 3.0\\text{{x}}$ | {'✅ SUPERADO' if fin.markup_multiplier >= 3.0 else '⚠️ AJUSTADO'} |",
-            f"| **Comisión Pasarela** (Stripe 2.9% + $0.30) | ${fin.processor_fee:.2f} USD | Deducción automática por transacción | ✅ Incluido |",
+            f"| **Comisión Pasarela** (Wompi El Salvador 3%) | ${fin.processor_fee:.2f} USD | Deducción automática por transacción | ✅ Incluido |",
             f"| **Buffer de Reserva** (1.0%) | ${fin.reserve_buffer:.2f} USD | Fondo para imprevistos / chargebacks | ✅ Incluido |",
             f"| **Beneficio Neto Limpio por Unidad** | **${fin.net_profit:.2f} USD** | Ganancia neta líquida operativa | ✅ Auditado |",
             f"| **Margen Neto** (%) | **{fin.net_margin_pct:.1f}%** | Mínimo requerido: $\\ge 65.0\\%$ | {'✅ EXCELENTE' if fin.net_margin_pct >= 65.0 else '⚠️ MARGINAL'} |",

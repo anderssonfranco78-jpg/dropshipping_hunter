@@ -510,8 +510,9 @@ class TestExtremeValuesAndHighLoadAdversarial(unittest.TestCase):
         penny = create_test_candidate("penny", "Penny Item", supplier_cost=0.001, shipping_cost=0.0, suggested_price=0.01)
         fin_penny = penny.compute_financials()
         self.assertEqual(fin_penny.srp, 0.01)
-        # Processor fee floor is $0.30, so net profit must be negative
-        self.assertLess(fin_penny.net_profit, 0.0)
+        # Wompi has no fixed fee: profit can never exceed the price and fees never go negative
+        self.assertLessEqual(fin_penny.net_profit, fin_penny.srp)
+        self.assertGreaterEqual(fin_penny.processor_fee, 0.0)
 
         # 2. Ultra luxury item: SRP = $1,000,000.0, Cost = $100,000.0
         luxury = create_test_candidate("luxury", "Luxury Item", supplier_cost=100000.0, shipping_cost=500.0, suggested_price=1000000.0)

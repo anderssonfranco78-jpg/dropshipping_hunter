@@ -15,7 +15,7 @@ Nada se inventa: si una fuente no responde, el panel dice «Sin datos».
    - **Google Trends:** cómo se busca la *categoría* semana a semana durante 12 meses. Muchos gadgets casi no se buscan por nombre (se descubren en video), por eso se mide la categoría.
 2. **Califica el producto** con las **7 Reglas de Oro** (WOW en 3 s, dolor real, que no esté en Walmart, margen y markup ≥ 3×, precio de $29–$69, que no sea frágil ni de tallas, envío ≤ 12 días).
 3. **Calcula la ganancia real** por venta en el peor caso: venta − proveedor − envío − pasarela (3.49% + $0.49) − 15% del costo para reponer cajas dañadas − 1% de reclamos.
-4. **Da un veredicto:** `LANZAR` · `PROBAR` · `VIGILAR` · `DESCARTAR`. Si lo tienes marcado «En mi tienda»: `MANTENER` o `RETIRAR` (cuando queda en Vigilar/Descartar 3 corridas seguidas).
+4. **Da un veredicto:** `LANZAR` · `PROBAR` · `VIGILAR` · `DESCARTAR`. Si lo tienes marcado «En mi tienda»: `MANTENER` o `PAUSAR` = **No hacerle publicidad / Pausar promoción** (cuando queda en Vigilar/Descartar 3 corridas seguidas). Nunca recomienda borrar el producto de Shopify.
 5. **Sigue buscando:** el **Radar** mide solo, unas pocas ideas por corrida, y te muestra las búsquedas que están subiendo en Google.
 
 ## Qué haces tú

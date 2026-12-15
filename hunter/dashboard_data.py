@@ -159,7 +159,7 @@ def summarize(rows: List[Dict[str, Any]]) -> Dict[str, int]:
         "launch": count("base", "LANZAR"), "try": count("base", "PROBAR"),
         "watch": count("base", "VIGILAR"), "discard": count("base", "DESCARTAR"),
         "in_store": sum(1 for r in rows if r["candidate"].get("in_store")),
-        "retire": count("code", "RETIRAR"),
+        "retire": count("code", "PAUSAR"),
     }
 
 

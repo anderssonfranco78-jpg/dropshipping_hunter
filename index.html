@@ -688,7 +688,7 @@
           <div id="dialBody"></div>
           <div id="dialDots" class="dots" role="tablist" aria-label="Cambiar producto"></div>
           <details class="howto"><summary><i data-lucide="circle-help"></i>¿Cómo funciona el medidor?</summary>
-            <p>Parte el precio de venta en lo que se va al <b>proveedor + envío</b> (blanco), lo que se come la <b>pasarela, reemplazos y reclamos</b> (gris) y lo que <b>te queda</b> (color). Es el escenario pesimista: 3.49% + $0.49 de PayPal/Stripe, 15% del costo para reponer cajas dañadas y 1% para contracargos.</p>
+            <p>Parte el precio de venta en lo que se va al <b>proveedor + envío</b> (blanco), lo que se come la <b>pasarela, reemplazos y reclamos</b> (gris) y lo que <b>te queda</b> (color). Es el escenario pesimista: 3% de la pasarela Wompi El Salvador, 15% del costo para reponer cajas dañadas y 1% para contracargos.</p>
             <p><b>Verde (60% o más)</b>: zona segura, aguanta devoluciones o subidas de costo. <b>Naranja (50–60%)</b>: ajustado, vigila el costo. <b>Rojo (menos de 50%)</b>: poco colchón; un mal mes te deja en pérdida. Entre más estrés (rojo), menos recomendado.</p>
           </details>
         </article>
@@ -856,8 +856,9 @@
     VIGILAR:   { label: 'Vigilar', cls: 'warn', icon: 'eye', col: '#E88503', short: 'El mercado aún no responde lo suficiente' },
     DESCARTAR: { label: 'Descartar', cls: 'bad', icon: 'circle-x', col: '#EF4444', short: 'No pasa las reglas del producto' },
     MANTENER:  { label: 'Mantener', cls: 'ok', icon: 'store', col: '#B5FE4D', short: 'Está en tu tienda y sigue rindiendo' },
-    RETIRAR:   { label: 'Retirar', cls: 'bad', icon: 'archive-x', col: '#EF4444', short: 'Quítalo de la tienda (puede volver si sube)' }
+    PAUSAR:    { label: 'Pausar promoción', cls: 'bad', icon: 'circle-pause', col: '#EF4444', short: 'No hacerle publicidad / Pausar promoción (déjalo en Shopify, no lo borres)' }
   };
+  VD.RETIRAR = VD.PAUSAR; /* datos viejos del historial guardados con el código anterior */
   var BASE_ORDER = { LANZAR: 0, PROBAR: 1, VIGILAR: 2, DESCARTAR: 3 };
   var TIER = {
     WINNER: { label: 'Ganador', cls: 'ok', icon: 'trophy', g: 'win', color: '#B5FE4D' },
@@ -867,15 +868,16 @@
   var STATE_UI = { LIVE: { label: 'EN VIVO', cls: 'ok' }, CACHED: { label: 'ÚLTIMA MEDICIÓN REAL', cls: 'info' }, MANUAL: { label: 'MANUAL', cls: 'mut' }, MOCK: { label: 'MOCK', cls: 'mut' }, NO_LIVE_DATA: { label: 'SIN DATOS', cls: 'bad' }, UNAVAILABLE: { label: 'NO USADO', cls: 'off' } };
   var tierOf = function (r) { return TIER[r.tier] || TIER.DISQUALIFIED; };
   function mkt(r) { return r.market || { score: null, reasons: [] }; }
-  /* Misma regla que hunter/market.py: en tienda -> MANTENER o RETIRAR (3 corridas seguidas en Vigilar/Descartar) */
+  /* Misma regla que hunter/market.py: en tienda -> MANTENER o PAUSAR (3 corridas seguidas en Vigilar/Descartar) */
   function vdOf(r) {
     var v = r.verdict || { code: 'VIGILAR', base: 'VIGILAR', why: 'Datos de una versión anterior: pulsa Actualizar' };
     var inStore = !!r.candidate.in_store;
-    if (inStore === (v.code === 'MANTENER' || v.code === 'RETIRAR')) return v;
+    if (v.code === 'RETIRAR') v = { code: 'PAUSAR', base: v.base, why: VD.PAUSAR.short };
+    if (inStore === (v.code === 'MANTENER' || v.code === 'PAUSAR')) return v;
     if (!inStore) return { code: v.base, base: v.base, why: VD[v.base] ? VD[v.base].short : v.why };
     var hist = (r.history || []).slice(0, -1).reverse().map(function (h) { return h.base; }).filter(Boolean);
     var seq = [v.base].concat(hist), bad = function (b) { return b === 'VIGILAR' || b === 'DESCARTAR'; };
-    if (v.base === 'DESCARTAR' || (seq.length >= 3 && seq.slice(0, 3).every(bad))) return { code: 'RETIRAR', base: v.base, why: VD.RETIRAR.short };
+    if (v.base === 'DESCARTAR' || (seq.length >= 3 && seq.slice(0, 3).every(bad))) return { code: 'PAUSAR', base: v.base, why: VD.PAUSAR.short };
     return { code: 'MANTENER', base: v.base, why: v.base === 'VIGILAR' ? 'Está en tu tienda pero se enfrió: vigílalo' : VD.MANTENER.short };
   }
   function vdBadge(v, big) { var u = VD[v.code] || VD.VIGILAR; return '<span class="bdg ' + u.cls + (big ? ' lg' : '') + '" title="' + esc(v.why || u.short) + '"><i data-lucide="' + u.icon + '"></i>' + u.label + '</span>'; }
@@ -886,8 +888,8 @@
   function econ(r) {
     var s = r.stressed || {}, f = r.financials || {};
     if (num(s.srp)) return { srp: s.srp, landed: s.landed_cost, profit: s.stressed_profit, margin: s.stressed_margin_pct, gross: s.gross_margin_pct, stressed: true,
-      fees: [['Pasarela (3.49% + $0.49)', s.gateway_fee], ['Reponer cajas dañadas (15% del costo)', s.breakage_buffer], ['Reserva para reclamos (1%)', s.chargeback_reserve]] };
-    return { srp: f.srp, landed: f.landed_cost, profit: f.net_profit, margin: f.net_margin_pct, gross: f.net_margin_pct, stressed: false, fees: [['Pasarela', f.processor_fee], ['Reserva', f.reserve_buffer]] };
+      fees: [['Pasarela Wompi (3%)', s.gateway_fee], ['Reponer cajas dañadas (15% del costo)', s.breakage_buffer], ['Reserva para reclamos (1%)', s.chargeback_reserve]] };
+    return { srp: f.srp, landed: f.landed_cost, profit: f.net_profit, margin: f.net_margin_pct, gross: f.net_margin_pct, stressed: false, fees: [['Pasarela Wompi (3%)', f.processor_fee], ['Reserva', f.reserve_buffer]] };
   }
   function feeSum(e) { return e.fees.reduce(function (a, f) { return a + (num(f[1]) ? f[1] : 0); }, 0); }
   /* zona de estrés: verde >= 60%, naranja 50–60%, rojo < 50% (hunter/stress.py alerta bajo 50%) */
@@ -1019,10 +1021,10 @@
   function renderTop() {
     var h = D.health || {}, red = h.alerts_red || [], yellow = h.alerts_yellow || [], html = '';
     var list = function (items) { return '<ul>' + items.map(function (a) { return '<li>' + esc(a) + '</li>'; }).join('') + '</ul>'; };
-    var retire = D.results.filter(function (r) { return vdOf(r).code === 'RETIRAR'; });
+    var retire = D.results.filter(function (r) { return vdOf(r).code === 'PAUSAR'; });
     if (NO_DATA) html += '<div class="alert bad"><i data-lucide="database"></i><div><b>Todavía no hay datos.</b> Pulsa «Actualizar ahora» para que el Hunter haga su primera medición.</div></div>';
     if (h.is_mock) html += '<div class="alert warn"><i data-lucide="flask-conical"></i><div><b>Datos de prueba.</b> Esta corrida usó datos de práctica, no del mercado real. No decidas con estos números.</div></div>';
-    if (retire.length) html += '<div class="alert bad"><i data-lucide="archive-x"></i><div><b>Retirar de tu tienda · ' + retire.length + '</b><p class="note" style="margin:4px 0 0;color:inherit">Sus números ya no son buenos. Quítalos de Shopify; si vuelven a subir, el Hunter te avisa.</p>' + list(retire.map(function (r) { return shortName(r.candidate.name); })) + '</div></div>';
+    if (retire.length) html += '<div class="alert bad"><i data-lucide="circle-pause"></i><div><b>No hacerle publicidad / Pausar promoción · ' + retire.length + '</b><p class="note" style="margin:4px 0 0;color:inherit">Sus números ya no son buenos: deja de publicar videos y anuncios de estos productos. Déjalos publicados en Shopify (no los borres); si vuelven a subir, el Hunter te avisa.</p>' + list(retire.map(function (r) { return shortName(r.candidate.name); })) + '</div></div>';
     var googleOut = red.filter(function (a) { return /Google Trends/.test(a); }).length, other = red.filter(function (a) { return !/Google Trends/.test(a); });
     if (googleOut) html += '<div class="alert warn"><i data-lucide="cloud-off"></i><div><b>Google no respondió para ' + googleOut + ' producto' + (googleOut > 1 ? 's' : '') + '.</b> Suele pasar cuando se le pregunta mucho seguido (pide una pausa). Se usa YouTube y se vuelve a intentar en la próxima corrida; no se inventa la tendencia.</div></div>';
     if (other.length) html += '<div class="alert bad"><i data-lucide="siren"></i><div><b>Requiere tu atención · ' + other.length + '</b>' + list(other) + '</div></div>';
@@ -1069,7 +1071,7 @@
   }
   function storeSwitch(r, small) {
     var on = !!r.candidate.in_store;
-    return '<button type="button" class="sw' + (on ? ' on' : '') + (small ? ' sm' : '') + '" data-store="' + esc(r.candidate.candidate_id) + '" aria-pressed="' + on + '" title="Márcalo cuando ya esté publicado en Shopify: el Hunter te dirá si mantenerlo o retirarlo"><span class="knob"></span>' + (small ? 'Tienda' : 'En mi tienda') + '</button>';
+    return '<button type="button" class="sw' + (on ? ' on' : '') + (small ? ' sm' : '') + '" data-store="' + esc(r.candidate.candidate_id) + '" aria-pressed="' + on + '" title="Márcalo cuando ya esté publicado en Shopify: el Hunter te dirá si mantenerlo o pausar su promoción"><span class="knob"></span>' + (small ? 'Tienda' : 'En mi tienda') + '</button>';
   }
   function hubUrl(id) {
     var base = /github\.io$/.test(location.hostname) ? 'cuentas.html' : (location.port === '8765' ? '/multi_account_hub/index.html' : '../multi_account_hub/index.html');
@@ -1107,7 +1109,7 @@
       kpi('target', 'Puntaje total', num(r.overall) ? '<span class="dm"' + kAttr(c.candidate_id, 'overall') + ' data-to="' + r.overall + '" data-fmt="int">0</span><span class="of">/ 100</span>' : '<span class="dm">—</span>', num(r.overall) ? 'mitad producto, mitad mercado' : 'falta el dato de mercado', r.overall, 'Promedio del puntaje del producto y del mercado') +
       kpi('package', 'Producto (7 reglas)', '<span class="dm"' + kAttr(c.candidate_id, 'score') + ' data-to="' + (r.composite_score || 0) + '" data-fmt="int">0</span><span class="of">/ 100</span>', t.label + ((r.ko_gates_tripped || []).length ? ' · ' + r.ko_gates_tripped.join(', ') : ''), r.composite_score, 'WOW en 3 s, dolor, escasez en tiendas, margen, precio, fragilidad y envío') +
       kpi('users', 'Mercado (interés)', num(m.score) ? '<span class="dm"' + kAttr(c.candidate_id, 'market') + ' data-to="' + m.score + '" data-fmt="int">0</span><span class="of">/ 100</span>' : '<span class="dm">—</span>', num(m.score) ? (m.partial ? 'con una sola fuente' : 'YouTube + Google') : 'sin medición en vivo', m.score, 'Interés real en YouTube Shorts y Google en EE. UU.') +
-      kpi('trophy', 'Cumplen todo', '<span class="dm">' + (su.launch || 0) + '</span><span class="of">/ ' + (su.total || n) + '</span>', (su.in_store || 0) + ' en tu tienda' + (su.retire ? ' · ' + su.retire + ' para retirar' : ''), undefined, 'Productos con veredicto LANZAR en la última corrida');
+      kpi('trophy', 'Cumplen todo', '<span class="dm">' + (su.launch || 0) + '</span><span class="of">/ ' + (su.total || n) + '</span>', (su.in_store || 0) + ' en tu tienda' + (su.retire ? ' · ' + su.retire + ' con promoción pausada' : ''), undefined, 'Productos con veredicto LANZAR en la última corrida');
     tweenIn($('kpis'));
     if (anim) { var h = $('hero'); h.classList.remove('swap-anim'); void h.offsetWidth; h.classList.add('swap-anim'); }
   }
@@ -1225,7 +1227,7 @@
     }
     rows.innerHTML = html;
     var v2 = vdOf(r).code;
-    note.className = 'note' + (v2 === 'DESCARTAR' || v2 === 'RETIRAR' ? ' bad' : v2 === 'LANZAR' || v2 === 'MANTENER' ? '' : ' warn');
+    note.className = 'note' + (v2 === 'DESCARTAR' || v2 === 'PAUSAR' || v2 === 'RETIRAR' ? ' bad' : v2 === 'LANZAR' || v2 === 'MANTENER' ? '' : ' warn');
     note.textContent = 'Base real: ' + money(p) + ' por venta de ' + shortName(r.candidate.name) + '. Las cantidades las pones tú (hipótesis, no pronóstico).' + (v2 === 'DESCARTAR' ? ' Producto descartado: no lo escales.' : v2 !== 'LANZAR' && v2 !== 'MANTENER' ? ' Aún no es «Lanzar»: solo orientativo.' : '');
   }
   function renderSelectors() { $('simSel').innerHTML = ranked().map(function (r) { return '<option value="' + esc(r.candidate.candidate_id) + '">' + esc(shortName(r.candidate.name)) + '</option>'; }).join(''); }
@@ -1483,8 +1485,8 @@
     var launch = counts.LANZAR || 0;
     $('rkHead').innerHTML = '<div><div class="eyebrow"><i data-lucide="list-ordered"></i>Ranking · ' + (D.runs || 0) + ' corrida' + ((D.runs || 0) === 1 ? '' : 's') + ' registradas</div>' +
       '<h1><span class="dm">' + launch + '</span> de ' + n + ' producto' + (n === 1 ? '' : 's') + ' cumple' + (launch === 1 ? '' : 'n') + ' todos los criterios</h1>' +
-      '<p>Ordenados como una lista de activos: arriba los que puedes lanzar ya; abajo los que no pasan, con el motivo. ▲▼ = cambio de puesto vs la corrida anterior. Si un producto de tu tienda baja a «Vigilar» 3 corridas seguidas, el Hunter te dice «Retirar».</p></div>' +
-      '<div class="bdgs">' + badge((su.in_store || 0) + ' en tu tienda', 'mut', 'store') + (su.retire ? badge(su.retire + ' para retirar', 'bad', 'archive-x') : '') + '</div>';
+      '<p>Ordenados como una lista de activos: arriba los que puedes lanzar ya; abajo los que no pasan, con el motivo. ▲▼ = cambio de puesto vs la corrida anterior. Si un producto de tu tienda baja a «Vigilar» 3 corridas seguidas, el Hunter te dice «No hacerle publicidad / Pausar promoción» (nunca borrarlo de Shopify).</p></div>' +
+      '<div class="bdgs">' + badge((su.in_store || 0) + ' en tu tienda', 'mut', 'store') + (su.retire ? badge(su.retire + ' con promoción pausada', 'bad', 'circle-pause') : '') + '</div>';
     $('vdChips').innerHTML = [['ALL', 'Todos', n]].concat(Object.keys(BASE_ORDER).map(function (k) { return [k, VD[k].label, counts[k] || 0]; }))
       .map(function (c) { return '<button type="button" class="tchip' + (state.vd === c[0] ? ' on' : '') + '" data-vd="' + c[0] + '">' + c[1] + ' · ' + c[2] + '</button>'; }).join('');
     var q = state.q.toLowerCase().trim();
@@ -1566,7 +1568,7 @@
         (r.tier_reasons || []).map(function (why) { return '<p class="msg ' + (r.tier === 'DISQUALIFIED' ? 'bad' : 'warn') + '"><i data-lucide="triangle-alert"></i>' + esc(why) + '</p>'; }).join('') +
         (c.notes ? '<p class="msg mut"><i data-lucide="sticky-note"></i>' + esc(c.notes) + '</p>' : '') +
         '<div class="cols"><div><h4>Por cada venta (escenario pesimista)</h4><table class="tbl">' +
-          (e.stressed ? row('Precio de venta', money(s.srp)) + row('Proveedor + envío', '−' + money(s.landed_cost)) + row('Pasarela (3.49% + $0.49)', '−' + money(s.gateway_fee)) + row('Reponer cajas dañadas (15%)', '−' + money(s.breakage_buffer)) + row('Reserva reclamos (1%)', '−' + money(s.chargeback_reserve)) + row('Te queda', '<span class="lime">' + money(s.stressed_profit) + ' · ' + pct(s.stressed_margin_pct) + '</span>', true)
+          (e.stressed ? row('Precio de venta', money(s.srp)) + row('Proveedor + envío', '−' + money(s.landed_cost)) + row('Pasarela Wompi (3%)', '−' + money(s.gateway_fee)) + row('Reponer cajas dañadas (15%)', '−' + money(s.breakage_buffer)) + row('Reserva reclamos (1%)', '−' + money(s.chargeback_reserve)) + row('Te queda', '<span class="lime">' + money(s.stressed_profit) + ' · ' + pct(s.stressed_margin_pct) + '</span>', true)
             : row('Precio', money(f.srp)) + row('Costo', money(f.landed_cost)) + row('Ganancia', money(f.net_profit), true)) +
           row('Markup', num(f.markup_multiplier) ? f.markup_multiplier.toFixed(2) + '×' : '—') + '</table></div>' +
         '<div><h4>Proveedor y logística</h4><table class="tbl">' + row('Variante', esc(c.supplier_variant || '—')) + row('Stock anotado', num(c.supplier_stock) ? intf(c.supplier_stock) + ' uds' : 'lo confirma DSers') +
@@ -1584,7 +1586,7 @@
   function fnum(form, name) { var v = parseFloat(String(fval(form, name) || '').replace(',', '.')); return num(v) ? v : null; }
   function stressedPreview(srp, cost, ship) {
     if (!num(srp) || !num(cost) || !num(ship) || srp <= 0) return null;
-    var landed = cost + ship, gw = srp * 0.0349 + 0.49, br = landed * 0.15, cb = srp * 0.01, profit = srp - landed - gw - br - cb, net = srp - landed - (srp * 0.029 + 0.30) - srp * 0.01;
+    var landed = cost + ship, gw = srp * 0.03, br = landed * 0.15, cb = srp * 0.01, profit = srp - landed - gw - br - cb, net = srp - landed - srp * 0.03 - srp * 0.01;
     return { landed: landed, profit: profit, margin: profit / srp * 100, markup: srp / landed, netMargin: net / srp * 100 };
   }
   function openForm(r, idea) {
@@ -1755,7 +1757,7 @@
     if (st.exit_code === 0) {
       await reloadData(true); scheduleAuto(true);
       var su = D.summary || {};
-      var msg = (su.launch || 0) + ' de ' + (su.total || 0) + ' cumplen todo' + (su.retire ? ' · ' + su.retire + ' para retirar' : '');
+      var msg = (su.launch || 0) + ' de ' + (su.total || 0) + ' cumplen todo' + (su.retire ? ' · ' + su.retire + ' con promoción pausada' : '');
       if (rm.open) showRefresh(head('check-circle-2', 'Listo: ' + msg, 'lime') + '<div class="dlg-body"><p style="margin:0">Los datos se están subiendo a GitHub para tu teléfono.</p>' + logBox(st) + '</div>');
       else toast('Hunter actualizado · ' + msg, 'ok', 5000);
     } else {
@@ -1945,9 +1947,9 @@
       '<li><b>Mide el mercado</b> de EE. UU. sin inventar nada: cuántas vistas tienen los Shorts del producto (YouTube) y cómo se busca su categoría en Google en los últimos 12 meses.</li>' +
       '<li><b>Califica el producto</b> con las 7 Reglas de Oro: WOW en 3 segundos, dolor real, que no esté en Walmart, margen, precio de $29–$69, que no sea frágil ni de tallas y envío ≤ 12 días.</li>' +
       '<li><b>Te da un veredicto</b>:</li></ol><div class="vlist">' +
-      ['LANZAR', 'PROBAR', 'VIGILAR', 'DESCARTAR', 'MANTENER', 'RETIRAR'].map(function (k) { return '<div>' + vdBadge({ code: k, why: VD[k].short }) + '<span class="muted">' + VD[k].short + '</span></div>'; }).join('') + '</div>' +
+      ['LANZAR', 'PROBAR', 'VIGILAR', 'DESCARTAR', 'MANTENER', 'PAUSAR'].map(function (k) { return '<div>' + vdBadge({ code: k, why: VD[k].short }) + '<span class="muted">' + VD[k].short + '</span></div>'; }).join('') + '</div>' +
       '<ol class="steps" start="4"><li><b>Tú lo lanzas</b>: lo buscas en DSers, eliges proveedor AliExpress Choice, lo publicas en Shopify y creas una cuenta por plataforma (YouTube Shorts, Instagram Reels, Facebook Reels).</li>' +
-      '<li><b>Sigue vigilando</b>: márcalo «En mi tienda». Si sus números caen 3 corridas seguidas, te dice «Retirar». El Radar mientras busca los próximos.</li></ol>' +
+      '<li><b>Sigue vigilando</b>: márcalo «En mi tienda». Si sus números caen 3 corridas seguidas, te dice «No hacerle publicidad / Pausar promoción» (nunca borrarlo de Shopify). El Radar mientras busca los próximos.</li></ol>' +
       '<p class="note">El motor corre en tu PC (arranca solo con Windows) y además un robot en GitHub actualiza todo cada 6 horas aunque tu PC esté apagada; desde el teléfono también puedes encenderlo con «Actualizar».</p></div>';
     openDlg($('infoModal'));
   }

@@ -1,4 +1,4 @@
-"""Market score, verdicts (LANZAR / PROBAR / VIGILAR / DESCARTAR / MANTENER / RETIRAR), YouTube Shorts
+"""Market score, verdicts (LANZAR / PROBAR / VIGILAR / DESCARTAR / MANTENER / PAUSAR), YouTube Shorts
 parsing, the radar's 429 circuit breaker, run history and product edits from the panel."""
 
 import json
@@ -56,11 +56,11 @@ class TestVerdict(unittest.TestCase):
 
     def test_in_store_retire_rule(self):
         self.assertEqual(verdict("WINNER", 70, in_store=True)["code"], "MANTENER")
-        self.assertEqual(verdict("DISQUALIFIED", 70, in_store=True)["code"], "RETIRAR")
+        self.assertEqual(verdict("DISQUALIFIED", 70, in_store=True)["code"], "PAUSAR")
         cooling = verdict("WINNER", 30, in_store=True, recent_verdicts=["VIGILAR"])
         self.assertEqual(cooling["code"], "MANTENER")
         self.assertIn("1 corrida", cooling["why"])
-        self.assertEqual(verdict("WINNER", 30, in_store=True, recent_verdicts=["VIGILAR", "VIGILAR"])["code"], "RETIRAR")
+        self.assertEqual(verdict("WINNER", 30, in_store=True, recent_verdicts=["VIGILAR", "VIGILAR"])["code"], "PAUSAR")
         # it bounced back once: the streak is broken
         self.assertEqual(verdict("WINNER", 30, in_store=True, recent_verdicts=["VIGILAR", "LANZAR"])["code"], "MANTENER")
 

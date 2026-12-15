@@ -95,7 +95,7 @@ class RawCandidate:
     def compute_financials(self) -> FinancialMetrics:
         """Calculate unit economics according to Antigravity canonical standards.
         
-        Processor fee = (SRP * 0.029) + $0.30
+        Processor fee = SRP * 3%  (Wompi El Salvador, see hunter/stress.py GATEWAY_PCT)
         Reserve buffer = SRP * 0.01
         Landed cost = supplier_cost + shipping_cost
         Markup = SRP / Landed cost
@@ -105,7 +105,8 @@ class RawCandidate:
         landed = round(self.supplier_cost + self.shipping_cost, 2)
         srp = round(self.suggested_price, 2)
         markup = round(srp / landed, 2) if landed > 0 else 0.0
-        processor_fee = round((srp * 0.029) + 0.30, 2)
+        from .stress import GATEWAY_FIXED, GATEWAY_PCT
+        processor_fee = round((srp * GATEWAY_PCT) + GATEWAY_FIXED, 2)
         reserve_buffer = round(srp * 0.01, 2)
         net_profit = round(srp - landed - processor_fee - reserve_buffer, 2)
         net_margin_pct = round((net_profit / srp) * 100.0, 2) if srp > 0 else 0.0
@@ -186,7 +187,7 @@ class FinancialMetrics:
     landed_cost: float                     # supplier_cost + shipping_cost
     srp: float                             # Suggested retail price
     markup_multiplier: float               # srp / landed_cost
-    processor_fee: float                   # (srp * 0.029) + 0.30
+    processor_fee: float                   # srp * 3% (Wompi El Salvador)
     reserve_buffer: float                  # srp * 0.01
     net_profit: float                      # srp - landed_cost - processor_fee - reserve_buffer
     net_margin_pct: float                  # (net_profit / srp) * 100.0

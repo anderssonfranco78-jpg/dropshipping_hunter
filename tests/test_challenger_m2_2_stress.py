@@ -240,10 +240,10 @@ class TestAccountingAndPrecisionInvariants(unittest.TestCase):
         self.assertEqual(fin.landed_cost, 11.00)
         self.assertEqual(fin.srp, 39.99)
         self.assertEqual(fin.markup_multiplier, 3.64)
-        self.assertEqual(fin.processor_fee, 1.46)
+        self.assertEqual(fin.processor_fee, 1.20)  # Wompi El Salvador 3%
         self.assertEqual(fin.reserve_buffer, 0.40)
-        self.assertEqual(fin.net_profit, 27.13)
-        self.assertEqual(fin.net_margin_pct, 67.84)
+        self.assertEqual(fin.net_profit, 27.39)
+        self.assertEqual(fin.net_margin_pct, 68.49)
 
     def test_boundary_precision_rule_4_marginal_economics(self):
         """Edge Case E-09: Margin 64.99% vs 65.00% strict threshold (no lenient rounding to 85 pts)."""

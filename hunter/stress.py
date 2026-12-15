@@ -3,7 +3,7 @@
 The base financials (RawCandidate.compute_financials) are the ideal case. The stressed view adds:
 
     landed      = unit_cost + shipping_cost
-    gateway     = SRP * 3.49% + $0.49           (PayPal standard US commercial rate)
+    gateway     = SRP * 3%                       (Wompi El Salvador, international cards)
     breakage    = REPLACEMENT_RATE * landed      (expected cost of re-shipping damaged/defective units)
     chargeback  = SRP * 1%                       (dispute reserve)
     stressed_profit = SRP - landed - gateway - breakage - chargeback
@@ -16,8 +16,10 @@ from __future__ import annotations
 
 from typing import Any, Dict
 
-GATEWAY_PCT = 0.0349
-GATEWAY_FIXED = 0.49
+# Single source of truth for the payment gateway fee (Wompi El Salvador: 3%, no fixed fee).
+GATEWAY_NAME = "Wompi El Salvador"
+GATEWAY_PCT = 0.03
+GATEWAY_FIXED = 0.0
 REPLACEMENT_RATE = 0.15
 CHARGEBACK_RESERVE_PCT = 0.01
 # Below this stressed margin the dashboard raises a red alert (the tier is not changed).

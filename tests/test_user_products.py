@@ -143,42 +143,42 @@ class TestLoadUserProducts(unittest.TestCase):
         )
 
     def test_shipped_steamfur_pro_dsers_verified_values(self):
-        cands, errors = load_user_products(PROJECT / "data" / "user_products.json", today=date(2026, 12, 4))
+        cands, errors = load_user_products(PROJECT / "data" / "user_products.json", today=date(2026, 12, 9))
         self.assertEqual(errors, [])
         steam = next(c for c in cands if c.candidate_id == "steamfur-pro")
         self.assertEqual((steam.supplier_cost, steam.shipping_cost, steam.suggested_price), (3.45, 1.99, 29.99))
-        self.assertEqual(steam.supplier_variant, "green")
+        self.assertEqual(steam.supplier_variant, "Default Title -> DSers Color: green")
         self.assertGreaterEqual(steam.supplier_stock, 100)
         self.assertEqual(steam.stock_status, STOCK_OK)
-        self.assertEqual(steam.stock_verified_date, "2026-12-04")
+        self.assertEqual(steam.stock_verified_date, "2026-12-09")
         self.assertTrue(steam.in_store)
-        self.assertEqual((steam.shipping_days_min, steam.shipping_days_max), (7, 12))
-        self.assertEqual(steam.shipping_carrier, "AliExpress Choice / USPS (7-12 Business Days)")
+        self.assertEqual((steam.shipping_days_min, steam.shipping_days_max), (8, 14))
+        self.assertEqual(steam.shipping_carrier, "AliExpress Choice / USPS (10-19 Days / 8-14 Business Days)")
 
 
 class TestStressedMargin(unittest.TestCase):
     def test_steamfur_numbers(self):
         s = compute_stressed(29.99, 4.73, 3.54)
         self.assertEqual(s["landed_cost"], 8.27)
-        self.assertEqual(s["gateway_fee"], 1.54)        # 29.99 * 3.49% + 0.49
+        self.assertEqual(s["gateway_fee"], 0.90)        # 29.99 * 3% (Wompi El Salvador)
         self.assertEqual(s["breakage_buffer"], 1.24)    # 15% of landed
         self.assertEqual(s["chargeback_reserve"], 0.30) # 1% of SRP
         self.assertEqual(s["gross_profit"], 21.72)
-        self.assertEqual(s["stressed_profit"], 18.64)
+        self.assertEqual(s["stressed_profit"], 19.28)
         self.assertAlmostEqual(s["gross_margin_pct"], 72.42, places=2)
-        self.assertAlmostEqual(s["stressed_margin_pct"], 62.15, places=2)
+        self.assertAlmostEqual(s["stressed_margin_pct"], 64.29, places=2)
         self.assertFalse(s["below_floor"])
 
     def test_steamfur_dsers_verified_numbers(self):
         s = compute_stressed(29.99, 3.45, 1.99)
         self.assertEqual(s["landed_cost"], 5.44)
-        self.assertEqual(s["gateway_fee"], 1.54)
+        self.assertEqual(s["gateway_fee"], 0.90)
         self.assertEqual(s["breakage_buffer"], 0.82)
         self.assertEqual(s["chargeback_reserve"], 0.30)
         self.assertEqual(s["gross_profit"], 24.55)
-        self.assertEqual(s["stressed_profit"], 21.89)
+        self.assertEqual(s["stressed_profit"], 22.53)
         self.assertAlmostEqual(s["gross_margin_pct"], 81.86, places=2)
-        self.assertAlmostEqual(s["stressed_margin_pct"], 72.99, places=2)
+        self.assertAlmostEqual(s["stressed_margin_pct"], 75.13, places=2)
         self.assertFalse(s["below_floor"])
 
     def test_stressed_is_always_below_gross(self):
@@ -200,7 +200,7 @@ class TestStockGateInAudit(unittest.TestCase):
         r = self.audit()
         self.assertEqual(r.tier, "WINNER")
         self.assertEqual(r.tier_reasons, [])
-        self.assertEqual(r.stressed["stressed_profit"], 18.64)
+        self.assertEqual(r.stressed["stressed_profit"], 19.28)
 
     def test_low_stock_is_disqualified_whatever_the_score(self):
         r = self.audit(verified_stock=17)
@@ -266,11 +266,11 @@ class TestHealthAlerts(unittest.TestCase):
         self.assertEqual(len(h["alerts_red"]), 2)
 
     def test_stressed_margin_below_floor_is_red_when_ideal_margin_passes(self):
-        # landed $12 on $29.99: ideal net margin 55.1% passes KO-2, stressed margin is 47.8%.
+        # landed $12 on $29.99: ideal net margin ~56% passes KO-2, stressed margin (Wompi 3%) is 49.98%.
         p = product(unit_cost_usd=8.5, shipping_cost_usd=3.5)
         r = AuditEngine().audit_candidate(product_to_candidate(p, today=TODAY))
         self.assertNotEqual(r.tier, "DISQUALIFIED")
-        self.assertAlmostEqual(r.stressed["stressed_margin_pct"], 47.85, places=2)
+        self.assertAlmostEqual(r.stressed["stressed_margin_pct"], 49.98, places=2)
         h = self.health([p])
         self.assertTrue(any("margen estresado" in a for a in h["alerts_red"]))
 
