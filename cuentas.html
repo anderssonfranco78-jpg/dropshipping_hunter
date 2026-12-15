@@ -173,6 +173,10 @@
   .ch-plat small { font-family: var(--mono); font-size: 11px; color: var(--cyan); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
   .ch-stats { display: flex; gap: 10px; font-size: 11px; color: var(--mut); justify-content: flex-end; }
   .ch-stats b { color: var(--tx); font-family: var(--dm); }
+  .acum-strip { display: flex; justify-content: space-between; gap: 8px; align-items: center; margin: 6px 0 2px; padding: 6px 10px; border-radius: 10px; background: rgba(255,255,255,.04); font-size: 11.5px; color: var(--mut); }
+  .acum-strip b { color: var(--tx); }
+  .src-tag { font-size: 10px; padding: 1px 6px; border-radius: 6px; background: rgba(255,255,255,.06); color: var(--mut); white-space: nowrap; }
+  .src-tag.off { opacity: .8; }
   .ch-acts { display: flex; align-items: center; gap: 4px; }
 
   .iso-strip { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; padding: 9px 11px; border-radius: 13px; background: #121212; border: 1px solid var(--line); font-size: 11.5px; color: var(--mut); }
@@ -547,8 +551,8 @@
   var UNLOCKED_CREDS_B64 = 'eyJzdGVhbWZ1ci1wcm8iOiB7ImNvcnJlb19nZXN0aW9uIjogImFuZGVyc3NvbmZyYW5jbzc4K3N0ZWFtZnVyQGdtYWlsLmNvbSIsICJwZXJmaWxfYW50aWRldGVjdCI6ICJQcm9maWxlLURvbHBoaW4tU3RlYW1GdXItMDEiLCAicHJveHlfYXNpZ25hZG8iOiAidXMtbnktcmVzLTAxLnByb3h5LXBvb2wubmV0OjgwODAiLCAic2ltX21jYyI6ICIzMTAgKFQtTW9iaWxlIFVTQSkiLCAiYnVybmVyX2RldmljZSI6ICJCdXJuZXItUGhvbmUtUGl4ZWw0YS1TSU0tTWludFVTLTAxIiwgIm44bl9jcmVkZW50aWFsX3JlZiI6ICJuOG5fY3JlZF9zdGVhbWZ1cl9tZXRhX3YzIiwgImFwaV9rZXlzX3JlZnMiOiB7InlvdXR1YmVfYXBpX2VudiI6ICJZVF9BUElfS0VZX1NURUFNRlVSIiwgIm1ldGFfZ3JhcGhfZW52IjogIk1FVEFfVE9LRU5fU1RFQU1GVVIifX0sICJwcm9zbWlsZS11bHRyYXNvbmljIjogeyJjb3JyZW9fZ2VzdGlvbiI6ICJhbmRlcnNzb25mcmFuY283OCt1bHRyYXNtaWxlQGdtYWlsLmNvbSIsICJwZXJmaWxfYW50aWRldGVjdCI6ICJQcm9maWxlLURvbHBoaW4tVWx0cmFTbWlsZS0wMiIsICJwcm94eV9hc2lnbmFkbyI6ICJ1cy10eC1yZXMtMDIucHJveHktcG9vbC5uZXQ6ODA4MCIsICJzaW1fbWNjIjogIjMxMCAoQVQmVCBVU0EpIiwgImJ1cm5lcl9kZXZpY2UiOiAiQnVybmVyLVBob25lLU1vdG9HLVNJTS1BVFQtMDIiLCAibjhuX2NyZWRlbnRpYWxfcmVmIjogIm44bl9jcmVkX3Byb3NtaWxlX21ldGFfdjMiLCAiYXBpX2tleXNfcmVmcyI6IHsieW91dHViZV9hcGlfZW52IjogIllUX0FQSV9LRVlfUFJPU01JTEUiLCAibWV0YV9ncmFwaF9lbnYiOiAiTUVUQV9UT0tFTl9QUk9TTUlMRSJ9fSwgInNwaW5lcmVsaWVmLXBybyI6IHsiY29ycmVvX2dlc3Rpb24iOiAiYW5kZXJzc29uZnJhbmNvNzgrc3BpbmVyZWxpZWZAZ21haWwuY29tIiwgInBlcmZpbF9hbnRpZGV0ZWN0IjogIlByb2ZpbGUtRG9scGhpbi1TcGluZVJlbGllZi0wMyIsICJwcm94eV9hc2lnbmFkbyI6ICJ1cy1mbC1yZXMtMDMucHJveHktcG9vbC5uZXQ6ODA4MCIsICJzaW1fbWNjIjogIjMxMCAoVmVyaXpvbiBVU0EpIiwgImJ1cm5lcl9kZXZpY2UiOiAiQnVybmVyLVBob25lLVBpeGVsNS1TSU0tVmVyaXpvbi0wMyIsICJuOG5fY3JlZGVudGlhbF9yZWYiOiAibjhuX2NyZWRfc3BpbmVyZWxpZWZfbWV0YV92MyIsICJhcGlfa2V5c19yZWZzIjogeyJ5b3V0dWJlX2FwaV9lbnYiOiAiWVRfQVBJX0tFWV9TUElORVJFTElFRiIsICJtZXRhX2dyYXBoX2VudiI6ICJNRVRBX1RPS0VOX1NQSU5FUkVMSUVGIn19LCAiYWVyb2ZvcmNlLXgzIjogeyJjb3JyZW9fZ2VzdGlvbiI6ICJhbmRlcnNzb25mcmFuY283OCthZXJvZm9yY2VAZ21haWwuY29tIiwgInBlcmZpbF9hbnRpZGV0ZWN0IjogIlByb2ZpbGUtRG9scGhpbi1BZXJvRm9yY2UtMDQiLCAicHJveHlfYXNpZ25hZG8iOiAidXMtY2EtcmVzLTA0LnByb3h5LXBvb2wubmV0OjgwODAiLCAic2ltX21jYyI6ICIzMTAgKFQtTW9iaWxlIFVTQSkiLCAiYnVybmVyX2RldmljZSI6ICJCdXJuZXItUGhvbmUtR2FsYXh5UzIwLVNJTS1NaW50LTA0IiwgIm44bl9jcmVkZW50aWFsX3JlZiI6ICJuOG5fY3JlZF9hZXJvZm9yY2VfbWV0YV92MyIsICJhcGlfa2V5c19yZWZzIjogeyJ5b3V0dWJlX2FwaV9lbnYiOiAiWVRfQVBJX0tFWV9BRVJPRk9SQ0UiLCAibWV0YV9ncmFwaF9lbnYiOiAiTUVUQV9UT0tFTl9BRVJPRk9SQ0UifX0sICJiYWJ5aGFsby1wcm8iOiB7ImNvcnJlb19nZXN0aW9uIjogImFuZGVyc3NvbmZyYW5jbzc4K2JhYnloYWxvQGdtYWlsLmNvbSIsICJwZXJmaWxfYW50aWRldGVjdCI6ICJQcm9maWxlLURvbHBoaW4tQmFieUhhbG8tMDUiLCAicHJveHlfYXNpZ25hZG8iOiAidXMtaWwtcmVzLTA1LnByb3h5LXBvb2wubmV0OjgwODAiLCAic2ltX21jYyI6ICIzMTAgKFQtTW9iaWxlIFVTQSkiLCAiYnVybmVyX2RldmljZSI6ICJCdXJuZXItUGhvbmUtUGl4ZWw2YS1TSU0tTWludC0wNSIsICJuOG5fY3JlZGVudGlhbF9yZWYiOiAibjhuX2NyZWRfYmFieWhhbG9fbWV0YV92MyIsICJhcGlfa2V5c19yZWZzIjogeyJ5b3V0dWJlX2FwaV9lbnYiOiAiWVRfQVBJX0tFWV9CQUJZSEFMTyIsICJtZXRhX2dyYXBoX2VudiI6ICJNRVRBX1RPS0VOX0JBQllIQUxPIn19LCAibHV4ZXdlYXZlLXBybyI6IHsiY29ycmVvX2dlc3Rpb24iOiAiYW5kZXJzc29uZnJhbmNvNzgrbHV4ZXdlYXZlQGdtYWlsLmNvbSIsICJwZXJmaWxfYW50aWRldGVjdCI6ICJQcm9maWxlLURvbHBoaW4tTHV4ZVdlYXZlLTA2IiwgInByb3h5X2FzaWduYWRvIjogInVzLWdhLXJlcy0wNi5wcm94eS1wb29sLm5ldDo4MDgwIiwgInNpbV9tY2MiOiAiMzEwIChBVCZUIFVTQSkiLCAiYnVybmVyX2RldmljZSI6ICJCdXJuZXItUGhvbmUtUGl4ZWw1YS1TSU0tQVRULTA2IiwgIm44bl9jcmVkZW50aWFsX3JlZiI6ICJuOG5fY3JlZF9sdXhld2VhdmVfbWV0YV92MyIsICJhcGlfa2V5c19yZWZzIjogeyJ5b3V0dWJlX2FwaV9lbnYiOiAiWVRfQVBJX0tFWV9MVVhFV0VBVkUiLCAibWV0YV9ncmFwaF9lbnYiOiAiTUVUQV9UT0tFTl9MVVhFV0VBVkUifX0sICJzb2xhcmZpcmVmbHktcHJvIjogeyJjb3JyZW9fZ2VzdGlvbiI6ICJhbmRlcnNzb25mcmFuY283OCtzb2xhcmZpcmVmbHlAZ21haWwuY29tIiwgInBlcmZpbF9hbnRpZGV0ZWN0IjogIlByb2ZpbGUtRG9scGhpbi1Tb2xhckZpcmVmbHktMDciLCAicHJveHlfYXNpZ25hZG8iOiAidXMtbmMtcmVzLTA3LnByb3h5LXBvb2wubmV0OjgwODAiLCAic2ltX21jYyI6ICIzMTAgKFZlcml6b24gVVNBKSIsICJidXJuZXJfZGV2aWNlIjogIkJ1cm5lci1QaG9uZS1Nb3RvRy1TSU0tVmVyaXpvbi0wNyIsICJuOG5fY3JlZGVudGlhbF9yZWYiOiAibjhuX2NyZWRfc29sYXJmaXJlZmx5X21ldGFfdjMiLCAiYXBpX2tleXNfcmVmcyI6IHsieW91dHViZV9hcGlfZW52IjogIllUX0FQSV9LRVlfU09MQVJGSVJFRkxZIiwgIm1ldGFfZ3JhcGhfZW52IjogIk1FVEFfVE9LRU5fU09MQVJGSVJFRkxZIn19LCAibWFnbmVnbGlkZS1wcm8iOiB7ImNvcnJlb19nZXN0aW9uIjogImFuZGVyc3NvbmZyYW5jbzc4K21hZ25lZ2xpZGVAZ21haWwuY29tIiwgInBlcmZpbF9hbnRpZGV0ZWN0IjogIlByb2ZpbGUtRG9scGhpbi1NYWduZUdsaWRlLTA4IiwgInByb3h5X2FzaWduYWRvIjogInVzLXdhLXJlcy0wOC5wcm94eS1wb29sLm5ldDo4MDgwIiwgInNpbV9tY2MiOiAiMzEwIChULU1vYmlsZSBVU0EpIiwgImJ1cm5lcl9kZXZpY2UiOiAiQnVybmVyLVBob25lLVBpeGVsNi1TSU0tTWludC0wOCIsICJuOG5fY3JlZGVudGlhbF9yZWYiOiAibjhuX2NyZWRfbWFnbmVnbGlkZV9tZXRhX3YzIiwgImFwaV9rZXlzX3JlZnMiOiB7InlvdXR1YmVfYXBpX2VudiI6ICJZVF9BUElfS0VZX01BR05FR0xJREUiLCAibWV0YV9ncmFwaF9lbnYiOiAiTUVUQV9UT0tFTl9NQUdORUdMSURFIn19LCAicmFwaWRkaWNlLXBybyI6IHsiY29ycmVvX2dlc3Rpb24iOiAiYW5kZXJzc29uZnJhbmNvNzgrcmFwaWRkaWNlQGdtYWlsLmNvbSIsICJwZXJmaWxfYW50aWRldGVjdCI6ICJQcm9maWxlLURvbHBoaW4tUmFwaWREaWNlLTA5IiwgInByb3h5X2FzaWduYWRvIjogInVzLW9oLXJlcy0wOS5wcm94eS1wb29sLm5ldDo4MDgwIiwgInNpbV9tY2MiOiAiMzEwIChBVCZUIFVTQSkiLCAiYnVybmVyX2RldmljZSI6ICJCdXJuZXItUGhvbmUtUGl4ZWw2YS1TSU0tQVRULTA5IiwgIm44bl9jcmVkZW50aWFsX3JlZiI6ICJuOG5fY3JlZF9yYXBpZGRpY2VfbWV0YV92MyIsICJhcGlfa2V5c19yZWZzIjogeyJ5b3V0dWJlX2FwaV9lbnYiOiAiWVRfQVBJX0tFWV9SQVBJRERJQ0UiLCAibWV0YV9ncmFwaF9lbnYiOiAiTUVUQV9UT0tFTl9SQVBJRERJQ0UifX19';
 
   var INITIAL_SEED_DATA = {
-    version: '2.0.0',
-    updated_at: '2026-11-13T14:30:00Z',
+    version: '2.1.0',
+    updated_at: '2026-12-16T00:00:00Z',
     total_businesses: 9,
     businesses: [
       {
@@ -574,9 +578,9 @@
         score_hunter: 100.0,
         enlace_tienda: 'https://ralfandco.myshopify.com/products/steamfur-pro',
         cluster_canales: {
-          youtube_shorts: { handle: '@SteamFurPro', canal_url: 'https://www.youtube.com/@SteamFurPro', estado: 'activo', seguidores: 0, reproducciones_totales: 0, videos_publicados: 0, ultimo_post: null },
+          youtube_shorts: { handle: '@SteamFurPro', canal_url: 'https://www.youtube.com/channel/UCpJo7z99cTA1DFC36nK0Zng', estado: 'activo', seguidores: 0, reproducciones_totales: 0, videos_publicados: 0, ultimo_post: null },
           instagram_reels: { handle: '@steamfurpro', canal_url: 'https://www.instagram.com/steamfurpro', estado: 'activo', seguidores: 0, reproducciones_totales: 0, videos_publicados: 0, ultimo_post: null },
-          facebook_reels: { handle: 'SteamFur Pro Official', canal_url: 'https://www.facebook.com/profile.php?id=61594892791830', estado: 'activo', seguidores: 0, reproducciones_totales: 0, videos_publicados: 0, ultimo_post: null }
+          facebook_reels: { handle: 'SteamFur Pro', canal_url: 'https://www.facebook.com/1347536081770971', estado: 'activo', seguidores: 0, reproducciones_totales: 0, videos_publicados: 0, ultimo_post: null }
         },
         credenciales_aisladas: Object.assign({}, LOCKED_CRED),
         metricas_resumen: {
@@ -637,9 +641,9 @@
         score_hunter: 100.0,
         enlace_tienda: 'https://ralfandco.myshopify.com/products/prosmile-ultrasonic',
         cluster_canales: {
-          youtube_shorts: { handle: '@UltraSmilePro', canal_url: 'https://www.youtube.com/channel/UCcdlJ3bL8cSGyB_6x_E3w8A', estado: 'activo', seguidores: 0, reproducciones_totales: 0, videos_publicados: 0, ultimo_post: null },
-          instagram_reels: { handle: '@ultrasmilepro_us', canal_url: 'https://www.instagram.com/ultrasmilepro_us/', estado: 'activo', seguidores: 0, reproducciones_totales: 0, videos_publicados: 0, ultimo_post: null },
-          facebook_reels: { handle: 'UltraSmile Pro Official', canal_url: 'https://www.facebook.com/profile.php?id=61578028379184', estado: 'activo', seguidores: 0, reproducciones_totales: 0, videos_publicados: 0, ultimo_post: null }
+          youtube_shorts: { handle: '@UltraSmilePro', canal_url: 'https://www.youtube.com/channel/UCZFEEyOLQf2s9k-TAvz60jA', estado: 'activo', seguidores: 0, reproducciones_totales: 0, videos_publicados: 0, ultimo_post: null },
+          instagram_reels: { handle: '@ultrasmilepro.us', canal_url: 'https://www.instagram.com/ultrasmilepro.us', estado: 'activo', seguidores: 0, reproducciones_totales: 0, videos_publicados: 0, ultimo_post: null },
+          facebook_reels: { handle: 'UltraSmile Pro', canal_url: 'https://www.facebook.com/1500320079822815', estado: 'activo', seguidores: 0, reproducciones_totales: 0, videos_publicados: 0, ultimo_post: null }
         },
         credenciales_aisladas: Object.assign({}, LOCKED_CRED),
         metricas_resumen: {
@@ -700,9 +704,9 @@
         score_hunter: 97.0,
         enlace_tienda: 'https://ralfandco.myshopify.com/products/spinerelief-pro',
         cluster_canales: {
-          youtube_shorts: { handle: '@SpineReliefPro', canal_url: 'https://www.youtube.com/channel/UC9H8gD_K4_E3j_x7B-v_c1w', estado: 'activo', seguidores: 0, reproducciones_totales: 0, videos_publicados: 0, ultimo_post: null },
-          instagram_reels: { handle: '@spinereliefpro_us', canal_url: 'https://www.instagram.com/spinereliefpro_us/', estado: 'activo', seguidores: 0, reproducciones_totales: 0, videos_publicados: 0, ultimo_post: null },
-          facebook_reels: { handle: 'SpineRelief Pro Official', canal_url: 'https://www.facebook.com/profile.php?id=61586431073880', estado: 'activo', seguidores: 0, reproducciones_totales: 0, videos_publicados: 0, ultimo_post: null }
+          youtube_shorts: { handle: '@SpineReliefProUS', canal_url: 'https://www.youtube.com/channel/UCe9UbsuzMXT6hzonYsTd7HA', estado: 'activo', seguidores: 0, reproducciones_totales: 0, videos_publicados: 0, ultimo_post: null },
+          instagram_reels: { handle: '@spinereliefpro.us', canal_url: 'https://www.instagram.com/spinereliefpro.us', estado: 'activo', seguidores: 0, reproducciones_totales: 0, videos_publicados: 0, ultimo_post: null },
+          facebook_reels: { handle: 'SpineRelief Pro', canal_url: 'https://www.facebook.com/1369649699575793', estado: 'activo', seguidores: 0, reproducciones_totales: 0, videos_publicados: 0, ultimo_post: null }
         },
         credenciales_aisladas: Object.assign({}, LOCKED_CRED),
         metricas_resumen: {
@@ -763,9 +767,9 @@
         score_hunter: 97.0,
         enlace_tienda: 'https://ralfandco.myshopify.com/products/aeroforce-x3',
         cluster_canales: {
-          youtube_shorts: { handle: '@AeroForceX3', canal_url: 'https://www.youtube.com/channel/UCz-zB_j1I5u8R3G1tQ6iG9g', estado: 'activo', seguidores: 0, reproducciones_totales: 0, videos_publicados: 0, ultimo_post: null },
-          instagram_reels: { handle: '@aeroforcex3_us', canal_url: 'https://www.instagram.com/aeroforcex3_us/', estado: 'activo', seguidores: 0, reproducciones_totales: 0, videos_publicados: 0, ultimo_post: null },
-          facebook_reels: { handle: 'AeroForce X3 Official', canal_url: 'https://www.facebook.com/profile.php?id=61588450750070', estado: 'activo', seguidores: 0, reproducciones_totales: 0, videos_publicados: 0, ultimo_post: null }
+          youtube_shorts: { handle: '@AeroForceX3', canal_url: 'https://www.youtube.com/channel/UCs7T_-pfKu6TNnX1meA_ngQ', estado: 'activo', seguidores: 0, reproducciones_totales: 0, videos_publicados: 0, ultimo_post: null },
+          instagram_reels: { handle: '@aeroforcex3.us', canal_url: 'https://www.instagram.com/aeroforcex3.us', estado: 'activo', seguidores: 0, reproducciones_totales: 0, videos_publicados: 0, ultimo_post: null },
+          facebook_reels: { handle: 'AeroForce X3', canal_url: 'https://www.facebook.com/1450285508166880', estado: 'activo', seguidores: 0, reproducciones_totales: 0, videos_publicados: 0, ultimo_post: null }
         },
         credenciales_aisladas: Object.assign({}, LOCKED_CRED),
         metricas_resumen: {
@@ -826,9 +830,9 @@
         score_hunter: 99.0,
         enlace_tienda: 'https://ralfandco.myshopify.com/products/babyhalo-pro',
         cluster_canales: {
-          youtube_shorts: { handle: '@BabyHaloPro', canal_url: 'https://www.youtube.com/channel/UCJ-_wX1u0c6c1B5Q5aQ4X2A', estado: 'activo', seguidores: 0, reproducciones_totales: 0, videos_publicados: 0, ultimo_post: null },
-          instagram_reels: { handle: '@babyhalopro_us', canal_url: 'https://www.instagram.com/babyhalopro_us/', estado: 'activo', seguidores: 0, reproducciones_totales: 0, videos_publicados: 0, ultimo_post: null },
-          facebook_reels: { handle: 'BabyHalo Pro Official', canal_url: 'https://www.facebook.com/profile.php?id=61587324041782', estado: 'activo', seguidores: 0, reproducciones_totales: 0, videos_publicados: 0, ultimo_post: null }
+          youtube_shorts: { handle: '@BabyHaloPro', canal_url: 'https://www.youtube.com/channel/UCVfZXbrQkf0LQjyj0FLx1OA', estado: 'activo', seguidores: 0, reproducciones_totales: 0, videos_publicados: 0, ultimo_post: null },
+          instagram_reels: { handle: '@babyhalopro.us', canal_url: 'https://www.instagram.com/babyhalopro.us', estado: 'activo', seguidores: 0, reproducciones_totales: 0, videos_publicados: 0, ultimo_post: null },
+          facebook_reels: { handle: 'BabyHalo Pro', canal_url: 'https://www.facebook.com/1396830446854710', estado: 'activo', seguidores: 0, reproducciones_totales: 0, videos_publicados: 0, ultimo_post: null }
         },
         credenciales_aisladas: Object.assign({}, LOCKED_CRED),
         metricas_resumen: {
@@ -889,9 +893,9 @@
         score_hunter: 98.0,
         enlace_tienda: 'https://ralfandco.myshopify.com/products/luxeweave-pro',
         cluster_canales: {
-          youtube_shorts: { handle: '@LuxeWeavePro', canal_url: 'https://www.youtube.com/channel/UC2y-o1T-5pG4_9_2eW8o3lQ', estado: 'activo', seguidores: 0, reproducciones_totales: 0, videos_publicados: 0, ultimo_post: null },
-          instagram_reels: { handle: '@luxeweavepro_us', canal_url: 'https://www.instagram.com/luxeweavepro_us/', estado: 'activo', seguidores: 0, reproducciones_totales: 0, videos_publicados: 0, ultimo_post: null },
-          facebook_reels: { handle: 'LuxeWeave Pro Official', canal_url: 'https://www.facebook.com/profile.php?id=61587202784880', estado: 'activo', seguidores: 0, reproducciones_totales: 0, videos_publicados: 0, ultimo_post: null }
+          youtube_shorts: { handle: '@LuxeWeavePro', canal_url: 'https://www.youtube.com/channel/UCRRdRYmzxGYX8brSojes9wg', estado: 'activo', seguidores: 0, reproducciones_totales: 0, videos_publicados: 0, ultimo_post: null },
+          instagram_reels: { handle: '@luxeweavepro.us', canal_url: 'https://www.instagram.com/luxeweavepro.us', estado: 'activo', seguidores: 0, reproducciones_totales: 0, videos_publicados: 0, ultimo_post: null },
+          facebook_reels: { handle: 'LuxeWeave Pro', canal_url: 'https://www.facebook.com/1317542811453478', estado: 'activo', seguidores: 0, reproducciones_totales: 0, videos_publicados: 0, ultimo_post: null }
         },
         credenciales_aisladas: Object.assign({}, LOCKED_CRED),
         metricas_resumen: {
@@ -952,9 +956,9 @@
         score_hunter: 99.0,
         enlace_tienda: 'https://ralfandco.myshopify.com/products/solarfirefly-pro',
         cluster_canales: {
-          youtube_shorts: { handle: '@SolarFireflyPro', canal_url: 'https://www.youtube.com/channel/UCe-F2L7z4-7s5C0p-e0O7tQ', estado: 'activo', seguidores: 0, reproducciones_totales: 0, videos_publicados: 0, ultimo_post: null },
-          instagram_reels: { handle: '@solarfireflypro_us', canal_url: 'https://www.instagram.com/solarfireflypro_us/', estado: 'activo', seguidores: 0, reproducciones_totales: 0, videos_publicados: 0, ultimo_post: null },
-          facebook_reels: { handle: 'SolarFirefly Pro Official', canal_url: 'https://www.facebook.com/profile.php?id=61587113030676', estado: 'activo', seguidores: 0, reproducciones_totales: 0, videos_publicados: 0, ultimo_post: null }
+          youtube_shorts: { handle: '@SolarFireflyPro', canal_url: 'https://www.youtube.com/channel/UC-kN-Qu83CZytUFgZLrrAXg', estado: 'activo', seguidores: 0, reproducciones_totales: 0, videos_publicados: 0, ultimo_post: null },
+          instagram_reels: { handle: '@solarfireflypro.us', canal_url: 'https://www.instagram.com/solarfireflypro.us', estado: 'activo', seguidores: 0, reproducciones_totales: 0, videos_publicados: 0, ultimo_post: null },
+          facebook_reels: { handle: 'SolarFirefly Pro', canal_url: 'https://www.facebook.com/1505848785937181', estado: 'activo', seguidores: 0, reproducciones_totales: 0, videos_publicados: 0, ultimo_post: null }
         },
         credenciales_aisladas: Object.assign({}, LOCKED_CRED),
         metricas_resumen: {
@@ -1015,9 +1019,9 @@
         score_hunter: 99.0,
         enlace_tienda: 'https://ralfandco.myshopify.com/products/magneglide-pro',
         cluster_canales: {
-          youtube_shorts: { handle: '@MagneGlidePro', canal_url: 'https://www.youtube.com/channel/UCpW1Y1d9c_o5h3p7R2A6n9Q', estado: 'activo', seguidores: 0, reproducciones_totales: 0, videos_publicados: 0, ultimo_post: null },
-          instagram_reels: { handle: '@magneglidepro_us', canal_url: 'https://www.instagram.com/magneglidepro_us/', estado: 'activo', seguidores: 0, reproducciones_totales: 0, videos_publicados: 0, ultimo_post: null },
-          facebook_reels: { handle: 'MagneGlide Pro Official', canal_url: 'https://www.facebook.com/profile.php?id=61587113030676', estado: 'activo', seguidores: 0, reproducciones_totales: 0, videos_publicados: 0, ultimo_post: null }
+          youtube_shorts: { handle: '@MagneGlidePro', canal_url: 'https://www.youtube.com/channel/UCICPMzg81twqEPieCNcbAtw', estado: 'activo', seguidores: 0, reproducciones_totales: 0, videos_publicados: 0, ultimo_post: null },
+          instagram_reels: { handle: '@magneglidepro.us', canal_url: 'https://www.instagram.com/magneglidepro.us', estado: 'activo', seguidores: 0, reproducciones_totales: 0, videos_publicados: 0, ultimo_post: null },
+          facebook_reels: { handle: 'MagneGlide Pro', canal_url: 'https://www.facebook.com/1479923461867527', estado: 'activo', seguidores: 0, reproducciones_totales: 0, videos_publicados: 0, ultimo_post: null }
         },
         credenciales_aisladas: Object.assign({}, LOCKED_CRED),
         metricas_resumen: {
@@ -1078,9 +1082,9 @@
         score_hunter: 100.0,
         enlace_tienda: 'https://ralfandco.myshopify.com/products/rapiddice-pro',
         cluster_canales: {
-          youtube_shorts: { handle: '@RapidDicePro', canal_url: 'https://www.youtube.com/channel/UC6g9A_q1u0X1t5g8V0P4r3w', estado: 'activo', seguidores: 0, reproducciones_totales: 0, videos_publicados: 0, ultimo_post: null },
-          instagram_reels: { handle: '@rapiddicepro_us', canal_url: 'https://www.instagram.com/rapiddicepro_us/', estado: 'activo', seguidores: 0, reproducciones_totales: 0, videos_publicados: 0, ultimo_post: null },
-          facebook_reels: { handle: 'RapidDice Pro Official', canal_url: 'https://www.facebook.com/profile.php?id=61587091847291', estado: 'activo', seguidores: 0, reproducciones_totales: 0, videos_publicados: 0, ultimo_post: null }
+          youtube_shorts: { handle: '@RapidDicePro', canal_url: 'https://www.youtube.com/channel/UCOO4rPnacKFzcEgsCILY9XQ', estado: 'activo', seguidores: 0, reproducciones_totales: 0, videos_publicados: 0, ultimo_post: null },
+          instagram_reels: { handle: '@rapiddicepro.us', canal_url: 'https://www.instagram.com/rapiddicepro.us', estado: 'activo', seguidores: 0, reproducciones_totales: 0, videos_publicados: 0, ultimo_post: null },
+          facebook_reels: { handle: 'RapidDice Pro', canal_url: 'https://www.facebook.com/1340404629166559', estado: 'activo', seguidores: 0, reproducciones_totales: 0, videos_publicados: 0, ultimo_post: null }
         },
         credenciales_aisladas: Object.assign({}, LOCKED_CRED),
         metricas_resumen: {
@@ -1309,8 +1313,10 @@
     return null;
   }
 
-  function mergePublicSnapshotIntoBusinesses(businesses, snapshot) {
+  function mergePublicSnapshotIntoBusinesses(businesses, snapshot, remoteUpdatedAt) {
     if (!snapshot || !Array.isArray(snapshot.businesses)) return businesses;
+    // Datos del Hub leídos en vivo (token o PC) mandan; el reporte público solo entra si es más nuevo.
+    if (remoteUpdatedAt && String(snapshot.updated_at || '') <= String(remoteUpdatedAt)) return businesses;
     var byId = {};
     snapshot.businesses.forEach(function (sb) { if (sb && sb.id) byId[sb.id] = sb; });
     return businesses.map(function (b) {
@@ -1360,7 +1366,7 @@
     } catch (e) {}
 
     if (remoteData && Array.isArray(remoteData.businesses)) {
-      state.businesses = mergePublicSnapshotIntoBusinesses(remoteData.businesses.map(normalizeBusiness), centinelaSnap);
+      state.businesses = mergePublicSnapshotIntoBusinesses(remoteData.businesses.map(normalizeBusiness), centinelaSnap, remoteData.updated_at || '');
       state.updatedAt = (centinelaSnap && centinelaSnap.updated_at && centinelaSnap.updated_at > (remoteData.updated_at || '')) ? centinelaSnap.updated_at : (remoteData.updated_at || INITIAL_SEED_DATA.updated_at);
       if (state.vaultUnlocked) applyUnlockedCreds(state.businesses);
       saveState(false);
@@ -1567,6 +1573,11 @@
           '<div class="econ-cell"><small>Ganancia Real</small><b class="dm lime mask">+' + money(p.beneficio_neto_usd) + '</b></div>' +
           '<div class="econ-cell"><small>Videos / Vistas Hoy</small><b class="dm">' + (m.videos_hoy || 0) + 'v · ' + Number(m.vistas_hoy || 0).toLocaleString('en-US') + '</b></div>' +
         '</div>' +
+        (function () {
+          var tv = 0, tw = 0;
+          channels.forEach(function (ch) { tv += Number(ch.data.videos_publicados || 0); tw += Number(ch.data.reproducciones_totales || 0); });
+          return '<div class="acum-strip" title="Suma de YouTube Shorts + Instagram Reels + Facebook Reels desde que abrió cada cuenta"><span>Acumulado 3 redes</span><b class="dm">' + tv + ' videos · ' + tw.toLocaleString('en-US') + ' vistas</b></div>';
+        })() +
 
         '<div class="ch-list">' +
           channels.map(function (ch) {
@@ -1578,8 +1589,12 @@
               '</div>' +
               '<div class="ch-stats">' +
                 '<span title="Estado del canal"><span class="sdot ' + (chOn ? 'ok' : 'info') + '" style="display:inline-block;margin-right:4px"></span>' + (chOn ? 'Activo' : 'En espera') + '</span>' +
-                '<span><b>' + Number(ch.data.videos_publicados || 0) + '</b> vids</span>' +
-                '<span><b>' + Number(ch.data.reproducciones_totales || 0).toLocaleString('en-US') + '</b> views</span>' +
+                (ch.data.fuente_metricas === 'bloqueado_por_meta_sin_login'
+                  ? '<span class="src-tag off" title="Meta esconde los números sin sesión. Se llenan solos cuando el Centinela usa el token de Meta.">🔒 sin token Meta</span>'
+                  : '<span><b>' + Number(ch.data.videos_publicados || 0) + '</b> vids</span>' +
+                    '<span><b>' + Number(ch.data.reproducciones_totales || 0).toLocaleString('en-US') + '</b> views</span>' +
+                    (ch.data.alcance_total ? '<span><b>' + Number(ch.data.alcance_total).toLocaleString('en-US') + '</b> alcance</span>' : '') +
+                    (ch.data.fuente_metricas ? '<span class="src-tag" title="De dónde sale el número">' + ({ meta_graph_api: 'API Meta', youtube_rss_publico: 'YouTube público', youtube_data_api_v3: 'API YouTube', meta_og_publico: 'Meta público' }[ch.data.fuente_metricas] || esc(ch.data.fuente_metricas)) + '</span>' : '')) +
               '</div>' +
               '<div class="ch-acts">' +
                 '<button type="button" class="icon-btn sm" data-copy="' + esc(ch.data.handle) + '" title="Copiar handle ' + esc(ch.data.handle) + '"><i data-lucide="copy"></i></button>' +

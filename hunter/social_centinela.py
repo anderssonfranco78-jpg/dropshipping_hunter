@@ -27,6 +27,8 @@ USER_AGENT = (
     "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36"
 )
 
+# Catálogo público sincronizado con multi_account_hub/data/negocios.json (2026-12-16).
+# Solo es respaldo: si el Hub ya publicó data/cuentas_metricas.json (fuente multi_account_hub, < 36 h), no se sobrescribe.
 CANONICAL_9_BUSINESSES: List[Dict[str, Any]] = [
     {
         "id": "steamfur-pro",
@@ -37,12 +39,12 @@ CANONICAL_9_BUSINESSES: List[Dict[str, Any]] = [
         "cluster_canales": {
             "youtube_shorts": {
                 "handle": "@SteamFurPro",
-                "canal_url": "https://www.youtube.com/@SteamFurPro",
+                "canal_url": "https://www.youtube.com/channel/UCpJo7z99cTA1DFC36nK0Zng",
                 "estado": "activo",
                 "seguidores": 0,
                 "reproducciones_totales": 0,
                 "videos_publicados": 0,
-                "ultimo_post": None,
+                "ultimo_post": None
             },
             "instagram_reels": {
                 "handle": "@steamfurpro",
@@ -51,18 +53,18 @@ CANONICAL_9_BUSINESSES: List[Dict[str, Any]] = [
                 "seguidores": 0,
                 "reproducciones_totales": 0,
                 "videos_publicados": 0,
-                "ultimo_post": None,
+                "ultimo_post": None
             },
             "facebook_reels": {
-                "handle": "SteamFur Pro Official",
-                "canal_url": "https://www.facebook.com/profile.php?id=61594892791830",
+                "handle": "SteamFur Pro",
+                "canal_url": "https://www.facebook.com/1347536081770971",
                 "estado": "activo",
                 "seguidores": 0,
                 "reproducciones_totales": 0,
                 "videos_publicados": 0,
-                "ultimo_post": None,
-            },
-        },
+                "ultimo_post": None
+            }
+        }
     },
     {
         "id": "prosmile-ultrasonic",
@@ -73,32 +75,32 @@ CANONICAL_9_BUSINESSES: List[Dict[str, Any]] = [
         "cluster_canales": {
             "youtube_shorts": {
                 "handle": "@UltraSmilePro",
-                "canal_url": "https://www.youtube.com/channel/UCcdlJ3bL8cSGyB_6x_E3w8A",
+                "canal_url": "https://www.youtube.com/channel/UCZFEEyOLQf2s9k-TAvz60jA",
                 "estado": "activo",
                 "seguidores": 0,
                 "reproducciones_totales": 0,
                 "videos_publicados": 0,
-                "ultimo_post": None,
+                "ultimo_post": None
             },
             "instagram_reels": {
-                "handle": "@ultrasmilepro_us",
-                "canal_url": "https://www.instagram.com/ultrasmilepro_us/",
+                "handle": "@ultrasmilepro.us",
+                "canal_url": "https://www.instagram.com/ultrasmilepro.us",
                 "estado": "activo",
                 "seguidores": 0,
                 "reproducciones_totales": 0,
                 "videos_publicados": 0,
-                "ultimo_post": None,
+                "ultimo_post": None
             },
             "facebook_reels": {
-                "handle": "UltraSmile Pro Official",
-                "canal_url": "https://www.facebook.com/profile.php?id=61578028379184",
+                "handle": "UltraSmile Pro",
+                "canal_url": "https://www.facebook.com/1500320079822815",
                 "estado": "activo",
                 "seguidores": 0,
                 "reproducciones_totales": 0,
                 "videos_publicados": 0,
-                "ultimo_post": None,
-            },
-        },
+                "ultimo_post": None
+            }
+        }
     },
     {
         "id": "spinerelief-pro",
@@ -108,33 +110,33 @@ CANONICAL_9_BUSINESSES: List[Dict[str, Any]] = [
         "enlace_tienda": "https://ralfandco.myshopify.com/products/spinerelief-pro",
         "cluster_canales": {
             "youtube_shorts": {
-                "handle": "@SpineReliefPro",
-                "canal_url": "https://www.youtube.com/channel/UC9H8gD_K4_E3j_x7B-v_c1w",
+                "handle": "@SpineReliefProUS",
+                "canal_url": "https://www.youtube.com/channel/UCe9UbsuzMXT6hzonYsTd7HA",
                 "estado": "activo",
                 "seguidores": 0,
                 "reproducciones_totales": 0,
                 "videos_publicados": 0,
-                "ultimo_post": None,
+                "ultimo_post": None
             },
             "instagram_reels": {
-                "handle": "@spinereliefpro_us",
-                "canal_url": "https://www.instagram.com/spinereliefpro_us/",
+                "handle": "@spinereliefpro.us",
+                "canal_url": "https://www.instagram.com/spinereliefpro.us",
                 "estado": "activo",
                 "seguidores": 0,
                 "reproducciones_totales": 0,
                 "videos_publicados": 0,
-                "ultimo_post": None,
+                "ultimo_post": None
             },
             "facebook_reels": {
-                "handle": "SpineRelief Pro Official",
-                "canal_url": "https://www.facebook.com/profile.php?id=61586431073880",
+                "handle": "SpineRelief Pro",
+                "canal_url": "https://www.facebook.com/1369649699575793",
                 "estado": "activo",
                 "seguidores": 0,
                 "reproducciones_totales": 0,
                 "videos_publicados": 0,
-                "ultimo_post": None,
-            },
-        },
+                "ultimo_post": None
+            }
+        }
     },
     {
         "id": "aeroforce-x3",
@@ -145,32 +147,32 @@ CANONICAL_9_BUSINESSES: List[Dict[str, Any]] = [
         "cluster_canales": {
             "youtube_shorts": {
                 "handle": "@AeroForceX3",
-                "canal_url": "https://www.youtube.com/channel/UCz-zB_j1I5u8R3G1tQ6iG9g",
+                "canal_url": "https://www.youtube.com/channel/UCs7T_-pfKu6TNnX1meA_ngQ",
                 "estado": "activo",
                 "seguidores": 0,
                 "reproducciones_totales": 0,
                 "videos_publicados": 0,
-                "ultimo_post": None,
+                "ultimo_post": None
             },
             "instagram_reels": {
-                "handle": "@aeroforcex3_us",
-                "canal_url": "https://www.instagram.com/aeroforcex3_us/",
+                "handle": "@aeroforcex3.us",
+                "canal_url": "https://www.instagram.com/aeroforcex3.us",
                 "estado": "activo",
                 "seguidores": 0,
                 "reproducciones_totales": 0,
                 "videos_publicados": 0,
-                "ultimo_post": None,
+                "ultimo_post": None
             },
             "facebook_reels": {
-                "handle": "AeroForce X3 Official",
-                "canal_url": "https://www.facebook.com/profile.php?id=61588450750070",
+                "handle": "AeroForce X3",
+                "canal_url": "https://www.facebook.com/1450285508166880",
                 "estado": "activo",
                 "seguidores": 0,
                 "reproducciones_totales": 0,
                 "videos_publicados": 0,
-                "ultimo_post": None,
-            },
-        },
+                "ultimo_post": None
+            }
+        }
     },
     {
         "id": "babyhalo-pro",
@@ -181,32 +183,32 @@ CANONICAL_9_BUSINESSES: List[Dict[str, Any]] = [
         "cluster_canales": {
             "youtube_shorts": {
                 "handle": "@BabyHaloPro",
-                "canal_url": "https://www.youtube.com/channel/UCJ-_wX1u0c6c1B5Q5aQ4X2A",
+                "canal_url": "https://www.youtube.com/channel/UCVfZXbrQkf0LQjyj0FLx1OA",
                 "estado": "activo",
                 "seguidores": 0,
                 "reproducciones_totales": 0,
                 "videos_publicados": 0,
-                "ultimo_post": None,
+                "ultimo_post": None
             },
             "instagram_reels": {
-                "handle": "@babyhalopro_us",
-                "canal_url": "https://www.instagram.com/babyhalopro_us/",
+                "handle": "@babyhalopro.us",
+                "canal_url": "https://www.instagram.com/babyhalopro.us",
                 "estado": "activo",
                 "seguidores": 0,
                 "reproducciones_totales": 0,
                 "videos_publicados": 0,
-                "ultimo_post": None,
+                "ultimo_post": None
             },
             "facebook_reels": {
-                "handle": "BabyHalo Pro Official",
-                "canal_url": "https://www.facebook.com/profile.php?id=61587324041782",
+                "handle": "BabyHalo Pro",
+                "canal_url": "https://www.facebook.com/1396830446854710",
                 "estado": "activo",
                 "seguidores": 0,
                 "reproducciones_totales": 0,
                 "videos_publicados": 0,
-                "ultimo_post": None,
-            },
-        },
+                "ultimo_post": None
+            }
+        }
     },
     {
         "id": "luxeweave-pro",
@@ -217,32 +219,32 @@ CANONICAL_9_BUSINESSES: List[Dict[str, Any]] = [
         "cluster_canales": {
             "youtube_shorts": {
                 "handle": "@LuxeWeavePro",
-                "canal_url": "https://www.youtube.com/channel/UC2y-o1T-5pG4_9_2eW8o3lQ",
+                "canal_url": "https://www.youtube.com/channel/UCRRdRYmzxGYX8brSojes9wg",
                 "estado": "activo",
                 "seguidores": 0,
                 "reproducciones_totales": 0,
                 "videos_publicados": 0,
-                "ultimo_post": None,
+                "ultimo_post": None
             },
             "instagram_reels": {
-                "handle": "@luxeweavepro_us",
-                "canal_url": "https://www.instagram.com/luxeweavepro_us/",
+                "handle": "@luxeweavepro.us",
+                "canal_url": "https://www.instagram.com/luxeweavepro.us",
                 "estado": "activo",
                 "seguidores": 0,
                 "reproducciones_totales": 0,
                 "videos_publicados": 0,
-                "ultimo_post": None,
+                "ultimo_post": None
             },
             "facebook_reels": {
-                "handle": "LuxeWeave Pro Official",
-                "canal_url": "https://www.facebook.com/profile.php?id=61587202784880",
+                "handle": "LuxeWeave Pro",
+                "canal_url": "https://www.facebook.com/1317542811453478",
                 "estado": "activo",
                 "seguidores": 0,
                 "reproducciones_totales": 0,
                 "videos_publicados": 0,
-                "ultimo_post": None,
-            },
-        },
+                "ultimo_post": None
+            }
+        }
     },
     {
         "id": "solarfirefly-pro",
@@ -253,32 +255,32 @@ CANONICAL_9_BUSINESSES: List[Dict[str, Any]] = [
         "cluster_canales": {
             "youtube_shorts": {
                 "handle": "@SolarFireflyPro",
-                "canal_url": "https://www.youtube.com/channel/UCe-F2L7z4-7s5C0p-e0O7tQ",
+                "canal_url": "https://www.youtube.com/channel/UC-kN-Qu83CZytUFgZLrrAXg",
                 "estado": "activo",
                 "seguidores": 0,
                 "reproducciones_totales": 0,
                 "videos_publicados": 0,
-                "ultimo_post": None,
+                "ultimo_post": None
             },
             "instagram_reels": {
-                "handle": "@solarfireflypro_us",
-                "canal_url": "https://www.instagram.com/solarfireflypro_us/",
+                "handle": "@solarfireflypro.us",
+                "canal_url": "https://www.instagram.com/solarfireflypro.us",
                 "estado": "activo",
                 "seguidores": 0,
                 "reproducciones_totales": 0,
                 "videos_publicados": 0,
-                "ultimo_post": None,
+                "ultimo_post": None
             },
             "facebook_reels": {
-                "handle": "SolarFirefly Pro Official",
-                "canal_url": "https://www.facebook.com/profile.php?id=61587113030676",
+                "handle": "SolarFirefly Pro",
+                "canal_url": "https://www.facebook.com/1505848785937181",
                 "estado": "activo",
                 "seguidores": 0,
                 "reproducciones_totales": 0,
                 "videos_publicados": 0,
-                "ultimo_post": None,
-            },
-        },
+                "ultimo_post": None
+            }
+        }
     },
     {
         "id": "magneglide-pro",
@@ -289,32 +291,32 @@ CANONICAL_9_BUSINESSES: List[Dict[str, Any]] = [
         "cluster_canales": {
             "youtube_shorts": {
                 "handle": "@MagneGlidePro",
-                "canal_url": "https://www.youtube.com/channel/UCpW1Y1d9c_o5h3p7R2A6n9Q",
+                "canal_url": "https://www.youtube.com/channel/UCICPMzg81twqEPieCNcbAtw",
                 "estado": "activo",
                 "seguidores": 0,
                 "reproducciones_totales": 0,
                 "videos_publicados": 0,
-                "ultimo_post": None,
+                "ultimo_post": None
             },
             "instagram_reels": {
-                "handle": "@magneglidepro_us",
-                "canal_url": "https://www.instagram.com/magneglidepro_us/",
+                "handle": "@magneglidepro.us",
+                "canal_url": "https://www.instagram.com/magneglidepro.us",
                 "estado": "activo",
                 "seguidores": 0,
                 "reproducciones_totales": 0,
                 "videos_publicados": 0,
-                "ultimo_post": None,
+                "ultimo_post": None
             },
             "facebook_reels": {
-                "handle": "MagneGlide Pro Official",
-                "canal_url": "https://www.facebook.com/profile.php?id=61587113030676",
+                "handle": "MagneGlide Pro",
+                "canal_url": "https://www.facebook.com/1479923461867527",
                 "estado": "activo",
                 "seguidores": 0,
                 "reproducciones_totales": 0,
                 "videos_publicados": 0,
-                "ultimo_post": None,
-            },
-        },
+                "ultimo_post": None
+            }
+        }
     },
     {
         "id": "rapiddice-pro",
@@ -325,35 +327,34 @@ CANONICAL_9_BUSINESSES: List[Dict[str, Any]] = [
         "cluster_canales": {
             "youtube_shorts": {
                 "handle": "@RapidDicePro",
-                "canal_url": "https://www.youtube.com/channel/UC6g9A_q1u0X1t5g8V0P4r3w",
+                "canal_url": "https://www.youtube.com/channel/UCOO4rPnacKFzcEgsCILY9XQ",
                 "estado": "activo",
                 "seguidores": 0,
                 "reproducciones_totales": 0,
                 "videos_publicados": 0,
-                "ultimo_post": None,
+                "ultimo_post": None
             },
             "instagram_reels": {
-                "handle": "@rapiddicepro_us",
-                "canal_url": "https://www.instagram.com/rapiddicepro_us/",
+                "handle": "@rapiddicepro.us",
+                "canal_url": "https://www.instagram.com/rapiddicepro.us",
                 "estado": "activo",
                 "seguidores": 0,
                 "reproducciones_totales": 0,
                 "videos_publicados": 0,
-                "ultimo_post": None,
+                "ultimo_post": None
             },
             "facebook_reels": {
-                "handle": "RapidDice Pro Official",
-                "canal_url": "https://www.facebook.com/profile.php?id=61587091847291",
+                "handle": "RapidDice Pro",
+                "canal_url": "https://www.facebook.com/1340404629166559",
                 "estado": "activo",
                 "seguidores": 0,
                 "reproducciones_totales": 0,
                 "videos_publicados": 0,
-                "ultimo_post": None,
-            },
-        },
-    },
+                "ultimo_post": None
+            }
+        }
+    }
 ]
-
 
 def _parse_compact_number(raw: str) -> Optional[int]:
     """Convierte cadenas como '1.2K', '450', '3,210' a entero."""
@@ -374,7 +375,7 @@ def _parse_compact_number(raw: str) -> Optional[int]:
     return int(round(val))
 
 
-def _http_get(url: str, timeout: float = 4.0) -> Optional[str]:
+def _http_get(url: str, timeout: float = 10.0) -> Optional[str]:
     try:
         req = urllib.request.Request(
             url,
@@ -384,13 +385,13 @@ def _http_get(url: str, timeout: float = 4.0) -> Optional[str]:
             },
         )
         with urllib.request.urlopen(req, timeout=timeout) as resp:
-            raw = resp.read(250_000)
+            raw = resp.read(2_000_000)  # YouTube pages are ~1 MB; externalId sits past 250 KB
             return raw.decode("utf-8", errors="ignore")
     except Exception:
         return None
 
 
-def probe_youtube_channel(canal_url: str, timeout: float = 4.0) -> Dict[str, Any]:
+def probe_youtube_channel(canal_url: str, timeout: float = 10.0) -> Dict[str, Any]:
     """Sondea un canal de YouTube mediante su feed RSS oficial y/o HTML público."""
     out: Dict[str, Any] = {}
     channel_id = None
@@ -544,12 +545,37 @@ def compute_business_summary(biz: Dict[str, Any], now_iso: str) -> Dict[str, Any
     }
 
 
+HUB_SNAPSHOT_MAX_AGE_H = 36
+
+
+def _fresh_hub_snapshot(out_path: str) -> Optional[Dict[str, Any]]:
+    """Return the existing file when it was published by multi_account_hub less than 36 h ago."""
+    try:
+        with open(out_path, "r", encoding="utf-8") as f:
+            loaded = json.load(f)
+        if loaded.get("fuente") != "multi_account_hub":
+            return None
+        ts = datetime.datetime.fromisoformat(str(loaded.get("updated_at", "")).replace("Z", "+00:00"))
+        if ts.tzinfo is None:
+            ts = ts.replace(tzinfo=datetime.timezone.utc)
+        age_h = (datetime.datetime.now(datetime.timezone.utc) - ts).total_seconds() / 3600.0
+        return loaded if age_h <= HUB_SNAPSHOT_MAX_AGE_H else None
+    except Exception:
+        return None
+
+
 def run_social_centinela(data_dir: str, probe_live: bool = True) -> Dict[str, Any]:
     """
     Sondea las 27 cuentas de los 9 productos activos y persiste `data/cuentas_metricas.json`.
     """
     out_path = os.path.join(data_dir, "cuentas_metricas.json")
     now_iso = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+    # Fuente única: el Centinela de multi_account_hub publica aquí sus métricas reales
+    # (YouTube + Meta Graph API). Si están frescas, el Hunter NO las pisa con su sondeo de respaldo.
+    hub_snap = _fresh_hub_snapshot(out_path)
+    if hub_snap is not None:
+        return hub_snap
 
     existing_by_id: Dict[str, Dict[str, Any]] = {}
     if os.path.exists(out_path):

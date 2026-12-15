@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "updated_at": "2026-12-15T22:04:44Z",
+  "updated_at": "2026-12-15T22:13:24Z",
   "schedule_info": "Centinela 06:00 AM El Salvador (12:00 UTC) + cada 6h",
   "total_businesses": 9,
   "active_businesses": 9,
@@ -16,13 +16,13 @@
       "cluster_canales": {
         "youtube_shorts": {
           "handle": "@SteamFurPro",
-          "canal_url": "https://www.youtube.com/@SteamFurPro",
+          "canal_url": "https://www.youtube.com/channel/UCpJo7z99cTA1DFC36nK0Zng",
           "estado": "activo",
           "seguidores": 0,
-          "reproducciones_totales": 0,
-          "videos_publicados": 0,
-          "ultimo_post": null,
-          "ultimo_sondeo": "2026-12-15T22:04:44Z"
+          "reproducciones_totales": 12,
+          "videos_publicados": 1,
+          "ultimo_post": "2026-12-15",
+          "ultimo_sondeo": "2026-12-15T22:13:24Z"
         },
         "instagram_reels": {
           "handle": "@steamfurpro",
@@ -32,30 +32,30 @@
           "reproducciones_totales": 0,
           "videos_publicados": 0,
           "ultimo_post": null,
-          "ultimo_sondeo": "2026-12-15T22:04:44Z"
+          "ultimo_sondeo": "2026-12-15T22:13:24Z"
         },
         "facebook_reels": {
-          "handle": "SteamFur Pro Official",
-          "canal_url": "https://www.facebook.com/profile.php?id=61594892791830",
+          "handle": "SteamFur Pro",
+          "canal_url": "https://www.facebook.com/1347536081770971",
           "estado": "activo",
           "seguidores": 0,
           "reproducciones_totales": 0,
           "videos_publicados": 0,
           "ultimo_post": null,
-          "ultimo_sondeo": "2026-12-15T22:04:44Z"
+          "ultimo_sondeo": "2026-12-15T22:13:24Z"
         }
       },
       "metricas_resumen": {
         "videos_hoy": 0,
         "vistas_hoy": 0,
         "clics_tienda_hoy": 0,
-        "vistas_ultimos_7_dias": 0,
+        "vistas_ultimos_7_dias": 12,
         "tasa_conversion_bio_pct": 0.0,
         "dias_sin_publicar": 0,
-        "account_health_score": 95.0,
-        "health_status": "optimo",
+        "account_health_score": 37.5,
+        "health_status": "critico",
         "alertas_activas": [],
-        "ultimo_sondeo": "2026-12-15T22:04:44Z"
+        "ultimo_sondeo": "2026-12-15T22:13:24Z"
       },
       "historial_metricas": []
     },
@@ -68,46 +68,46 @@
       "cluster_canales": {
         "youtube_shorts": {
           "handle": "@UltraSmilePro",
-          "canal_url": "https://www.youtube.com/channel/UCcdlJ3bL8cSGyB_6x_E3w8A",
+          "canal_url": "https://www.youtube.com/channel/UCZFEEyOLQf2s9k-TAvz60jA",
           "estado": "activo",
           "seguidores": 0,
-          "reproducciones_totales": 0,
-          "videos_publicados": 0,
-          "ultimo_post": null,
-          "ultimo_sondeo": "2026-12-15T22:04:44Z"
+          "reproducciones_totales": 7,
+          "videos_publicados": 1,
+          "ultimo_post": "2026-12-15",
+          "ultimo_sondeo": "2026-12-15T22:13:24Z"
         },
         "instagram_reels": {
-          "handle": "@ultrasmilepro_us",
-          "canal_url": "https://www.instagram.com/ultrasmilepro_us/",
+          "handle": "@ultrasmilepro.us",
+          "canal_url": "https://www.instagram.com/ultrasmilepro.us",
           "estado": "activo",
           "seguidores": 0,
           "reproducciones_totales": 0,
           "videos_publicados": 0,
           "ultimo_post": null,
-          "ultimo_sondeo": "2026-12-15T22:04:44Z"
+          "ultimo_sondeo": "2026-12-15T22:13:24Z"
         },
         "facebook_reels": {
-          "handle": "UltraSmile Pro Official",
-          "canal_url": "https://www.facebook.com/profile.php?id=61578028379184",
+          "handle": "UltraSmile Pro",
+          "canal_url": "https://www.facebook.com/1500320079822815",
           "estado": "activo",
           "seguidores": 0,
           "reproducciones_totales": 0,
           "videos_publicados": 0,
           "ultimo_post": null,
-          "ultimo_sondeo": "2026-12-15T22:04:44Z"
+          "ultimo_sondeo": "2026-12-15T22:13:24Z"
         }
       },
       "metricas_resumen": {
         "videos_hoy": 0,
         "vistas_hoy": 0,
         "clics_tienda_hoy": 0,
-        "vistas_ultimos_7_dias": 0,
+        "vistas_ultimos_7_dias": 7,
         "tasa_conversion_bio_pct": 0.0,
         "dias_sin_publicar": 0,
-        "account_health_score": 95.0,
-        "health_status": "optimo",
+        "account_health_score": 37.5,
+        "health_status": "critico",
         "alertas_activas": [],
-        "ultimo_sondeo": "2026-12-15T22:04:44Z"
+        "ultimo_sondeo": "2026-12-15T22:13:24Z"
       },
       "historial_metricas": []
     },
@@ -119,47 +119,47 @@
       "enlace_tienda": "https://ralfandco.myshopify.com/products/spinerelief-pro",
       "cluster_canales": {
         "youtube_shorts": {
-          "handle": "@SpineReliefPro",
-          "canal_url": "https://www.youtube.com/channel/UC9H8gD_K4_E3j_x7B-v_c1w",
+          "handle": "@SpineReliefProUS",
+          "canal_url": "https://www.youtube.com/channel/UCe9UbsuzMXT6hzonYsTd7HA",
           "estado": "activo",
           "seguidores": 0,
-          "reproducciones_totales": 0,
-          "videos_publicados": 0,
-          "ultimo_post": null,
-          "ultimo_sondeo": "2026-12-15T22:04:44Z"
+          "reproducciones_totales": 12,
+          "videos_publicados": 1,
+          "ultimo_post": "2026-12-15",
+          "ultimo_sondeo": "2026-12-15T22:13:24Z"
         },
         "instagram_reels": {
-          "handle": "@spinereliefpro_us",
-          "canal_url": "https://www.instagram.com/spinereliefpro_us/",
+          "handle": "@spinereliefpro.us",
+          "canal_url": "https://www.instagram.com/spinereliefpro.us",
           "estado": "activo",
           "seguidores": 0,
           "reproducciones_totales": 0,
           "videos_publicados": 0,
           "ultimo_post": null,
-          "ultimo_sondeo": "2026-12-15T22:04:44Z"
+          "ultimo_sondeo": "2026-12-15T22:13:24Z"
         },
         "facebook_reels": {
-          "handle": "SpineRelief Pro Official",
-          "canal_url": "https://www.facebook.com/profile.php?id=61586431073880",
+          "handle": "SpineRelief Pro",
+          "canal_url": "https://www.facebook.com/1369649699575793",
           "estado": "activo",
           "seguidores": 0,
           "reproducciones_totales": 0,
           "videos_publicados": 0,
           "ultimo_post": null,
-          "ultimo_sondeo": "2026-12-15T22:04:44Z"
+          "ultimo_sondeo": "2026-12-15T22:13:24Z"
         }
       },
       "metricas_resumen": {
         "videos_hoy": 0,
         "vistas_hoy": 0,
         "clics_tienda_hoy": 0,
-        "vistas_ultimos_7_dias": 0,
+        "vistas_ultimos_7_dias": 12,
         "tasa_conversion_bio_pct": 0.0,
         "dias_sin_publicar": 0,
-        "account_health_score": 95.0,
-        "health_status": "optimo",
+        "account_health_score": 37.5,
+        "health_status": "critico",
         "alertas_activas": [],
-        "ultimo_sondeo": "2026-12-15T22:04:44Z"
+        "ultimo_sondeo": "2026-12-15T22:13:24Z"
       },
       "historial_metricas": []
     },
@@ -172,46 +172,46 @@
       "cluster_canales": {
         "youtube_shorts": {
           "handle": "@AeroForceX3",
-          "canal_url": "https://www.youtube.com/channel/UCz-zB_j1I5u8R3G1tQ6iG9g",
+          "canal_url": "https://www.youtube.com/channel/UCs7T_-pfKu6TNnX1meA_ngQ",
           "estado": "activo",
           "seguidores": 0,
-          "reproducciones_totales": 0,
-          "videos_publicados": 0,
-          "ultimo_post": null,
-          "ultimo_sondeo": "2026-12-15T22:04:44Z"
+          "reproducciones_totales": 22,
+          "videos_publicados": 1,
+          "ultimo_post": "2026-12-15",
+          "ultimo_sondeo": "2026-12-15T22:13:24Z"
         },
         "instagram_reels": {
-          "handle": "@aeroforcex3_us",
-          "canal_url": "https://www.instagram.com/aeroforcex3_us/",
+          "handle": "@aeroforcex3.us",
+          "canal_url": "https://www.instagram.com/aeroforcex3.us",
           "estado": "activo",
           "seguidores": 0,
           "reproducciones_totales": 0,
           "videos_publicados": 0,
           "ultimo_post": null,
-          "ultimo_sondeo": "2026-12-15T22:04:44Z"
+          "ultimo_sondeo": "2026-12-15T22:13:24Z"
         },
         "facebook_reels": {
-          "handle": "AeroForce X3 Official",
-          "canal_url": "https://www.facebook.com/profile.php?id=61588450750070",
+          "handle": "AeroForce X3",
+          "canal_url": "https://www.facebook.com/1450285508166880",
           "estado": "activo",
           "seguidores": 0,
           "reproducciones_totales": 0,
           "videos_publicados": 0,
           "ultimo_post": null,
-          "ultimo_sondeo": "2026-12-15T22:04:44Z"
+          "ultimo_sondeo": "2026-12-15T22:13:24Z"
         }
       },
       "metricas_resumen": {
         "videos_hoy": 0,
         "vistas_hoy": 0,
         "clics_tienda_hoy": 0,
-        "vistas_ultimos_7_dias": 0,
+        "vistas_ultimos_7_dias": 22,
         "tasa_conversion_bio_pct": 0.0,
         "dias_sin_publicar": 0,
-        "account_health_score": 95.0,
-        "health_status": "optimo",
+        "account_health_score": 37.5,
+        "health_status": "critico",
         "alertas_activas": [],
-        "ultimo_sondeo": "2026-12-15T22:04:44Z"
+        "ultimo_sondeo": "2026-12-15T22:13:24Z"
       },
       "historial_metricas": []
     },
@@ -224,46 +224,46 @@
       "cluster_canales": {
         "youtube_shorts": {
           "handle": "@BabyHaloPro",
-          "canal_url": "https://www.youtube.com/channel/UCJ-_wX1u0c6c1B5Q5aQ4X2A",
+          "canal_url": "https://www.youtube.com/channel/UCVfZXbrQkf0LQjyj0FLx1OA",
           "estado": "activo",
           "seguidores": 0,
-          "reproducciones_totales": 0,
-          "videos_publicados": 0,
-          "ultimo_post": null,
-          "ultimo_sondeo": "2026-12-15T22:04:44Z"
+          "reproducciones_totales": 564,
+          "videos_publicados": 1,
+          "ultimo_post": "2026-12-15",
+          "ultimo_sondeo": "2026-12-15T22:13:24Z"
         },
         "instagram_reels": {
-          "handle": "@babyhalopro_us",
-          "canal_url": "https://www.instagram.com/babyhalopro_us/",
+          "handle": "@babyhalopro.us",
+          "canal_url": "https://www.instagram.com/babyhalopro.us",
           "estado": "activo",
           "seguidores": 0,
           "reproducciones_totales": 0,
           "videos_publicados": 0,
           "ultimo_post": null,
-          "ultimo_sondeo": "2026-12-15T22:04:44Z"
+          "ultimo_sondeo": "2026-12-15T22:13:24Z"
         },
         "facebook_reels": {
-          "handle": "BabyHalo Pro Official",
-          "canal_url": "https://www.facebook.com/profile.php?id=61587324041782",
+          "handle": "BabyHalo Pro",
+          "canal_url": "https://www.facebook.com/1396830446854710",
           "estado": "activo",
           "seguidores": 0,
           "reproducciones_totales": 0,
           "videos_publicados": 0,
           "ultimo_post": null,
-          "ultimo_sondeo": "2026-12-15T22:04:44Z"
+          "ultimo_sondeo": "2026-12-15T22:13:24Z"
         }
       },
       "metricas_resumen": {
         "videos_hoy": 0,
         "vistas_hoy": 0,
         "clics_tienda_hoy": 0,
-        "vistas_ultimos_7_dias": 0,
+        "vistas_ultimos_7_dias": 564,
         "tasa_conversion_bio_pct": 0.0,
         "dias_sin_publicar": 0,
-        "account_health_score": 95.0,
-        "health_status": "optimo",
+        "account_health_score": 32.5,
+        "health_status": "critico",
         "alertas_activas": [],
-        "ultimo_sondeo": "2026-12-15T22:04:44Z"
+        "ultimo_sondeo": "2026-12-15T22:13:24Z"
       },
       "historial_metricas": []
     },
@@ -276,46 +276,46 @@
       "cluster_canales": {
         "youtube_shorts": {
           "handle": "@LuxeWeavePro",
-          "canal_url": "https://www.youtube.com/channel/UC2y-o1T-5pG4_9_2eW8o3lQ",
+          "canal_url": "https://www.youtube.com/channel/UCRRdRYmzxGYX8brSojes9wg",
           "estado": "activo",
           "seguidores": 0,
-          "reproducciones_totales": 0,
-          "videos_publicados": 0,
-          "ultimo_post": null,
-          "ultimo_sondeo": "2026-12-15T22:04:44Z"
+          "reproducciones_totales": 4,
+          "videos_publicados": 1,
+          "ultimo_post": "2026-12-15",
+          "ultimo_sondeo": "2026-12-15T22:13:24Z"
         },
         "instagram_reels": {
-          "handle": "@luxeweavepro_us",
-          "canal_url": "https://www.instagram.com/luxeweavepro_us/",
+          "handle": "@luxeweavepro.us",
+          "canal_url": "https://www.instagram.com/luxeweavepro.us",
           "estado": "activo",
           "seguidores": 0,
           "reproducciones_totales": 0,
           "videos_publicados": 0,
           "ultimo_post": null,
-          "ultimo_sondeo": "2026-12-15T22:04:44Z"
+          "ultimo_sondeo": "2026-12-15T22:13:24Z"
         },
         "facebook_reels": {
-          "handle": "LuxeWeave Pro Official",
-          "canal_url": "https://www.facebook.com/profile.php?id=61587202784880",
+          "handle": "LuxeWeave Pro",
+          "canal_url": "https://www.facebook.com/1317542811453478",
           "estado": "activo",
           "seguidores": 0,
           "reproducciones_totales": 0,
           "videos_publicados": 0,
           "ultimo_post": null,
-          "ultimo_sondeo": "2026-12-15T22:04:44Z"
+          "ultimo_sondeo": "2026-12-15T22:13:24Z"
         }
       },
       "metricas_resumen": {
         "videos_hoy": 0,
         "vistas_hoy": 0,
         "clics_tienda_hoy": 0,
-        "vistas_ultimos_7_dias": 0,
+        "vistas_ultimos_7_dias": 4,
         "tasa_conversion_bio_pct": 0.0,
         "dias_sin_publicar": 0,
-        "account_health_score": 95.0,
-        "health_status": "optimo",
+        "account_health_score": 37.5,
+        "health_status": "critico",
         "alertas_activas": [],
-        "ultimo_sondeo": "2026-12-15T22:04:44Z"
+        "ultimo_sondeo": "2026-12-15T22:13:24Z"
       },
       "historial_metricas": []
     },
@@ -328,46 +328,46 @@
       "cluster_canales": {
         "youtube_shorts": {
           "handle": "@SolarFireflyPro",
-          "canal_url": "https://www.youtube.com/channel/UCe-F2L7z4-7s5C0p-e0O7tQ",
+          "canal_url": "https://www.youtube.com/channel/UC-kN-Qu83CZytUFgZLrrAXg",
           "estado": "activo",
           "seguidores": 0,
-          "reproducciones_totales": 0,
-          "videos_publicados": 0,
-          "ultimo_post": null,
-          "ultimo_sondeo": "2026-12-15T22:04:44Z"
+          "reproducciones_totales": 20,
+          "videos_publicados": 1,
+          "ultimo_post": "2026-12-15",
+          "ultimo_sondeo": "2026-12-15T22:13:24Z"
         },
         "instagram_reels": {
-          "handle": "@solarfireflypro_us",
-          "canal_url": "https://www.instagram.com/solarfireflypro_us/",
+          "handle": "@solarfireflypro.us",
+          "canal_url": "https://www.instagram.com/solarfireflypro.us",
           "estado": "activo",
           "seguidores": 0,
           "reproducciones_totales": 0,
           "videos_publicados": 0,
           "ultimo_post": null,
-          "ultimo_sondeo": "2026-12-15T22:04:44Z"
+          "ultimo_sondeo": "2026-12-15T22:13:24Z"
         },
         "facebook_reels": {
-          "handle": "SolarFirefly Pro Official",
-          "canal_url": "https://www.facebook.com/profile.php?id=61587113030676",
+          "handle": "SolarFirefly Pro",
+          "canal_url": "https://www.facebook.com/1505848785937181",
           "estado": "activo",
           "seguidores": 0,
           "reproducciones_totales": 0,
           "videos_publicados": 0,
           "ultimo_post": null,
-          "ultimo_sondeo": "2026-12-15T22:04:44Z"
+          "ultimo_sondeo": "2026-12-15T22:13:24Z"
         }
       },
       "metricas_resumen": {
         "videos_hoy": 0,
         "vistas_hoy": 0,
         "clics_tienda_hoy": 0,
-        "vistas_ultimos_7_dias": 0,
+        "vistas_ultimos_7_dias": 20,
         "tasa_conversion_bio_pct": 0.0,
         "dias_sin_publicar": 0,
-        "account_health_score": 95.0,
-        "health_status": "optimo",
+        "account_health_score": 37.5,
+        "health_status": "critico",
         "alertas_activas": [],
-        "ultimo_sondeo": "2026-12-15T22:04:44Z"
+        "ultimo_sondeo": "2026-12-15T22:13:24Z"
       },
       "historial_metricas": []
     },
@@ -380,33 +380,33 @@
       "cluster_canales": {
         "youtube_shorts": {
           "handle": "@MagneGlidePro",
-          "canal_url": "https://www.youtube.com/channel/UCpW1Y1d9c_o5h3p7R2A6n9Q",
+          "canal_url": "https://www.youtube.com/channel/UCICPMzg81twqEPieCNcbAtw",
           "estado": "activo",
           "seguidores": 0,
           "reproducciones_totales": 0,
           "videos_publicados": 0,
           "ultimo_post": null,
-          "ultimo_sondeo": "2026-12-15T22:04:44Z"
+          "ultimo_sondeo": "2026-12-15T22:13:24Z"
         },
         "instagram_reels": {
-          "handle": "@magneglidepro_us",
-          "canal_url": "https://www.instagram.com/magneglidepro_us/",
+          "handle": "@magneglidepro.us",
+          "canal_url": "https://www.instagram.com/magneglidepro.us",
           "estado": "activo",
           "seguidores": 0,
           "reproducciones_totales": 0,
           "videos_publicados": 0,
           "ultimo_post": null,
-          "ultimo_sondeo": "2026-12-15T22:04:44Z"
+          "ultimo_sondeo": "2026-12-15T22:13:24Z"
         },
         "facebook_reels": {
-          "handle": "MagneGlide Pro Official",
-          "canal_url": "https://www.facebook.com/profile.php?id=61587113030676",
+          "handle": "MagneGlide Pro",
+          "canal_url": "https://www.facebook.com/1479923461867527",
           "estado": "activo",
           "seguidores": 0,
           "reproducciones_totales": 0,
           "videos_publicados": 0,
           "ultimo_post": null,
-          "ultimo_sondeo": "2026-12-15T22:04:44Z"
+          "ultimo_sondeo": "2026-12-15T22:13:24Z"
         }
       },
       "metricas_resumen": {
@@ -419,7 +419,7 @@
         "account_health_score": 95.0,
         "health_status": "optimo",
         "alertas_activas": [],
-        "ultimo_sondeo": "2026-12-15T22:04:44Z"
+        "ultimo_sondeo": "2026-12-15T22:13:24Z"
       },
       "historial_metricas": []
     },
@@ -432,33 +432,33 @@
       "cluster_canales": {
         "youtube_shorts": {
           "handle": "@RapidDicePro",
-          "canal_url": "https://www.youtube.com/channel/UC6g9A_q1u0X1t5g8V0P4r3w",
+          "canal_url": "https://www.youtube.com/channel/UCOO4rPnacKFzcEgsCILY9XQ",
           "estado": "activo",
           "seguidores": 0,
           "reproducciones_totales": 0,
           "videos_publicados": 0,
           "ultimo_post": null,
-          "ultimo_sondeo": "2026-12-15T22:04:44Z"
+          "ultimo_sondeo": "2026-12-15T22:13:24Z"
         },
         "instagram_reels": {
-          "handle": "@rapiddicepro_us",
-          "canal_url": "https://www.instagram.com/rapiddicepro_us/",
+          "handle": "@rapiddicepro.us",
+          "canal_url": "https://www.instagram.com/rapiddicepro.us",
           "estado": "activo",
           "seguidores": 0,
           "reproducciones_totales": 0,
           "videos_publicados": 0,
           "ultimo_post": null,
-          "ultimo_sondeo": "2026-12-15T22:04:44Z"
+          "ultimo_sondeo": "2026-12-15T22:13:24Z"
         },
         "facebook_reels": {
-          "handle": "RapidDice Pro Official",
-          "canal_url": "https://www.facebook.com/profile.php?id=61587091847291",
+          "handle": "RapidDice Pro",
+          "canal_url": "https://www.facebook.com/1340404629166559",
           "estado": "activo",
           "seguidores": 0,
           "reproducciones_totales": 0,
           "videos_publicados": 0,
           "ultimo_post": null,
-          "ultimo_sondeo": "2026-12-15T22:04:44Z"
+          "ultimo_sondeo": "2026-12-15T22:13:24Z"
         }
       },
       "metricas_resumen": {
@@ -471,7 +471,7 @@
         "account_health_score": 95.0,
         "health_status": "optimo",
         "alertas_activas": [],
-        "ultimo_sondeo": "2026-12-15T22:04:44Z"
+        "ultimo_sondeo": "2026-12-15T22:13:24Z"
       },
       "historial_metricas": []
     }
