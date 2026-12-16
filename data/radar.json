@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16 08:12:40 UTC",
+ "updated_at": "2026-12-16 20:29:41 UTC",
  "ideas": {
   "cat-water-fountain": {
    "youtube": {
@@ -2160,7 +2160,7 @@
      "Google (EE. UU.): sube +56% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-12-14 23:40:17 UTC",
+   "measured_at": "2026-12-16 20:29:23 UTC",
    "trends": {
     "momentum_pct": 55.9,
     "low_volume": false,
@@ -2195,7 +2195,7 @@
     57,
     57
    ],
-   "trends_at": "2026-12-14 23:40:17 UTC",
+   "trends_at": "2026-12-14 23:40 UTC",
    "rising": [],
    "rising_at": "2026-11-22 13:41:46 UTC"
   },
@@ -2249,7 +2249,7 @@
      "Google (EE. UU.): sube +10% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-12-14 23:40:24 UTC",
+   "measured_at": "2026-12-16 20:29:27 UTC",
    "trends": {
     "momentum_pct": 10.3,
     "low_volume": false,
@@ -2284,7 +2284,7 @@
     10,
     11
    ],
-   "trends_at": "2026-12-14 23:40:24 UTC",
+   "trends_at": "2026-12-14 23:40 UTC",
    "rising": [],
    "rising_at": "2026-11-30 04:41:51 UTC"
   },
@@ -2338,7 +2338,7 @@
      "Google (EE. UU.): estable +3% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-12-15 17:12:56 UTC",
+   "measured_at": "2026-12-16 20:29:31 UTC",
    "trends": {
     "momentum_pct": 3.2,
     "low_volume": false,
@@ -2373,7 +2373,7 @@
     19,
     19
    ],
-   "trends_at": "2026-12-15 17:12:52 UTC",
+   "trends_at": "2026-12-15 17:12 UTC",
    "rising": [
     {
      "query": "xfinity prepaid",
@@ -2452,7 +2452,7 @@
      "Google (EE. UU.): estable -4% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-12-15 17:13:04 UTC",
+   "measured_at": "2026-12-16 20:29:34 UTC",
    "trends": {
     "momentum_pct": -3.7,
     "low_volume": false,
@@ -2487,7 +2487,7 @@
     21,
     20
    ],
-   "trends_at": "2026-12-15 17:13:01 UTC",
+   "trends_at": "2026-12-15 17:13 UTC",
    "rising": [
     {
      "query": "car phone mount battery degradation",
@@ -3220,7 +3220,7 @@
     19
    ],
    "trends_status": "LIVE",
-   "trends_at": "2026-12-15 17:13:10 UTC",
+   "trends_at": "2026-12-15 17:13 UTC",
    "rising": [
     {
      "query": "led lantern",
@@ -3259,7 +3259,7 @@
      "Google (EE. UU.): sube +22% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-12-15 17:13:10 UTC"
+   "measured_at": "2026-12-16 20:29:38 UTC"
   },
   "electric-lint-remover": {
    "youtube": {
@@ -3300,41 +3300,41 @@
    },
    "youtube_status": "NO_LIVE_DATA",
    "trends": {
-    "momentum_pct": 42.0,
+    "momentum_pct": 42.6,
     "low_volume": false,
     "peak_ratio": 0.24,
-    "mean_recent": 24.5
+    "mean_recent": 24.2
    },
    "trends_series": [
     42,
-    39,
-    20,
+    40,
+    24,
     18,
-    13,
-    12,
     14,
+    12,
+    13,
     11,
     13,
+    17,
+    14,
+    15,
+    18,
+    12,
+    20,
     15,
     14,
-    13,
-    17,
-    12,
-    23,
-    15,
-    15,
     18,
     19,
     20,
     18,
-    23,
-    25,
+    21,
+    24,
     25,
     23,
     25
    ],
    "trends_status": "LIVE",
-   "trends_at": "2026-12-14 23:39 UTC",
+   "trends_at": "2026-12-16 20:29 UTC",
    "rising": [
     {
      "query": "portable lint remover",
@@ -3370,10 +3370,10 @@
     "partial": true,
     "reasons": [
      "Shorts: sin datos en vivo en esta corrida",
-     "Google (EE. UU.): sube +42% en las últimas 4 semanas vs las 12 anteriores"
+     "Google (EE. UU.): sube +43% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-12-15 17:13:13 UTC"
+   "measured_at": "2026-12-16 20:29:41 UTC"
   },
   "sunset-lamp": {
    "youtube_status": "NO_LIVE_DATA",
