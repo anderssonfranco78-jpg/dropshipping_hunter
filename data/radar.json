@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15 22:15:24 UTC",
+ "updated_at": "2026-12-16 08:12:40 UTC",
  "ideas": {
   "cat-water-fountain": {
    "youtube": {
@@ -1273,7 +1273,7 @@
      "Google (EE. UU.): sube +80% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-12-14 02:45:10 UTC",
+   "measured_at": "2026-12-16 08:12:23 UTC",
    "trends": {
     "momentum_pct": 80.5,
     "low_volume": false,
@@ -1308,7 +1308,7 @@
     59,
     52
    ],
-   "trends_at": "2026-12-14 02:45:10 UTC",
+   "trends_at": "2026-12-14 02:45 UTC",
    "rising": [
     {
      "query": "rechargeable milk frother",
@@ -1387,7 +1387,7 @@
      "Google (EE. UU.): sube +72% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-12-14 02:45:16 UTC",
+   "measured_at": "2026-12-16 08:12:27 UTC",
    "trends": {
     "momentum_pct": 72.0,
     "low_volume": false,
@@ -1422,7 +1422,7 @@
     69,
     57
    ],
-   "trends_at": "2026-12-14 02:45:16 UTC",
+   "trends_at": "2026-12-14 02:45 UTC",
    "rising": [
     {
      "query": "nuvio red light therapy",
@@ -1501,7 +1501,7 @@
      "Google (EE. UU.): sube +18% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-12-14 23:39:51 UTC",
+   "measured_at": "2026-12-16 08:12:30 UTC",
    "trends": {
     "momentum_pct": 18.4,
     "low_volume": false,
@@ -1536,7 +1536,7 @@
     30,
     31
    ],
-   "trends_at": "2026-12-14 23:39:49 UTC",
+   "trends_at": "2026-12-14 23:39 UTC",
    "rising": [
     {
      "query": "hair scalp massager shampoo brush",
@@ -1843,7 +1843,7 @@
      "Google (EE. UU.): estable +6% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-12-14 23:39:59 UTC",
+   "measured_at": "2026-12-16 08:12:33 UTC",
    "trends": {
     "momentum_pct": 6.4,
     "low_volume": false,
@@ -1878,7 +1878,7 @@
     20,
     24
    ],
-   "trends_at": "2026-12-14 23:39:58 UTC",
+   "trends_at": "2026-12-14 23:39 UTC",
    "rising": [
     {
      "query": "mediness neck stretcher",
@@ -1957,7 +1957,7 @@
      "Google (EE. UU.): sube +120% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-12-14 23:40:04 UTC",
+   "measured_at": "2026-12-16 08:12:37 UTC",
    "trends": {
     "momentum_pct": 120.3,
     "low_volume": false,
@@ -1992,7 +1992,7 @@
     53,
     60
    ],
-   "trends_at": "2026-12-14 23:40:04 UTC",
+   "trends_at": "2026-12-14 23:40 UTC",
    "rising": [
     {
      "query": "ornexis foot massager",
@@ -2071,7 +2071,7 @@
      "Google (EE. UU.): sube +115% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-12-14 23:40:10 UTC",
+   "measured_at": "2026-12-16 08:12:40 UTC",
    "trends": {
     "momentum_pct": 115.0,
     "low_volume": false,
@@ -2106,7 +2106,7 @@
     38,
     39
    ],
-   "trends_at": "2026-12-14 23:40:10 UTC",
+   "trends_at": "2026-12-14 23:40 UTC",
    "rising": [],
    "rising_at": "2026-12-11 04:53:08 UTC"
   },
