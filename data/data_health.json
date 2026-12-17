@@ -1,10 +1,10 @@
 {
   "mode": "LIVE",
-  "generated_at": "2026-12-17 11:59:36 UTC",
+  "generated_at": "2026-12-17 17:36:38 UTC",
   "sources": {
     "trends": {
-      "LIVE": 0,
-      "CACHED": 9,
+      "LIVE": 9,
+      "CACHED": 0,
       "NO_LIVE_DATA": 0,
       "MANUAL": 0,
       "MOCK": 0,
@@ -53,23 +53,23 @@
   },
   "alerts_red": [],
   "alerts_yellow": [
+    "BabyHalo Pro™: YouTube Shorts — Sin datos en vivo",
     "SteamFur Pro™: YouTube Shorts — Sin datos en vivo",
+    "UltraSmile Pro™: YouTube Shorts — Sin datos en vivo",
     "AeroForce X3™: YouTube Shorts — Sin datos en vivo",
     "LuxeWeave Pro™: YouTube Shorts — Sin datos en vivo",
     "SolarFirefly Pro™: YouTube Shorts — Sin datos en vivo",
-    "BabyHalo Pro™: YouTube Shorts — Sin datos en vivo",
-    "UltraSmile Pro™: YouTube Shorts — Sin datos en vivo",
     "SpineRelief Pro™: YouTube Shorts — Sin datos en vivo",
     "MagneGlide Pro™: YouTube Shorts — Sin datos en vivo",
     "RapidDice Pro™: YouTube Shorts — Sin datos en vivo"
   ],
   "alerts": [
+    "BabyHalo Pro™: YouTube Shorts — Sin datos en vivo",
     "SteamFur Pro™: YouTube Shorts — Sin datos en vivo",
+    "UltraSmile Pro™: YouTube Shorts — Sin datos en vivo",
     "AeroForce X3™: YouTube Shorts — Sin datos en vivo",
     "LuxeWeave Pro™: YouTube Shorts — Sin datos en vivo",
     "SolarFirefly Pro™: YouTube Shorts — Sin datos en vivo",
-    "BabyHalo Pro™: YouTube Shorts — Sin datos en vivo",
-    "UltraSmile Pro™: YouTube Shorts — Sin datos en vivo",
     "SpineRelief Pro™: YouTube Shorts — Sin datos en vivo",
     "MagneGlide Pro™: YouTube Shorts — Sin datos en vivo",
     "RapidDice Pro™: YouTube Shorts — Sin datos en vivo"
