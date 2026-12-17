@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16 20:29:41 UTC",
+ "updated_at": "2026-12-17 03:39:43 UTC",
  "ideas": {
   "cat-water-fountain": {
    "youtube": {
@@ -112,8 +112,8 @@
      "Google (EE. UU.): estable +2% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-12-15 17:13:19 UTC",
-   "trends_at": "2026-12-15 17:13:19 UTC"
+   "measured_at": "2026-12-17 03:39:25 UTC",
+   "trends_at": "2026-12-15 17:13 UTC"
   },
   "dog-paw-cleaner": {
    "youtube": {
@@ -214,8 +214,8 @@
      "Google (EE. UU.): sube +30% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-12-15 17:13:24 UTC",
-   "trends_at": "2026-12-15 17:13:24 UTC"
+   "measured_at": "2026-12-17 03:39:28 UTC",
+   "trends_at": "2026-12-15 17:13 UTC"
   },
   "lick-mat": {
    "youtube": {
@@ -708,45 +708,45 @@
     "partial": true,
     "reasons": [
      "Shorts: sin datos en vivo en esta corrida",
-     "Google (EE. UU.): baja -16% en las últimas 4 semanas vs las 12 anteriores"
+     "Google (EE. UU.): baja -17% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-12-15 20:58:17 UTC",
+   "measured_at": "2026-12-17 03:39:32 UTC",
    "trends": {
-    "momentum_pct": -16.1,
+    "momentum_pct": -17.0,
     "low_volume": false,
-    "peak_ratio": 0.25,
-    "mean_recent": 24.8
+    "peak_ratio": 0.23,
+    "mean_recent": 22.8
    },
    "trends_series": [
-    71,
-    71,
-    40,
-    35,
-    30,
-    29,
+    66,
+    66,
+    37,
     33,
-    32,
     27,
+    27,
+    31,
+    29,
     25,
-    28,
-    31,
-    31,
+    23,
     27,
-    29,
     28,
-    33,
     29,
-    32,
-    33,
+    25,
+    27,
     26,
+    31,
     27,
-    27,
-    23,
-    23,
-    26
+    30,
+    30,
+    24,
+    25,
+    25,
+    21,
+    21,
+    24
    ],
-   "trends_at": "2026-12-15 20:58 UTC",
+   "trends_at": "2026-12-16 20:29 UTC",
    "rising": [
     {
      "query": "easy off oven cleaner on car window",
@@ -825,7 +825,7 @@
      "Google (EE. UU.): sube +14% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-12-15 20:58:26 UTC",
+   "measured_at": "2026-12-17 03:39:36 UTC",
    "trends": {
     "momentum_pct": 14.0,
     "low_volume": false,
@@ -860,7 +860,7 @@
     22,
     20
    ],
-   "trends_at": "2026-12-15 20:58:23 UTC",
+   "trends_at": "2026-12-15 20:58 UTC",
    "rising": [
     {
      "query": "shower filter replacement cartridge",
@@ -939,7 +939,7 @@
      "Google: casi no se busca por nombre (normal en gadgets que se descubren en video)"
     ]
    },
-   "measured_at": "2026-12-15 20:58:35 UTC",
+   "measured_at": "2026-12-17 03:39:40 UTC",
    "trends": {
     "momentum_pct": 27.3,
     "low_volume": true,
@@ -974,7 +974,7 @@
     4,
     3
    ],
-   "trends_at": "2026-12-15 20:58:32 UTC",
+   "trends_at": "2026-12-15 20:58 UTC",
    "rising": [
     {
      "query": "handy gourmet revmix portable blender",
@@ -1050,45 +1050,45 @@
     "partial": true,
     "reasons": [
      "Shorts: sin datos en vivo en esta corrida",
-     "Google (EE. UU.): sube +50% en las últimas 4 semanas vs las 12 anteriores"
+     "Google (EE. UU.): sube +52% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-12-15 20:58:39 UTC",
+   "measured_at": "2026-12-17 03:39:43 UTC",
    "trends": {
-    "momentum_pct": 49.6,
+    "momentum_pct": 52.2,
     "low_volume": false,
-    "peak_ratio": 0.43,
-    "mean_recent": 43.5
+    "peak_ratio": 0.44,
+    "mean_recent": 43.8
    },
    "trends_series": [
-    70,
-    84,
+    71,
+    85,
     40,
-    36,
-    33,
-    33,
-    31,
-    28,
-    32,
-    30,
-    28,
+    37,
+    35,
+    34,
     33,
     27,
-    28,
-    26,
-    28,
-    40,
-    26,
+    34,
+    30,
+    30,
+    30,
+    27,
     25,
+    26,
+    28,
+    39,
+    28,
+    24,
     33,
-    22,
-    33,
+    23,
+    32,
     36,
-    55,
-    46,
-    37
+    57,
+    44,
+    38
    ],
-   "trends_at": "2026-12-15 20:58 UTC",
+   "trends_at": "2026-12-16 20:29 UTC",
    "rising": [
     {
      "query": "oxo good grips vegetable chopper",

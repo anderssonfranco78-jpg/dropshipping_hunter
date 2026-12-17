@@ -44,7 +44,7 @@
         ]
       },
       "data_status": {
-        "trends": "LIVE",
+        "trends": "CACHED",
         "youtube": "NO_LIVE_DATA",
         "tiktok": "UNAVAILABLE",
         "meta": "UNAVAILABLE",
@@ -55,7 +55,7 @@
       "supplier_stock": 3113,
       "cost_note": null,
       "stock_verified_date": "2026-12-09",
-      "stock_status": "OK",
+      "stock_status": "EXPIRED",
       "trends_keyword": "cat brush",
       "notes": "Re-verificado en vivo en Shopify y DSers (Unmapped: 0, 2026-12-09). URL handle limpio /products/steamfur-pro con 301 desde steamfur-pro™. Variante única mapeada a 'Color: green'. Costo real DSers $3.45 + envío US $1.99 = $5.44 USD puesto. Stock DSers: 3,113 uds. 14 reseñas limpias (4.79★) en Judge.me.",
       "trends_series": [
@@ -175,7 +175,9 @@
         "peak_ratio": 0.14,
         "mean_recent": 13.5,
         "mean_prior": 14.4,
-        "resolution": "WEEK"
+        "resolution": "WEEK",
+        "measured_at": "2026-12-16 20:28 UTC",
+        "cache": "reciente"
       },
       "youtube": null
     },
@@ -296,7 +298,7 @@
         ]
       },
       "data_status": {
-        "trends": "LIVE",
+        "trends": "CACHED",
         "youtube": "NO_LIVE_DATA",
         "tiktok": "UNAVAILABLE",
         "meta": "UNAVAILABLE",
@@ -307,7 +309,7 @@
       "supplier_stock": 1399,
       "cost_note": null,
       "stock_verified_date": "2026-12-09",
-      "stock_status": "OK",
+      "stock_status": "EXPIRED",
       "trends_keyword": "air duster",
       "notes": "Re-verificado en vivo en Shopify y DSers (Unmapped: 0, 2026-12-09, AliExpress 1005010487439166). Opción 'Obsidian Black / Standard Kit' mapeada 1-a-1 a 'X6 violent fan / China Mainland'. Costo DSers $16.65 + envío $1.99 = $18.64 USD puesto vs PVP $59.99 (3.22x markup, Winner #1). Stock DSers: 1,399 uds. 29 reseñas limpias (5.00★) en Judge.me.",
       "trends_series": [
@@ -427,7 +429,9 @@
         "peak_ratio": 0.33,
         "mean_recent": 32.8,
         "mean_prior": 24.1,
-        "resolution": "WEEK"
+        "resolution": "WEEK",
+        "measured_at": "2026-12-16 20:28 UTC",
+        "cache": "reciente"
       },
       "youtube": null
     },
@@ -548,7 +552,7 @@
         ]
       },
       "data_status": {
-        "trends": "LIVE",
+        "trends": "CACHED",
         "youtube": "NO_LIVE_DATA",
         "tiktok": "UNAVAILABLE",
         "meta": "UNAVAILABLE",
@@ -559,7 +563,7 @@
       "supplier_stock": 9999,
       "cost_note": null,
       "stock_verified_date": "2026-12-09",
-      "stock_status": "OK",
+      "stock_status": "EXPIRED",
       "trends_keyword": "lint remover",
       "notes": "Re-verificado físicamente en Alibaba 1601456938669 (2026-12-09, Henan Zlovy Enterprise Co., Ltd.): CONFIRMADO que el modelo de $3.18 (5V, MOQ 1) SÍ trae pantalla LED digital ('88'/'38'/'100'). Envío Alibaba Logistics $10.83 = $14.01 puesto. Nota operativa: confirmar color Pearl White/Cream al despachar primer pedido. Stock fábrica: 999,999. 24 reseñas limpias (5.00★) en Judge.me.",
       "trends_series": [
@@ -679,7 +683,9 @@
         "peak_ratio": 0.24,
         "mean_recent": 24.2,
         "mean_prior": 17.0,
-        "resolution": "WEEK"
+        "resolution": "WEEK",
+        "measured_at": "2026-12-16 20:29 UTC",
+        "cache": "reciente"
       },
       "youtube": null
     },
@@ -800,7 +806,7 @@
         ]
       },
       "data_status": {
-        "trends": "LIVE",
+        "trends": "CACHED",
         "youtube": "NO_LIVE_DATA",
         "tiktok": "UNAVAILABLE",
         "meta": "UNAVAILABLE",
@@ -811,7 +817,7 @@
       "supplier_stock": 5988,
       "cost_note": null,
       "stock_verified_date": "2026-12-09",
-      "stock_status": "OK",
+      "stock_status": "EXPIRED",
       "trends_keyword": "solar lights",
       "notes": "Re-verificado en vivo en Shopify y DSers (Unmapped: 0, 2026-12-09, AliExpress 1005009734335506). Opción 2 renombrada de 'Wattage' -> 'Configuration: 10 LEDs' (mapeo intacto 1-a-1). Costo $10.48 + envío $1.99 = $12.47 USD puesto vs PVP $39.99 (3.21x markup). Stock DSers: 5,988 uds. 13 reseñas limpias (5.00★) en Judge.me.",
       "trends_series": [
@@ -931,7 +937,9 @@
         "peak_ratio": 0.51,
         "mean_recent": 50.8,
         "mean_prior": 41.4,
-        "resolution": "WEEK"
+        "resolution": "WEEK",
+        "measured_at": "2026-12-16 20:29 UTC",
+        "cache": "reciente"
       },
       "youtube": null
     },
@@ -1052,7 +1060,7 @@
         ]
       },
       "data_status": {
-        "trends": "LIVE",
+        "trends": "CACHED",
         "youtube": "NO_LIVE_DATA",
         "tiktok": "UNAVAILABLE",
         "meta": "UNAVAILABLE",
@@ -1063,7 +1071,7 @@
       "supplier_stock": 9999,
       "cost_note": null,
       "stock_verified_date": "2026-12-09",
-      "stock_status": "OK",
+      "stock_status": "EXPIRED",
       "trends_keyword": "baby nail trimmer",
       "notes": "Re-verificado en vivo en Shopify y DSers via Alibaba Dropshipping (Unmapped: 0, 2026-12-09, Shenzhen Zetongji E-Commerce Co., Ltd.). Opción limpia 'Edition: Pastel Pink — USB Kit' mapeada 1-a-1 a 'Default Title' con SKU intacto. Costo producto $3.18 + envío US $9.99 = $13.17 USD puesto. Stock fábrica ilimitado. 7 reseñas limpias (5.00★) en Judge.me.",
       "trends_series": [
@@ -1183,7 +1191,9 @@
         "peak_ratio": 0.07,
         "mean_recent": 7.5,
         "mean_prior": 8.9,
-        "resolution": "WEEK"
+        "resolution": "WEEK",
+        "measured_at": "2026-12-16 20:28 UTC",
+        "cache": "reciente"
       },
       "youtube": null
     },
@@ -1304,7 +1314,7 @@
         ]
       },
       "data_status": {
-        "trends": "LIVE",
+        "trends": "CACHED",
         "youtube": "NO_LIVE_DATA",
         "tiktok": "UNAVAILABLE",
         "meta": "UNAVAILABLE",
@@ -1315,7 +1325,7 @@
       "supplier_stock": 1995,
       "cost_note": null,
       "stock_verified_date": "2026-12-09",
-      "stock_status": "OK",
+      "stock_status": "EXPIRED",
       "trends_keyword": "plaque remover",
       "notes": "Re-verificado en vivo en Shopify y DSers (Unmapped: 0, 2026-12-09). Opción limpia 'Pearl White — Complete Kit' mapeada 1-a-1 a 'White More Tools' (SKU 14:771#White More Tools intacto). Foto principal cambiada a toma limpia de estudio. Costo DSers $14.85 + envío $1.99 = $16.84 USD puesto. Stock DSers: 1,995 uds. 10 reseñas limpias (4.80★) en Judge.me tras depuración.",
       "trends_series": [
@@ -1435,7 +1445,9 @@
         "peak_ratio": 0.18,
         "mean_recent": 17.8,
         "mean_prior": 21.0,
-        "resolution": "WEEK"
+        "resolution": "WEEK",
+        "measured_at": "2026-12-16 20:28 UTC",
+        "cache": "reciente"
       },
       "youtube": null
     },
@@ -1560,7 +1572,7 @@
         ]
       },
       "data_status": {
-        "trends": "LIVE",
+        "trends": "CACHED",
         "youtube": "NO_LIVE_DATA",
         "tiktok": "UNAVAILABLE",
         "meta": "UNAVAILABLE",
@@ -1571,7 +1583,7 @@
       "supplier_stock": 2635,
       "cost_note": null,
       "stock_verified_date": "2026-12-09",
-      "stock_status": "OK",
+      "stock_status": "EXPIRED",
       "trends_keyword": "lumbar traction",
       "notes": "Re-verificado en vivo en Shopify y DSers (Unmapped: 0, 2026-12-09, AliExpress ID: 1005009917340126). PVP en vivo actualizado a $69.99 (antes $54.99). Costo proveedor subió en DSers a $31.79 USD (margen bruto $38.20 / markup 2.20x -> mantener en catálogo orgánico salvo que se consiga proveedor más barato). Stock DSers: 2,635 uds. Opción 'Ergonomic Beige' mapeada a 'Khaki'. 2 reseñas humanas limpias (4.50★) tras ocultar 12 de bot.",
       "trends_series": [
@@ -1691,7 +1703,9 @@
         "peak_ratio": 0.28,
         "mean_recent": 28.0,
         "mean_prior": 30.4,
-        "resolution": "WEEK"
+        "resolution": "WEEK",
+        "measured_at": "2026-12-16 20:28 UTC",
+        "cache": "reciente"
       },
       "youtube": null
     },
@@ -1814,7 +1828,7 @@
         ]
       },
       "data_status": {
-        "trends": "LIVE",
+        "trends": "CACHED",
         "youtube": "NO_LIVE_DATA",
         "tiktok": "UNAVAILABLE",
         "meta": "UNAVAILABLE",
@@ -1825,7 +1839,7 @@
       "supplier_stock": 6923,
       "cost_note": null,
       "stock_verified_date": "2026-12-09",
-      "stock_status": "OK",
+      "stock_status": "EXPIRED",
       "trends_keyword": "window cleaner",
       "notes": "Re-verificado en vivo en Shopify y DSers (Unmapped: 0, 2026-12-09, AliExpress 1005009074963193). 7/7 variantes mapeadas 1-a-1 ($24.99–$54.99). Stock DSers: 6,923 uds. Descartado para publicidad pagada por KO-2 (2.26x); se mantiene activo solo en catálogo orgánico. 5 reseñas limpias (5.00★) en Judge.me.",
       "trends_series": [
@@ -1945,7 +1959,9 @@
         "peak_ratio": 0.23,
         "mean_recent": 22.8,
         "mean_prior": 27.4,
-        "resolution": "WEEK"
+        "resolution": "WEEK",
+        "measured_at": "2026-12-16 20:29 UTC",
+        "cache": "reciente"
       },
       "youtube": null
     },
@@ -2068,7 +2084,7 @@
         ]
       },
       "data_status": {
-        "trends": "LIVE",
+        "trends": "CACHED",
         "youtube": "NO_LIVE_DATA",
         "tiktok": "UNAVAILABLE",
         "meta": "UNAVAILABLE",
@@ -2079,7 +2095,7 @@
       "supplier_stock": 300,
       "cost_note": null,
       "stock_verified_date": "2026-12-09",
-      "stock_status": "OK",
+      "stock_status": "EXPIRED",
       "trends_keyword": "vegetable chopper",
       "notes": "Re-verificado en vivo en Shopify y DSers via Alibaba Dropshipping (Unmapped: 0, 2026-12-09, 1601375763259). Opción limpia 'Edition: Fresh Green — 15-in-1 Kit' mapeada 1-a-1 a '15 in 1 green'. Unificadas menciones 15-in-1 / 15-Piece en tienda. Costo $6.03 + envío $17.89 = $23.92 USD puesto. Stock DSers: 300 uds. Descartado para publicidad pagada por KO-2 (2.09x); activo solo en catálogo orgánico. 7 reseñas limpias (4.86★) en Judge.me.",
       "trends_series": [
@@ -2199,7 +2215,9 @@
         "peak_ratio": 0.44,
         "mean_recent": 43.8,
         "mean_prior": 28.8,
-        "resolution": "WEEK"
+        "resolution": "WEEK",
+        "measured_at": "2026-12-16 20:29 UTC",
+        "cache": "reciente"
       },
       "youtube": null
     },
