@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18 11:41:40 UTC",
+ "updated_at": "2026-12-18 16:59:58 UTC",
  "ideas": {
   "cat-water-fountain": {
    "youtube": {
@@ -517,7 +517,7 @@
      "Google (EE. UU.): estable +6% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-12-17 11:59:18 UTC",
+   "measured_at": "2026-12-18 16:59:55 UTC",
    "trends_at": "2026-12-15 22:04 UTC",
    "rising": [
     {
@@ -631,7 +631,7 @@
      "Google (EE. UU.): estable -0% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-12-17 11:59:21 UTC",
+   "measured_at": "2026-12-18 16:59:58 UTC",
    "trends_at": "2026-12-15 22:04 UTC",
    "rising": [
     {
@@ -939,7 +939,7 @@
      "Google: casi no se busca por nombre (normal en gadgets que se descubren en video)"
     ]
    },
-   "measured_at": "2026-12-17 03:39:40 UTC",
+   "measured_at": "2026-12-18 16:59:43 UTC",
    "trends": {
     "momentum_pct": 27.3,
     "low_volume": true,
@@ -1050,45 +1050,45 @@
     "partial": true,
     "reasons": [
      "Shorts: sin datos en vivo en esta corrida",
-     "Google (EE. UU.): sube +52% en las últimas 4 semanas vs las 12 anteriores"
+     "Google (EE. UU.): sube +56% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-12-17 03:39:43 UTC",
+   "measured_at": "2026-12-18 16:59:46 UTC",
    "trends": {
-    "momentum_pct": 52.2,
+    "momentum_pct": 56.0,
     "low_volume": false,
-    "peak_ratio": 0.44,
-    "mean_recent": 43.8
+    "peak_ratio": 0.45,
+    "mean_recent": 45.2
    },
    "trends_series": [
-    71,
-    85,
-    40,
-    37,
-    35,
-    34,
-    33,
-    27,
-    34,
-    30,
-    30,
-    30,
-    27,
-    25,
-    26,
-    28,
+    72,
+    83,
     39,
-    28,
-    24,
-    33,
-    23,
+    38,
+    34,
+    34,
     32,
+    28,
+    34,
+    31,
+    28,
+    33,
+    27,
+    26,
+    27,
+    28,
+    40,
+    28,
+    25,
+    33,
+    20,
+    33,
     36,
     57,
-    44,
-    38
+    46,
+    42
    ],
-   "trends_at": "2026-12-16 20:29 UTC",
+   "trends_at": "2026-12-18 16:59 UTC",
    "rising": [
     {
      "query": "oxo good grips vegetable chopper",
@@ -1623,7 +1623,7 @@
      "Google (EE. UU.): sube +55% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-12-17 11:59:12 UTC",
+   "measured_at": "2026-12-18 16:59:49 UTC",
    "trends": {
     "momentum_pct": 54.7,
     "low_volume": false,
@@ -1737,7 +1737,7 @@
      "Google (EE. UU.): estable +6% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-12-17 11:59:15 UTC",
+   "measured_at": "2026-12-18 16:59:52 UTC",
    "trends": {
     "momentum_pct": 5.7,
     "low_volume": false,
