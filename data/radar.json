@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18 02:54:02 UTC",
+ "updated_at": "2026-12-18 11:41:40 UTC",
  "ideas": {
   "cat-water-fountain": {
    "youtube": {
@@ -112,7 +112,7 @@
      "Google (EE. UU.): estable +2% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-12-17 03:39:25 UTC",
+   "measured_at": "2026-12-18 11:41:30 UTC",
    "trends_at": "2026-12-15 17:13 UTC"
   },
   "dog-paw-cleaner": {
@@ -214,7 +214,7 @@
      "Google (EE. UU.): sube +30% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-12-17 03:39:28 UTC",
+   "measured_at": "2026-12-18 11:41:33 UTC",
    "trends_at": "2026-12-15 17:13 UTC"
   },
   "lick-mat": {
@@ -708,45 +708,45 @@
     "partial": true,
     "reasons": [
      "Shorts: sin datos en vivo en esta corrida",
-     "Google (EE. UU.): baja -17% en las últimas 4 semanas vs las 12 anteriores"
+     "Google (EE. UU.): baja -16% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-12-17 03:39:32 UTC",
+   "measured_at": "2026-12-18 11:41:37 UTC",
    "trends": {
-    "momentum_pct": -17.0,
+    "momentum_pct": -16.4,
     "low_volume": false,
-    "peak_ratio": 0.23,
-    "mean_recent": 22.8
+    "peak_ratio": 0.24,
+    "mean_recent": 23.8
    },
    "trends_series": [
-    66,
-    66,
-    37,
-    33,
-    27,
-    27,
-    31,
+    68,
+    69,
+    39,
+    34,
     29,
-    25,
-    23,
-    27,
     28,
+    32,
+    30,
+    27,
+    25,
+    27,
     29,
-    25,
-    27,
+    29,
     26,
-    31,
+    28,
     27,
-    30,
-    30,
-    24,
+    32,
+    28,
+    32,
+    32,
     25,
-    25,
-    21,
-    21,
-    24
+    26,
+    26,
+    22,
+    22,
+    25
    ],
-   "trends_at": "2026-12-16 20:29 UTC",
+   "trends_at": "2026-12-17 17:35 UTC",
    "rising": [
     {
      "query": "easy off oven cleaner on car window",
@@ -825,7 +825,7 @@
      "Google (EE. UU.): sube +14% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-12-17 03:39:36 UTC",
+   "measured_at": "2026-12-18 11:41:40 UTC",
    "trends": {
     "momentum_pct": 14.0,
     "low_volume": false,
@@ -3292,7 +3292,7 @@
      "Google (EE. UU.): sube +22% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-12-16 20:29:38 UTC"
+   "measured_at": "2026-12-18 11:41:24 UTC"
   },
   "electric-lint-remover": {
    "youtube": {
@@ -3333,41 +3333,41 @@
    },
    "youtube_status": "NO_LIVE_DATA",
    "trends": {
-    "momentum_pct": 42.6,
+    "momentum_pct": 49.3,
     "low_volume": false,
-    "peak_ratio": 0.24,
-    "mean_recent": 24.2
+    "peak_ratio": 0.25,
+    "mean_recent": 25.0
    },
    "trends_series": [
-    42,
-    40,
-    24,
-    18,
-    14,
-    12,
-    13,
-    11,
-    13,
-    17,
-    14,
-    15,
-    18,
-    12,
-    20,
-    15,
-    14,
-    18,
-    19,
-    20,
-    18,
-    21,
-    24,
+    44,
+    41,
     25,
-    23,
+    18,
+    15,
+    14,
+    12,
+    11,
+    15,
+    15,
+    14,
+    14,
+    15,
+    13,
+    24,
+    16,
+    14,
+    18,
+    16,
+    21,
+    16,
+    20,
+    26,
+    25,
+    24,
     25
    ],
    "trends_status": "LIVE",
-   "trends_at": "2026-12-16 20:29 UTC",
+   "trends_at": "2026-12-17 17:35 UTC",
    "rising": [
     {
      "query": "portable lint remover",
@@ -3403,10 +3403,10 @@
     "partial": true,
     "reasons": [
      "Shorts: sin datos en vivo en esta corrida",
-     "Google (EE. UU.): sube +43% en las últimas 4 semanas vs las 12 anteriores"
+     "Google (EE. UU.): sube +49% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-12-16 20:29:41 UTC"
+   "measured_at": "2026-12-18 11:41:27 UTC"
   },
   "sunset-lamp": {
    "youtube_status": "NO_LIVE_DATA",
