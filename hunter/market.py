@@ -99,8 +99,9 @@ def _demand_reasons(demand: Dict[str, Any]) -> List[str]:
             out.append(f"Amazon: {amazon['matched']} productos iguales, pero ninguno muestra cuántos vende")
         else:
             price = f" · precio típico ${amazon['median_price']:.2f}" if amazon.get("median_price") else ""
+            when = f" · medido el {amazon['_measured_at']}" if amazon.get("_cached") else ""
             out.append(f"Amazon (EE. UU.): los 10 que más venden suman al menos "
-                       f"{_fmt_views(amazon['units_month_top10'])} compras al mes{price}")
+                       f"{_fmt_views(amazon['units_month_top10'])} compras al mes{price}{when}")
     if shopping and not shopping.get("suggestions"):
         out.append("Google Shopping: nadie busca esa frase para comprar; prueba otra palabra clave")
     if reddit and reddit.get("posts_year"):

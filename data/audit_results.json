@@ -45,9 +45,9 @@
       },
       "data_status": {
         "trends": "CACHED",
-        "youtube": "LIVE",
-        "amazon": "NO_LIVE_DATA",
-        "shopping": "LIVE",
+        "youtube": "CACHED",
+        "amazon": "CACHED",
+        "shopping": "CACHED",
         "reddit": "UNAVAILABLE",
         "meta": "UNAVAILABLE",
         "tiktok": "UNAVAILABLE",
@@ -227,9 +227,45 @@
         "status": "LIVE",
         "via": "pagina",
         "_measured_ts": 1797642821.2465267,
-        "_measured_at": "2026-12-19 01:13 UTC"
+        "_measured_at": "2026-12-19 01:13 UTC",
+        "_cached": true
       },
-      "amazon": null,
+      "amazon": {
+        "keyword": "baby nail trimmer electric",
+        "listings": 48,
+        "matched": 40,
+        "low_sample": false,
+        "units_month_top10": 21300,
+        "sellers_1k": 5,
+        "median_price": 14.99,
+        "top": [
+          {
+            "asin": "B0BV4SXTFZ",
+            "title": "Frida Electric Nail Buffer, Safe Baby Nail File & Trimmer Kit, White",
+            "units": 7000,
+            "price": 27.99,
+            "url": "https://www.amazon.com/dp/B0BV4SXTFZ"
+          },
+          {
+            "asin": "B07MXNVLMD",
+            "title": "Electric Nail File Drill for Baby No Sharp Claws Hurt, 6 in 1 Safety Cutter Trimmer Clipper for Toes and Fingers (Blue)",
+            "units": 4000,
+            "price": 8.97,
+            "url": "https://www.amazon.com/dp/B07MXNVLMD"
+          },
+          {
+            "asin": "B077QBJNVM",
+            "title": "Royal Angels Upgraded 21 in 1 Baby Nail Trimmer with Labeled Case, 12 Extra Replacement Pads, Safe Electric Baby Nail File Kit for Newborns ",
+            "units": 3000,
+            "price": 14.99,
+            "url": "https://www.amazon.com/dp/B077QBJNVM"
+          }
+        ],
+        "status": "LIVE",
+        "_measured_ts": 1797642622.5570314,
+        "_measured_at": "2026-12-19 01:10 UTC",
+        "_cached": true
+      },
       "shopping": {
         "keyword": "baby nail trimmer electric",
         "suggestions": 4,
@@ -241,7 +277,8 @@
         ],
         "status": "LIVE",
         "_measured_ts": 1797642821.7842987,
-        "_measured_at": "2026-12-19 01:13 UTC"
+        "_measured_at": "2026-12-19 01:13 UTC",
+        "_cached": true
       },
       "reddit": null,
       "meta_ads": null
@@ -364,9 +401,9 @@
       },
       "data_status": {
         "trends": "CACHED",
-        "youtube": "LIVE",
-        "amazon": "NO_LIVE_DATA",
-        "shopping": "LIVE",
+        "youtube": "CACHED",
+        "amazon": "CACHED",
+        "shopping": "CACHED",
         "reddit": "UNAVAILABLE",
         "meta": "UNAVAILABLE",
         "tiktok": "UNAVAILABLE",
@@ -546,9 +583,23 @@
         "status": "LIVE",
         "via": "pagina",
         "_measured_ts": 1797642798.4220946,
-        "_measured_at": "2026-12-19 01:13 UTC"
+        "_measured_at": "2026-12-19 01:13 UTC",
+        "_cached": true
       },
-      "amazon": null,
+      "amazon": {
+        "keyword": "steamy cat brush",
+        "listings": 48,
+        "matched": 6,
+        "low_sample": false,
+        "units_month_top10": 0,
+        "sellers_1k": 0,
+        "median_price": 16.99,
+        "top": [],
+        "status": "LIVE",
+        "_measured_ts": 1797642593.4352524,
+        "_measured_at": "2026-12-19 01:09 UTC",
+        "_cached": true
+      },
       "shopping": {
         "keyword": "steamy cat brush",
         "suggestions": 1,
@@ -557,7 +608,8 @@
         ],
         "status": "LIVE",
         "_measured_ts": 1797642801.9607496,
-        "_measured_at": "2026-12-19 01:13 UTC"
+        "_measured_at": "2026-12-19 01:13 UTC",
+        "_cached": true
       },
       "reddit": null,
       "meta_ads": null
@@ -680,9 +732,9 @@
       },
       "data_status": {
         "trends": "CACHED",
-        "youtube": "LIVE",
-        "amazon": "NO_LIVE_DATA",
-        "shopping": "LIVE",
+        "youtube": "CACHED",
+        "amazon": "CACHED",
+        "shopping": "CACHED",
         "reddit": "UNAVAILABLE",
         "meta": "UNAVAILABLE",
         "tiktok": "UNAVAILABLE",
@@ -862,9 +914,45 @@
         "status": "LIVE",
         "via": "pagina",
         "_measured_ts": 1797642805.537496,
-        "_measured_at": "2026-12-19 01:13 UTC"
+        "_measured_at": "2026-12-19 01:13 UTC",
+        "_cached": true
       },
-      "amazon": null,
+      "amazon": {
+        "keyword": "ultrasonic tooth cleaner",
+        "listings": 53,
+        "matched": 17,
+        "low_sample": false,
+        "units_month_top10": 16000,
+        "sellers_1k": 7,
+        "median_price": 37.99,
+        "top": [
+          {
+            "asin": "B0FFG49HC7",
+            "title": "Ultrasonic Retainer Cleaner Machine 48kHz Denture and Aligner Cleaning Pod for Mouth Guards Night Guards Dental Trays Braces Toothbrushes Je",
+            "units": 7000,
+            "price": 35.99,
+            "url": "https://www.amazon.com/dp/B0FFG49HC7"
+          },
+          {
+            "asin": "B0HKR1CR51",
+            "title": "Ultrasonic Retainer Cleaner, Dental Cleaning Pod with U-V Lights, 45kHz Retainer Cleaner Machine for Dentures, Toothbrush Heads, Jewelry, Al",
+            "units": 2000,
+            "price": 29.99,
+            "url": "https://www.amazon.com/dp/B0HKR1CR51"
+          },
+          {
+            "asin": "B0HMCWB6FZ",
+            "title": "Ultrasonic Retainer Cleaner Machine, 52kHz Ultrasonic Denture Cleaner for Night Guards, Braces, Aligner, Toothbrush, Jewelry, Scaler Tips, D",
+            "units": 1000,
+            "price": 39.99,
+            "url": "https://www.amazon.com/dp/B0HMCWB6FZ"
+          }
+        ],
+        "status": "LIVE",
+        "_measured_ts": 1797642600.87298,
+        "_measured_at": "2026-12-19 01:10 UTC",
+        "_cached": true
+      },
       "shopping": {
         "keyword": "ultrasonic tooth cleaner",
         "suggestions": 10,
@@ -880,7 +968,8 @@
         ],
         "status": "LIVE",
         "_measured_ts": 1797642809.117474,
-        "_measured_at": "2026-12-19 01:13 UTC"
+        "_measured_at": "2026-12-19 01:13 UTC",
+        "_cached": true
       },
       "reddit": null,
       "meta_ads": null
@@ -1003,9 +1092,9 @@
       },
       "data_status": {
         "trends": "CACHED",
-        "youtube": "LIVE",
-        "amazon": "NO_LIVE_DATA",
-        "shopping": "LIVE",
+        "youtube": "CACHED",
+        "amazon": "CACHED",
+        "shopping": "CACHED",
         "reddit": "UNAVAILABLE",
         "meta": "UNAVAILABLE",
         "tiktok": "UNAVAILABLE",
@@ -1185,9 +1274,23 @@
         "status": "LIVE",
         "via": "pagina",
         "_measured_ts": 1797642817.460095,
-        "_measured_at": "2026-12-19 01:13 UTC"
+        "_measured_at": "2026-12-19 01:13 UTC",
+        "_cached": true
       },
-      "amazon": null,
+      "amazon": {
+        "keyword": "turbo jet fan",
+        "listings": 16,
+        "matched": 1,
+        "low_sample": true,
+        "units_month_top10": 0,
+        "sellers_1k": 0,
+        "median_price": 39.89,
+        "top": [],
+        "status": "LIVE",
+        "_measured_ts": 1797642614.4737043,
+        "_measured_at": "2026-12-19 01:10 UTC",
+        "_cached": true
+      },
       "shopping": {
         "keyword": "turbo jet fan",
         "suggestions": 10,
@@ -1203,7 +1306,8 @@
         ],
         "status": "LIVE",
         "_measured_ts": 1797642817.997966,
-        "_measured_at": "2026-12-19 01:13 UTC"
+        "_measured_at": "2026-12-19 01:13 UTC",
+        "_cached": true
       },
       "reddit": null,
       "meta_ads": null
@@ -1326,9 +1430,9 @@
       },
       "data_status": {
         "trends": "CACHED",
-        "youtube": "LIVE",
-        "amazon": "NO_LIVE_DATA",
-        "shopping": "LIVE",
+        "youtube": "CACHED",
+        "amazon": "CACHED",
+        "shopping": "CACHED",
         "reddit": "UNAVAILABLE",
         "meta": "UNAVAILABLE",
         "tiktok": "UNAVAILABLE",
@@ -1508,9 +1612,45 @@
         "status": "LIVE",
         "via": "pagina",
         "_measured_ts": 1797642824.7033591,
-        "_measured_at": "2026-12-19 01:13 UTC"
+        "_measured_at": "2026-12-19 01:13 UTC",
+        "_cached": true
       },
-      "amazon": null,
+      "amazon": {
+        "keyword": "fabric shaver lint remover",
+        "listings": 48,
+        "matched": 38,
+        "low_sample": false,
+        "units_month_top10": 47000,
+        "sellers_1k": 10,
+        "median_price": 13.07,
+        "top": [
+          {
+            "asin": "B008I25368",
+            "title": "Conair Fabric Shaver and Lint Remover, Battery-Operated Portable Clothes Shaver with 3 Settings, Fuzz Remover for Sweaters, Clothing and Fur",
+            "units": 20000,
+            "price": 8.59,
+            "url": "https://www.amazon.com/dp/B008I25368"
+          },
+          {
+            "asin": "B0CBL9ZHBX",
+            "title": "Electrolux Rechargeable Fabric Shaver | 3-Speed Lint Remover for Clothes & Furniture | Eliminates Fuzz & Pilling | Electric Lint Shaver with",
+            "units": 8000,
+            "price": null,
+            "url": "https://www.amazon.com/dp/B0CBL9ZHBX"
+          },
+          {
+            "asin": "B0BH4LN6XG",
+            "title": "Amazon Basics Battery Operated Fabric Shaver for Clothes, Remove Pilling, Lint and Fuzz Removal, 6-Leaf Blades with Safety Lock, Portable, I",
+            "units": 4000,
+            "price": 11.58,
+            "url": "https://www.amazon.com/dp/B0BH4LN6XG"
+          }
+        ],
+        "status": "LIVE",
+        "_measured_ts": 1797642629.8002388,
+        "_measured_at": "2026-12-19 01:10 UTC",
+        "_cached": true
+      },
       "shopping": {
         "keyword": "fabric shaver lint remover",
         "suggestions": 7,
@@ -1525,7 +1665,8 @@
         ],
         "status": "LIVE",
         "_measured_ts": 1797642825.2386296,
-        "_measured_at": "2026-12-19 01:13 UTC"
+        "_measured_at": "2026-12-19 01:13 UTC",
+        "_cached": true
       },
       "reddit": null,
       "meta_ads": null
@@ -1648,9 +1789,9 @@
       },
       "data_status": {
         "trends": "CACHED",
-        "youtube": "LIVE",
-        "amazon": "NO_LIVE_DATA",
-        "shopping": "LIVE",
+        "youtube": "CACHED",
+        "amazon": "CACHED",
+        "shopping": "CACHED",
         "reddit": "UNAVAILABLE",
         "meta": "UNAVAILABLE",
         "tiktok": "UNAVAILABLE",
@@ -1830,9 +1971,45 @@
         "status": "LIVE",
         "via": "pagina",
         "_measured_ts": 1797642828.7752292,
-        "_measured_at": "2026-12-19 01:13 UTC"
+        "_measured_at": "2026-12-19 01:13 UTC",
+        "_cached": true
       },
-      "amazon": null,
+      "amazon": {
+        "keyword": "solar garden lights",
+        "listings": 48,
+        "matched": 34,
+        "low_sample": false,
+        "units_month_top10": 63000,
+        "sellers_1k": 23,
+        "median_price": 18.98,
+        "top": [
+          {
+            "asin": "B0CPHZL35M",
+            "title": "GIGALUMI 2 Pack Solar Firework Lights Outdoor, Christmas Garden Decorations",
+            "units": 10000,
+            "price": null,
+            "url": "https://www.amazon.com/dp/B0CPHZL35M"
+          },
+          {
+            "asin": "B0B6B8TDRW",
+            "title": "Miniature Frog Garden Statue Gifts Fall Christmas Decorations Fairy Garden Accessories Outdoor Lights Solar Garden Frog Decor Art Housewarmi",
+            "units": 10000,
+            "price": null,
+            "url": "https://www.amazon.com/dp/B0B6B8TDRW"
+          },
+          {
+            "asin": "B091ZFL4X5",
+            "title": "Solar Turtle Garden Statue - Succulent & 7 LED Lights, Outdoor Decor",
+            "units": 10000,
+            "price": null,
+            "url": "https://www.amazon.com/dp/B091ZFL4X5"
+          }
+        ],
+        "status": "LIVE",
+        "_measured_ts": 1797642637.2696643,
+        "_measured_at": "2026-12-19 01:10 UTC",
+        "_cached": true
+      },
       "shopping": {
         "keyword": "solar garden lights",
         "suggestions": 10,
@@ -1848,7 +2025,8 @@
         ],
         "status": "LIVE",
         "_measured_ts": 1797642829.3034592,
-        "_measured_at": "2026-12-19 01:13 UTC"
+        "_measured_at": "2026-12-19 01:13 UTC",
+        "_cached": true
       },
       "reddit": null,
       "meta_ads": null
@@ -1975,9 +2153,9 @@
       },
       "data_status": {
         "trends": "CACHED",
-        "youtube": "LIVE",
-        "amazon": "NO_LIVE_DATA",
-        "shopping": "LIVE",
+        "youtube": "CACHED",
+        "amazon": "CACHED",
+        "shopping": "CACHED",
         "reddit": "UNAVAILABLE",
         "meta": "UNAVAILABLE",
         "tiktok": "UNAVAILABLE",
@@ -2157,9 +2335,31 @@
         "status": "LIVE",
         "via": "pagina",
         "_measured_ts": 1797642813.0049303,
-        "_measured_at": "2026-12-19 01:13 UTC"
+        "_measured_at": "2026-12-19 01:13 UTC",
+        "_cached": true
       },
-      "amazon": null,
+      "amazon": {
+        "keyword": "lumbar traction belt",
+        "listings": 48,
+        "matched": 12,
+        "low_sample": false,
+        "units_month_top10": 100,
+        "sellers_1k": 0,
+        "median_price": 35.98,
+        "top": [
+          {
+            "asin": "B08595HN2G",
+            "title": "Back Stretcher Belt for Spinal Decompression, Lumbar Traction Harness",
+            "units": 100,
+            "price": 35.99,
+            "url": "https://www.amazon.com/dp/B08595HN2G"
+          }
+        ],
+        "status": "LIVE",
+        "_measured_ts": 1797642607.3455546,
+        "_measured_at": "2026-12-19 01:10 UTC",
+        "_cached": true
+      },
       "shopping": {
         "keyword": "lumbar traction belt",
         "suggestions": 2,
@@ -2169,7 +2369,8 @@
         ],
         "status": "LIVE",
         "_measured_ts": 1797642813.551262,
-        "_measured_at": "2026-12-19 01:13 UTC"
+        "_measured_at": "2026-12-19 01:13 UTC",
+        "_cached": true
       },
       "reddit": null,
       "meta_ads": null
@@ -2294,9 +2495,9 @@
       },
       "data_status": {
         "trends": "CACHED",
-        "youtube": "LIVE",
-        "amazon": "NO_LIVE_DATA",
-        "shopping": "LIVE",
+        "youtube": "CACHED",
+        "amazon": "CACHED",
+        "shopping": "CACHED",
         "reddit": "UNAVAILABLE",
         "meta": "UNAVAILABLE",
         "tiktok": "UNAVAILABLE",
@@ -2476,9 +2677,45 @@
         "status": "LIVE",
         "via": "pagina",
         "_measured_ts": 1797642832.967645,
-        "_measured_at": "2026-12-19 01:13 UTC"
+        "_measured_at": "2026-12-19 01:13 UTC",
+        "_cached": true
       },
-      "amazon": null,
+      "amazon": {
+        "keyword": "magnetic window cleaner",
+        "listings": 48,
+        "matched": 31,
+        "low_sample": false,
+        "units_month_top10": 2050,
+        "sellers_1k": 0,
+        "median_price": 20.99,
+        "top": [
+          {
+            "asin": "B0HKMMC24K",
+            "title": "Dual Magnetic Car Windshield Cleaner, Streak-Free Cleaning, Auto Glass Cleaner, Double Sided Design, Magnetic Technology (2 PCS)",
+            "units": 500,
+            "price": 58.99,
+            "url": "https://www.amazon.com/dp/B0HKMMC24K"
+          },
+          {
+            "asin": "B0HMH7VQ4P",
+            "title": "Magnetic Windshield Cleaner,Windshield Cleaner Tool for Car",
+            "units": 400,
+            "price": 18.99,
+            "url": "https://www.amazon.com/dp/B0HMH7VQ4P"
+          },
+          {
+            "asin": "B0HMHRQJ9J",
+            "title": "Magnetic Windshield Cleaner, Dual Magnetic Car Windshield Cleaner, Extendable Handle with Reusable Microfiber Pads for Hard-to-Reach Auto Gl",
+            "units": 400,
+            "price": 16.99,
+            "url": "https://www.amazon.com/dp/B0HMHRQJ9J"
+          }
+        ],
+        "status": "LIVE",
+        "_measured_ts": 1797642644.9967794,
+        "_measured_at": "2026-12-19 01:10 UTC",
+        "_cached": true
+      },
       "shopping": {
         "keyword": "magnetic window cleaner",
         "suggestions": 10,
@@ -2494,7 +2731,8 @@
         ],
         "status": "LIVE",
         "_measured_ts": 1797642833.494864,
-        "_measured_at": "2026-12-19 01:13 UTC"
+        "_measured_at": "2026-12-19 01:13 UTC",
+        "_cached": true
       },
       "reddit": null,
       "meta_ads": null
@@ -2619,9 +2857,9 @@
       },
       "data_status": {
         "trends": "CACHED",
-        "youtube": "LIVE",
-        "amazon": "NO_LIVE_DATA",
-        "shopping": "LIVE",
+        "youtube": "CACHED",
+        "amazon": "CACHED",
+        "shopping": "CACHED",
         "reddit": "UNAVAILABLE",
         "meta": "UNAVAILABLE",
         "tiktok": "UNAVAILABLE",
@@ -2801,9 +3039,45 @@
         "status": "LIVE",
         "via": "pagina",
         "_measured_ts": 1797642836.5438168,
-        "_measured_at": "2026-12-19 01:13 UTC"
+        "_measured_at": "2026-12-19 01:13 UTC",
+        "_cached": true
       },
-      "amazon": null,
+      "amazon": {
+        "keyword": "vegetable chopper",
+        "listings": 48,
+        "matched": 40,
+        "low_sample": false,
+        "units_month_top10": 170000,
+        "sellers_1k": 26,
+        "median_price": 27.97,
+        "top": [
+          {
+            "asin": "B0764HS4SL",
+            "title": "Fullstar Pro Original Vegetable Chopper & Spiralizer, All-in-1 Kitchen Tool",
+            "units": 70000,
+            "price": 24.99,
+            "url": "https://www.amazon.com/dp/B0764HS4SL"
+          },
+          {
+            "asin": "B0DCKCK326",
+            "title": "Mueller Vegetable Chopper Mandoline Slicer, Food, Cook's Tool, Veggie Chopper Onion Vegetable Cutter with Container, Dicer, Kitchen Gadgets ",
+            "units": 20000,
+            "price": 21.98,
+            "url": "https://www.amazon.com/dp/B0DCKCK326"
+          },
+          {
+            "asin": "B06Y2GZWCJ",
+            "title": "Hamilton Beach 3 Cup Electric Vegetable Chopper & Mini Food Processor",
+            "units": 20000,
+            "price": 24.95,
+            "url": "https://www.amazon.com/dp/B06Y2GZWCJ"
+          }
+        ],
+        "status": "LIVE",
+        "_measured_ts": 1797642651.8773794,
+        "_measured_at": "2026-12-19 01:10 UTC",
+        "_cached": true
+      },
       "shopping": {
         "keyword": "vegetable chopper",
         "suggestions": 10,
@@ -2819,7 +3093,8 @@
         ],
         "status": "LIVE",
         "_measured_ts": 1797642837.071646,
-        "_measured_at": "2026-12-19 01:13 UTC"
+        "_measured_at": "2026-12-19 01:13 UTC",
+        "_cached": true
       },
       "reddit": null,
       "meta_ads": null

@@ -56,11 +56,12 @@ RETIRED = {"tiktok": "TikTok cerró su página pública de anuncios",
 
 
 def live_sources(report: Optional[Dict[str, Dict[str, Any]]], sources: Dict[str, Dict[str, int]]) -> Dict[str, Any]:
-    """Per source, what happened in THIS run: viva / cache / caida / apagada. Requests are counted, not guessed.
+    """Per source, what happened in THIS run: viva / cache / respaldo / caida / apagada. Requests are counted, not guessed.
 
     viva   = answered at least one real request now
     cache  = nothing was asked because a real measurement < 20 h old (72 h for the radar's Trends) was reused
-    caida  = asked and refused
+    respaldo = asked and refused; the last real measurement (<= 7 days, dated) is shown meanwhile
+    caida  = asked and refused, nothing to show
     apagada= no credentials, or retired
     """
     rows = []
@@ -69,14 +70,14 @@ def live_sources(report: Optional[Dict[str, Dict[str, Any]]], sources: Dict[str,
         live, cached, failed = row.get("live", 0), row.get("cached", 0), row.get("failed", 0)
         if not report:  # no run report (audit-only): fall back to the products' own status
             live, cached, failed = (sources[name][k] for k in (LIVE, CACHED, NO_LIVE_DATA))
-        state = "viva" if live else "caida" if failed else "cache" if cached else "apagada"
+        state = "viva" if live else "respaldo" if row.get("fallback") else "caida" if failed else "cache" if cached else "apagada"
         rows.append({"id": name, "label": SIGNAL_LABELS[name], "state": state, "live": live, "cached": cached,
-                     "failed": failed, "reason": row.get("reason") if state != "cache" else None})
+                     "fallback": row.get("fallback", 0), "failed": failed, "reason": row.get("reason") if state != "cache" else None})
     rows += [{"id": k, "label": SIGNAL_LABELS[k], "state": "apagada", "live": 0, "cached": 0, "failed": 0,
               "reason": why} for k, why in RETIRED.items()]
     count = lambda st: sum(1 for x in rows if x["state"] == st)
     return {"responding": count("viva") + count("cache"), "live_now": count("viva"), "cached": count("cache"),
-            "down": count("caida"), "off": count("apagada"), "total": len(rows), "detail": rows}
+            "fallback": count("respaldo"), "down": count("caida"), "off": count("apagada"), "total": len(rows), "detail": rows}
 
 
 def build_health(

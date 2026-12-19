@@ -1,77 +1,88 @@
 {
- "updated_at": "2026-12-19 01:14:17 UTC",
+ "updated_at": "2026-12-19 01:21:47 UTC",
  "ideas": {
   "cat-water-fountain": {
    "youtube": {
     "keyword": "cat water fountain",
-    "shorts_found": 30,
-    "median_views_top10": 630000,
-    "max_views": 12000000,
-    "over_100k": 6,
-    "over_1m": 4,
+    "shorts_found": 41,
+    "median_views_top10": 437000,
+    "max_views": 14000000,
+    "over_100k": 7,
+    "over_1m": 3,
+    "recent_90d": 32,
+    "recent_over_10k": 5,
+    "likes_per_100_views": null,
     "top": [
      {
       "title": "We bought Pancake a second water fountain because he flipped the first 😂💦 He saw another challenge",
-      "views": 12000000,
-      "url": "https://www.youtube.com/shorts/ZAIyLMDzr7A"
+      "views": 14000000,
+      "url": "https://www.youtube.com/shorts/ZAIyLMDzr7A",
+      "age_days": 60
      },
      {
       "title": "Anti-Gravity Water Fountain For Cats #goodtoknow #vet #medicine #educational #funfacts #lifehacks",
-      "views": 10000000,
-      "url": "https://www.youtube.com/shorts/dKXyh-A32Kk"
-     },
-     {
-      "title": "I heard this works for cats to drink water. I didn’t believe it, so I got one to try. It performs",
-      "views": 8600000,
-      "url": "https://www.youtube.com/shorts/FG9v2Ea8kfg"
+      "views": 11000000,
+      "url": "https://www.youtube.com/shorts/dKXyh-A32Kk",
+      "age_days": 60
      },
      {
       "title": "I Bought a Water Fountain for My Cats… Now They Won’t Stop Drinking Water! 😂🐱 #catfountain",
-      "views": 1000000,
-      "url": "https://www.youtube.com/shorts/LHKOi1z72RA"
+      "views": 1100000,
+      "url": "https://www.youtube.com/shorts/LHKOi1z72RA",
+      "age_days": 30
      },
      {
-      "title": "Catit pixi fountain ♥️ Review & Unboxing #shorts #catit #review",
+      "title": "Keep your cats hydrated! Get it now from Shopee! #shopeemy #shorts #cat #cats #catlover",
       "views": 982000,
-      "url": "https://www.youtube.com/shorts/uh_smT50z9Y"
+      "url": "https://www.youtube.com/shorts/q7zOO8DwnHY",
+      "age_days": 1095
+     },
+     {
+      "title": "Meesho Water Fountain | Meesho Best Home Decor Finds | Must Have | #meesho #shorts #homedecor",
+      "views": 486000,
+      "url": "https://www.youtube.com/shorts/1s1dT6hc6UU",
+      "age_days": 730
      }
     ],
-    "status": "LIVE"
+    "status": "LIVE",
+    "via": "pagina",
+    "_measured_ts": 1797643291.7901263,
+    "_measured_at": "2026-12-19 01:21 UTC"
    },
-   "youtube_status": "NO_LIVE_DATA",
+   "youtube_status": "LIVE",
    "trends": {
-    "momentum_pct": 2.2,
+    "momentum_pct": 2.1,
     "low_volume": false,
-    "peak_ratio": 0.38,
-    "mean_recent": 38.2
+    "peak_ratio": 0.4,
+    "mean_recent": 39.8
    },
    "trends_series": [
     100,
-    95,
-    64,
-    53,
+    98,
+    66,
+    51,
     40,
-    39,
-    39,
-    36,
-    37,
-    37,
-    34,
-    39,
-    43,
-    39,
-    36,
-    39,
+    41,
+    42,
     37,
     38,
-    35,
-    36,
-    35,
     38,
     36,
+    40,
+    46,
     41,
     39,
-    37
+    40,
+    36,
+    38,
+    38,
+    37,
+    37,
+    39,
+    37,
+    42,
+    42,
+    38
    ],
    "trends_status": "LIVE",
    "rising": [
@@ -102,90 +113,160 @@
    ],
    "rising_at": "2026-12-09 02:58:01 UTC",
    "market": {
-    "score": 65,
-    "video_score": null,
+    "score": 80,
+    "video_score": 96,
     "trend_score": 65,
-    "crowding": null,
-    "partial": true,
+    "buy_score": 91,
+    "crowding": "media",
+    "partial": false,
     "reasons": [
-     "Shorts: sin datos en vivo en esta corrida",
-     "Google (EE. UU.): estable +2% en las últimas 4 semanas vs las 12 anteriores"
+     "Shorts: los 10 más vistos tienen una mediana de 437K vistas (el mayor, 14M)",
+     "Competencia media: 3 Shorts pasan el millón de vistas",
+     "Últimos 90 días: 32 Shorts nuevos, 5 ya pasan las 10K vistas",
+     "Google (EE. UU.): estable +2% en las últimas 4 semanas vs las 12 anteriores",
+     "Amazon (EE. UU.): los 10 que más venden suman al menos 110K compras al mes · precio típico $27.99"
     ]
    },
-   "measured_at": "2026-12-18 11:41:30 UTC",
-   "trends_at": "2026-12-15 17:13 UTC"
+   "measured_at": "2026-12-19 01:21:37 UTC",
+   "trends_at": "2026-12-19 01:21:34 UTC",
+   "youtube_at": "2026-12-19 01:21 UTC",
+   "demand": {
+    "amazon": {
+     "keyword": "cat water fountain",
+     "listings": 48,
+     "matched": 44,
+     "low_sample": false,
+     "units_month_top10": 110000,
+     "sellers_1k": 32,
+     "median_price": 27.99,
+     "top": [
+      {
+       "asin": "B0FPFZ7XFJ",
+       "title": "Veken Innovation Award Winner Stainless Steel Cat Water Fountain, 108oz, C1",
+       "units": 40000,
+       "price": 27.99,
+       "url": "https://www.amazon.com/dp/B0FPFZ7XFJ"
+      },
+      {
+       "asin": "B08NCDBT7Q",
+       "title": "Veken Innovation Award Winner 95oz/2.8L Cat Water Fountain, C1 Classic",
+       "units": 10000,
+       "price": 19.99,
+       "url": "https://www.amazon.com/dp/B08NCDBT7Q"
+      },
+      {
+       "asin": "B0FJMF2T4J",
+       "title": "FeelNeedy Stainless Steel Cat Water Fountain, 118oz/3.5L Pet Water Fountain, 20dB Quiet Pump for Timid Pets, LED Water Level Indicator, Dish",
+       "units": 10000,
+       "price": 19.99,
+       "url": "https://www.amazon.com/dp/B0FJMF2T4J"
+      }
+     ],
+     "status": "LIVE",
+     "_measured_ts": 1797643297.3815598,
+     "_measured_at": "2026-12-19 01:21 UTC"
+    },
+    "shopping": {
+     "keyword": "cat water fountain",
+     "suggestions": 10,
+     "phrases": [
+      "cat water fountain",
+      "cat water fountain filters",
+      "cat water fountain stainless steel",
+      "cat water fountain nearby",
+      "cat water fountain amazon",
+      "cat water fountain walmart",
+      "cat water fountain near me",
+      "cat water fountain ceramic"
+     ],
+     "status": "LIVE",
+     "_measured_ts": 1797643297.9609666,
+     "_measured_at": "2026-12-19 01:21 UTC"
+    }
+   }
   },
   "dog-paw-cleaner": {
    "youtube": {
     "keyword": "dog paw cleaner cup",
-    "shorts_found": 33,
-    "median_views_top10": 50500,
-    "max_views": 2600000,
-    "over_100k": 4,
-    "over_1m": 1,
+    "shorts_found": 30,
+    "median_views_top10": 45000,
+    "max_views": 43000000,
+    "over_100k": 3,
+    "over_1m": 2,
+    "recent_90d": 28,
+    "recent_over_10k": 9,
+    "likes_per_100_views": null,
     "top": [
+     {
+      "title": "Dog paw Cleaner 🐾",
+      "views": 43000000,
+      "url": "https://www.youtube.com/shorts/OsTk6ZC1qyI",
+      "age_days": 300
+     },
      {
       "title": "Automatic dog paw washer cup",
       "views": 2600000,
-      "url": "https://www.youtube.com/shorts/Tv8VbPnTCd8"
-     },
-     {
-      "title": "An automatic paw cleaner 🙌🐾 #dog #dogs #paw #paws #clean",
-      "views": 696000,
-      "url": "https://www.youtube.com/shorts/j_aMdxdU0IA"
-     },
-     {
-      "title": "This paw cleaner is a lifesaver🐶😍",
-      "views": 547000,
-      "url": "https://www.youtube.com/shorts/K3DltYUf2bA"
+      "url": "https://www.youtube.com/shorts/Tv8VbPnTCd8",
+      "age_days": 30
      },
      {
       "title": "Muddy Paws Gone in 10 Seconds 🐾✨ Paw Cleaner Cup",
-      "views": 507000,
-      "url": "https://www.youtube.com/shorts/uuMY522MI4w"
+      "views": 550000,
+      "url": "https://www.youtube.com/shorts/uuMY522MI4w",
+      "age_days": 30
      },
      {
-      "title": "The world’s first reusable paw cleaner #shorts",
-      "views": 63000,
-      "url": "https://www.youtube.com/shorts/hpRUL-3XTZE"
+      "title": "I Just Mopped… 😭 How to Clean Muddy Dog Paws in 10 Seconds! #bestpetsupplies#shorts #dogshorts",
+      "views": 60000,
+      "url": "https://www.youtube.com/shorts/iNZbaamLK7o",
+      "age_days": 2
+     },
+     {
+      "title": "Muddy paws? 🐾 This paw cleaner cup for dogs #shorts",
+      "views": 49000,
+      "url": "https://www.youtube.com/shorts/w_7DDnZijRA",
+      "age_days": 60
      }
     ],
-    "status": "LIVE"
+    "status": "LIVE",
+    "via": "pagina",
+    "_measured_ts": 1797643301.6593385,
+    "_measured_at": "2026-12-19 01:21 UTC"
    },
-   "youtube_status": "NO_LIVE_DATA",
+   "youtube_status": "LIVE",
    "trends": {
-    "momentum_pct": 30.0,
+    "momentum_pct": 26.8,
     "low_volume": false,
     "peak_ratio": 0.1,
-    "mean_recent": 9.8
+    "mean_recent": 10.2
    },
    "trends_series": [
-    32,
-    38,
-    13,
-    15,
-    9,
+    34,
+    42,
     11,
+    14,
+    14,
+    10,
+    8,
+    7,
+    8,
+    0,
+    0,
+    9,
+    8,
+    0,
+    0,
     9,
     10,
-    0,
-    0,
-    0,
-    0,
-    8,
-    0,
-    0,
-    8,
     13,
     11,
-    17,
-    13,
+    15,
+    8,
+    14,
+    12,
     8,
     12,
-    13,
-    9,
-    7,
-    10
+    9
    ],
    "trends_status": "LIVE",
    "rising": [
@@ -204,18 +285,70 @@
    ],
    "rising_at": "2026-12-06 14:46:48 UTC",
    "market": {
-    "score": 100,
-    "video_score": null,
+    "score": 67,
+    "video_score": 71,
     "trend_score": 100,
-    "crowding": null,
-    "partial": true,
+    "buy_score": 31,
+    "crowding": "media",
+    "partial": false,
     "reasons": [
-     "Shorts: sin datos en vivo en esta corrida",
-     "Google (EE. UU.): sube +30% en las últimas 4 semanas vs las 12 anteriores"
+     "Shorts: los 10 más vistos tienen una mediana de 45K vistas (el mayor, 43M)",
+     "Competencia media: 2 Shorts pasan el millón de vistas",
+     "Últimos 90 días: 28 Shorts nuevos, 9 ya pasan las 10K vistas",
+     "Google (EE. UU.): sube +27% en las últimas 4 semanas vs las 12 anteriores",
+     "Amazon (EE. UU.): los 10 que más venden suman al menos 450 compras al mes · precio típico $14.49"
     ]
    },
-   "measured_at": "2026-12-18 11:41:33 UTC",
-   "trends_at": "2026-12-15 17:13 UTC"
+   "measured_at": "2026-12-19 01:21:47 UTC",
+   "trends_at": "2026-12-19 01:21:43 UTC",
+   "youtube_at": "2026-12-19 01:21 UTC",
+   "demand": {
+    "amazon": {
+     "keyword": "dog paw cleaner cup",
+     "listings": 48,
+     "matched": 15,
+     "low_sample": false,
+     "units_month_top10": 450,
+     "sellers_1k": 0,
+     "median_price": 14.49,
+     "top": [
+      {
+       "asin": "B0B92VS7SH",
+       "title": "Dog Paw Cleaner Cup, Medium Dog Paw Washer with Silicone Brush",
+       "units": 300,
+       "price": null,
+       "url": "https://www.amazon.com/dp/B0B92VS7SH"
+      },
+      {
+       "asin": "B0DRLGC68J",
+       "title": "Dog Paw Cleaner,Paw Cleaner for Dog,Pets Foot wash Cup-Dog wash paw Cup-Pet Foot Cleaner for Small Medium Breed Dogs/Cats Pet Clean Paws Mir",
+       "units": 50,
+       "price": 7.89,
+       "url": "https://www.amazon.com/dp/B0DRLGC68J"
+      },
+      {
+       "asin": "B0H8P59P57",
+       "title": "Dog Paw Cleaner Cup for Large Dogs, Fits 2.5\"-3.5\" Wide Paws, Soft Silicone Bristles, Removable Liner, Wrist Strap, Blue",
+       "units": 50,
+       "price": 14.99,
+       "url": "https://www.amazon.com/dp/B0H8P59P57"
+      }
+     ],
+     "status": "LIVE",
+     "_measured_ts": 1797643307.299209,
+     "_measured_at": "2026-12-19 01:21 UTC"
+    },
+    "shopping": {
+     "keyword": "dog paw cleaner cup",
+     "suggestions": 1,
+     "phrases": [
+      "dog paw cleaner cup"
+     ],
+     "status": "LIVE",
+     "_measured_ts": 1797643307.8753128,
+     "_measured_at": "2026-12-19 01:21 UTC"
+    }
+   }
   },
   "lick-mat": {
    "youtube": {
@@ -1564,116 +1697,150 @@
   "scalp-massager": {
    "youtube": {
     "keyword": "electric scalp massager",
-    "shorts_found": 37,
-    "median_views_top10": 4700000,
-    "max_views": 72000000,
-    "over_100k": 19,
-    "over_1m": 11,
+    "shorts_found": 34,
+    "median_views_top10": 4050000,
+    "max_views": 78000000,
+    "over_100k": 15,
+    "over_1m": 10,
+    "recent_90d": 17,
+    "recent_over_10k": 9,
+    "likes_per_100_views": null,
     "top": [
      {
       "title": "Best Gift for Dad♥️",
-      "views": 72000000,
-      "url": "https://www.youtube.com/shorts/F5iKlb7BbZc"
-     },
-     {
-      "title": "📦Order yours from the link in our Bio #shorts",
-      "views": 52000000,
-      "url": "https://www.youtube.com/shorts/sgTH-M5sgpI"
+      "views": 78000000,
+      "url": "https://www.youtube.com/shorts/F5iKlb7BbZc",
+      "age_days": 120
      },
      {
       "title": "This Hair Massager Is Surprisingly Satisfying 😍✨ #Shorts",
       "views": 28000000,
-      "url": "https://www.youtube.com/shorts/itEvK4cKG9s"
+      "url": "https://www.youtube.com/shorts/itEvK4cKG9s",
+      "age_days": 90
+     },
+     {
+      "title": "😍 Hair Growth Secret Gadget! 2-in-1 Scalp Massager & Hair Oil Applicator #meeshofinds #shortsfeed",
+      "views": 26000000,
+      "url": "https://www.youtube.com/shorts/Jt50j_4ux8A",
+      "age_days": 150
      },
      {
       "title": "This head massager changed my life💆🏻‍♀️✨ #migraine #massager #headache #migrainerelief",
       "views": 5900000,
-      "url": "https://www.youtube.com/shorts/-ISS-xDWhu0"
+      "url": "https://www.youtube.com/shorts/-ISS-xDWhu0",
+      "age_days": 365
      },
      {
       "title": "Head Massager 🧠✨ This Scalp Massage Is So Satisfying! #shorts",
-      "views": 5200000,
-      "url": "https://www.youtube.com/shorts/E1u2JtxYfUA"
+      "views": 5300000,
+      "url": "https://www.youtube.com/shorts/E1u2JtxYfUA",
+      "age_days": 60
      }
     ],
-    "status": "LIVE"
+    "status": "LIVE",
+    "via": "pagina",
+    "_measured_ts": 1797643184.4383414,
+    "_measured_at": "2026-12-19 01:19 UTC"
    },
-   "youtube_status": "NO_LIVE_DATA",
+   "youtube_status": "LIVE",
    "trends_status": "LIVE",
    "market": {
-    "score": 85,
-    "video_score": null,
+    "score": 79,
+    "video_score": 100,
     "trend_score": 85,
-    "crowding": null,
-    "partial": true,
+    "buy_score": null,
+    "crowding": "alta",
+    "partial": false,
     "reasons": [
-     "Shorts: sin datos en vivo en esta corrida",
-     "Google (EE. UU.): sube +18% en las últimas 4 semanas vs las 12 anteriores"
+     "Shorts: los 10 más vistos tienen una mediana de 4M vistas (el mayor, 78M)",
+     "Competencia alta: 10 Shorts pasan el millón de vistas",
+     "Últimos 90 días: 17 Shorts nuevos, 9 ya pasan las 10K vistas",
+     "Google (EE. UU.): sube +20% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-12-17 21:35:07 UTC",
+   "measured_at": "2026-12-19 01:19:49 UTC",
    "trends": {
-    "momentum_pct": 18.4,
+    "momentum_pct": 20.0,
     "low_volume": false,
-    "peak_ratio": 0.3,
-    "mean_recent": 30.0
+    "peak_ratio": 0.28,
+    "mean_recent": 28.5
    },
    "trends_series": [
-    63,
-    57,
-    31,
-    27,
+    61,
+    54,
+    29,
+    23,
+    19,
+    22,
+    23,
+    20,
+    19,
+    75,
+    20,
+    22,
+    43,
     21,
     25,
-    24,
-    22,
-    18,
-    79,
-    20,
-    23,
-    47,
     21,
-    27,
-    23,
-    24,
     22,
+    20,
+    21,
     22,
+    25,
     23,
-    26,
-    26,
-    30,
     29,
-    30,
-    31
+    28,
+    28,
+    29
    ],
-   "trends_at": "2026-12-14 23:39 UTC",
+   "trends_at": "2026-12-19 01:19:46 UTC",
    "rising": [
     {
-     "query": "hair scalp massager shampoo brush",
-     "growth": "+400%"
+     "query": "sharper image scalp massager",
+     "growth": "Breakout"
+    },
+    {
+     "query": "bodyfriend scalp massager",
+     "growth": "Breakout"
+    },
+    {
+     "query": "napre electric scalp massager",
+     "growth": "Breakout"
     },
     {
      "query": "wood scalp massager",
      "growth": "+300%"
     },
     {
-     "query": "scalp massager with red light",
+     "query": "ecotools scalp massager",
      "growth": "+250%"
     },
     {
-     "query": "scalp massager comb",
-     "growth": "+190%"
-    },
-    {
-     "query": "silicone scalp massager",
-     "growth": "+190%"
-    },
-    {
-     "query": "conair scalp massager",
-     "growth": "+130%"
+     "query": "heeta hair scalp massager",
+     "growth": "+250%"
     }
    ],
-   "rising_at": "2026-12-14 23:39:51 UTC"
+   "rising_at": "2026-12-19 01:19:48 UTC",
+   "youtube_at": "2026-12-19 01:19 UTC",
+   "demand": {
+    "shopping": {
+     "keyword": "electric scalp massager",
+     "suggestions": 10,
+     "phrases": [
+      "electric scalp massager",
+      "electric scalp massager for hair growth",
+      "electric scalp massager amazon",
+      "electric scalp massager nearby",
+      "electric scalp massager breo",
+      "electric scalp massager heeta",
+      "electric scalp massager with oil",
+      "electric scalp massager brush"
+     ],
+     "status": "LIVE",
+     "_measured_ts": 1797643189.0079799,
+     "_measured_at": "2026-12-19 01:19 UTC"
+    }
+   }
   },
   "ice-roller": {
    "youtube": {
@@ -1906,168 +2073,211 @@
   "neck-stretcher": {
    "youtube": {
     "keyword": "neck stretcher cervical traction",
-    "shorts_found": 30,
-    "median_views_top10": 212500,
+    "shorts_found": 33,
+    "median_views_top10": 299000,
     "max_views": 5900000,
     "over_100k": 10,
     "over_1m": 1,
+    "recent_90d": 14,
+    "recent_over_10k": 5,
+    "likes_per_100_views": null,
     "top": [
      {
       "title": "Cervical Traction in Action – Easing Neck Pressure One Click at a Time 🪑💆",
       "views": 5900000,
-      "url": "https://www.youtube.com/shorts/5PARbwZXGOI"
+      "url": "https://www.youtube.com/shorts/5PARbwZXGOI",
+      "age_days": 150
+     },
+     {
+      "title": "Deep Cervical Traction Without the Thrust #ystrap",
+      "views": 915000,
+      "url": "https://www.youtube.com/shorts/twCBT25autQ",
+      "age_days": 730
      },
      {
       "title": "Ever Seen This Neck-Stretching Machine?",
-      "views": 550000,
-      "url": "https://www.youtube.com/shorts/2hrRnffV2c4"
+      "views": 560000,
+      "url": "https://www.youtube.com/shorts/2hrRnffV2c4",
+      "age_days": 365
      },
      {
       "title": "Most Satisfying Neck Stretch 😱 #shorts",
       "views": 418000,
-      "url": "https://www.youtube.com/shorts/NZ9iampU0Fs"
+      "url": "https://www.youtube.com/shorts/NZ9iampU0Fs",
+      "age_days": 1460
      },
      {
       "title": "Door-Mounted Cervical Traction Device – Relieve Neck Pain at Home!",
-      "views": 368000,
-      "url": "https://www.youtube.com/shorts/H6J7iTuBjjA"
-     },
-     {
-      "title": "I Bought Neck Stretcher on Amazon #amazonfinds #gadgets",
-      "views": 258000,
-      "url": "https://www.youtube.com/shorts/Bpnwae-_UdE"
+      "views": 375000,
+      "url": "https://www.youtube.com/shorts/H6J7iTuBjjA",
+      "age_days": 365
      }
     ],
-    "status": "LIVE"
+    "status": "LIVE",
+    "via": "pagina",
+    "_measured_ts": 1797643192.3230357,
+    "_measured_at": "2026-12-19 01:19 UTC"
    },
-   "youtube_status": "NO_LIVE_DATA",
+   "youtube_status": "LIVE",
    "trends_status": "LIVE",
    "market": {
-    "score": 65,
-    "video_score": null,
+    "score": 81,
+    "video_score": 92,
     "trend_score": 65,
-    "crowding": null,
-    "partial": true,
+    "buy_score": null,
+    "crowding": "baja",
+    "partial": false,
     "reasons": [
-     "Shorts: sin datos en vivo en esta corrida",
-     "Google (EE. UU.): estable +6% en las últimas 4 semanas vs las 12 anteriores"
+     "Shorts: los 10 más vistos tienen una mediana de 299K vistas (el mayor, 5.9M)",
+     "Competencia baja: casi nadie pasa el millón de vistas todavía",
+     "Últimos 90 días: 14 Shorts nuevos, 5 ya pasan las 10K vistas",
+     "Google (EE. UU.): estable -0% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-12-17 21:35:11 UTC",
+   "measured_at": "2026-12-19 01:19:56 UTC",
    "trends": {
-    "momentum_pct": 6.4,
+    "momentum_pct": -0.4,
     "low_volume": false,
     "peak_ratio": 0.23,
-    "mean_recent": 23.5
+    "mean_recent": 22.8
    },
    "trends_series": [
-    47,
-    54,
-    34,
-    27,
+    53,
+    56,
     33,
-    28,
-    28,
-    29,
-    30,
-    26,
-    26,
-    22,
-    23,
-    26,
-    21,
-    21,
-    15,
-    21,
+    31,
+    32,
+    24,
     25,
-    24,
+    30,
+    28,
+    15,
     23,
-    18,
-    24,
+    20,
+    27,
     26,
     20,
+    22,
+    17,
+    20,
+    26,
+    27,
+    27,
+    19,
+    23,
+    23,
+    21,
     24
    ],
-   "trends_at": "2026-12-14 23:39 UTC",
+   "trends_at": "2026-12-19 01:19:54 UTC",
    "rising": [
     {
      "query": "mediness neck stretcher",
      "growth": "Breakout"
     },
     {
-     "query": "neck pump stretcher",
-     "growth": "+300%"
-    },
-    {
-     "query": "cervical pillow",
+     "query": "cervical neck pillow",
      "growth": "+250%"
     },
     {
-     "query": "cervical neck pillow",
-     "growth": "+200%"
+     "query": "cervical neck traction device",
+     "growth": "+190%"
     },
     {
      "query": "cervical traction device",
-     "growth": "+200%"
+     "growth": "+190%"
     },
     {
-     "query": "cervical neck traction device",
-     "growth": "+180%"
+     "query": "neck traction device",
+     "growth": "+170%"
+    },
+    {
+     "query": "blue neck stretcher",
+     "growth": "+160%"
     }
    ],
-   "rising_at": "2026-12-14 23:39:59 UTC"
+   "rising_at": "2026-12-19 01:19:55 UTC",
+   "youtube_at": "2026-12-19 01:19 UTC",
+   "demand": {
+    "shopping": {
+     "keyword": "neck stretcher cervical traction",
+     "suggestions": 3,
+     "phrases": [
+      "neck stretcher cervical traction device",
+      "neck stretcher cervical traction",
+      "neck stretcher red light therapy cervical traction"
+     ],
+     "status": "LIVE",
+     "_measured_ts": 1797643196.142717,
+     "_measured_at": "2026-12-19 01:19 UTC"
+    }
+   }
   },
   "foot-massager": {
    "youtube": {
     "keyword": "foot massager machine",
-    "shorts_found": 43,
+    "shorts_found": 37,
     "median_views_top10": 1350000,
-    "max_views": 131000000,
-    "over_100k": 12,
-    "over_1m": 6,
+    "max_views": 144000000,
+    "over_100k": 15,
+    "over_1m": 7,
+    "recent_90d": 18,
+    "recent_over_10k": 9,
+    "likes_per_100_views": null,
     "top": [
+     {
+      "title": "Larger Shower Foot Scrubber Mat Non-Slip Suction Cup Exfoliating Massage Cleaner! 🦶🛀",
+      "views": 144000000,
+      "url": "https://www.youtube.com/shorts/MZmDSftP_SM",
+      "age_days": 90
+     },
      {
       "title": "Foot Massage Cushion #satisfying #shot",
       "views": 131000000,
-      "url": "https://www.youtube.com/shorts/vcEh30GmBEk"
+      "url": "https://www.youtube.com/shorts/vcEh30GmBEk",
+      "age_days": 1095
      },
      {
       "title": "This Hair Massager Is Surprisingly Satisfying 😍✨ #Shorts",
       "views": 28000000,
-      "url": "https://www.youtube.com/shorts/itEvK4cKG9s"
-     },
-     {
-      "title": "Head Massager 🧠✨ This Scalp Massage Is So Satisfying! #shorts",
-      "views": 5200000,
-      "url": "https://www.youtube.com/shorts/E1u2JtxYfUA"
+      "url": "https://www.youtube.com/shorts/itEvK4cKG9s",
+      "age_days": 90
      },
      {
       "title": "Mini Massager Foot Pain Relief Uses Physiotherapy #shorts #shortvideo #physiotherapy",
       "views": 2000000,
-      "url": "https://www.youtube.com/shorts/muh4awUNlJg"
+      "url": "https://www.youtube.com/shorts/muh4awUNlJg",
+      "age_days": 1095
      },
      {
       "title": "Using a Mini Massage Gun for Foot and Ankle Rehab",
       "views": 1600000,
-      "url": "https://www.youtube.com/shorts/WLWkx2V__kU"
+      "url": "https://www.youtube.com/shorts/WLWkx2V__kU",
+      "age_days": 1095
      }
     ],
-    "status": "LIVE"
+    "status": "LIVE",
+    "via": "pagina",
+    "_measured_ts": 1797643199.452537,
+    "_measured_at": "2026-12-19 01:19 UTC"
    },
-   "youtube_status": "NO_LIVE_DATA",
+   "youtube_status": "LIVE",
    "trends_status": "LIVE",
    "market": {
-    "score": 100,
-    "video_score": null,
+    "score": 85,
+    "video_score": 100,
     "trend_score": 100,
-    "crowding": null,
-    "partial": true,
+    "buy_score": null,
+    "crowding": "alta",
+    "partial": false,
     "reasons": [
-     "Shorts: sin datos en vivo en esta corrida",
+     "Shorts: los 10 más vistos tienen una mediana de 1.4M vistas (el mayor, 144M)",
+     "Competencia alta: 7 Shorts pasan el millón de vistas",
+     "Últimos 90 días: 18 Shorts nuevos, 9 ya pasan las 10K vistas",
      "Google (EE. UU.): sube +122% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-12-18 02:53:38 UTC",
+   "measured_at": "2026-12-19 01:20:00 UTC",
    "trends": {
     "momentum_pct": 122.5,
     "low_volume": false,
@@ -2102,7 +2312,7 @@
     53,
     64
    ],
-   "trends_at": "2026-12-18 02:53:35 UTC",
+   "trends_at": "2026-12-18 02:53 UTC",
    "rising": [
     {
      "query": "ornexis foot massager",
@@ -2129,59 +2339,93 @@
      "growth": "+600%"
     }
    ],
-   "rising_at": "2026-12-18 02:53:38 UTC"
+   "rising_at": "2026-12-18 02:53:38 UTC",
+   "youtube_at": "2026-12-19 01:19 UTC",
+   "demand": {
+    "shopping": {
+     "keyword": "foot massager machine",
+     "suggestions": 10,
+     "phrases": [
+      "foot massager machine",
+      "foot massager machine walmart",
+      "foot massager machine with heat",
+      "foot massager machine price",
+      "foot massager machine nearby",
+      "foot massager machines for plantar fasciitis",
+      "foot massager machine for home",
+      "foot massager machine near me"
+     ],
+     "status": "LIVE",
+     "_measured_ts": 1797643200.0185485,
+     "_measured_at": "2026-12-19 01:20 UTC"
+    }
+   }
   },
   "heated-eye-massager": {
    "youtube": {
     "keyword": "heated eye massager",
-    "shorts_found": 39,
-    "median_views_top10": 5500,
-    "max_views": 50000,
-    "over_100k": 0,
+    "shorts_found": 41,
+    "median_views_top10": 5550,
+    "max_views": 205000,
+    "over_100k": 1,
     "over_1m": 0,
+    "recent_90d": 31,
+    "recent_over_10k": 0,
+    "likes_per_100_views": null,
     "top": [
      {
+      "title": "The Best Eye Massager Ever 😍",
+      "views": 205000,
+      "url": "https://www.youtube.com/shorts/thdjBqLyFNc",
+      "age_days": 1095
+     },
+     {
       "title": "Tired eyes from scrolling? These Japanese self heating eye masks come in clutch! #shorts",
-      "views": 50000,
-      "url": "https://www.youtube.com/shorts/lGzki0TCXCg"
+      "views": 51000,
+      "url": "https://www.youtube.com/shorts/lGzki0TCXCg",
+      "age_days": 1095
      },
      {
       "title": "BAGS BE GONE WITH THE STYLPRO HEATED EYE MASSAGER🤍 #shorts",
-      "views": 29000,
-      "url": "https://www.youtube.com/shorts/glNxtxq6TJE"
+      "views": 30000,
+      "url": "https://www.youtube.com/shorts/glNxtxq6TJE",
+      "age_days": 730
      },
      {
       "title": "Testing out the VIRAL EYE MASSAGE technique 👀 #shorts",
       "views": 25000,
-      "url": "https://www.youtube.com/shorts/otht78Ss-cQ"
-     },
-     {
-      "title": "A Heated Eye Massager With Music | Headache and Migraine Relief Massager | Product Finds",
-      "views": 10000,
-      "url": "https://www.youtube.com/shorts/h0ugeAatz3s"
+      "url": "https://www.youtube.com/shorts/otht78Ss-cQ",
+      "age_days": 730
      },
      {
       "title": "LENA Heating/Cooling/Vibration Eye Massager | Remove Puffiness and Wrinkles! #shorts",
       "views": 6000,
-      "url": "https://www.youtube.com/shorts/Qu_xfr15ctM"
+      "url": "https://www.youtube.com/shorts/Qu_xfr15ctM",
+      "age_days": 1460
      }
     ],
-    "status": "LIVE"
+    "status": "LIVE",
+    "via": "pagina",
+    "_measured_ts": 1797643203.450922,
+    "_measured_at": "2026-12-19 01:20 UTC"
    },
-   "youtube_status": "NO_LIVE_DATA",
+   "youtube_status": "LIVE",
    "trends_status": "LIVE",
    "market": {
-    "score": 100,
-    "video_score": null,
+    "score": 69,
+    "video_score": 49,
     "trend_score": 100,
-    "crowding": null,
-    "partial": true,
+    "buy_score": null,
+    "crowding": "baja",
+    "partial": false,
     "reasons": [
-     "Shorts: sin datos en vivo en esta corrida",
+     "Shorts: los 10 más vistos tienen una mediana de 6K vistas (el mayor, 205K)",
+     "Competencia baja: casi nadie pasa el millón de vistas todavía",
+     "Últimos 90 días: 31 Shorts nuevos, 0 ya pasan las 10K vistas",
      "Google (EE. UU.): sube +104% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-12-18 02:53:45 UTC",
+   "measured_at": "2026-12-19 01:20:04 UTC",
    "trends": {
     "momentum_pct": 104.4,
     "low_volume": false,
@@ -2216,7 +2460,7 @@
     32,
     40
    ],
-   "trends_at": "2026-12-18 02:53:43 UTC",
+   "trends_at": "2026-12-18 02:53 UTC",
    "rising": [
     {
      "query": "phillips eye massager",
@@ -2243,59 +2487,87 @@
      "growth": "+160%"
     }
    ],
-   "rising_at": "2026-12-18 02:53:45 UTC"
+   "rising_at": "2026-12-18 02:53:45 UTC",
+   "youtube_at": "2026-12-19 01:20 UTC",
+   "demand": {
+    "shopping": {
+     "keyword": "heated eye massager",
+     "suggestions": 2,
+     "phrases": [
+      "heated eye massager",
+      "heated massage eye mask"
+     ],
+     "status": "LIVE",
+     "_measured_ts": 1797643204.024957,
+     "_measured_at": "2026-12-19 01:20 UTC"
+    }
+   }
   },
   "mini-massage-gun": {
    "youtube": {
     "keyword": "mini massage gun",
-    "shorts_found": 33,
-    "median_views_top10": 149000,
-    "max_views": 3500000,
-    "over_100k": 5,
-    "over_1m": 1,
+    "shorts_found": 34,
+    "median_views_top10": 670500,
+    "max_views": 4800000,
+    "over_100k": 8,
+    "over_1m": 3,
+    "recent_90d": 24,
+    "recent_over_10k": 5,
+    "likes_per_100_views": null,
     "top": [
      {
-      "title": "The Vibration of this will blow your mind 🤯Massage gun | Honest product reviews episode 13 #shorts",
-      "views": 3500000,
-      "url": "https://www.youtube.com/shorts/8sXb_onx338"
+      "title": "UltraGun - A Powerful Massage Gun | UltraCare PRO",
+      "views": 4800000,
+      "url": "https://www.youtube.com/shorts/-iTaF26yQ_Q",
+      "age_days": 1095
+     },
+     {
+      "title": "What you need to know about massage guns! #shorts",
+      "views": 1700000,
+      "url": "https://www.youtube.com/shorts/4DqNTpV2lcc",
+      "age_days": 1460
+     },
+     {
+      "title": "Using a Mini Massage Gun for Foot and Ankle Rehab",
+      "views": 1600000,
+      "url": "https://www.youtube.com/shorts/WLWkx2V__kU",
+      "age_days": 1095
      },
      {
       "title": "Mini Massage Gun | Say Goodbye to Back Pain: How a Massage Gun Can Help",
-      "views": 967000,
-      "url": "https://www.youtube.com/shorts/1lxcxe8DzyM"
+      "views": 990000,
+      "url": "https://www.youtube.com/shorts/1lxcxe8DzyM",
+      "age_days": 365
      },
      {
-      "title": "2 Ta Rechargeable Body Massage Gun Small & Big Unboxing😱",
-      "views": 541000,
-      "url": "https://www.youtube.com/shorts/jw_H7TeXYJg"
-     },
-     {
-      "title": "Massage Gun How To Use and Attach all Parts #shorts #massagegun #homeappliances",
-      "views": 260000,
-      "url": "https://www.youtube.com/shorts/7HA6PUlZCFc"
-     },
-     {
-      "title": "Mini Massager How to Use / Mini Massager Machine Review #minimassager #massager",
-      "views": 227000,
-      "url": "https://www.youtube.com/shorts/mgvn6HH7s54"
+      "title": "Lifelong Gun Massager Machine📈  hand meddager machine , gun Massager #Unboxingtech",
+      "views": 727000,
+      "url": "https://www.youtube.com/shorts/YuRtj4unYw8",
+      "age_days": 730
      }
     ],
-    "status": "LIVE"
+    "status": "LIVE",
+    "via": "pagina",
+    "_measured_ts": 1797643207.577667,
+    "_measured_at": "2026-12-19 01:20 UTC"
    },
-   "youtube_status": "NO_LIVE_DATA",
+   "youtube_status": "LIVE",
    "trends_status": "LIVE",
    "market": {
-    "score": 100,
-    "video_score": null,
+    "score": 95,
+    "video_score": 100,
     "trend_score": 100,
-    "crowding": null,
-    "partial": true,
+    "buy_score": null,
+    "crowding": "media",
+    "partial": false,
     "reasons": [
-     "Shorts: sin datos en vivo en esta corrida",
+     "Shorts: los 10 más vistos tienen una mediana de 670K vistas (el mayor, 4.8M)",
+     "Competencia media: 3 Shorts pasan el millón de vistas",
+     "Últimos 90 días: 24 Shorts nuevos, 5 ya pasan las 10K vistas",
      "Google (EE. UU.): sube +55% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-12-18 02:53:49 UTC",
+   "measured_at": "2026-12-19 01:20:08 UTC",
    "trends": {
     "momentum_pct": 55.1,
     "low_volume": false,
@@ -2330,61 +2602,95 @@
     59,
     64
    ],
-   "trends_at": "2026-12-18 02:53:49 UTC",
+   "trends_at": "2026-12-18 02:53 UTC",
    "rising": [],
-   "rising_at": "2026-11-22 13:41:46 UTC"
+   "rising_at": "2026-11-22 13:41:46 UTC",
+   "youtube_at": "2026-12-19 01:20 UTC",
+   "demand": {
+    "shopping": {
+     "keyword": "mini massage gun",
+     "suggestions": 10,
+     "phrases": [
+      "mini massage gun",
+      "mini massage gun nearby",
+      "mini massage gun near me",
+      "mini massage gun amazon",
+      "mini massage gun under $25",
+      "mini massage gun target",
+      "mini massage gun cheap",
+      "mini massage gun price"
+     ],
+     "status": "LIVE",
+     "_measured_ts": 1797643208.1448138,
+     "_measured_at": "2026-12-19 01:20 UTC"
+    }
+   }
   },
   "car-gap-filler": {
    "youtube": {
     "keyword": "car seat gap filler",
-    "shorts_found": 33,
-    "median_views_top10": 51000,
+    "shorts_found": 31,
+    "median_views_top10": 52000,
     "max_views": 3000000,
-    "over_100k": 3,
+    "over_100k": 2,
     "over_1m": 2,
+    "recent_90d": 22,
+    "recent_over_10k": 2,
+    "likes_per_100_views": null,
     "top": [
      {
       "title": "Seat Gap Filler: Stop Losing Things Between Your Seats in 2024! #shorts",
       "views": 3000000,
-      "url": "https://www.youtube.com/shorts/zYs0I63sw1w"
+      "url": "https://www.youtube.com/shorts/zYs0I63sw1w",
+      "age_days": 730
      },
      {
       "title": "Things keep falling into car seat gap？#CarHacks #SeatGapFiller #shorts",
-      "views": 1100000,
-      "url": "https://www.youtube.com/shorts/yTRkWJaoajw"
-     },
-     {
-      "title": "Car seat gap filler|Blazexel#car #cargadgets #cargoodthing",
-      "views": 148000,
-      "url": "https://www.youtube.com/shorts/FdIrF5J6KeY"
+      "views": 1200000,
+      "url": "https://www.youtube.com/shorts/yTRkWJaoajw",
+      "age_days": 21
      },
      {
       "title": "Seatseal car seat gap filler, super convenient and cheap!",
-      "views": 85000,
-      "url": "https://www.youtube.com/shorts/L8bdjHkhIUE"
+      "views": 86000,
+      "url": "https://www.youtube.com/shorts/L8bdjHkhIUE",
+      "age_days": 365
      },
      {
       "title": "Car Seat Gap Filler Link in bio Trendly.pk! #shorts #viral",
-      "views": 74000,
-      "url": "https://www.youtube.com/shorts/bcd1gZDuNa0"
+      "views": 77000,
+      "url": "https://www.youtube.com/shorts/bcd1gZDuNa0",
+      "age_days": 13
+     },
+     {
+      "title": "How to DIY car seat gap filler #shorts #car #hacks",
+      "views": 75000,
+      "url": "https://www.youtube.com/shorts/AX1wbOPyWgQ",
+      "age_days": 1460
      }
     ],
-    "status": "LIVE"
+    "status": "LIVE",
+    "via": "pagina",
+    "_measured_ts": 1797643211.9664078,
+    "_measured_at": "2026-12-19 01:20 UTC"
    },
-   "youtube_status": "NO_LIVE_DATA",
+   "youtube_status": "LIVE",
    "trends_status": "LIVE",
    "market": {
-    "score": 100,
-    "video_score": null,
+    "score": 79,
+    "video_score": 73,
     "trend_score": 100,
-    "crowding": null,
-    "partial": true,
+    "buy_score": null,
+    "crowding": "media",
+    "partial": false,
     "reasons": [
-     "Shorts: sin datos en vivo en esta corrida",
+     "Shorts: los 10 más vistos tienen una mediana de 52K vistas (el mayor, 3M)",
+     "Competencia media: 2 Shorts pasan el millón de vistas",
+     "Últimos 90 días: 22 Shorts nuevos, 2 ya pasan las 10K vistas",
      "Google (EE. UU.): sube +45% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-12-18 02:53:54 UTC",
+   "measured_at": "2026-12-19 01:20:12 UTC",
    "trends": {
     "momentum_pct": 44.6,
     "low_volume": false,
@@ -2419,99 +2725,142 @@
     11,
     12
    ],
-   "trends_at": "2026-12-18 02:53:54 UTC",
+   "trends_at": "2026-12-18 02:53 UTC",
    "rising": [],
-   "rising_at": "2026-11-30 04:41:51 UTC"
+   "rising_at": "2026-11-30 04:41:51 UTC",
+   "youtube_at": "2026-12-19 01:20 UTC",
+   "demand": {
+    "shopping": {
+     "keyword": "car seat gap filler",
+     "suggestions": 10,
+     "phrases": [
+      "car seat gap filler",
+      "car seat gap filler organizer",
+      "car seat gap filler amazon",
+      "car seat gap filler with cup holder",
+      "car seat gap filler bmw",
+      "car seat gap filler drop stop",
+      "car seat gap filler 2-pack",
+      "car seat gap filler mercedes"
+     ],
+     "status": "LIVE",
+     "_measured_ts": 1797643212.533749,
+     "_measured_at": "2026-12-19 01:20 UTC"
+    }
+   }
   },
   "cordless-car-vacuum": {
    "youtube": {
     "keyword": "cordless car vacuum",
-    "shorts_found": 35,
-    "median_views_top10": 1071000,
-    "max_views": 13000000,
-    "over_100k": 15,
+    "shorts_found": 34,
+    "median_views_top10": 1855500,
+    "max_views": 108000000,
+    "over_100k": 13,
     "over_1m": 5,
+    "recent_90d": 18,
+    "recent_over_10k": 6,
+    "likes_per_100_views": null,
     "top": [
+     {
+      "title": "Portable vacuum 3in1 only 300 Rs 😱❤️ #rechargeable #vacuum #3in1vacuum #trendyourstyle",
+      "views": 108000000,
+      "url": "https://www.youtube.com/shorts/L0X79KR9J6M",
+      "age_days": 730
+     },
      {
       "title": "Mini Car Vacuum, Clean Fine Car Dust In One Click #creative #viral #shorts #amazing",
       "views": 13000000,
-      "url": "https://www.youtube.com/shorts/IJ6-PMq_sRk"
+      "url": "https://www.youtube.com/shorts/IJ6-PMq_sRk",
+      "age_days": 90
      },
      {
       "title": "Product Link in Bio ( # 2333 ) ▶️  Hyper Clean Wireless Portable Vacuum Cleaner",
       "views": 7900000,
-      "url": "https://www.youtube.com/shorts/YMCH2IdMJ0g"
+      "url": "https://www.youtube.com/shorts/YMCH2IdMJ0g",
+      "age_days": 365
+     },
+     {
+      "title": "I tested Cheap Vs Expensive Vacuum! #car #viral #shorts",
+      "views": 3600000,
+      "url": "https://www.youtube.com/shorts/e0KQ31K5S-A",
+      "age_days": 1095
      },
      {
       "title": "Portable TEXUM TVC Vacuum Cleaner Unboxing🔥",
       "views": 2800000,
-      "url": "https://www.youtube.com/shorts/Z-OTg4-VbEM"
-     },
-     {
-      "title": "Portable Wireless Car Vacuum Cleaner: Powerful Suction & Dual-Purpose",
-      "views": 1700000,
-      "url": "https://www.youtube.com/shorts/0thQ7EHn7zQ"
-     },
-     {
-      "title": "Wireless Handheld Car Vacuum Cleaner",
-      "views": 1200000,
-      "url": "https://www.youtube.com/shorts/kXLk4MqmgME"
+      "url": "https://www.youtube.com/shorts/Z-OTg4-VbEM",
+      "age_days": 365
      }
     ],
-    "status": "LIVE"
+    "status": "LIVE",
+    "via": "pagina",
+    "_measured_ts": 1797643257.9464197,
+    "_measured_at": "2026-12-19 01:20 UTC"
    },
-   "youtube_status": "NO_LIVE_DATA",
+   "youtube_status": "LIVE",
    "trends_status": "LIVE",
    "market": {
-    "score": 65,
-    "video_score": null,
+    "score": 68,
+    "video_score": 100,
     "trend_score": 65,
-    "crowding": null,
-    "partial": true,
+    "buy_score": 73,
+    "crowding": "alta",
+    "partial": false,
     "reasons": [
-     "Shorts: sin datos en vivo en esta corrida",
-     "Google (EE. UU.): estable +3% en las últimas 4 semanas vs las 12 anteriores"
+     "Shorts: los 10 más vistos tienen una mediana de 1.9M vistas (el mayor, 108M)",
+     "Competencia alta: 5 Shorts pasan el millón de vistas",
+     "Últimos 90 días: 18 Shorts nuevos, 6 ya pasan las 10K vistas",
+     "Google (EE. UU.): estable +2% en las últimas 4 semanas vs las 12 anteriores",
+     "Amazon (EE. UU.): los 10 que más venden suman al menos 20K compras al mes · precio típico $99.00"
     ]
    },
-   "measured_at": "2026-12-18 02:53:59 UTC",
+   "measured_at": "2026-12-19 01:21:08 UTC",
    "trends": {
-    "momentum_pct": 3.2,
+    "momentum_pct": 2.2,
     "low_volume": false,
     "peak_ratio": 0.19,
-    "mean_recent": 19.0
+    "mean_recent": 19.2
    },
    "trends_series": [
-    62,
-    71,
-    34,
-    33,
+    63,
+    70,
+    37,
+    32,
     24,
+    28,
     27,
     27,
     27,
     27,
-    26,
     25,
-    22,
-    19,
-    18,
-    18,
-    17,
-    19,
-    17,
-    16,
-    16,
-    17,
-    17,
-    18,
+    23,
     20,
+    19,
+    19,
+    18,
+    19,
+    17,
+    16,
+    16,
+    17,
+    17,
+    18,
+    21,
     19,
     19
    ],
-   "trends_at": "2026-12-15 17:12 UTC",
+   "trends_at": "2026-12-19 01:21:00 UTC",
    "rising": [
     {
-     "query": "xfinity prepaid",
+     "query": "allstate car insurance quote",
+     "growth": "Breakout"
+    },
+    {
+     "query": "liberty mutual car insurance",
+     "growth": "Breakout"
+    },
+    {
+     "query": "comcast wifi",
      "growth": "Breakout"
     },
     {
@@ -2519,137 +2868,237 @@
      "growth": "Breakout"
     },
     {
-     "query": "toyota tacoma for sale",
+     "query": "xfinity prepaid",
      "growth": "Breakout"
     },
     {
      "query": "allstate car insurance",
      "growth": "Breakout"
-    },
-    {
-     "query": "car insurance quotes massachusetts",
-     "growth": "Breakout"
-    },
-    {
-     "query": "contact comcast",
-     "growth": "Breakout"
     }
    ],
-   "rising_at": "2026-12-15 17:12:56 UTC"
+   "rising_at": "2026-12-19 01:21:04 UTC",
+   "youtube_at": "2026-12-19 01:20 UTC",
+   "demand": {
+    "amazon": {
+     "keyword": "cordless car vacuum",
+     "listings": 16,
+     "matched": 7,
+     "low_sample": false,
+     "units_month_top10": 20200,
+     "sellers_1k": 3,
+     "median_price": 99.0,
+     "top": [
+      {
+       "asin": "B008R3F0J8",
+       "title": "BLACK+DECKER dustbuster 20V Hand Vacuum Cordless Rechargeable, Car Vacuum Portable, Powerful Suction AdvancedClean Hand Vac with Extendible ",
+       "units": 10000,
+       "price": null,
+       "url": "https://www.amazon.com/dp/B008R3F0J8"
+      },
+      {
+       "asin": "B09YXZ4L8T",
+       "title": "DEWALT 20V Handheld Vacuum Cordless, Car Vacuum with HEPA Filter, 6 Attachments and LED Light, High Performance Dry Only Small Shop Vac, Bat",
+       "units": 8000,
+       "price": 99.0,
+       "url": "https://www.amazon.com/dp/B09YXZ4L8T"
+      },
+      {
+       "asin": "B0HHXRWHC6",
+       "title": "Cordless Car Vacuum, Mini Handheld Vacuum for Car and Home",
+       "units": 1000,
+       "price": null,
+       "url": "https://www.amazon.com/dp/B0HHXRWHC6"
+      }
+     ],
+     "status": "LIVE",
+     "_measured_ts": 1797643267.298718,
+     "_measured_at": "2026-12-19 01:21 UTC"
+    },
+    "shopping": {
+     "keyword": "cordless car vacuum",
+     "suggestions": 10,
+     "phrases": [
+      "cordless car vacuum",
+      "cordless car vacuum cleaner",
+      "cordless car vacuum nearby",
+      "cordless car vacuum near me",
+      "cordless car vacuums with strong suction",
+      "cordless car vacuums with long battery life",
+      "cordless car vacuum cleaner nearby",
+      "cordless car vacuum pet hair"
+     ],
+     "status": "LIVE",
+     "_measured_ts": 1797643268.1773252,
+     "_measured_at": "2026-12-19 01:21 UTC"
+    }
+   }
   },
   "magsafe-car-mount": {
    "youtube": {
     "keyword": "magnetic phone car mount",
-    "shorts_found": 38,
-    "median_views_top10": 471000,
+    "shorts_found": 31,
+    "median_views_top10": 173000,
     "max_views": 7300000,
-    "over_100k": 13,
+    "over_100k": 6,
     "over_1m": 2,
+    "recent_90d": 18,
+    "recent_over_10k": 0,
+    "likes_per_100_views": null,
     "top": [
      {
       "title": "Magnetic phone car mount magnet cell phone holder for dashboard| By Amazon ProBox",
       "views": 7300000,
-      "url": "https://www.youtube.com/shorts/02-PNHwELa4"
+      "url": "https://www.youtube.com/shorts/02-PNHwELa4",
+      "age_days": 1095
      },
      {
       "title": "Portronics Hold X Magnetic Vacuum Suction Mobile Holder",
       "views": 1200000,
-      "url": "https://www.youtube.com/shorts/_xdih3hEhj4"
+      "url": "https://www.youtube.com/shorts/_xdih3hEhj4",
+      "age_days": 365
      },
      {
-      "title": "Vacuum Magnetic Phone Holder, 360° 📱 #shorts #youtubeshorts #fyp",
-      "views": 985000,
-      "url": "https://www.youtube.com/shorts/Qv7yQ8GBP-Y"
+      "title": "360° Rotation Foldable Mobile Phone Holder #phoneholder #mobileholder #phonestand #stand",
+      "views": 519000,
+      "url": "https://www.youtube.com/shorts/D_KycHLqpi4",
+      "age_days": 365
      },
      {
-      "title": "Link-in-Bio. Car Phone Holder with Enhanced Vacuum Suction Cup, Strong N52 Magnets #CarPhoneHolder",
-      "views": 531000,
-      "url": "https://www.youtube.com/shorts/XoUgQvJoVxI"
+      "title": "Hold a Phone With Super Magnetic Vacuum Suction Phone Holder #phoneholder #magnetic",
+      "views": 439000,
+      "url": "https://www.youtube.com/shorts/xOlA4Vyxcbk",
+      "age_days": 365
      },
      {
-      "title": "How to Mount a Phone in Car | Magnetic Phone Holder #magnet #phoneholdercar",
-      "views": 507000,
-      "url": "https://www.youtube.com/shorts/sMwd-SMZ9ME"
+      "title": "Here’s The Best MAGNETIC STEALTH Phone Mount I’ve Found!! #phoneMount #automotive #magnetic",
+      "views": 188000,
+      "url": "https://www.youtube.com/shorts/NhMzZJb3V7M",
+      "age_days": 730
      }
     ],
-    "status": "LIVE"
+    "status": "LIVE",
+    "via": "pagina",
+    "_measured_ts": 1797643271.1054685,
+    "_measured_at": "2026-12-19 01:21 UTC"
    },
-   "youtube_status": "NO_LIVE_DATA",
+   "youtube_status": "LIVE",
    "trends_status": "LIVE",
    "market": {
-    "score": 65,
-    "video_score": null,
+    "score": 74,
+    "video_score": 86,
     "trend_score": 65,
-    "crowding": null,
-    "partial": true,
+    "buy_score": 87,
+    "crowding": "media",
+    "partial": false,
     "reasons": [
-     "Shorts: sin datos en vivo en esta corrida",
-     "Google (EE. UU.): estable -4% en las últimas 4 semanas vs las 12 anteriores"
+     "Shorts: los 10 más vistos tienen una mediana de 173K vistas (el mayor, 7.3M)",
+     "Competencia media: 2 Shorts pasan el millón de vistas",
+     "Últimos 90 días: 18 Shorts nuevos, 0 ya pasan las 10K vistas",
+     "Google (EE. UU.): estable -6% en las últimas 4 semanas vs las 12 anteriores",
+     "Amazon (EE. UU.): los 10 que más venden suman al menos 73K compras al mes · precio típico $19.19"
     ]
    },
-   "measured_at": "2026-12-18 02:54:02 UTC",
+   "measured_at": "2026-12-19 01:21:18 UTC",
    "trends": {
-    "momentum_pct": -3.7,
+    "momentum_pct": -6.5,
     "low_volume": false,
-    "peak_ratio": 0.2,
-    "mean_recent": 19.8
+    "peak_ratio": 0.19,
+    "mean_recent": 19.2
    },
    "trends_series": [
     75,
-    67,
-    36,
+    66,
+    35,
     31,
     22,
-    23,
+    22,
     20,
     23,
     22,
     21,
+    24,
+    22,
     23,
-    22,
-    22,
-    21,
+    20,
     21,
     20,
     22,
     18,
     20,
     18,
-    19,
     20,
     19,
+    18,
     19,
-    21,
+    20,
     20
    ],
-   "trends_at": "2026-12-15 17:13 UTC",
+   "trends_at": "2026-12-19 01:21:12 UTC",
    "rising": [
     {
-     "query": "car phone mount battery degradation",
-     "growth": "Breakout"
+     "query": "phone mount in car",
+     "growth": "+70%"
     },
     {
-     "query": "magnetic phone mount for car",
-     "growth": "+90%"
-    },
-    {
-     "query": "magnetic car phone mount",
+     "query": "magnetic phone car mount",
      "growth": "+60%"
     },
     {
-     "query": "magnetic phone mount",
-     "growth": "+60%"
-    },
-    {
-     "query": "phone holder for car",
-     "growth": "+50%"
-    },
-    {
-     "query": "magsafe phone mount",
+     "query": "car vent phone mount",
      "growth": "+40%"
     }
    ],
-   "rising_at": "2026-12-15 17:13:04 UTC"
+   "rising_at": "2026-12-19 01:21:15 UTC",
+   "youtube_at": "2026-12-19 01:21 UTC",
+   "demand": {
+    "amazon": {
+     "keyword": "magnetic phone car mount",
+     "listings": 16,
+     "matched": 13,
+     "low_sample": false,
+     "units_month_top10": 73000,
+     "sellers_1k": 13,
+     "median_price": 19.19,
+     "top": [
+      {
+       "asin": "B0DN1S1YLV",
+       "title": "Compact Foldable Car Phone Holder for Magsafe [78+LBS Strongest Suction & 3900gf Strongest Magnetic] 360° Adjustable Car Phone Mount, Bedsta",
+       "units": 10000,
+       "price": 19.99,
+       "url": "https://www.amazon.com/dp/B0DN1S1YLV"
+      },
+      {
+       "asin": "B0GHY6D5B2",
+       "title": "Miracase for MagSafe Car Mount [3800gf Strong Magnet & 90+LBS Suction Base] Magnetic Phone Holders for Your Car, 360° Adjustable Dash& Winds",
+       "units": 10000,
+       "price": 19.79,
+       "url": "https://www.amazon.com/dp/B0GHY6D5B2"
+      },
+      {
+       "asin": "B0F6D28F7R",
+       "title": "LISEN Suction Phone Mount, for MagSafe Car Mount [3800gf Strong Magnet&90+LBS Suction] 360° Adjustable Vacuum Magnetic Phone Holders for You",
+       "units": 10000,
+       "price": 16.99,
+       "url": "https://www.amazon.com/dp/B0F6D28F7R"
+      }
+     ],
+     "status": "LIVE",
+     "_measured_ts": 1797643278.4058542,
+     "_measured_at": "2026-12-19 01:21 UTC"
+    },
+    "shopping": {
+     "keyword": "magnetic phone car mount",
+     "suggestions": 3,
+     "phrases": [
+      "magnetic phone car mount",
+      "magnetic cell phone car mount",
+      "coolpow magnetic phone car mount"
+     ],
+     "status": "LIVE",
+     "_measured_ts": 1797643278.991264,
+     "_measured_at": "2026-12-19 01:21 UTC"
+    }
+   }
   },
   "magnetic-power-bank": {
    "youtube": {
@@ -3354,77 +3803,88 @@
   "camping-lantern": {
    "youtube": {
     "keyword": "rechargeable camping lantern",
-    "shorts_found": 36,
-    "median_views_top10": 59500,
-    "max_views": 1300000,
-    "over_100k": 3,
+    "shorts_found": 32,
+    "median_views_top10": 139500,
+    "max_views": 1500000,
+    "over_100k": 5,
     "over_1m": 1,
+    "recent_90d": 20,
+    "recent_over_10k": 4,
+    "likes_per_100_views": null,
     "top": [
      {
       "title": "Best Portable Solar LED Camping Light & Waterproof Emergency Hanging Bulb! ☀️💡 #shorts #light",
-      "views": 1300000,
-      "url": "https://www.youtube.com/shorts/PppOaW4rI8Y"
+      "views": 1500000,
+      "url": "https://www.youtube.com/shorts/PppOaW4rI8Y",
+      "age_days": 90
      },
      {
-      "title": "Rechargeable Portable Lantern | Long Battery + Dimming #PortableLantern #UsefulGadgets #shorts",
-      "views": 626000,
-      "url": "https://www.youtube.com/shorts/B1yWBsFIIm0"
+      "title": "Yardwe Led Camping Lantern Solar Panel Hand-Powered Tent 🌐 #solarlight #lamp #campinglife #shorts",
+      "views": 377000,
+      "url": "https://www.youtube.com/shorts/cqSZRf1oIdU",
+      "age_days": 365
      },
      {
-      "title": "🤯 2-in-1 Solar Lantern + Torch! Amazing Gadget! | Led Light 🔥 |",
-      "views": 170000,
-      "url": "https://www.youtube.com/shorts/NYXtninvYRc"
+      "title": "Solar Powered Rechargeable Emergency LED Light Bulb, Portable Waterproof Hanging Camping Lantern",
+      "views": 260000,
+      "url": "https://www.youtube.com/shorts/fM-LVRJ6fz8",
+      "age_days": 365
      },
      {
-      "title": "Solar Rechargeable Led Camping Lantern Light | Camping Lantern #shorts",
-      "views": 88000,
-      "url": "https://www.youtube.com/shorts/Al7xj5KgraU"
+      "title": "🔋 Rechargeable Camping Light | Solar + USB Power #trending",
+      "views": 200000,
+      "url": "https://www.youtube.com/shorts/4n4FqaF51s4",
+      "age_days": 60
      },
      {
-      "title": "Refillable Gas Camping Light | Outdoor Lantern #shorts #lantern #gaslight",
-      "views": 70000,
-      "url": "https://www.youtube.com/shorts/TYYkdOo9w24"
+      "title": "Backpacking Fuel BONUS Use : The BRS Outdoor DREAMLIKE LANTERN",
+      "views": 189000,
+      "url": "https://www.youtube.com/shorts/sBtHt7mwy9M",
+      "age_days": 8
      }
     ],
-    "status": "LIVE"
+    "status": "LIVE",
+    "via": "pagina",
+    "_measured_ts": 1797643282.76472,
+    "_measured_at": "2026-12-19 01:21 UTC"
    },
-   "youtube_status": "NO_LIVE_DATA",
+   "youtube_status": "LIVE",
    "trends": {
-    "momentum_pct": 22.0,
+    "momentum_pct": 16.1,
     "low_volume": false,
     "peak_ratio": 0.24,
-    "mean_recent": 24.5
+    "mean_recent": 24.0
    },
    "trends_series": [
-    79,
+    78,
     73,
     42,
     38,
-    23,
-    22,
+    21,
+    21,
     21,
     22,
     21,
+    20,
+    18,
+    22,
     19,
     18,
-    21,
-    18,
-    18,
-    25,
-    18,
-    21,
-    16,
-    21,
-    22,
-    20,
     23,
-    30,
-    28,
+    19,
     21,
+    18,
+    23,
+    22,
+    22,
+    23,
+    29,
+    28,
+    20,
     19
    ],
    "trends_status": "LIVE",
-   "trends_at": "2026-12-15 17:13 UTC",
+   "trends_at": "2026-12-19 01:21:24 UTC",
    "rising": [
     {
      "query": "led lantern",
@@ -3453,92 +3913,158 @@
    ],
    "rising_at": "2026-12-11 22:31:56 UTC",
    "market": {
-    "score": 85,
-    "video_score": null,
+    "score": 78,
+    "video_score": 84,
     "trend_score": 85,
-    "crowding": null,
-    "partial": true,
+    "buy_score": 54,
+    "crowding": "baja",
+    "partial": false,
     "reasons": [
-     "Shorts: sin datos en vivo en esta corrida",
-     "Google (EE. UU.): sube +22% en las últimas 4 semanas vs las 12 anteriores"
+     "Shorts: los 10 más vistos tienen una mediana de 140K vistas (el mayor, 1.5M)",
+     "Competencia baja: casi nadie pasa el millón de vistas todavía",
+     "Últimos 90 días: 20 Shorts nuevos, 4 ya pasan las 10K vistas",
+     "Google (EE. UU.): sube +16% en las últimas 4 semanas vs las 12 anteriores",
+     "Amazon (EE. UU.): los 10 que más venden suman al menos 4K compras al mes"
     ]
    },
-   "measured_at": "2026-12-18 11:41:24 UTC"
+   "measured_at": "2026-12-19 01:21:28 UTC",
+   "youtube_at": "2026-12-19 01:21 UTC",
+   "demand": {
+    "amazon": {
+     "keyword": "rechargeable camping lantern",
+     "listings": 48,
+     "matched": 13,
+     "low_sample": false,
+     "units_month_top10": 3700,
+     "sellers_1k": 2,
+     "median_price": null,
+     "top": [
+      {
+       "asin": "B0H3P53C6K",
+       "title": "Collapsible Portable LED Camping Lantern XTAUTO Lightweight Waterproof Solar USB Rechargeable LED Flashlight Survival Kits for Indoor Outdoo",
+       "units": 1000,
+       "price": null,
+       "url": "https://www.amazon.com/dp/B0H3P53C6K"
+      },
+      {
+       "asin": "B0HQHHDJQY",
+       "title": "Solar Camping Lantern, USB Rechargeable Collapsible Hanging Lights",
+       "units": 1000,
+       "price": null,
+       "url": "https://www.amazon.com/dp/B0HQHHDJQY"
+      },
+      {
+       "asin": "B0H3P1WVWD",
+       "title": "Collapsible Portable LED Camping Lantern XTAUTO Lightweight Waterproof Solar USB Rechargeable LED Flashlight Survival Kits for Indoor Outdoo",
+       "units": 500,
+       "price": null,
+       "url": "https://www.amazon.com/dp/B0H3P1WVWD"
+      }
+     ],
+     "status": "LIVE",
+     "_measured_ts": 1797643287.6207387,
+     "_measured_at": "2026-12-19 01:21 UTC"
+    },
+    "shopping": {
+     "keyword": "rechargeable camping lantern",
+     "suggestions": 3,
+     "phrases": [
+      "rechargeable camping lantern",
+      "rechargeable led camping lantern",
+      "brightest rechargeable camping lantern"
+     ],
+     "status": "LIVE",
+     "_measured_ts": 1797643288.2099495,
+     "_measured_at": "2026-12-19 01:21 UTC"
+    }
+   }
   },
   "electric-lint-remover": {
    "youtube": {
     "keyword": "fabric shaver lint remover",
-    "shorts_found": 38,
-    "median_views_top10": 49000,
-    "max_views": 5200000,
-    "over_100k": 3,
-    "over_1m": 1,
+    "shorts_found": 35,
+    "median_views_top10": 552500,
+    "max_views": 5800000,
+    "over_100k": 9,
+    "over_1m": 2,
+    "recent_90d": 24,
+    "recent_over_10k": 11,
+    "likes_per_100_views": null,
     "top": [
+     {
+      "title": "Cheap Vs Expensive Lint Remover #shorts",
+      "views": 5800000,
+      "url": "https://www.youtube.com/shorts/QXPvnPcnS6o",
+      "age_days": 330
+     },
      {
       "title": "Depilling Advice & Tools Recommendations",
       "views": 5200000,
-      "url": "https://www.youtube.com/shorts/m0xqKXx3Ywg"
+      "url": "https://www.youtube.com/shorts/m0xqKXx3Ywg",
+      "age_days": 365
      },
      {
       "title": "Clothes Lint Remover Gadget! #shorts #unboxing",
-      "views": 615000,
-      "url": "https://www.youtube.com/shorts/BHXnzpKhlhs"
+      "views": 687000,
+      "url": "https://www.youtube.com/shorts/BHXnzpKhlhs",
+      "age_days": 365
      },
      {
-      "title": "Revamp Your Clothes: Fabric Shaver Hack! #fabricshaver #lintremover",
-      "views": 243000,
-      "url": "https://www.youtube.com/shorts/INmi6I7-WMQ"
+      "title": "This viral lint remover makes old clothes look new 😍 #viralproducts #productreview #amazonproducts",
+      "views": 589000,
+      "url": "https://www.youtube.com/shorts/lLwN00JLxt4",
+      "age_days": 365
      },
      {
-      "title": "most viral electric woolen lint remover😍viral#trending #shorts #fyp",
-      "views": 71000,
-      "url": "https://www.youtube.com/shorts/K8diKjmimUY"
-     },
-     {
-      "title": "How to Use a Rechargeable Fabric Shaver👕 #Shorts #LintRemover #AmazonFinds #CleaningHack #GadgetDemo",
-      "views": 51000,
-      "url": "https://www.youtube.com/shorts/3nhqBT-ky0o"
+      "title": "This Affordable Lint Remover Keeps Your Winter Clothes Neat 🧶 Nova Lint Remover 🧥 #shorts",
+      "views": 555000,
+      "url": "https://www.youtube.com/shorts/9S-v4AdUEDs",
+      "age_days": 9
      }
     ],
-    "status": "LIVE"
+    "status": "LIVE",
+    "via": "pagina",
+    "_measured_ts": 1797642824.7033591,
+    "_measured_at": "2026-12-19 01:13 UTC",
+    "_cached": true
    },
-   "youtube_status": "NO_LIVE_DATA",
+   "youtube_status": "LIVE",
    "trends": {
-    "momentum_pct": 49.3,
+    "momentum_pct": 42.0,
     "low_volume": false,
-    "peak_ratio": 0.25,
-    "mean_recent": 25.0
+    "peak_ratio": 0.24,
+    "mean_recent": 24.5
    },
    "trends_series": [
     44,
     41,
     25,
-    18,
-    15,
+    19,
+    13,
+    13,
     14,
     12,
-    11,
-    15,
-    15,
-    14,
-    14,
-    15,
-    13,
-    24,
-    16,
     14,
     18,
+    13,
+    14,
+    21,
+    12,
+    23,
+    15,
+    14,
+    20,
     16,
     21,
-    16,
-    20,
-    26,
-    25,
+    17,
+    21,
     24,
+    26,
+    23,
     25
    ],
    "trends_status": "LIVE",
-   "trends_at": "2026-12-17 17:35 UTC",
+   "trends_at": "2026-12-18 16:59 UTC",
    "rising": [
     {
      "query": "portable lint remover",
@@ -3567,17 +4093,77 @@
    ],
    "rising_at": "2026-11-03 13:05:36 UTC",
    "market": {
-    "score": 100,
-    "video_score": null,
+    "score": 91,
+    "video_score": 99,
     "trend_score": 100,
-    "crowding": null,
-    "partial": true,
+    "buy_score": 82,
+    "crowding": "media",
+    "partial": false,
     "reasons": [
-     "Shorts: sin datos en vivo en esta corrida",
-     "Google (EE. UU.): sube +49% en las últimas 4 semanas vs las 12 anteriores"
+     "Shorts: los 10 más vistos tienen una mediana de 552K vistas (el mayor, 5.8M)",
+     "Competencia media: 2 Shorts pasan el millón de vistas",
+     "Últimos 90 días: 24 Shorts nuevos, 11 ya pasan las 10K vistas",
+     "Google (EE. UU.): sube +42% en las últimas 4 semanas vs las 12 anteriores",
+     "Amazon (EE. UU.): los 10 que más venden suman al menos 47K compras al mes · precio típico $13.07 · medido el 2026-12-19 01:10 UTC"
     ]
    },
-   "measured_at": "2026-12-18 11:41:27 UTC"
+   "measured_at": "2026-12-19 01:21:28 UTC",
+   "youtube_at": "2026-12-19 01:13 UTC",
+   "demand": {
+    "amazon": {
+     "keyword": "fabric shaver lint remover",
+     "listings": 48,
+     "matched": 38,
+     "low_sample": false,
+     "units_month_top10": 47000,
+     "sellers_1k": 10,
+     "median_price": 13.07,
+     "top": [
+      {
+       "asin": "B008I25368",
+       "title": "Conair Fabric Shaver and Lint Remover, Battery-Operated Portable Clothes Shaver with 3 Settings, Fuzz Remover for Sweaters, Clothing and Fur",
+       "units": 20000,
+       "price": 8.59,
+       "url": "https://www.amazon.com/dp/B008I25368"
+      },
+      {
+       "asin": "B0CBL9ZHBX",
+       "title": "Electrolux Rechargeable Fabric Shaver | 3-Speed Lint Remover for Clothes & Furniture | Eliminates Fuzz & Pilling | Electric Lint Shaver with",
+       "units": 8000,
+       "price": null,
+       "url": "https://www.amazon.com/dp/B0CBL9ZHBX"
+      },
+      {
+       "asin": "B0BH4LN6XG",
+       "title": "Amazon Basics Battery Operated Fabric Shaver for Clothes, Remove Pilling, Lint and Fuzz Removal, 6-Leaf Blades with Safety Lock, Portable, I",
+       "units": 4000,
+       "price": 11.58,
+       "url": "https://www.amazon.com/dp/B0BH4LN6XG"
+      }
+     ],
+     "status": "LIVE",
+     "_measured_ts": 1797642629.8002388,
+     "_measured_at": "2026-12-19 01:10 UTC",
+     "_cached": true
+    },
+    "shopping": {
+     "keyword": "fabric shaver lint remover",
+     "suggestions": 7,
+     "phrases": [
+      "fabric shaver lint remover",
+      "electric fabric shaver lint remover",
+      "torras fabric shaver lint remover rechargeable electric",
+      "conair fabric shaver and lint remover",
+      "beautural fabric shaver and lint remover",
+      "mod fabric shaver and lint remover",
+      "singer compact fabric shaver and lint remover"
+     ],
+     "status": "LIVE",
+     "_measured_ts": 1797642825.2386296,
+     "_measured_at": "2026-12-19 01:13 UTC",
+     "_cached": true
+    }
+   }
   },
   "sunset-lamp": {
    "youtube_status": "LIVE",

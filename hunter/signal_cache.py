@@ -26,8 +26,8 @@ class SignalCache:
         self._streak: Dict[str, int] = {}
 
     def note(self, source: str, outcome: str, reason: Optional[str] = None) -> None:
-        """outcome: live | cached | failed | off"""
-        row = self.report.setdefault(source, {"live": 0, "cached": 0, "failed": 0, "off": 0, "reason": None})
+        """outcome: live | cached | fallback (refused, older real data used) | failed | off"""
+        row = self.report.setdefault(source, {"live": 0, "cached": 0, "fallback": 0, "failed": 0, "off": 0, "reason": None})
         row[outcome] += 1
         if reason:
             row["reason"] = reason
@@ -43,6 +43,7 @@ class SignalCache:
             result = self._fetch(source, keyword, fetch)
         except NoLiveDataError:
             if cached and age <= MAX_DAYS * 86400:
+                self.note(source, "fallback")
                 return dict(cached, _cached=True)
             raise
         self.entries[key] = dict(result, _measured_ts=time.time(),

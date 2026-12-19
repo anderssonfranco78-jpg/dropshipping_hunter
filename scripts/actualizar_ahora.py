@@ -98,7 +98,7 @@ def find_dispatched_run(runs: List[Dict[str, Any]], since: datetime) -> Optional
     return max(cands, key=lambda r: r.get("created_at", ""), default=None)
 
 
-SOURCE_ICONS = {"viva": "🟢", "cache": "🔵", "caida": "🔴", "apagada": "⚪"}
+SOURCE_ICONS = {"viva": "🟢", "cache": "🔵", "respaldo": "🟡", "caida": "🔴", "apagada": "⚪"}
 
 
 def source_lines(health: Dict[str, Any]) -> List[str]:
@@ -110,8 +110,9 @@ def source_lines(health: Dict[str, Any]) -> List[str]:
            f"({ls['live_now']} en vivo ahora, {ls['cached']} con medición de hace menos de un día)"]
     for x in ls["detail"]:
         text = {"viva": f"en vivo · {x['live']} consultas", "cache": f"medición reciente · {x['cached']} datos",
+                "respaldo": f"no respondió ahora · se usan {x.get('fallback', 0)} mediciones reales de días previos",
                 "caida": "no respondió", "apagada": "apagada"}[x["state"]]
-        why = f" — {x['reason']}" if x.get("reason") and x["state"] in ("caida", "apagada") else ""
+        why = f" — {x['reason']}" if x.get("reason") and x["state"] in ("respaldo", "caida", "apagada") else ""
         out.append(f"  {SOURCE_ICONS[x['state']]} {x['label']:<26}{text}{why}")
     return out
 
@@ -183,7 +184,7 @@ def summarize() -> str:
             tr = v.get("trends") or {}
             yt = v.get("youtube") if v.get("youtube_status") == "LIVE" else None
             amz = (v.get("demand") or {}).get("amazon") or {}
-            bits = [f"mercado {score}/100"]
+            bits = [f"mercado {score}/100" + (" (parcial: falta medir video)" if not yt else "")]
             if yt:
                 bits.append(f"Shorts mediana {compact(yt.get('median_views_top10'))} vistas")
             if isinstance(tr.get("momentum_pct"), (int, float)) and not tr.get("low_volume"):

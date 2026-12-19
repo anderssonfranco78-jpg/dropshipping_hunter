@@ -221,7 +221,7 @@ class TestSignalCache(Base):
         entry["_measured_ts"] = time.time() - 8 * 86400
         with self.assertRaises(NoLiveDataError):
             c.measure("amazon", "cat brush", fetch)
-        self.assertEqual(c.report["amazon"], {"live": 1, "cached": 1, "failed": 2, "off": 0, "reason": "503"})
+        self.assertEqual(c.report["amazon"], {"live": 1, "cached": 1, "fallback": 1, "failed": 2, "off": 0, "reason": "503"})
 
     def test_source_is_left_alone_after_two_refusals_and_bugs_never_escape(self):
         c = SignalCache()
@@ -278,6 +278,11 @@ class TestIntegration(Base):
     def test_reused_measurement_is_not_reported_as_live(self):
         ls = live_sources({"amazon": {"live": 0, "cached": 9, "failed": 0}}, {s: {} for s in SIGNALS})
         self.assertEqual((ls["live_now"], ls["cached"], ls["responding"]), (0, 1, 1))
+
+    def test_refused_source_with_older_real_data_is_fallback_not_responding(self):
+        ls = live_sources({"amazon": {"failed": 2, "fallback": 9, "reason": "HTTP 503"}}, {s: {} for s in SIGNALS})
+        row = next(x for x in ls["detail"] if x["id"] == "amazon")
+        self.assertEqual((row["state"], row["reason"], ls["fallback"], ls["responding"]), ("respaldo", "HTTP 503", 1, 0))
 
     def test_radar_stores_demand_and_survives_a_dead_source(self):
         (self.tmp / "radar_ideas.json").write_text(json.dumps({"ideas": [

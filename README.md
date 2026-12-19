@@ -56,7 +56,7 @@ El stock **no hace falta anotarlo**: DSers lo revisa al importar y lo sincroniza
 |---|---|---|---|
 | YouTube Shorts | Vistas, competencia y videos recientes | Nada; con `YOUTUBE_API_KEY` usa la API oficial (likes y cifras exactas) | Sí |
 | Google Trends | Tendencia de 12 meses en EE. UU. | Nada | Sí |
-| Amazon EE. UU. | Compras al mes de productos iguales, y qué sube en los más vendidos | Nada | Sí (20 %) |
+| Amazon EE. UU. | Compras al mes de productos iguales, y qué sube en los más vendidos. A veces rechaza a la máquina de GitHub: se usa la última medición real (máx. 7 días) | Nada | Sí (20 %) |
 | Google Shopping | Si la gente busca la frase para comprar | Nada | No, es un filtro |
 | Reddit | Publicaciones y votos | `REDDIT_CLIENT_ID` y `REDDIT_CLIENT_SECRET` (su JSON público responde 403) | No |
 | Meta Ad Library | Anuncios activos, solo los que también salieron en la UE (límite de Meta) | `META_GRAPH_ACCESS_TOKEN` con identidad confirmada | No |

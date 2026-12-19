@@ -167,10 +167,8 @@ def run_harvest_stage(
 
         try:
             best = update_bestsellers(data_dir, engine.amazon_scraper)
-            for outcome, n in (("live", best["ok"]), ("failed", 1 if best["error"] else 0)):
-                for _ in range(n):
-                    engine.signals.note("amazon", outcome, best["error"])
-            logger.info(" [RADAR] Best Sellers de Amazon: %d departamentos actualizados", best["ok"])
+            logger.info(" [RADAR] Best Sellers de Amazon: %d departamentos actualizados%s", best["ok"],
+                        f" ({best['error']})" if best["error"] else "")
         except Exception as exc:
             logger.error(" [RADAR] Best Sellers falló sin afectar la evaluación: %s", exc)
 

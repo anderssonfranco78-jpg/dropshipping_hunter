@@ -84,7 +84,7 @@ jobs:
               print(f"- **Modo:** `{h.get('mode')}` | **Alertas rojas:** `{len(h.get('alerts_red', []))}` | **Avisos:** `{len(h.get('alerts_yellow', []))}`")
               ls = h.get("live_sources")
               if ls:
-                  icons = {"viva": "🟢", "cache": "🔵", "caida": "🔴", "apagada": "⚪"}
+                  icons = {"viva": "🟢", "cache": "🔵", "respaldo": "🟡", "caida": "🔴", "apagada": "⚪"}
                   print(f"\n### 📡 Fuentes: {ls['responding']} de {ls['total']} respondiendo ({ls['live_now']} en vivo ahora)")
                   print("| Fuente | Estado | Consultas en vivo | Motivo |")
                   print("|---|---|---|---|")

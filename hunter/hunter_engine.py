@@ -552,6 +552,7 @@ class HunterEngine:
                         "at": time.strftime("%Y-%m-%d %H:%M UTC", time.gmtime())}
             if not self.offline_mode and cached and age <= self.TRENDS_CACHE_DAYS * 86400:
                 logger.warning(f"Google no respondió para '{keyword}': se usa su medición real del {cached.get('_measured_at')}")
+                self.signals.note("trends", "fallback")
                 return dict(cached, _cached=True, _why="respaldo")
             raise
         self.signals.note("trends", "live")

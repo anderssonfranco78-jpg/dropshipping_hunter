@@ -1,6 +1,9 @@
 """Amazon US purchase demand: how many units of this kind of product are bought per month.
 
-Two public pages, plain HTTP, no key, no browser (checked from GitHub Actions on 2026-12-19):
+Two public pages, plain HTTP, no key, no browser. From GitHub Actions Amazon accepts some runners and refuses others
+(8 of 8 accepted, then 3 of 8, on 2026-12-19): the answer is the same for the whole run. A refusal is
+respected, never worked around: signal_cache keeps the last real measurement (<= 7 days, dated) and the next
+run, on another runner or on the PC, measures again.
 
 - Search page: Amazon prints "10K+ bought in past month" on each listing. That is real purchase volume,
   so it is the buying-demand signal of the market score. The badge is a floor ("10K+" = at least 10,000)
@@ -136,13 +139,13 @@ class AmazonDemandScraper:
         except requests.RequestException as exc:
             raise NoLiveDataError(SOURCE, f"sin conexión con Amazon: {type(exc).__name__}") from exc
         if resp.status_code != 200:
-            raise NoLiveDataError(SOURCE, f"Amazon respondió {resp.status_code}")
+            raise NoLiveDataError(SOURCE, f"Amazon rechazó a esta máquina (HTTP {resp.status_code}); se reintenta en la próxima corrida")
         return resp.text
 
     def measure(self, keyword: str) -> Dict[str, Any]:
         listings = parse_search(self._get("/s", {"k": keyword}))
         if not listings:  # robot check or page change; "no results" also shows padded listings
-            raise NoLiveDataError(SOURCE, "Amazon no mostró productos (pidió verificación o cambió su página)")
+            raise NoLiveDataError(SOURCE, "Amazon pidió verificación a esta máquina (o cambió su página); se reintenta en la próxima corrida")
         result = summarize(keyword, listings)
         logger.info("[Amazon] '%s': %d/%d coinciden, al menos %s uds/mes en el top 10", keyword,
                     result["matched"], result["listings"], f"{result['units_month_top10']:,}")

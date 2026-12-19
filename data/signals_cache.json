@@ -1,4 +1,604 @@
 {
+ "amazon|baby nail trimmer electric": {
+  "keyword": "baby nail trimmer electric",
+  "listings": 48,
+  "matched": 40,
+  "low_sample": false,
+  "units_month_top10": 21300,
+  "sellers_1k": 5,
+  "median_price": 14.99,
+  "top": [
+   {
+    "asin": "B0BV4SXTFZ",
+    "title": "Frida Electric Nail Buffer, Safe Baby Nail File & Trimmer Kit, White",
+    "units": 7000,
+    "price": 27.99,
+    "url": "https://www.amazon.com/dp/B0BV4SXTFZ"
+   },
+   {
+    "asin": "B07MXNVLMD",
+    "title": "Electric Nail File Drill for Baby No Sharp Claws Hurt, 6 in 1 Safety Cutter Trimmer Clipper for Toes and Fingers (Blue)",
+    "units": 4000,
+    "price": 8.97,
+    "url": "https://www.amazon.com/dp/B07MXNVLMD"
+   },
+   {
+    "asin": "B077QBJNVM",
+    "title": "Royal Angels Upgraded 21 in 1 Baby Nail Trimmer with Labeled Case, 12 Extra Replacement Pads, Safe Electric Baby Nail File Kit for Newborns ",
+    "units": 3000,
+    "price": 14.99,
+    "url": "https://www.amazon.com/dp/B077QBJNVM"
+   }
+  ],
+  "status": "LIVE",
+  "_measured_ts": 1797642622.5570314,
+  "_measured_at": "2026-12-19 01:10 UTC"
+ },
+ "amazon|cat water fountain": {
+  "keyword": "cat water fountain",
+  "listings": 48,
+  "matched": 44,
+  "low_sample": false,
+  "units_month_top10": 110000,
+  "sellers_1k": 32,
+  "median_price": 27.99,
+  "top": [
+   {
+    "asin": "B0FPFZ7XFJ",
+    "title": "Veken Innovation Award Winner Stainless Steel Cat Water Fountain, 108oz, C1",
+    "units": 40000,
+    "price": 27.99,
+    "url": "https://www.amazon.com/dp/B0FPFZ7XFJ"
+   },
+   {
+    "asin": "B08NCDBT7Q",
+    "title": "Veken Innovation Award Winner 95oz/2.8L Cat Water Fountain, C1 Classic",
+    "units": 10000,
+    "price": 19.99,
+    "url": "https://www.amazon.com/dp/B08NCDBT7Q"
+   },
+   {
+    "asin": "B0FJMF2T4J",
+    "title": "FeelNeedy Stainless Steel Cat Water Fountain, 118oz/3.5L Pet Water Fountain, 20dB Quiet Pump for Timid Pets, LED Water Level Indicator, Dish",
+    "units": 10000,
+    "price": 19.99,
+    "url": "https://www.amazon.com/dp/B0FJMF2T4J"
+   }
+  ],
+  "status": "LIVE",
+  "_measured_ts": 1797643297.3815598,
+  "_measured_at": "2026-12-19 01:21 UTC"
+ },
+ "amazon|cordless car vacuum": {
+  "keyword": "cordless car vacuum",
+  "listings": 16,
+  "matched": 7,
+  "low_sample": false,
+  "units_month_top10": 20200,
+  "sellers_1k": 3,
+  "median_price": 99.0,
+  "top": [
+   {
+    "asin": "B008R3F0J8",
+    "title": "BLACK+DECKER dustbuster 20V Hand Vacuum Cordless Rechargeable, Car Vacuum Portable, Powerful Suction AdvancedClean Hand Vac with Extendible ",
+    "units": 10000,
+    "price": null,
+    "url": "https://www.amazon.com/dp/B008R3F0J8"
+   },
+   {
+    "asin": "B09YXZ4L8T",
+    "title": "DEWALT 20V Handheld Vacuum Cordless, Car Vacuum with HEPA Filter, 6 Attachments and LED Light, High Performance Dry Only Small Shop Vac, Bat",
+    "units": 8000,
+    "price": 99.0,
+    "url": "https://www.amazon.com/dp/B09YXZ4L8T"
+   },
+   {
+    "asin": "B0HHXRWHC6",
+    "title": "Cordless Car Vacuum, Mini Handheld Vacuum for Car and Home",
+    "units": 1000,
+    "price": null,
+    "url": "https://www.amazon.com/dp/B0HHXRWHC6"
+   }
+  ],
+  "status": "LIVE",
+  "_measured_ts": 1797643267.298718,
+  "_measured_at": "2026-12-19 01:21 UTC"
+ },
+ "amazon|dog paw cleaner cup": {
+  "keyword": "dog paw cleaner cup",
+  "listings": 48,
+  "matched": 15,
+  "low_sample": false,
+  "units_month_top10": 450,
+  "sellers_1k": 0,
+  "median_price": 14.49,
+  "top": [
+   {
+    "asin": "B0B92VS7SH",
+    "title": "Dog Paw Cleaner Cup, Medium Dog Paw Washer with Silicone Brush",
+    "units": 300,
+    "price": null,
+    "url": "https://www.amazon.com/dp/B0B92VS7SH"
+   },
+   {
+    "asin": "B0DRLGC68J",
+    "title": "Dog Paw Cleaner,Paw Cleaner for Dog,Pets Foot wash Cup-Dog wash paw Cup-Pet Foot Cleaner for Small Medium Breed Dogs/Cats Pet Clean Paws Mir",
+    "units": 50,
+    "price": 7.89,
+    "url": "https://www.amazon.com/dp/B0DRLGC68J"
+   },
+   {
+    "asin": "B0H8P59P57",
+    "title": "Dog Paw Cleaner Cup for Large Dogs, Fits 2.5\"-3.5\" Wide Paws, Soft Silicone Bristles, Removable Liner, Wrist Strap, Blue",
+    "units": 50,
+    "price": 14.99,
+    "url": "https://www.amazon.com/dp/B0H8P59P57"
+   }
+  ],
+  "status": "LIVE",
+  "_measured_ts": 1797643307.299209,
+  "_measured_at": "2026-12-19 01:21 UTC"
+ },
+ "amazon|electric milk frother": {
+  "keyword": "electric milk frother",
+  "listings": 16,
+  "matched": 10,
+  "low_sample": false,
+  "units_month_top10": 17300,
+  "sellers_1k": 7,
+  "median_price": 39.99,
+  "top": [
+   {
+    "asin": "B0HMHCXG46",
+    "title": "350ml Electric Milk Frother: 4-in-1 Hot & Cold Foam Maker, 120s Fast Frothing Milk Steamer with Stainless Steel - Auto Shut-Off Warmer for L",
+    "units": 5000,
+    "price": 61.99,
+    "url": "https://www.amazon.com/dp/B0HMHCXG46"
+   },
+   {
+    "asin": "B0HR12ZGHM",
+    "title": "Automatic Electric Milk Frother and Steamer with Hot and Cold Foam",
+    "units": 3000,
+    "price": 56.99,
+    "url": "https://www.amazon.com/dp/B0HR12ZGHM"
+   },
+   {
+    "asin": "B0HN75V17X",
+    "title": "Milk Frother and Steamer, 4-in-1 Electric Milk Frother for Hot & Cold Foam, Quiet Coffee Frother and Milk Warmer for Latte,Cappuccino and Ma",
+    "units": 3000,
+    "price": 39.99,
+    "url": "https://www.amazon.com/dp/B0HN75V17X"
+   }
+  ],
+  "status": "LIVE",
+  "_measured_ts": 1797642679.4848778,
+  "_measured_at": "2026-12-19 01:11 UTC"
+ },
+ "amazon|fabric shaver lint remover": {
+  "keyword": "fabric shaver lint remover",
+  "listings": 48,
+  "matched": 38,
+  "low_sample": false,
+  "units_month_top10": 47000,
+  "sellers_1k": 10,
+  "median_price": 13.07,
+  "top": [
+   {
+    "asin": "B008I25368",
+    "title": "Conair Fabric Shaver and Lint Remover, Battery-Operated Portable Clothes Shaver with 3 Settings, Fuzz Remover for Sweaters, Clothing and Fur",
+    "units": 20000,
+    "price": 8.59,
+    "url": "https://www.amazon.com/dp/B008I25368"
+   },
+   {
+    "asin": "B0CBL9ZHBX",
+    "title": "Electrolux Rechargeable Fabric Shaver | 3-Speed Lint Remover for Clothes & Furniture | Eliminates Fuzz & Pilling | Electric Lint Shaver with",
+    "units": 8000,
+    "price": null,
+    "url": "https://www.amazon.com/dp/B0CBL9ZHBX"
+   },
+   {
+    "asin": "B0BH4LN6XG",
+    "title": "Amazon Basics Battery Operated Fabric Shaver for Clothes, Remove Pilling, Lint and Fuzz Removal, 6-Leaf Blades with Safety Lock, Portable, I",
+    "units": 4000,
+    "price": 11.58,
+    "url": "https://www.amazon.com/dp/B0BH4LN6XG"
+   }
+  ],
+  "status": "LIVE",
+  "_measured_ts": 1797642629.8002388,
+  "_measured_at": "2026-12-19 01:10 UTC"
+ },
+ "amazon|lcd writing tablet kids": {
+  "keyword": "lcd writing tablet kids",
+  "listings": 48,
+  "matched": 21,
+  "low_sample": false,
+  "units_month_top10": 2400,
+  "sellers_1k": 0,
+  "median_price": 22.09,
+  "top": [
+   {
+    "asin": "B0B9N694YS",
+    "title": "2 Pack LCD Writing Tablet with Stylus, 8.5in Erasable Doodle Board Mess Free Drawing Pad for Kids, Car Trip Educational Toys Birthday Christ",
+    "units": 800,
+    "price": 12.59,
+    "url": "https://www.amazon.com/dp/B0B9N694YS"
+   },
+   {
+    "asin": "B0CWWF5FPY",
+    "title": "Discovery™ Bright Doodles LCD Art Tablet - Mess-Free Colorful Drawing Pad & Tethered Stylus| Widescreen Display| LCD Writing Tablet for Kids",
+    "units": 400,
+    "price": 22.09,
+    "url": "https://www.amazon.com/dp/B0CWWF5FPY"
+   },
+   {
+    "asin": "B09P8JGV3P",
+    "title": "7 Set Replacement Stylus Drawing Pen and Lanyard for Kid LCD Writing Tablet",
+    "units": 300,
+    "price": 8.99,
+    "url": "https://www.amazon.com/dp/B09P8JGV3P"
+   }
+  ],
+  "status": "LIVE",
+  "_measured_ts": 1797642658.909426,
+  "_measured_at": "2026-12-19 01:10 UTC"
+ },
+ "amazon|lumbar traction belt": {
+  "keyword": "lumbar traction belt",
+  "listings": 48,
+  "matched": 12,
+  "low_sample": false,
+  "units_month_top10": 100,
+  "sellers_1k": 0,
+  "median_price": 35.98,
+  "top": [
+   {
+    "asin": "B08595HN2G",
+    "title": "Back Stretcher Belt for Spinal Decompression, Lumbar Traction Harness",
+    "units": 100,
+    "price": 35.99,
+    "url": "https://www.amazon.com/dp/B08595HN2G"
+   }
+  ],
+  "status": "LIVE",
+  "_measured_ts": 1797642607.3455546,
+  "_measured_at": "2026-12-19 01:10 UTC"
+ },
+ "amazon|magnetic phone car mount": {
+  "keyword": "magnetic phone car mount",
+  "listings": 16,
+  "matched": 13,
+  "low_sample": false,
+  "units_month_top10": 73000,
+  "sellers_1k": 13,
+  "median_price": 19.19,
+  "top": [
+   {
+    "asin": "B0DN1S1YLV",
+    "title": "Compact Foldable Car Phone Holder for Magsafe [78+LBS Strongest Suction & 3900gf Strongest Magnetic] 360° Adjustable Car Phone Mount, Bedsta",
+    "units": 10000,
+    "price": 19.99,
+    "url": "https://www.amazon.com/dp/B0DN1S1YLV"
+   },
+   {
+    "asin": "B0GHY6D5B2",
+    "title": "Miracase for MagSafe Car Mount [3800gf Strong Magnet & 90+LBS Suction Base] Magnetic Phone Holders for Your Car, 360° Adjustable Dash& Winds",
+    "units": 10000,
+    "price": 19.79,
+    "url": "https://www.amazon.com/dp/B0GHY6D5B2"
+   },
+   {
+    "asin": "B0F6D28F7R",
+    "title": "LISEN Suction Phone Mount, for MagSafe Car Mount [3800gf Strong Magnet&90+LBS Suction] 360° Adjustable Vacuum Magnetic Phone Holders for You",
+    "units": 10000,
+    "price": 16.99,
+    "url": "https://www.amazon.com/dp/B0F6D28F7R"
+   }
+  ],
+  "status": "LIVE",
+  "_measured_ts": 1797643278.4058542,
+  "_measured_at": "2026-12-19 01:21 UTC"
+ },
+ "amazon|magnetic window cleaner": {
+  "keyword": "magnetic window cleaner",
+  "listings": 48,
+  "matched": 31,
+  "low_sample": false,
+  "units_month_top10": 2050,
+  "sellers_1k": 0,
+  "median_price": 20.99,
+  "top": [
+   {
+    "asin": "B0HKMMC24K",
+    "title": "Dual Magnetic Car Windshield Cleaner, Streak-Free Cleaning, Auto Glass Cleaner, Double Sided Design, Magnetic Technology (2 PCS)",
+    "units": 500,
+    "price": 58.99,
+    "url": "https://www.amazon.com/dp/B0HKMMC24K"
+   },
+   {
+    "asin": "B0HMH7VQ4P",
+    "title": "Magnetic Windshield Cleaner,Windshield Cleaner Tool for Car",
+    "units": 400,
+    "price": 18.99,
+    "url": "https://www.amazon.com/dp/B0HMH7VQ4P"
+   },
+   {
+    "asin": "B0HMHRQJ9J",
+    "title": "Magnetic Windshield Cleaner, Dual Magnetic Car Windshield Cleaner, Extendable Handle with Reusable Microfiber Pads for Hard-to-Reach Auto Gl",
+    "units": 400,
+    "price": 16.99,
+    "url": "https://www.amazon.com/dp/B0HMHRQJ9J"
+   }
+  ],
+  "status": "LIVE",
+  "_measured_ts": 1797642644.9967794,
+  "_measured_at": "2026-12-19 01:10 UTC"
+ },
+ "amazon|oil sprayer for cooking": {
+  "keyword": "oil sprayer for cooking",
+  "listings": 48,
+  "matched": 42,
+  "low_sample": false,
+  "units_month_top10": 130000,
+  "sellers_1k": 24,
+  "median_price": 14.39,
+  "top": [
+   {
+    "asin": "B0CJF94M8J",
+    "title": "TrendPlain 16oz Olive Oil Sprayer for Cooking, Silicone Pad, Black | Olive Oil Dispenser Bottle, Oil Dispenser For Kitchen Appliances, Home ",
+    "units": 40000,
+    "price": 9.99,
+    "url": "https://www.amazon.com/dp/B0CJF94M8J"
+   },
+   {
+    "asin": "B0CP4XY9QC",
+    "title": "YARRAMATE 16 oz 2-in-1 Glass Olive Oil Sprayer for Cooking, Black",
+    "units": 30000,
+    "price": 8.99,
+    "url": "https://www.amazon.com/dp/B0CP4XY9QC"
+   },
+   {
+    "asin": "B0D5H6GFVJ",
+    "title": "FLAIROSOL OLIVIA SIGNATURE Oil Sprayer for Cooking, 200ml Glass, Green/Gold",
+    "units": 10000,
+    "price": 29.99,
+    "url": "https://www.amazon.com/dp/B0D5H6GFVJ"
+   }
+  ],
+  "status": "LIVE",
+  "_measured_ts": 1797642672.2339716,
+  "_measured_at": "2026-12-19 01:11 UTC"
+ },
+ "amazon|rechargeable camping lantern": {
+  "keyword": "rechargeable camping lantern",
+  "listings": 48,
+  "matched": 13,
+  "low_sample": false,
+  "units_month_top10": 3700,
+  "sellers_1k": 2,
+  "median_price": null,
+  "top": [
+   {
+    "asin": "B0H3P53C6K",
+    "title": "Collapsible Portable LED Camping Lantern XTAUTO Lightweight Waterproof Solar USB Rechargeable LED Flashlight Survival Kits for Indoor Outdoo",
+    "units": 1000,
+    "price": null,
+    "url": "https://www.amazon.com/dp/B0H3P53C6K"
+   },
+   {
+    "asin": "B0HQHHDJQY",
+    "title": "Solar Camping Lantern, USB Rechargeable Collapsible Hanging Lights",
+    "units": 1000,
+    "price": null,
+    "url": "https://www.amazon.com/dp/B0HQHHDJQY"
+   },
+   {
+    "asin": "B0H3P1WVWD",
+    "title": "Collapsible Portable LED Camping Lantern XTAUTO Lightweight Waterproof Solar USB Rechargeable LED Flashlight Survival Kits for Indoor Outdoo",
+    "units": 500,
+    "price": null,
+    "url": "https://www.amazon.com/dp/B0H3P1WVWD"
+   }
+  ],
+  "status": "LIVE",
+  "_measured_ts": 1797643287.6207387,
+  "_measured_at": "2026-12-19 01:21 UTC"
+ },
+ "amazon|red light therapy wand": {
+  "keyword": "red light therapy wand",
+  "listings": 48,
+  "matched": 4,
+  "low_sample": false,
+  "units_month_top10": 500,
+  "sellers_1k": 0,
+  "median_price": 24.99,
+  "top": [
+   {
+    "asin": "B0DTN6VMRL",
+    "title": "Solawave LightBoost Red Light Therapy Wand Activating Serum, 1.7oz",
+    "units": 400,
+    "price": 38.0,
+    "url": "https://www.amazon.com/dp/B0DTN6VMRL"
+   },
+   {
+    "asin": "B0GXF664GZ",
+    "title": "PDRN Red Light Therapy Activation Serum – Works with Microcurrent Face Wand and Galvanic Current Devices, Reduce Wrinkles & Soothe Sensitive",
+    "units": 100,
+    "price": 24.99,
+    "url": "https://www.amazon.com/dp/B0GXF664GZ"
+   }
+  ],
+  "status": "LIVE",
+  "_measured_ts": 1797642687.5019917,
+  "_measured_at": "2026-12-19 01:11 UTC"
+ },
+ "amazon|solar garden lights": {
+  "keyword": "solar garden lights",
+  "listings": 48,
+  "matched": 34,
+  "low_sample": false,
+  "units_month_top10": 63000,
+  "sellers_1k": 23,
+  "median_price": 18.98,
+  "top": [
+   {
+    "asin": "B0CPHZL35M",
+    "title": "GIGALUMI 2 Pack Solar Firework Lights Outdoor, Christmas Garden Decorations",
+    "units": 10000,
+    "price": null,
+    "url": "https://www.amazon.com/dp/B0CPHZL35M"
+   },
+   {
+    "asin": "B0B6B8TDRW",
+    "title": "Miniature Frog Garden Statue Gifts Fall Christmas Decorations Fairy Garden Accessories Outdoor Lights Solar Garden Frog Decor Art Housewarmi",
+    "units": 10000,
+    "price": null,
+    "url": "https://www.amazon.com/dp/B0B6B8TDRW"
+   },
+   {
+    "asin": "B091ZFL4X5",
+    "title": "Solar Turtle Garden Statue - Succulent & 7 LED Lights, Outdoor Decor",
+    "units": 10000,
+    "price": null,
+    "url": "https://www.amazon.com/dp/B091ZFL4X5"
+   }
+  ],
+  "status": "LIVE",
+  "_measured_ts": 1797642637.2696643,
+  "_measured_at": "2026-12-19 01:10 UTC"
+ },
+ "amazon|steamy cat brush": {
+  "keyword": "steamy cat brush",
+  "listings": 48,
+  "matched": 6,
+  "low_sample": false,
+  "units_month_top10": 0,
+  "sellers_1k": 0,
+  "median_price": 16.99,
+  "top": [],
+  "status": "LIVE",
+  "_measured_ts": 1797642593.4352524,
+  "_measured_at": "2026-12-19 01:09 UTC"
+ },
+ "amazon|sunset lamp": {
+  "keyword": "sunset lamp",
+  "listings": 48,
+  "matched": 32,
+  "low_sample": false,
+  "units_month_top10": 32000,
+  "sellers_1k": 12,
+  "median_price": 16.99,
+  "top": [
+   {
+    "asin": "B0D2K99LL6",
+    "title": "Sunset Lamp Projection, Sunset Night Light Rainbow Projector 180° 16 Color Changing 4 Modes, Vlog, Photography, Decorative, Party Decor, Gif",
+    "units": 9000,
+    "price": 14.99,
+    "url": "https://www.amazon.com/dp/B0D2K99LL6"
+   },
+   {
+    "asin": "B0BDRSG2BT",
+    "title": "Tsrarey Sunset Lamp Projection, Not Only 21 Colors Sunset Lights, 180 Degree Rotation Led Light, Push Button Switch & APP Control Projector ",
+    "units": 7000,
+    "price": 17.98,
+    "url": "https://www.amazon.com/dp/B0BDRSG2BT"
+   },
+   {
+    "asin": "B0BDRXFQYX",
+    "title": "Sunset Lamp, Sun Light Projector for Aesthetic Room Decor,RGB Color Changing Night Light Mood Lighting for Bedroom,Gifts for Girl Kid Adults",
+    "units": 3000,
+    "price": 16.99,
+    "url": "https://www.amazon.com/dp/B0BDRXFQYX"
+   }
+  ],
+  "status": "LIVE",
+  "_measured_ts": 1797642665.9174402,
+  "_measured_at": "2026-12-19 01:11 UTC"
+ },
+ "amazon|turbo jet fan": {
+  "keyword": "turbo jet fan",
+  "listings": 16,
+  "matched": 1,
+  "low_sample": true,
+  "units_month_top10": 0,
+  "sellers_1k": 0,
+  "median_price": 39.89,
+  "top": [],
+  "status": "LIVE",
+  "_measured_ts": 1797642614.4737043,
+  "_measured_at": "2026-12-19 01:10 UTC"
+ },
+ "amazon|ultrasonic tooth cleaner": {
+  "keyword": "ultrasonic tooth cleaner",
+  "listings": 53,
+  "matched": 17,
+  "low_sample": false,
+  "units_month_top10": 16000,
+  "sellers_1k": 7,
+  "median_price": 37.99,
+  "top": [
+   {
+    "asin": "B0FFG49HC7",
+    "title": "Ultrasonic Retainer Cleaner Machine 48kHz Denture and Aligner Cleaning Pod for Mouth Guards Night Guards Dental Trays Braces Toothbrushes Je",
+    "units": 7000,
+    "price": 35.99,
+    "url": "https://www.amazon.com/dp/B0FFG49HC7"
+   },
+   {
+    "asin": "B0HKR1CR51",
+    "title": "Ultrasonic Retainer Cleaner, Dental Cleaning Pod with U-V Lights, 45kHz Retainer Cleaner Machine for Dentures, Toothbrush Heads, Jewelry, Al",
+    "units": 2000,
+    "price": 29.99,
+    "url": "https://www.amazon.com/dp/B0HKR1CR51"
+   },
+   {
+    "asin": "B0HMCWB6FZ",
+    "title": "Ultrasonic Retainer Cleaner Machine, 52kHz Ultrasonic Denture Cleaner for Night Guards, Braces, Aligner, Toothbrush, Jewelry, Scaler Tips, D",
+    "units": 1000,
+    "price": 39.99,
+    "url": "https://www.amazon.com/dp/B0HMCWB6FZ"
+   }
+  ],
+  "status": "LIVE",
+  "_measured_ts": 1797642600.87298,
+  "_measured_at": "2026-12-19 01:10 UTC"
+ },
+ "amazon|vegetable chopper": {
+  "keyword": "vegetable chopper",
+  "listings": 48,
+  "matched": 40,
+  "low_sample": false,
+  "units_month_top10": 170000,
+  "sellers_1k": 26,
+  "median_price": 27.97,
+  "top": [
+   {
+    "asin": "B0764HS4SL",
+    "title": "Fullstar Pro Original Vegetable Chopper & Spiralizer, All-in-1 Kitchen Tool",
+    "units": 70000,
+    "price": 24.99,
+    "url": "https://www.amazon.com/dp/B0764HS4SL"
+   },
+   {
+    "asin": "B0DCKCK326",
+    "title": "Mueller Vegetable Chopper Mandoline Slicer, Food, Cook's Tool, Veggie Chopper Onion Vegetable Cutter with Container, Dicer, Kitchen Gadgets ",
+    "units": 20000,
+    "price": 21.98,
+    "url": "https://www.amazon.com/dp/B0DCKCK326"
+   },
+   {
+    "asin": "B06Y2GZWCJ",
+    "title": "Hamilton Beach 3 Cup Electric Vegetable Chopper & Mini Food Processor",
+    "units": 20000,
+    "price": 24.95,
+    "url": "https://www.amazon.com/dp/B06Y2GZWCJ"
+   }
+  ],
+  "status": "LIVE",
+  "_measured_ts": 1797642651.8773794,
+  "_measured_at": "2026-12-19 01:10 UTC"
+ },
  "shopping|baby nail trimmer electric": {
   "keyword": "baby nail trimmer electric",
   "suggestions": 4,
@@ -11,6 +611,67 @@
   "status": "LIVE",
   "_measured_ts": 1797642821.7842987,
   "_measured_at": "2026-12-19 01:13 UTC"
+ },
+ "shopping|car seat gap filler": {
+  "keyword": "car seat gap filler",
+  "suggestions": 10,
+  "phrases": [
+   "car seat gap filler",
+   "car seat gap filler organizer",
+   "car seat gap filler amazon",
+   "car seat gap filler with cup holder",
+   "car seat gap filler bmw",
+   "car seat gap filler drop stop",
+   "car seat gap filler 2-pack",
+   "car seat gap filler mercedes"
+  ],
+  "status": "LIVE",
+  "_measured_ts": 1797643212.533749,
+  "_measured_at": "2026-12-19 01:20 UTC"
+ },
+ "shopping|cat water fountain": {
+  "keyword": "cat water fountain",
+  "suggestions": 10,
+  "phrases": [
+   "cat water fountain",
+   "cat water fountain filters",
+   "cat water fountain stainless steel",
+   "cat water fountain nearby",
+   "cat water fountain amazon",
+   "cat water fountain walmart",
+   "cat water fountain near me",
+   "cat water fountain ceramic"
+  ],
+  "status": "LIVE",
+  "_measured_ts": 1797643297.9609666,
+  "_measured_at": "2026-12-19 01:21 UTC"
+ },
+ "shopping|cordless car vacuum": {
+  "keyword": "cordless car vacuum",
+  "suggestions": 10,
+  "phrases": [
+   "cordless car vacuum",
+   "cordless car vacuum cleaner",
+   "cordless car vacuum nearby",
+   "cordless car vacuum near me",
+   "cordless car vacuums with strong suction",
+   "cordless car vacuums with long battery life",
+   "cordless car vacuum cleaner nearby",
+   "cordless car vacuum pet hair"
+  ],
+  "status": "LIVE",
+  "_measured_ts": 1797643268.1773252,
+  "_measured_at": "2026-12-19 01:21 UTC"
+ },
+ "shopping|dog paw cleaner cup": {
+  "keyword": "dog paw cleaner cup",
+  "suggestions": 1,
+  "phrases": [
+   "dog paw cleaner cup"
+  ],
+  "status": "LIVE",
+  "_measured_ts": 1797643307.8753128,
+  "_measured_at": "2026-12-19 01:21 UTC"
  },
  "shopping|electric milk frother": {
   "keyword": "electric milk frother",
@@ -29,6 +690,23 @@
   "_measured_ts": 1797642853.9592266,
   "_measured_at": "2026-12-19 01:14 UTC"
  },
+ "shopping|electric scalp massager": {
+  "keyword": "electric scalp massager",
+  "suggestions": 10,
+  "phrases": [
+   "electric scalp massager",
+   "electric scalp massager for hair growth",
+   "electric scalp massager amazon",
+   "electric scalp massager nearby",
+   "electric scalp massager breo",
+   "electric scalp massager heeta",
+   "electric scalp massager with oil",
+   "electric scalp massager brush"
+  ],
+  "status": "LIVE",
+  "_measured_ts": 1797643189.0079799,
+  "_measured_at": "2026-12-19 01:19 UTC"
+ },
  "shopping|fabric shaver lint remover": {
   "keyword": "fabric shaver lint remover",
   "suggestions": 7,
@@ -44,6 +722,34 @@
   "status": "LIVE",
   "_measured_ts": 1797642825.2386296,
   "_measured_at": "2026-12-19 01:13 UTC"
+ },
+ "shopping|foot massager machine": {
+  "keyword": "foot massager machine",
+  "suggestions": 10,
+  "phrases": [
+   "foot massager machine",
+   "foot massager machine walmart",
+   "foot massager machine with heat",
+   "foot massager machine price",
+   "foot massager machine nearby",
+   "foot massager machines for plantar fasciitis",
+   "foot massager machine for home",
+   "foot massager machine near me"
+  ],
+  "status": "LIVE",
+  "_measured_ts": 1797643200.0185485,
+  "_measured_at": "2026-12-19 01:20 UTC"
+ },
+ "shopping|heated eye massager": {
+  "keyword": "heated eye massager",
+  "suggestions": 2,
+  "phrases": [
+   "heated eye massager",
+   "heated massage eye mask"
+  ],
+  "status": "LIVE",
+  "_measured_ts": 1797643204.024957,
+  "_measured_at": "2026-12-19 01:20 UTC"
  },
  "shopping|lcd writing tablet kids": {
   "keyword": "lcd writing tablet kids",
@@ -72,6 +778,18 @@
   "_measured_ts": 1797642813.551262,
   "_measured_at": "2026-12-19 01:13 UTC"
  },
+ "shopping|magnetic phone car mount": {
+  "keyword": "magnetic phone car mount",
+  "suggestions": 3,
+  "phrases": [
+   "magnetic phone car mount",
+   "magnetic cell phone car mount",
+   "coolpow magnetic phone car mount"
+  ],
+  "status": "LIVE",
+  "_measured_ts": 1797643278.991264,
+  "_measured_at": "2026-12-19 01:21 UTC"
+ },
  "shopping|magnetic window cleaner": {
   "keyword": "magnetic window cleaner",
   "suggestions": 10,
@@ -89,6 +807,35 @@
   "_measured_ts": 1797642833.494864,
   "_measured_at": "2026-12-19 01:13 UTC"
  },
+ "shopping|mini massage gun": {
+  "keyword": "mini massage gun",
+  "suggestions": 10,
+  "phrases": [
+   "mini massage gun",
+   "mini massage gun nearby",
+   "mini massage gun near me",
+   "mini massage gun amazon",
+   "mini massage gun under $25",
+   "mini massage gun target",
+   "mini massage gun cheap",
+   "mini massage gun price"
+  ],
+  "status": "LIVE",
+  "_measured_ts": 1797643208.1448138,
+  "_measured_at": "2026-12-19 01:20 UTC"
+ },
+ "shopping|neck stretcher cervical traction": {
+  "keyword": "neck stretcher cervical traction",
+  "suggestions": 3,
+  "phrases": [
+   "neck stretcher cervical traction device",
+   "neck stretcher cervical traction",
+   "neck stretcher red light therapy cervical traction"
+  ],
+  "status": "LIVE",
+  "_measured_ts": 1797643196.142717,
+  "_measured_at": "2026-12-19 01:19 UTC"
+ },
  "shopping|oil sprayer for cooking": {
   "keyword": "oil sprayer for cooking",
   "suggestions": 8,
@@ -105,6 +852,18 @@
   "status": "LIVE",
   "_measured_ts": 1797642849.7447848,
   "_measured_at": "2026-12-19 01:14 UTC"
+ },
+ "shopping|rechargeable camping lantern": {
+  "keyword": "rechargeable camping lantern",
+  "suggestions": 3,
+  "phrases": [
+   "rechargeable camping lantern",
+   "rechargeable led camping lantern",
+   "brightest rechargeable camping lantern"
+  ],
+  "status": "LIVE",
+  "_measured_ts": 1797643288.2099495,
+  "_measured_at": "2026-12-19 01:21 UTC"
  },
  "shopping|red light therapy wand": {
   "keyword": "red light therapy wand",
@@ -265,6 +1024,194 @@
   "_measured_ts": 1797642821.2465267,
   "_measured_at": "2026-12-19 01:13 UTC"
  },
+ "youtube|car seat gap filler": {
+  "keyword": "car seat gap filler",
+  "shorts_found": 31,
+  "median_views_top10": 52000,
+  "max_views": 3000000,
+  "over_100k": 2,
+  "over_1m": 2,
+  "recent_90d": 22,
+  "recent_over_10k": 2,
+  "likes_per_100_views": null,
+  "top": [
+   {
+    "title": "Seat Gap Filler: Stop Losing Things Between Your Seats in 2024! #shorts",
+    "views": 3000000,
+    "url": "https://www.youtube.com/shorts/zYs0I63sw1w",
+    "age_days": 730
+   },
+   {
+    "title": "Things keep falling into car seat gap？#CarHacks #SeatGapFiller #shorts",
+    "views": 1200000,
+    "url": "https://www.youtube.com/shorts/yTRkWJaoajw",
+    "age_days": 21
+   },
+   {
+    "title": "Seatseal car seat gap filler, super convenient and cheap!",
+    "views": 86000,
+    "url": "https://www.youtube.com/shorts/L8bdjHkhIUE",
+    "age_days": 365
+   },
+   {
+    "title": "Car Seat Gap Filler Link in bio Trendly.pk! #shorts #viral",
+    "views": 77000,
+    "url": "https://www.youtube.com/shorts/bcd1gZDuNa0",
+    "age_days": 13
+   },
+   {
+    "title": "How to DIY car seat gap filler #shorts #car #hacks",
+    "views": 75000,
+    "url": "https://www.youtube.com/shorts/AX1wbOPyWgQ",
+    "age_days": 1460
+   }
+  ],
+  "status": "LIVE",
+  "via": "pagina",
+  "_measured_ts": 1797643211.9664078,
+  "_measured_at": "2026-12-19 01:20 UTC"
+ },
+ "youtube|cat water fountain": {
+  "keyword": "cat water fountain",
+  "shorts_found": 41,
+  "median_views_top10": 437000,
+  "max_views": 14000000,
+  "over_100k": 7,
+  "over_1m": 3,
+  "recent_90d": 32,
+  "recent_over_10k": 5,
+  "likes_per_100_views": null,
+  "top": [
+   {
+    "title": "We bought Pancake a second water fountain because he flipped the first 😂💦 He saw another challenge",
+    "views": 14000000,
+    "url": "https://www.youtube.com/shorts/ZAIyLMDzr7A",
+    "age_days": 60
+   },
+   {
+    "title": "Anti-Gravity Water Fountain For Cats #goodtoknow #vet #medicine #educational #funfacts #lifehacks",
+    "views": 11000000,
+    "url": "https://www.youtube.com/shorts/dKXyh-A32Kk",
+    "age_days": 60
+   },
+   {
+    "title": "I Bought a Water Fountain for My Cats… Now They Won’t Stop Drinking Water! 😂🐱 #catfountain",
+    "views": 1100000,
+    "url": "https://www.youtube.com/shorts/LHKOi1z72RA",
+    "age_days": 30
+   },
+   {
+    "title": "Keep your cats hydrated! Get it now from Shopee! #shopeemy #shorts #cat #cats #catlover",
+    "views": 982000,
+    "url": "https://www.youtube.com/shorts/q7zOO8DwnHY",
+    "age_days": 1095
+   },
+   {
+    "title": "Meesho Water Fountain | Meesho Best Home Decor Finds | Must Have | #meesho #shorts #homedecor",
+    "views": 486000,
+    "url": "https://www.youtube.com/shorts/1s1dT6hc6UU",
+    "age_days": 730
+   }
+  ],
+  "status": "LIVE",
+  "via": "pagina",
+  "_measured_ts": 1797643291.7901263,
+  "_measured_at": "2026-12-19 01:21 UTC"
+ },
+ "youtube|cordless car vacuum": {
+  "keyword": "cordless car vacuum",
+  "shorts_found": 34,
+  "median_views_top10": 1855500,
+  "max_views": 108000000,
+  "over_100k": 13,
+  "over_1m": 5,
+  "recent_90d": 18,
+  "recent_over_10k": 6,
+  "likes_per_100_views": null,
+  "top": [
+   {
+    "title": "Portable vacuum 3in1 only 300 Rs 😱❤️ #rechargeable #vacuum #3in1vacuum #trendyourstyle",
+    "views": 108000000,
+    "url": "https://www.youtube.com/shorts/L0X79KR9J6M",
+    "age_days": 730
+   },
+   {
+    "title": "Mini Car Vacuum, Clean Fine Car Dust In One Click #creative #viral #shorts #amazing",
+    "views": 13000000,
+    "url": "https://www.youtube.com/shorts/IJ6-PMq_sRk",
+    "age_days": 90
+   },
+   {
+    "title": "Product Link in Bio ( # 2333 ) ▶️  Hyper Clean Wireless Portable Vacuum Cleaner",
+    "views": 7900000,
+    "url": "https://www.youtube.com/shorts/YMCH2IdMJ0g",
+    "age_days": 365
+   },
+   {
+    "title": "I tested Cheap Vs Expensive Vacuum! #car #viral #shorts",
+    "views": 3600000,
+    "url": "https://www.youtube.com/shorts/e0KQ31K5S-A",
+    "age_days": 1095
+   },
+   {
+    "title": "Portable TEXUM TVC Vacuum Cleaner Unboxing🔥",
+    "views": 2800000,
+    "url": "https://www.youtube.com/shorts/Z-OTg4-VbEM",
+    "age_days": 365
+   }
+  ],
+  "status": "LIVE",
+  "via": "pagina",
+  "_measured_ts": 1797643257.9464197,
+  "_measured_at": "2026-12-19 01:20 UTC"
+ },
+ "youtube|dog paw cleaner cup": {
+  "keyword": "dog paw cleaner cup",
+  "shorts_found": 30,
+  "median_views_top10": 45000,
+  "max_views": 43000000,
+  "over_100k": 3,
+  "over_1m": 2,
+  "recent_90d": 28,
+  "recent_over_10k": 9,
+  "likes_per_100_views": null,
+  "top": [
+   {
+    "title": "Dog paw Cleaner 🐾",
+    "views": 43000000,
+    "url": "https://www.youtube.com/shorts/OsTk6ZC1qyI",
+    "age_days": 300
+   },
+   {
+    "title": "Automatic dog paw washer cup",
+    "views": 2600000,
+    "url": "https://www.youtube.com/shorts/Tv8VbPnTCd8",
+    "age_days": 30
+   },
+   {
+    "title": "Muddy Paws Gone in 10 Seconds 🐾✨ Paw Cleaner Cup",
+    "views": 550000,
+    "url": "https://www.youtube.com/shorts/uuMY522MI4w",
+    "age_days": 30
+   },
+   {
+    "title": "I Just Mopped… 😭 How to Clean Muddy Dog Paws in 10 Seconds! #bestpetsupplies#shorts #dogshorts",
+    "views": 60000,
+    "url": "https://www.youtube.com/shorts/iNZbaamLK7o",
+    "age_days": 2
+   },
+   {
+    "title": "Muddy paws? 🐾 This paw cleaner cup for dogs #shorts",
+    "views": 49000,
+    "url": "https://www.youtube.com/shorts/w_7DDnZijRA",
+    "age_days": 60
+   }
+  ],
+  "status": "LIVE",
+  "via": "pagina",
+  "_measured_ts": 1797643301.6593385,
+  "_measured_at": "2026-12-19 01:21 UTC"
+ },
  "youtube|electric milk frother": {
   "keyword": "electric milk frother",
   "shorts_found": 37,
@@ -312,6 +1259,53 @@
   "_measured_ts": 1797642853.4323251,
   "_measured_at": "2026-12-19 01:14 UTC"
  },
+ "youtube|electric scalp massager": {
+  "keyword": "electric scalp massager",
+  "shorts_found": 34,
+  "median_views_top10": 4050000,
+  "max_views": 78000000,
+  "over_100k": 15,
+  "over_1m": 10,
+  "recent_90d": 17,
+  "recent_over_10k": 9,
+  "likes_per_100_views": null,
+  "top": [
+   {
+    "title": "Best Gift for Dad♥️",
+    "views": 78000000,
+    "url": "https://www.youtube.com/shorts/F5iKlb7BbZc",
+    "age_days": 120
+   },
+   {
+    "title": "This Hair Massager Is Surprisingly Satisfying 😍✨ #Shorts",
+    "views": 28000000,
+    "url": "https://www.youtube.com/shorts/itEvK4cKG9s",
+    "age_days": 90
+   },
+   {
+    "title": "😍 Hair Growth Secret Gadget! 2-in-1 Scalp Massager & Hair Oil Applicator #meeshofinds #shortsfeed",
+    "views": 26000000,
+    "url": "https://www.youtube.com/shorts/Jt50j_4ux8A",
+    "age_days": 150
+   },
+   {
+    "title": "This head massager changed my life💆🏻‍♀️✨ #migraine #massager #headache #migrainerelief",
+    "views": 5900000,
+    "url": "https://www.youtube.com/shorts/-ISS-xDWhu0",
+    "age_days": 365
+   },
+   {
+    "title": "Head Massager 🧠✨ This Scalp Massage Is So Satisfying! #shorts",
+    "views": 5300000,
+    "url": "https://www.youtube.com/shorts/E1u2JtxYfUA",
+    "age_days": 60
+   }
+  ],
+  "status": "LIVE",
+  "via": "pagina",
+  "_measured_ts": 1797643184.4383414,
+  "_measured_at": "2026-12-19 01:19 UTC"
+ },
  "youtube|fabric shaver lint remover": {
   "keyword": "fabric shaver lint remover",
   "shorts_found": 35,
@@ -358,6 +1352,100 @@
   "via": "pagina",
   "_measured_ts": 1797642824.7033591,
   "_measured_at": "2026-12-19 01:13 UTC"
+ },
+ "youtube|foot massager machine": {
+  "keyword": "foot massager machine",
+  "shorts_found": 37,
+  "median_views_top10": 1350000,
+  "max_views": 144000000,
+  "over_100k": 15,
+  "over_1m": 7,
+  "recent_90d": 18,
+  "recent_over_10k": 9,
+  "likes_per_100_views": null,
+  "top": [
+   {
+    "title": "Larger Shower Foot Scrubber Mat Non-Slip Suction Cup Exfoliating Massage Cleaner! 🦶🛀",
+    "views": 144000000,
+    "url": "https://www.youtube.com/shorts/MZmDSftP_SM",
+    "age_days": 90
+   },
+   {
+    "title": "Foot Massage Cushion #satisfying #shot",
+    "views": 131000000,
+    "url": "https://www.youtube.com/shorts/vcEh30GmBEk",
+    "age_days": 1095
+   },
+   {
+    "title": "This Hair Massager Is Surprisingly Satisfying 😍✨ #Shorts",
+    "views": 28000000,
+    "url": "https://www.youtube.com/shorts/itEvK4cKG9s",
+    "age_days": 90
+   },
+   {
+    "title": "Mini Massager Foot Pain Relief Uses Physiotherapy #shorts #shortvideo #physiotherapy",
+    "views": 2000000,
+    "url": "https://www.youtube.com/shorts/muh4awUNlJg",
+    "age_days": 1095
+   },
+   {
+    "title": "Using a Mini Massage Gun for Foot and Ankle Rehab",
+    "views": 1600000,
+    "url": "https://www.youtube.com/shorts/WLWkx2V__kU",
+    "age_days": 1095
+   }
+  ],
+  "status": "LIVE",
+  "via": "pagina",
+  "_measured_ts": 1797643199.452537,
+  "_measured_at": "2026-12-19 01:19 UTC"
+ },
+ "youtube|heated eye massager": {
+  "keyword": "heated eye massager",
+  "shorts_found": 41,
+  "median_views_top10": 5550,
+  "max_views": 205000,
+  "over_100k": 1,
+  "over_1m": 0,
+  "recent_90d": 31,
+  "recent_over_10k": 0,
+  "likes_per_100_views": null,
+  "top": [
+   {
+    "title": "The Best Eye Massager Ever 😍",
+    "views": 205000,
+    "url": "https://www.youtube.com/shorts/thdjBqLyFNc",
+    "age_days": 1095
+   },
+   {
+    "title": "Tired eyes from scrolling? These Japanese self heating eye masks come in clutch! #shorts",
+    "views": 51000,
+    "url": "https://www.youtube.com/shorts/lGzki0TCXCg",
+    "age_days": 1095
+   },
+   {
+    "title": "BAGS BE GONE WITH THE STYLPRO HEATED EYE MASSAGER🤍 #shorts",
+    "views": 30000,
+    "url": "https://www.youtube.com/shorts/glNxtxq6TJE",
+    "age_days": 730
+   },
+   {
+    "title": "Testing out the VIRAL EYE MASSAGE technique 👀 #shorts",
+    "views": 25000,
+    "url": "https://www.youtube.com/shorts/otht78Ss-cQ",
+    "age_days": 730
+   },
+   {
+    "title": "LENA Heating/Cooling/Vibration Eye Massager | Remove Puffiness and Wrinkles! #shorts",
+    "views": 6000,
+    "url": "https://www.youtube.com/shorts/Qu_xfr15ctM",
+    "age_days": 1460
+   }
+  ],
+  "status": "LIVE",
+  "via": "pagina",
+  "_measured_ts": 1797643203.450922,
+  "_measured_at": "2026-12-19 01:20 UTC"
  },
  "youtube|lcd writing tablet kids": {
   "keyword": "lcd writing tablet kids",
@@ -453,6 +1541,53 @@
   "_measured_ts": 1797642813.0049303,
   "_measured_at": "2026-12-19 01:13 UTC"
  },
+ "youtube|magnetic phone car mount": {
+  "keyword": "magnetic phone car mount",
+  "shorts_found": 31,
+  "median_views_top10": 173000,
+  "max_views": 7300000,
+  "over_100k": 6,
+  "over_1m": 2,
+  "recent_90d": 18,
+  "recent_over_10k": 0,
+  "likes_per_100_views": null,
+  "top": [
+   {
+    "title": "Magnetic phone car mount magnet cell phone holder for dashboard| By Amazon ProBox",
+    "views": 7300000,
+    "url": "https://www.youtube.com/shorts/02-PNHwELa4",
+    "age_days": 1095
+   },
+   {
+    "title": "Portronics Hold X Magnetic Vacuum Suction Mobile Holder",
+    "views": 1200000,
+    "url": "https://www.youtube.com/shorts/_xdih3hEhj4",
+    "age_days": 365
+   },
+   {
+    "title": "360° Rotation Foldable Mobile Phone Holder #phoneholder #mobileholder #phonestand #stand",
+    "views": 519000,
+    "url": "https://www.youtube.com/shorts/D_KycHLqpi4",
+    "age_days": 365
+   },
+   {
+    "title": "Hold a Phone With Super Magnetic Vacuum Suction Phone Holder #phoneholder #magnetic",
+    "views": 439000,
+    "url": "https://www.youtube.com/shorts/xOlA4Vyxcbk",
+    "age_days": 365
+   },
+   {
+    "title": "Here’s The Best MAGNETIC STEALTH Phone Mount I’ve Found!! #phoneMount #automotive #magnetic",
+    "views": 188000,
+    "url": "https://www.youtube.com/shorts/NhMzZJb3V7M",
+    "age_days": 730
+   }
+  ],
+  "status": "LIVE",
+  "via": "pagina",
+  "_measured_ts": 1797643271.1054685,
+  "_measured_at": "2026-12-19 01:21 UTC"
+ },
  "youtube|magnetic window cleaner": {
   "keyword": "magnetic window cleaner",
   "shorts_found": 34,
@@ -500,6 +1635,100 @@
   "_measured_ts": 1797642832.967645,
   "_measured_at": "2026-12-19 01:13 UTC"
  },
+ "youtube|mini massage gun": {
+  "keyword": "mini massage gun",
+  "shorts_found": 34,
+  "median_views_top10": 670500,
+  "max_views": 4800000,
+  "over_100k": 8,
+  "over_1m": 3,
+  "recent_90d": 24,
+  "recent_over_10k": 5,
+  "likes_per_100_views": null,
+  "top": [
+   {
+    "title": "UltraGun - A Powerful Massage Gun | UltraCare PRO",
+    "views": 4800000,
+    "url": "https://www.youtube.com/shorts/-iTaF26yQ_Q",
+    "age_days": 1095
+   },
+   {
+    "title": "What you need to know about massage guns! #shorts",
+    "views": 1700000,
+    "url": "https://www.youtube.com/shorts/4DqNTpV2lcc",
+    "age_days": 1460
+   },
+   {
+    "title": "Using a Mini Massage Gun for Foot and Ankle Rehab",
+    "views": 1600000,
+    "url": "https://www.youtube.com/shorts/WLWkx2V__kU",
+    "age_days": 1095
+   },
+   {
+    "title": "Mini Massage Gun | Say Goodbye to Back Pain: How a Massage Gun Can Help",
+    "views": 990000,
+    "url": "https://www.youtube.com/shorts/1lxcxe8DzyM",
+    "age_days": 365
+   },
+   {
+    "title": "Lifelong Gun Massager Machine📈  hand meddager machine , gun Massager #Unboxingtech",
+    "views": 727000,
+    "url": "https://www.youtube.com/shorts/YuRtj4unYw8",
+    "age_days": 730
+   }
+  ],
+  "status": "LIVE",
+  "via": "pagina",
+  "_measured_ts": 1797643207.577667,
+  "_measured_at": "2026-12-19 01:20 UTC"
+ },
+ "youtube|neck stretcher cervical traction": {
+  "keyword": "neck stretcher cervical traction",
+  "shorts_found": 33,
+  "median_views_top10": 299000,
+  "max_views": 5900000,
+  "over_100k": 10,
+  "over_1m": 1,
+  "recent_90d": 14,
+  "recent_over_10k": 5,
+  "likes_per_100_views": null,
+  "top": [
+   {
+    "title": "Cervical Traction in Action – Easing Neck Pressure One Click at a Time 🪑💆",
+    "views": 5900000,
+    "url": "https://www.youtube.com/shorts/5PARbwZXGOI",
+    "age_days": 150
+   },
+   {
+    "title": "Deep Cervical Traction Without the Thrust #ystrap",
+    "views": 915000,
+    "url": "https://www.youtube.com/shorts/twCBT25autQ",
+    "age_days": 730
+   },
+   {
+    "title": "Ever Seen This Neck-Stretching Machine?",
+    "views": 560000,
+    "url": "https://www.youtube.com/shorts/2hrRnffV2c4",
+    "age_days": 365
+   },
+   {
+    "title": "Most Satisfying Neck Stretch 😱 #shorts",
+    "views": 418000,
+    "url": "https://www.youtube.com/shorts/NZ9iampU0Fs",
+    "age_days": 1460
+   },
+   {
+    "title": "Door-Mounted Cervical Traction Device – Relieve Neck Pain at Home!",
+    "views": 375000,
+    "url": "https://www.youtube.com/shorts/H6J7iTuBjjA",
+    "age_days": 365
+   }
+  ],
+  "status": "LIVE",
+  "via": "pagina",
+  "_measured_ts": 1797643192.3230357,
+  "_measured_at": "2026-12-19 01:19 UTC"
+ },
  "youtube|oil sprayer for cooking": {
   "keyword": "oil sprayer for cooking",
   "shorts_found": 40,
@@ -546,6 +1775,53 @@
   "via": "pagina",
   "_measured_ts": 1797642849.2091794,
   "_measured_at": "2026-12-19 01:14 UTC"
+ },
+ "youtube|rechargeable camping lantern": {
+  "keyword": "rechargeable camping lantern",
+  "shorts_found": 32,
+  "median_views_top10": 139500,
+  "max_views": 1500000,
+  "over_100k": 5,
+  "over_1m": 1,
+  "recent_90d": 20,
+  "recent_over_10k": 4,
+  "likes_per_100_views": null,
+  "top": [
+   {
+    "title": "Best Portable Solar LED Camping Light & Waterproof Emergency Hanging Bulb! ☀️💡 #shorts #light",
+    "views": 1500000,
+    "url": "https://www.youtube.com/shorts/PppOaW4rI8Y",
+    "age_days": 90
+   },
+   {
+    "title": "Yardwe Led Camping Lantern Solar Panel Hand-Powered Tent 🌐 #solarlight #lamp #campinglife #shorts",
+    "views": 377000,
+    "url": "https://www.youtube.com/shorts/cqSZRf1oIdU",
+    "age_days": 365
+   },
+   {
+    "title": "Solar Powered Rechargeable Emergency LED Light Bulb, Portable Waterproof Hanging Camping Lantern",
+    "views": 260000,
+    "url": "https://www.youtube.com/shorts/fM-LVRJ6fz8",
+    "age_days": 365
+   },
+   {
+    "title": "🔋 Rechargeable Camping Light | Solar + USB Power #trending",
+    "views": 200000,
+    "url": "https://www.youtube.com/shorts/4n4FqaF51s4",
+    "age_days": 60
+   },
+   {
+    "title": "Backpacking Fuel BONUS Use : The BRS Outdoor DREAMLIKE LANTERN",
+    "views": 189000,
+    "url": "https://www.youtube.com/shorts/sBtHt7mwy9M",
+    "age_days": 8
+   }
+  ],
+  "status": "LIVE",
+  "via": "pagina",
+  "_measured_ts": 1797643282.76472,
+  "_measured_at": "2026-12-19 01:21 UTC"
  },
  "youtube|red light therapy wand": {
   "keyword": "red light therapy wand",
