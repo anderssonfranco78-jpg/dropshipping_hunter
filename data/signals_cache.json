@@ -751,6 +751,23 @@
   "_measured_ts": 1797643204.024957,
   "_measured_at": "2026-12-19 01:20 UTC"
  },
+ "shopping|ice roller face": {
+  "keyword": "ice roller face",
+  "suggestions": 10,
+  "phrases": [
+   "ice roller face",
+   "ice roller face massager",
+   "ice roller face benefits",
+   "ice rolling face",
+   "ice face roller nearby",
+   "ice face roller near me",
+   "ice face roller amazon",
+   "ice face roller kmart"
+  ],
+  "status": "LIVE",
+  "_measured_ts": 1797643385.3754663,
+  "_measured_at": "2026-12-19 01:23 UTC"
+ },
  "shopping|lcd writing tablet kids": {
   "keyword": "lcd writing tablet kids",
   "suggestions": 7,
@@ -853,6 +870,40 @@
   "_measured_ts": 1797642849.7447848,
   "_measured_at": "2026-12-19 01:14 UTC"
  },
+ "shopping|portable blender": {
+  "keyword": "portable blender",
+  "suggestions": 10,
+  "phrases": [
+   "portable blender",
+   "portable blender for smoothies",
+   "portable blender bottle",
+   "portable blender cup",
+   "portable blender nearby",
+   "portable blender ninja",
+   "portable blender 10 oz mini personal blender nutribullet",
+   "portable blender 10 oz mini personal blender cuisinart"
+  ],
+  "status": "LIVE",
+  "_measured_ts": 1797643379.3428051,
+  "_measured_at": "2026-12-19 01:22 UTC"
+ },
+ "shopping|posture corrector": {
+  "keyword": "posture corrector",
+  "suggestions": 10,
+  "phrases": [
+   "posture corrector",
+   "posture corrector for women",
+   "posture corrector for men",
+   "posture corrector nearby",
+   "posture corrector amazon",
+   "posture corrector bra",
+   "posture corrector near me",
+   "posture corrector brace"
+  ],
+  "status": "LIVE",
+  "_measured_ts": 1797643392.1947563,
+  "_measured_at": "2026-12-19 01:23 UTC"
+ },
  "shopping|rechargeable camping lantern": {
   "keyword": "rechargeable camping lantern",
   "suggestions": 3,
@@ -881,6 +932,23 @@
   "status": "LIVE",
   "_measured_ts": 1797642857.232235,
   "_measured_at": "2026-12-19 01:14 UTC"
+ },
+ "shopping|shower head filter": {
+  "keyword": "shower head filter",
+  "suggestions": 10,
+  "phrases": [
+   "shower head filter",
+   "shower head filter for hard water",
+   "shower head filter for hair",
+   "shower head filter replacement",
+   "shower head filter home depot",
+   "shower head filter for well water",
+   "shower head filter amazon",
+   "shower head filter near me"
+  ],
+  "status": "LIVE",
+  "_measured_ts": 1797643366.848548,
+  "_measured_at": "2026-12-19 01:22 UTC"
  },
  "shopping|solar garden lights": {
   "keyword": "solar garden lights",
@@ -1447,6 +1515,53 @@
   "_measured_ts": 1797643203.450922,
   "_measured_at": "2026-12-19 01:20 UTC"
  },
+ "youtube|ice roller face": {
+  "keyword": "ice roller face",
+  "shorts_found": 40,
+  "median_views_top10": 2000000,
+  "max_views": 17000000,
+  "over_100k": 15,
+  "over_1m": 8,
+  "recent_90d": 9,
+  "recent_over_10k": 3,
+  "likes_per_100_views": null,
+  "top": [
+   {
+    "title": "Best skincare hacks for bright & glowing skin✨*Ice Rollers*#skincare #homeremedies #glowingskin#tips",
+    "views": 17000000,
+    "url": "https://www.youtube.com/shorts/nX6DXcLlDKY",
+    "age_days": 240
+   },
+   {
+    "title": "Ice Roller #meesho #unboxing #unboxingvideo #iceroller #meeshounboxing",
+    "views": 14000000,
+    "url": "https://www.youtube.com/shorts/dlVI2DIn3cg",
+    "age_days": 365
+   },
+   {
+    "title": "Stop Buying Ice Rollers | Instead Use This",
+    "views": 8900000,
+    "url": "https://www.youtube.com/shorts/Ftt3PJLe8t0",
+    "age_days": 1460
+   },
+   {
+    "title": "77/-rs Meesho Ice Roller 😱🤯🧊🍓 #short #shorts #viral #viralshort #makeuphacks #meesho #iceroller #ice",
+    "views": 3800000,
+    "url": "https://www.youtube.com/shorts/vxQ3QJJgF30",
+    "age_days": 1095
+   },
+   {
+    "title": "Ice roller✨💗 #skincare #brightskin #iceroller #beauty #homeremedies #skincareroutine  #shorts",
+    "views": 2600000,
+    "url": "https://www.youtube.com/shorts/2bSCfEv3_F8",
+    "age_days": 180
+   }
+  ],
+  "status": "LIVE",
+  "via": "pagina",
+  "_measured_ts": 1797643382.8118336,
+  "_measured_at": "2026-12-19 01:23 UTC"
+ },
  "youtube|lcd writing tablet kids": {
   "keyword": "lcd writing tablet kids",
   "shorts_found": 8,
@@ -1776,6 +1891,100 @@
   "_measured_ts": 1797642849.2091794,
   "_measured_at": "2026-12-19 01:14 UTC"
  },
+ "youtube|portable blender": {
+  "keyword": "portable blender",
+  "shorts_found": 38,
+  "median_views_top10": 2300000,
+  "max_views": 587000000,
+  "over_100k": 22,
+  "over_1m": 9,
+  "recent_90d": 27,
+  "recent_over_10k": 23,
+  "likes_per_100_views": null,
+  "top": [
+   {
+    "title": "Orange in portable Blender",
+    "views": 587000000,
+    "url": "https://www.youtube.com/shorts/r6R7VzXvxNo",
+    "age_days": 365
+   },
+   {
+    "title": "Portable Blender Juicer ASMR !!",
+    "views": 55000000,
+    "url": "https://www.youtube.com/shorts/0elXyyaCEE8",
+    "age_days": 365
+   },
+   {
+    "title": "Healthy Smoothie For Gaining in Portable Blender 💪🏻😍 #shorts #shortvideo",
+    "views": 3400000,
+    "url": "https://www.youtube.com/shorts/a5QFwAQXJkI",
+    "age_days": 365
+   },
+   {
+    "title": "⚡ Tiny Blender, Big Power! 🔥 400ML USB Rechargeable Portable Blender Smoothie & Juice Maker",
+    "views": 2700000,
+    "url": "https://www.youtube.com/shorts/pyquKvPNnrA",
+    "age_days": 60
+   },
+   {
+    "title": "Oreo Cookie Shake in Portable Blender 🍪✨️ #shorts #asmr",
+    "views": 2400000,
+    "url": "https://www.youtube.com/shorts/HGaLjWKiuh4",
+    "age_days": 365
+   }
+  ],
+  "status": "LIVE",
+  "via": "pagina",
+  "_measured_ts": 1797643370.9980686,
+  "_measured_at": "2026-12-19 01:22 UTC"
+ },
+ "youtube|posture corrector": {
+  "keyword": "posture corrector",
+  "shorts_found": 33,
+  "median_views_top10": 6150000,
+  "max_views": 90000000,
+  "over_100k": 14,
+  "over_1m": 7,
+  "recent_90d": 19,
+  "recent_over_10k": 4,
+  "likes_per_100_views": null,
+  "top": [
+   {
+    "title": "Posture corrector",
+    "views": 90000000,
+    "url": "https://www.youtube.com/shorts/U4__0IRP31s",
+    "age_days": 730
+   },
+   {
+    "title": "Cross Back Adjustable Supportive Bra Posture Corrector ( # 2565  ) 1️⃣",
+    "views": 74000000,
+    "url": "https://www.youtube.com/shorts/XLZooRAuxIQ",
+    "age_days": 365
+   },
+   {
+    "title": "Posture Hack #shorts",
+    "views": 36000000,
+    "url": "https://www.youtube.com/shorts/1rVdbHYz3C0",
+    "age_days": 1460
+   },
+   {
+    "title": "Scoliosis Back Brace 💪🦴 #shorts",
+    "views": 7200000,
+    "url": "https://www.youtube.com/shorts/hsYOi_SZAWc",
+    "age_days": 365
+   },
+   {
+    "title": "Posture correcting chair from Amazon | amazon finds | shorts #amazonfinds #shorts",
+    "views": 7000000,
+    "url": "https://www.youtube.com/shorts/DgkfwCUCyz0",
+    "age_days": 365
+   }
+  ],
+  "status": "LIVE",
+  "via": "pagina",
+  "_measured_ts": 1797643388.5859418,
+  "_measured_at": "2026-12-19 01:23 UTC"
+ },
  "youtube|rechargeable camping lantern": {
   "keyword": "rechargeable camping lantern",
   "shorts_found": 32,
@@ -1869,6 +2078,53 @@
   "via": "pagina",
   "_measured_ts": 1797642856.7026799,
   "_measured_at": "2026-12-19 01:14 UTC"
+ },
+ "youtube|shower head filter": {
+  "keyword": "shower head filter",
+  "shorts_found": 32,
+  "median_views_top10": 163500,
+  "max_views": 5300000,
+  "over_100k": 6,
+  "over_1m": 3,
+  "recent_90d": 16,
+  "recent_over_10k": 1,
+  "likes_per_100_views": null,
+  "top": [
+   {
+    "title": "I got the best shower head 🚿",
+    "views": 5300000,
+    "url": "https://www.youtube.com/shorts/W-967YXyx-A",
+    "age_days": 1460
+   },
+   {
+    "title": "Come replace my shower head filter that I used for a year 🚿 #acne #bacne #shorts",
+    "views": 1800000,
+    "url": "https://www.youtube.com/shorts/J8W5ItzbGBc",
+    "age_days": 1095
+   },
+   {
+    "title": "Replacing my showerhead filter! #shorts #amazonfinds #asmrsounds",
+    "views": 1700000,
+    "url": "https://www.youtube.com/shorts/gAJo4YHWVL0",
+    "age_days": 1095
+   },
+   {
+    "title": "WaterScience Shower And Tap Filter For Hard Water #shorts",
+    "views": 946000,
+    "url": "https://www.youtube.com/shorts/qwAh8mQhDL0",
+    "age_days": 730
+   },
+   {
+    "title": "Should your shower have a water filter too?",
+    "views": 217000,
+    "url": "https://www.youtube.com/shorts/bPkMK6Gr6sw",
+    "age_days": 90
+   }
+  ],
+  "status": "LIVE",
+  "via": "pagina",
+  "_measured_ts": 1797643354.853462,
+  "_measured_at": "2026-12-19 01:22 UTC"
  },
  "youtube|solar garden lights": {
   "keyword": "solar garden lights",
