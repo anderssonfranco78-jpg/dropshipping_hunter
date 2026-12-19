@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19 01:25:23 UTC",
+ "updated_at": "2026-12-19 01:34:36 UTC",
  "ideas": {
   "cat-water-fountain": {
    "youtube": {
@@ -1638,25 +1638,27 @@
     "status": "LIVE",
     "via": "pagina",
     "_measured_ts": 1797642849.2091794,
-    "_measured_at": "2026-12-19 01:14 UTC"
+    "_measured_at": "2026-12-19 01:14 UTC",
+    "_cached": true
    },
    "youtube_status": "LIVE",
    "trends_status": "LIVE",
    "market": {
-    "score": 61,
+    "score": 64,
     "video_score": 100,
     "trend_score": 40,
-    "buy_score": null,
+    "buy_score": 93,
     "crowding": "alta",
     "partial": false,
     "reasons": [
      "Shorts: los 10 más vistos tienen una mediana de 1.1M vistas (el mayor, 2.8M)",
      "Competencia alta: 5 Shorts pasan el millón de vistas",
      "Últimos 90 días: 28 Shorts nuevos, 12 ya pasan las 10K vistas",
-     "Google (EE. UU.): baja -14% en las últimas 4 semanas vs las 12 anteriores"
+     "Google (EE. UU.): baja -14% en las últimas 4 semanas vs las 12 anteriores",
+     "Amazon (EE. UU.): los 10 que más venden suman al menos 130K compras al mes · precio típico $14.39 · medido el 2026-12-19 01:11 UTC"
     ]
    },
-   "measured_at": "2026-12-19 01:14:09 UTC",
+   "measured_at": "2026-12-19 01:34:36 UTC",
    "trends": {
     "momentum_pct": -14.3,
     "low_volume": false,
@@ -1721,6 +1723,42 @@
    "rising_at": "2026-12-17 21:34:53 UTC",
    "youtube_at": "2026-12-19 01:14 UTC",
    "demand": {
+    "amazon": {
+     "keyword": "oil sprayer for cooking",
+     "listings": 48,
+     "matched": 42,
+     "low_sample": false,
+     "units_month_top10": 130000,
+     "sellers_1k": 24,
+     "median_price": 14.39,
+     "top": [
+      {
+       "asin": "B0CJF94M8J",
+       "title": "TrendPlain 16oz Olive Oil Sprayer for Cooking, Silicone Pad, Black | Olive Oil Dispenser Bottle, Oil Dispenser For Kitchen Appliances, Home ",
+       "units": 40000,
+       "price": 9.99,
+       "url": "https://www.amazon.com/dp/B0CJF94M8J"
+      },
+      {
+       "asin": "B0CP4XY9QC",
+       "title": "YARRAMATE 16 oz 2-in-1 Glass Olive Oil Sprayer for Cooking, Black",
+       "units": 30000,
+       "price": 8.99,
+       "url": "https://www.amazon.com/dp/B0CP4XY9QC"
+      },
+      {
+       "asin": "B0D5H6GFVJ",
+       "title": "FLAIROSOL OLIVIA SIGNATURE Oil Sprayer for Cooking, 200ml Glass, Green/Gold",
+       "units": 10000,
+       "price": 29.99,
+       "url": "https://www.amazon.com/dp/B0D5H6GFVJ"
+      }
+     ],
+     "status": "LIVE",
+     "_measured_ts": 1797642672.2339716,
+     "_measured_at": "2026-12-19 01:11 UTC",
+     "_cached": true
+    },
     "shopping": {
      "keyword": "oil sprayer for cooking",
      "suggestions": 8,
@@ -1736,7 +1774,8 @@
      ],
      "status": "LIVE",
      "_measured_ts": 1797642849.7447848,
-     "_measured_at": "2026-12-19 01:14 UTC"
+     "_measured_at": "2026-12-19 01:14 UTC",
+     "_cached": true
     }
    }
   },
@@ -3809,54 +3848,74 @@
   "sleep-headband": {
    "youtube": {
     "keyword": "sleep headphones headband",
-    "shorts_found": 31,
-    "median_views_top10": 23400,
-    "max_views": 98000,
-    "over_100k": 0,
-    "over_1m": 0,
+    "shorts_found": 48,
+    "median_views_top10": 99764,
+    "max_views": 3412182,
+    "over_100k": 5,
+    "over_1m": 2,
+    "recent_90d": 10,
+    "recent_over_10k": 0,
+    "likes_per_100_views": 1.45,
     "top": [
      {
+      "title": "SnoozeBand Original Sleep Headphones Review",
+      "views": 3412182,
+      "url": "https://www.youtube.com/shorts/zHcKVSwAZIA",
+      "likes": 1559,
+      "age_days": 1529
+     },
+     {
+      "title": "HONEST review of SONY vs Apple headphones!! #shorts",
+      "views": 2266234,
+      "url": "https://www.youtube.com/shorts/9j1d_gwe8u8",
+      "likes": 86208,
+      "age_days": 1389
+     },
+     {
+      "title": "Why do people wear wired AirPods instead of Bluetooth ( SYBAU )",
+      "views": 960129,
+      "url": "https://www.youtube.com/shorts/N4QWSJL5Zmw",
+      "likes": 14366,
+      "age_days": 451
+     },
+     {
+      "title": "soundcore A20 Bluetooth Sleep Earbuds Unboxing",
+      "views": 661439,
+      "url": "https://www.youtube.com/shorts/7G8n7aOyuGs",
+      "likes": 6322,
+      "age_days": 972
+     },
+     {
       "title": "MUSICOZY Sleep Headphones Review: The Ultimate Sleep Aid for Insomnia Relief #shorts #shortvideo",
-      "views": 98000,
-      "url": "https://www.youtube.com/shorts/Q0uAcTAPQO8"
-     },
-     {
-      "title": "Would you try sleeping headphones?",
-      "views": 98000,
-      "url": "https://www.youtube.com/shorts/gnHIGw6E6cc"
-     },
-     {
-      "title": "Sleep & Train Like a Pro 🔥 2025 Bluetooth Headband Earphones Unboxed #techgadgets",
-      "views": 85000,
-      "url": "https://www.youtube.com/shorts/qiOqRUph9oY"
-     },
-     {
-      "title": "headband headphones  sleep headphon bluetooth sleep sport music  meditation",
-      "views": 65000,
-      "url": "https://www.youtube.com/shorts/OJWpFbquXzk"
-     },
-     {
-      "title": "Headband Bluetooth Sleeping Headphones 🌐 #bluetooth #sleepmusic #shorts #headband #headphones",
-      "views": 45000,
-      "url": "https://www.youtube.com/shorts/0OIeDrSR0oQ"
+      "views": 101377,
+      "url": "https://www.youtube.com/shorts/Q0uAcTAPQO8",
+      "likes": 791,
+      "age_days": 1006
      }
     ],
-    "status": "LIVE"
+    "status": "LIVE",
+    "via": "api",
+    "_measured_ts": 1797644072.5326457,
+    "_measured_at": "2026-12-19 01:34 UTC"
    },
-   "youtube_status": "NO_LIVE_DATA",
+   "youtube_status": "LIVE",
    "trends_status": "LIVE",
    "market": {
-    "score": 100,
-    "video_score": null,
+    "score": 81,
+    "video_score": 80,
     "trend_score": 100,
-    "crowding": null,
-    "partial": true,
+    "buy_score": 77,
+    "crowding": "media",
+    "partial": false,
     "reasons": [
-     "Shorts: sin datos en vivo en esta corrida",
-     "Google (EE. UU.): sube +44% en las últimas 4 semanas vs las 12 anteriores"
+     "Shorts: los 10 más vistos tienen una mediana de 100K vistas (el mayor, 3.4M)",
+     "Competencia media: 2 Shorts pasan el millón de vistas",
+     "Últimos 90 días: 10 Shorts nuevos, 0 ya pasan las 10K vistas",
+     "Google (EE. UU.): sube +44% en las últimas 4 semanas vs las 12 anteriores",
+     "Amazon (EE. UU.): los 10 que más venden suman al menos 31K compras al mes · precio típico $20.99"
     ]
    },
-   "measured_at": "2026-12-18 21:22:20 UTC",
+   "measured_at": "2026-12-19 01:34:36 UTC",
    "trends": {
     "momentum_pct": 43.9,
     "low_volume": false,
@@ -3906,59 +3965,126 @@
      "growth": "+60%"
     }
    ],
-   "rising_at": "2026-11-17 14:59:33 UTC"
+   "rising_at": "2026-11-17 14:59:33 UTC",
+   "youtube_at": "2026-12-19 01:34 UTC",
+   "demand": {
+    "amazon": {
+     "keyword": "sleep headphones headband",
+     "listings": 16,
+     "matched": 12,
+     "low_sample": false,
+     "units_month_top10": 30550,
+     "sellers_1k": 8,
+     "median_price": 20.99,
+     "top": [
+      {
+       "asin": "B09K4WZGVD",
+       "title": "MUSICOZY Sleep Headphones Bluetooth Headband Headphones for Side Sleepers",
+       "units": 10000,
+       "price": 19.99,
+       "url": "https://www.amazon.com/dp/B09K4WZGVD"
+      },
+      {
+       "asin": "B0HP5MN1BX",
+       "title": "MUSICOZY Bluetooth 5.4 Sleep Headphones Headband Sports Wireless Audio | Earbuds 2 in 1 Design with Breathable Stretch Fabric, HD Stereo Sou",
+       "units": 5000,
+       "price": 39.99,
+       "url": "https://www.amazon.com/dp/B0HP5MN1BX"
+      },
+      {
+       "asin": "B087MDNJ6S",
+       "title": "MUSICOZY Bluetooth 5.4 Sleep Headphones Headband Sports Wireless Audio",
+       "units": 5000,
+       "price": 19.99,
+       "url": "https://www.amazon.com/dp/B087MDNJ6S"
+      }
+     ],
+     "status": "LIVE",
+     "_measured_ts": 1797644075.5333712,
+     "_measured_at": "2026-12-19 01:34 UTC"
+    },
+    "shopping": {
+     "keyword": "sleep headphones headband",
+     "suggestions": 4,
+     "phrases": [
+      "sleep headphones headband",
+      "sleep headphones headband nearby",
+      "sleep headphones bluetooth headband",
+      "perytong wireless bluetooth sleep headphones headband"
+     ],
+     "status": "LIVE",
+     "_measured_ts": 1797644076.0697827,
+     "_measured_at": "2026-12-19 01:34 UTC"
+    }
+   }
   },
   "baby-nail-trimmer": {
    "youtube": {
     "keyword": "baby nail trimmer electric",
-    "shorts_found": 36,
-    "median_views_top10": 1450000,
-    "max_views": 7000000,
+    "shorts_found": 29,
+    "median_views_top10": 1150000,
+    "max_views": 3300000,
     "over_100k": 15,
-    "over_1m": 9,
+    "over_1m": 6,
+    "recent_90d": 14,
+    "recent_over_10k": 7,
+    "likes_per_100_views": null,
     "top": [
      {
-      "title": "The best tool to trim baby's nails #shorts #baby",
-      "views": 7000000,
-      "url": "https://www.youtube.com/shorts/LYZp2gFloWw"
+      "title": "बड़े काम की चीज  #pregnancy #postpartum #babynailcutter  #newborn #newmom",
+      "views": 3300000,
+      "url": "https://www.youtube.com/shorts/3_wXtvzNVgs",
+      "age_days": 365
+     },
+     {
+      "title": "Baby Nail Trimmer That Made Life Easier 👶✨",
+      "views": 3100000,
+      "url": "https://www.youtube.com/shorts/tMd94sgbRzU",
+      "age_days": 150
      },
      {
       "title": "How Can You Trim Your Baby's Nails Safely? Try Baby Nail Trimmer Electric!#Shorts",
       "views": 2800000,
-      "url": "https://www.youtube.com/shorts/sKgphzfiJ00"
+      "url": "https://www.youtube.com/shorts/sKgphzfiJ00",
+      "age_days": 730
      },
      {
-      "title": "Baby Nail Cutter | Best Product Baby | Baby stuff #shorts #viral",
-      "views": 2300000,
-      "url": "https://www.youtube.com/shorts/BSrKZKBtFWI"
+      "title": "How to Safely Trim Your Baby's Nails? Baby Electric Nail Trimmer Unveiled!  #cutebaby",
+      "views": 1400000,
+      "url": "https://www.youtube.com/shorts/N3bTTBu7v90",
+      "age_days": 1095
      },
      {
-      "title": "Baby Nail Trimmer Kit: Gentle Care Designed for Delicate Newborn Nails #Baby",
-      "views": 1800000,
-      "url": "https://www.youtube.com/shorts/ds9mrTv-JQk"
-     },
-     {
-      "title": "Baby Nail Trimmer #baby  #shorts",
-      "views": 1500000,
-      "url": "https://www.youtube.com/shorts/jgv97XpKHng"
+      "title": "How Can I Safely Cut My Baby’s Nails? Try the Baby Nail Scissors Set!#Shorts",
+      "views": 1200000,
+      "url": "https://www.youtube.com/shorts/OWV5EPwbC4s",
+      "age_days": 365
      }
     ],
-    "status": "LIVE"
+    "status": "LIVE",
+    "via": "pagina",
+    "_measured_ts": 1797642821.2465267,
+    "_measured_at": "2026-12-19 01:13 UTC",
+    "_cached": true
    },
-   "youtube_status": "NO_LIVE_DATA",
+   "youtube_status": "LIVE",
    "trends_status": "LIVE",
    "market": {
-    "score": null,
-    "video_score": null,
+    "score": 80,
+    "video_score": 100,
     "trend_score": null,
-    "crowding": null,
-    "partial": false,
+    "buy_score": 73,
+    "crowding": "alta",
+    "partial": true,
     "reasons": [
-     "Shorts: sin datos en vivo en esta corrida",
-     "Google: casi no se busca por nombre (normal en gadgets que se descubren en video)"
+     "Shorts: los 10 más vistos tienen una mediana de 1.1M vistas (el mayor, 3.3M)",
+     "Competencia alta: 6 Shorts pasan el millón de vistas",
+     "Últimos 90 días: 14 Shorts nuevos, 7 ya pasan las 10K vistas",
+     "Google: casi no se busca por nombre (normal en gadgets que se descubren en video)",
+     "Amazon (EE. UU.): los 10 que más venden suman al menos 21K compras al mes · precio típico $14.99 · medido el 2026-12-19 01:10 UTC"
     ]
    },
-   "measured_at": "2026-12-18 21:22:23 UTC",
+   "measured_at": "2026-12-19 01:34:36 UTC",
    "trends": {
     "momentum_pct": 22.9,
     "low_volume": true,
@@ -4004,26 +4130,80 @@
      "growth": "+70%"
     }
    ],
-   "rising_at": "2026-11-06 22:28:20 UTC"
+   "rising_at": "2026-11-06 22:28:20 UTC",
+   "youtube_at": "2026-12-19 01:13 UTC",
+   "demand": {
+    "amazon": {
+     "keyword": "baby nail trimmer electric",
+     "listings": 48,
+     "matched": 40,
+     "low_sample": false,
+     "units_month_top10": 21300,
+     "sellers_1k": 5,
+     "median_price": 14.99,
+     "top": [
+      {
+       "asin": "B0BV4SXTFZ",
+       "title": "Frida Electric Nail Buffer, Safe Baby Nail File & Trimmer Kit, White",
+       "units": 7000,
+       "price": 27.99,
+       "url": "https://www.amazon.com/dp/B0BV4SXTFZ"
+      },
+      {
+       "asin": "B07MXNVLMD",
+       "title": "Electric Nail File Drill for Baby No Sharp Claws Hurt, 6 in 1 Safety Cutter Trimmer Clipper for Toes and Fingers (Blue)",
+       "units": 4000,
+       "price": 8.97,
+       "url": "https://www.amazon.com/dp/B07MXNVLMD"
+      },
+      {
+       "asin": "B077QBJNVM",
+       "title": "Royal Angels Upgraded 21 in 1 Baby Nail Trimmer with Labeled Case, 12 Extra Replacement Pads, Safe Electric Baby Nail File Kit for Newborns ",
+       "units": 3000,
+       "price": 14.99,
+       "url": "https://www.amazon.com/dp/B077QBJNVM"
+      }
+     ],
+     "status": "LIVE",
+     "_measured_ts": 1797642622.5570314,
+     "_measured_at": "2026-12-19 01:10 UTC",
+     "_cached": true
+    },
+    "shopping": {
+     "keyword": "baby nail trimmer electric",
+     "suggestions": 4,
+     "phrases": [
+      "baby nail trimmer electric",
+      "playtex baby electric nail trimmer",
+      "frida baby electric nail trimmer",
+      "olababy rechargeable electric baby nail trimmer"
+     ],
+     "status": "LIVE",
+     "_measured_ts": 1797642821.7842987,
+     "_measured_at": "2026-12-19 01:13 UTC",
+     "_cached": true
+    }
+   }
   },
   "lcd-drawing-tablet": {
    "youtube_status": "LIVE",
    "trends_status": "LIVE",
    "market": {
-    "score": 89,
+    "score": 81,
     "video_score": 81,
     "trend_score": 100,
-    "buy_score": null,
+    "buy_score": 50,
     "crowding": "baja",
     "partial": false,
     "reasons": [
      "Shorts: los 10 más vistos tienen una mediana de 114K vistas (el mayor, 1.5M)",
      "Competencia baja: casi nadie pasa el millón de vistas todavía",
      "Últimos 90 días: 3 Shorts nuevos, 2 ya pasan las 10K vistas",
-     "Google (EE. UU.): sube +112% en las últimas 4 semanas vs las 12 anteriores"
+     "Google (EE. UU.): sube +112% en las últimas 4 semanas vs las 12 anteriores",
+     "Amazon (EE. UU.): los 10 que más venden suman al menos 2K compras al mes · precio típico $22.09 · medido el 2026-12-19 01:10 UTC"
     ]
    },
-   "measured_at": "2026-12-19 01:14:01 UTC",
+   "measured_at": "2026-12-19 01:34:36 UTC",
    "trends": {
     "momentum_pct": 111.8,
     "low_volume": false,
@@ -4131,10 +4311,47 @@
     "status": "LIVE",
     "via": "pagina",
     "_measured_ts": 1797642840.7350957,
-    "_measured_at": "2026-12-19 01:14 UTC"
+    "_measured_at": "2026-12-19 01:14 UTC",
+    "_cached": true
    },
    "youtube_at": "2026-12-19 01:14 UTC",
    "demand": {
+    "amazon": {
+     "keyword": "lcd writing tablet kids",
+     "listings": 48,
+     "matched": 21,
+     "low_sample": false,
+     "units_month_top10": 2400,
+     "sellers_1k": 0,
+     "median_price": 22.09,
+     "top": [
+      {
+       "asin": "B0B9N694YS",
+       "title": "2 Pack LCD Writing Tablet with Stylus, 8.5in Erasable Doodle Board Mess Free Drawing Pad for Kids, Car Trip Educational Toys Birthday Christ",
+       "units": 800,
+       "price": 12.59,
+       "url": "https://www.amazon.com/dp/B0B9N694YS"
+      },
+      {
+       "asin": "B0CWWF5FPY",
+       "title": "Discovery™ Bright Doodles LCD Art Tablet - Mess-Free Colorful Drawing Pad & Tethered Stylus| Widescreen Display| LCD Writing Tablet for Kids",
+       "units": 400,
+       "price": 22.09,
+       "url": "https://www.amazon.com/dp/B0CWWF5FPY"
+      },
+      {
+       "asin": "B09P8JGV3P",
+       "title": "7 Set Replacement Stylus Drawing Pen and Lanyard for Kid LCD Writing Tablet",
+       "units": 300,
+       "price": 8.99,
+       "url": "https://www.amazon.com/dp/B09P8JGV3P"
+      }
+     ],
+     "status": "LIVE",
+     "_measured_ts": 1797642658.909426,
+     "_measured_at": "2026-12-19 01:10 UTC",
+     "_cached": true
+    },
     "shopping": {
      "keyword": "lcd writing tablet kids",
      "suggestions": 7,
@@ -4149,7 +4366,8 @@
      ],
      "status": "LIVE",
      "_measured_ts": 1797642841.2710154,
-     "_measured_at": "2026-12-19 01:14 UTC"
+     "_measured_at": "2026-12-19 01:14 UTC",
+     "_cached": true
     }
    }
   },
@@ -4205,20 +4423,21 @@
    "youtube_status": "LIVE",
    "trends_status": "LIVE",
    "market": {
-    "score": 79,
+    "score": 77,
     "video_score": 100,
     "trend_score": 85,
-    "buy_score": null,
+    "buy_score": 85,
     "crowding": "alta",
     "partial": false,
     "reasons": [
      "Shorts: los 10 más vistos tienen una mediana de 1.9M vistas (el mayor, 18M)",
      "Competencia alta: 9 Shorts pasan el millón de vistas",
      "Últimos 90 días: 23 Shorts nuevos, 21 ya pasan las 10K vistas",
-     "Google (EE. UU.): sube +20% en las últimas 4 semanas vs las 12 anteriores"
+     "Google (EE. UU.): sube +20% en las últimas 4 semanas vs las 12 anteriores",
+     "Amazon (EE. UU.): los 10 que más venden suman al menos 63K compras al mes · precio típico $18.98 · medido el 2026-12-19 01:10 UTC"
     ]
    },
-   "measured_at": "2026-12-19 01:14:01 UTC",
+   "measured_at": "2026-12-19 01:34:36 UTC",
    "trends": {
     "momentum_pct": 20.0,
     "low_volume": false,
@@ -4258,6 +4477,42 @@
    "rising_at": "2026-11-10 13:51:37 UTC",
    "youtube_at": "2026-12-19 01:13 UTC",
    "demand": {
+    "amazon": {
+     "keyword": "solar garden lights",
+     "listings": 48,
+     "matched": 34,
+     "low_sample": false,
+     "units_month_top10": 63000,
+     "sellers_1k": 23,
+     "median_price": 18.98,
+     "top": [
+      {
+       "asin": "B0CPHZL35M",
+       "title": "GIGALUMI 2 Pack Solar Firework Lights Outdoor, Christmas Garden Decorations",
+       "units": 10000,
+       "price": null,
+       "url": "https://www.amazon.com/dp/B0CPHZL35M"
+      },
+      {
+       "asin": "B0B6B8TDRW",
+       "title": "Miniature Frog Garden Statue Gifts Fall Christmas Decorations Fairy Garden Accessories Outdoor Lights Solar Garden Frog Decor Art Housewarmi",
+       "units": 10000,
+       "price": null,
+       "url": "https://www.amazon.com/dp/B0B6B8TDRW"
+      },
+      {
+       "asin": "B091ZFL4X5",
+       "title": "Solar Turtle Garden Statue - Succulent & 7 LED Lights, Outdoor Decor",
+       "units": 10000,
+       "price": null,
+       "url": "https://www.amazon.com/dp/B091ZFL4X5"
+      }
+     ],
+     "status": "LIVE",
+     "_measured_ts": 1797642637.2696643,
+     "_measured_at": "2026-12-19 01:10 UTC",
+     "_cached": true
+    },
     "shopping": {
      "keyword": "solar garden lights",
      "suggestions": 10,
@@ -4709,20 +4964,21 @@
    ],
    "rising_at": "2026-12-17 21:34:45 UTC",
    "market": {
-    "score": 93,
+    "score": 89,
     "video_score": 96,
     "trend_score": 100,
-    "buy_score": null,
+    "buy_score": 78,
     "crowding": "media",
     "partial": false,
     "reasons": [
      "Shorts: los 10 más vistos tienen una mediana de 422K vistas (el mayor, 2.2M)",
      "Competencia media: 2 Shorts pasan el millón de vistas",
      "Últimos 90 días: 23 Shorts nuevos, 0 ya pasan las 10K vistas",
-     "Google (EE. UU.): sube +31% en las últimas 4 semanas vs las 12 anteriores"
+     "Google (EE. UU.): sube +31% en las últimas 4 semanas vs las 12 anteriores",
+     "Amazon (EE. UU.): los 10 que más venden suman al menos 32K compras al mes · precio típico $16.99 · medido el 2026-12-19 01:11 UTC"
     ]
    },
-   "measured_at": "2026-12-19 01:14:05 UTC",
+   "measured_at": "2026-12-19 01:34:36 UTC",
    "youtube": {
     "keyword": "sunset lamp",
     "shorts_found": 39,
@@ -4768,10 +5024,47 @@
     "status": "LIVE",
     "via": "pagina",
     "_measured_ts": 1797642844.534284,
-    "_measured_at": "2026-12-19 01:14 UTC"
+    "_measured_at": "2026-12-19 01:14 UTC",
+    "_cached": true
    },
    "youtube_at": "2026-12-19 01:14 UTC",
    "demand": {
+    "amazon": {
+     "keyword": "sunset lamp",
+     "listings": 48,
+     "matched": 32,
+     "low_sample": false,
+     "units_month_top10": 32000,
+     "sellers_1k": 12,
+     "median_price": 16.99,
+     "top": [
+      {
+       "asin": "B0D2K99LL6",
+       "title": "Sunset Lamp Projection, Sunset Night Light Rainbow Projector 180° 16 Color Changing 4 Modes, Vlog, Photography, Decorative, Party Decor, Gif",
+       "units": 9000,
+       "price": 14.99,
+       "url": "https://www.amazon.com/dp/B0D2K99LL6"
+      },
+      {
+       "asin": "B0BDRSG2BT",
+       "title": "Tsrarey Sunset Lamp Projection, Not Only 21 Colors Sunset Lights, 180 Degree Rotation Led Light, Push Button Switch & APP Control Projector ",
+       "units": 7000,
+       "price": 17.98,
+       "url": "https://www.amazon.com/dp/B0BDRSG2BT"
+      },
+      {
+       "asin": "B0BDRXFQYX",
+       "title": "Sunset Lamp, Sun Light Projector for Aesthetic Room Decor,RGB Color Changing Night Light Mood Lighting for Bedroom,Gifts for Girl Kid Adults",
+       "units": 3000,
+       "price": 16.99,
+       "url": "https://www.amazon.com/dp/B0BDRXFQYX"
+      }
+     ],
+     "status": "LIVE",
+     "_measured_ts": 1797642665.9174402,
+     "_measured_at": "2026-12-19 01:11 UTC",
+     "_cached": true
+    },
     "shopping": {
      "keyword": "sunset lamp",
      "suggestions": 10,
@@ -4787,7 +5080,8 @@
      ],
      "status": "LIVE",
      "_measured_ts": 1797642845.0652666,
-     "_measured_at": "2026-12-19 01:14 UTC"
+     "_measured_at": "2026-12-19 01:14 UTC",
+     "_cached": true
     }
    }
   }

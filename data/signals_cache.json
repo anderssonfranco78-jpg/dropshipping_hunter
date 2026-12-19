@@ -433,6 +433,41 @@
   "_measured_ts": 1797642687.5019917,
   "_measured_at": "2026-12-19 01:11 UTC"
  },
+ "amazon|sleep headphones headband": {
+  "keyword": "sleep headphones headband",
+  "listings": 16,
+  "matched": 12,
+  "low_sample": false,
+  "units_month_top10": 30550,
+  "sellers_1k": 8,
+  "median_price": 20.99,
+  "top": [
+   {
+    "asin": "B09K4WZGVD",
+    "title": "MUSICOZY Sleep Headphones Bluetooth Headband Headphones for Side Sleepers",
+    "units": 10000,
+    "price": 19.99,
+    "url": "https://www.amazon.com/dp/B09K4WZGVD"
+   },
+   {
+    "asin": "B0HP5MN1BX",
+    "title": "MUSICOZY Bluetooth 5.4 Sleep Headphones Headband Sports Wireless Audio | Earbuds 2 in 1 Design with Breathable Stretch Fabric, HD Stereo Sou",
+    "units": 5000,
+    "price": 39.99,
+    "url": "https://www.amazon.com/dp/B0HP5MN1BX"
+   },
+   {
+    "asin": "B087MDNJ6S",
+    "title": "MUSICOZY Bluetooth 5.4 Sleep Headphones Headband Sports Wireless Audio",
+    "units": 5000,
+    "price": 19.99,
+    "url": "https://www.amazon.com/dp/B087MDNJ6S"
+   }
+  ],
+  "status": "LIVE",
+  "_measured_ts": 1797644075.5333712,
+  "_measured_at": "2026-12-19 01:34 UTC"
+ },
  "amazon|solar garden lights": {
   "keyword": "solar garden lights",
   "listings": 48,
@@ -1043,6 +1078,19 @@
   "status": "LIVE",
   "_measured_ts": 1797643366.848548,
   "_measured_at": "2026-12-19 01:22 UTC"
+ },
+ "shopping|sleep headphones headband": {
+  "keyword": "sleep headphones headband",
+  "suggestions": 4,
+  "phrases": [
+   "sleep headphones headband",
+   "sleep headphones headband nearby",
+   "sleep headphones bluetooth headband",
+   "perytong wireless bluetooth sleep headphones headband"
+  ],
+  "status": "LIVE",
+  "_measured_ts": 1797644076.0697827,
+  "_measured_at": "2026-12-19 01:34 UTC"
  },
  "shopping|solar garden lights": {
   "keyword": "solar garden lights",
@@ -2501,6 +2549,58 @@
   "via": "pagina",
   "_measured_ts": 1797643354.853462,
   "_measured_at": "2026-12-19 01:22 UTC"
+ },
+ "youtube|sleep headphones headband": {
+  "keyword": "sleep headphones headband",
+  "shorts_found": 48,
+  "median_views_top10": 99764,
+  "max_views": 3412182,
+  "over_100k": 5,
+  "over_1m": 2,
+  "recent_90d": 10,
+  "recent_over_10k": 0,
+  "likes_per_100_views": 1.45,
+  "top": [
+   {
+    "title": "SnoozeBand Original Sleep Headphones Review",
+    "views": 3412182,
+    "url": "https://www.youtube.com/shorts/zHcKVSwAZIA",
+    "likes": 1559,
+    "age_days": 1529
+   },
+   {
+    "title": "HONEST review of SONY vs Apple headphones!! #shorts",
+    "views": 2266234,
+    "url": "https://www.youtube.com/shorts/9j1d_gwe8u8",
+    "likes": 86208,
+    "age_days": 1389
+   },
+   {
+    "title": "Why do people wear wired AirPods instead of Bluetooth ( SYBAU )",
+    "views": 960129,
+    "url": "https://www.youtube.com/shorts/N4QWSJL5Zmw",
+    "likes": 14366,
+    "age_days": 451
+   },
+   {
+    "title": "soundcore A20 Bluetooth Sleep Earbuds Unboxing",
+    "views": 661439,
+    "url": "https://www.youtube.com/shorts/7G8n7aOyuGs",
+    "likes": 6322,
+    "age_days": 972
+   },
+   {
+    "title": "MUSICOZY Sleep Headphones Review: The Ultimate Sleep Aid for Insomnia Relief #shorts #shortvideo",
+    "views": 101377,
+    "url": "https://www.youtube.com/shorts/Q0uAcTAPQO8",
+    "likes": 791,
+    "age_days": 1006
+   }
+  ],
+  "status": "LIVE",
+  "via": "api",
+  "_measured_ts": 1797644072.5326457,
+  "_measured_at": "2026-12-19 01:34 UTC"
  },
  "youtube|solar garden lights": {
   "keyword": "solar garden lights",
