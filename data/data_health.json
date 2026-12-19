@@ -1,9 +1,9 @@
 {
   "live_sources": {
-    "responding": 4,
-    "live_now": 1,
+    "responding": 3,
+    "live_now": 0,
     "cached": 3,
-    "fallback": 0,
+    "fallback": 1,
     "down": 0,
     "off": 4,
     "total": 8,
@@ -31,12 +31,12 @@
       {
         "id": "amazon",
         "label": "Amazon EE. UU. (compras)",
-        "state": "viva",
-        "live": 3,
-        "cached": 12,
+        "state": "respaldo",
+        "live": 0,
+        "cached": 13,
         "fallback": 0,
-        "failed": 0,
-        "reason": null
+        "failed": 2,
+        "reason": "Amazon rechazó a esta máquina (HTTP 503); se reintenta en la próxima corrida"
       },
       {
         "id": "shopping",
@@ -89,7 +89,7 @@
     ]
   },
   "mode": "LIVE",
-  "generated_at": "2026-12-19 01:57:33 UTC",
+  "generated_at": "2026-12-19 02:49:19 UTC",
   "sources": {
     "trends": {
       "LIVE": 0,

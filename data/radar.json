@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19 01:57:33 UTC",
+ "updated_at": "2026-12-19 02:49:19 UTC",
  "ideas": {
   "cat-water-fountain": {
    "youtube": {
@@ -47,7 +47,8 @@
     "status": "LIVE",
     "via": "pagina",
     "_measured_ts": 1797643291.7901263,
-    "_measured_at": "2026-12-19 01:21 UTC"
+    "_measured_at": "2026-12-19 01:21 UTC",
+    "_cached": true
    },
    "youtube_status": "LIVE",
    "trends": {
@@ -124,11 +125,11 @@
      "Competencia media: 3 Shorts pasan el millón de vistas",
      "Últimos 90 días: 32 Shorts nuevos, 5 ya pasan las 10K vistas",
      "Google (EE. UU.): estable +2% en las últimas 4 semanas vs las 12 anteriores",
-     "Amazon (EE. UU.): los 10 que más venden suman al menos 110K compras al mes · precio típico $27.99"
+     "Amazon (EE. UU.): los 10 que más venden suman al menos 110K compras al mes · precio típico $27.99 · medido el 2026-12-19 01:21 UTC"
     ]
    },
-   "measured_at": "2026-12-19 01:21:37 UTC",
-   "trends_at": "2026-12-19 01:21:34 UTC",
+   "measured_at": "2026-12-19 02:49:14 UTC",
+   "trends_at": "2026-12-19 01:21 UTC",
    "youtube_at": "2026-12-19 01:21 UTC",
    "demand": {
     "amazon": {
@@ -164,7 +165,8 @@
      ],
      "status": "LIVE",
      "_measured_ts": 1797643297.3815598,
-     "_measured_at": "2026-12-19 01:21 UTC"
+     "_measured_at": "2026-12-19 01:21 UTC",
+     "_cached": true
     },
     "shopping": {
      "keyword": "cat water fountain",
@@ -181,7 +183,8 @@
      ],
      "status": "LIVE",
      "_measured_ts": 1797643297.9609666,
-     "_measured_at": "2026-12-19 01:21 UTC"
+     "_measured_at": "2026-12-19 01:21 UTC",
+     "_cached": true
     }
    }
   },
@@ -231,7 +234,8 @@
     "status": "LIVE",
     "via": "pagina",
     "_measured_ts": 1797643301.6593385,
-    "_measured_at": "2026-12-19 01:21 UTC"
+    "_measured_at": "2026-12-19 01:21 UTC",
+    "_cached": true
    },
    "youtube_status": "LIVE",
    "trends": {
@@ -296,11 +300,11 @@
      "Competencia media: 2 Shorts pasan el millón de vistas",
      "Últimos 90 días: 28 Shorts nuevos, 9 ya pasan las 10K vistas",
      "Google (EE. UU.): sube +27% en las últimas 4 semanas vs las 12 anteriores",
-     "Amazon (EE. UU.): los 10 que más venden suman al menos 450 compras al mes · precio típico $14.49"
+     "Amazon (EE. UU.): los 10 que más venden suman al menos 450 compras al mes · precio típico $14.49 · medido el 2026-12-19 01:21 UTC"
     ]
    },
-   "measured_at": "2026-12-19 01:21:47 UTC",
-   "trends_at": "2026-12-19 01:21:43 UTC",
+   "measured_at": "2026-12-19 02:49:14 UTC",
+   "trends_at": "2026-12-19 01:21 UTC",
    "youtube_at": "2026-12-19 01:21 UTC",
    "demand": {
     "amazon": {
@@ -336,7 +340,8 @@
      ],
      "status": "LIVE",
      "_measured_ts": 1797643307.299209,
-     "_measured_at": "2026-12-19 01:21 UTC"
+     "_measured_at": "2026-12-19 01:21 UTC",
+     "_cached": true
     },
     "shopping": {
      "keyword": "dog paw cleaner cup",
@@ -346,7 +351,8 @@
      ],
      "status": "LIVE",
      "_measured_ts": 1797643307.8753128,
-     "_measured_at": "2026-12-19 01:21 UTC"
+     "_measured_at": "2026-12-19 01:21 UTC",
+     "_cached": true
     }
    }
   },
@@ -988,7 +994,7 @@
      "Amazon (EE. UU.): los 10 que más venden suman al menos 2K compras al mes · precio típico $20.99 · medido el 2026-12-19 01:10 UTC"
     ]
    },
-   "measured_at": "2026-12-19 01:22:31 UTC",
+   "measured_at": "2026-12-19 02:49:14 UTC",
    "trends": {
     "momentum_pct": -15.7,
     "low_volume": false,
@@ -1155,7 +1161,8 @@
     "status": "LIVE",
     "via": "pagina",
     "_measured_ts": 1797643354.853462,
-    "_measured_at": "2026-12-19 01:22 UTC"
+    "_measured_at": "2026-12-19 01:22 UTC",
+    "_cached": true
    },
    "youtube_status": "LIVE",
    "trends_status": "LIVE",
@@ -1173,7 +1180,7 @@
      "Google (EE. UU.): sube +12% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-12-19 01:22:46 UTC",
+   "measured_at": "2026-12-19 02:49:17 UTC",
    "trends": {
     "momentum_pct": 12.0,
     "low_volume": false,
@@ -1208,7 +1215,7 @@
     22,
     20
    ],
-   "trends_at": "2026-12-19 01:22:36 UTC",
+   "trends_at": "2026-12-19 01:22 UTC",
    "rising": [
     {
      "query": "shower filter replacement cartridge",
@@ -1253,7 +1260,8 @@
      ],
      "status": "LIVE",
      "_measured_ts": 1797643366.848548,
-     "_measured_at": "2026-12-19 01:22 UTC"
+     "_measured_at": "2026-12-19 01:22 UTC",
+     "_cached": true
     }
    }
   },
@@ -1303,7 +1311,8 @@
     "status": "LIVE",
     "via": "pagina",
     "_measured_ts": 1797643370.9980686,
-    "_measured_at": "2026-12-19 01:22 UTC"
+    "_measured_at": "2026-12-19 01:22 UTC",
+    "_cached": true
    },
    "youtube_status": "LIVE",
    "trends_status": "LIVE",
@@ -1321,7 +1330,7 @@
      "Google: casi no se busca por nombre (normal en gadgets que se descubren en video)"
     ]
    },
-   "measured_at": "2026-12-19 01:22:59 UTC",
+   "measured_at": "2026-12-19 02:49:19 UTC",
    "trends": {
     "momentum_pct": 28.6,
     "low_volume": true,
@@ -1356,7 +1365,7 @@
     4,
     4
    ],
-   "trends_at": "2026-12-19 01:22:53 UTC",
+   "trends_at": "2026-12-19 01:22 UTC",
    "rising": [
     {
      "query": "handy gourmet revmix portable blender",
@@ -1401,7 +1410,8 @@
      ],
      "status": "LIVE",
      "_measured_ts": 1797643379.3428051,
-     "_measured_at": "2026-12-19 01:22 UTC"
+     "_measured_at": "2026-12-19 01:22 UTC",
+     "_cached": true
     }
    }
   },
@@ -5151,7 +5161,7 @@
      "Amazon (EE. UU.): los 10 que más venden suman al menos 47K compras al mes · precio típico $13.07 · medido el 2026-12-19 01:10 UTC"
     ]
    },
-   "measured_at": "2026-12-19 01:21:28 UTC",
+   "measured_at": "2026-12-19 02:49:14 UTC",
    "youtube_at": "2026-12-19 01:13 UTC",
    "demand": {
     "amazon": {
