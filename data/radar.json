@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19 11:07:15 UTC",
+ "updated_at": "2026-12-19 16:07:57 UTC",
  "ideas": {
   "cat-water-fountain": {
    "youtube": {
@@ -540,7 +540,8 @@
     "status": "LIVE",
     "via": "pagina",
     "_measured_ts": 1797643514.6782222,
-    "_measured_at": "2026-12-19 01:25 UTC"
+    "_measured_at": "2026-12-19 01:25 UTC",
+    "_cached": true
    },
    "youtube_status": "LIVE",
    "trends": {
@@ -592,7 +593,7 @@
      "Google (EE. UU.): sube +74% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-12-19 01:25:15 UTC",
+   "measured_at": "2026-12-19 16:07:56 UTC",
    "trends_at": "2026-12-17 11:59 UTC",
    "rising": [
     {
@@ -633,7 +634,8 @@
      ],
      "status": "LIVE",
      "_measured_ts": 1797643515.2083948,
-     "_measured_at": "2026-12-19 01:25 UTC"
+     "_measured_at": "2026-12-19 01:25 UTC",
+     "_cached": true
     }
    }
   },
@@ -1674,7 +1676,7 @@
      "Amazon (EE. UU.): los 10 que más venden suman al menos 130K compras al mes · precio típico $14.39 · medido el 2026-12-19 01:11 UTC"
     ]
    },
-   "measured_at": "2026-12-19 01:34:36 UTC",
+   "measured_at": "2026-12-19 16:07:57 UTC",
    "trends": {
     "momentum_pct": -14.3,
     "low_volume": false,
@@ -3920,7 +3922,8 @@
     "status": "LIVE",
     "via": "pagina",
     "_measured_ts": 1797643518.6937692,
-    "_measured_at": "2026-12-19 01:25 UTC"
+    "_measured_at": "2026-12-19 01:25 UTC",
+    "_cached": true
    },
    "youtube_status": "LIVE",
    "trends_status": "LIVE",
@@ -3938,7 +3941,7 @@
      "Google (EE. UU.): sube +31% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-12-19 01:25:19 UTC",
+   "measured_at": "2026-12-19 16:07:57 UTC",
    "trends": {
     "momentum_pct": 30.8,
     "low_volume": false,
@@ -4018,7 +4021,8 @@
      ],
      "status": "LIVE",
      "_measured_ts": 1797643519.2263162,
-     "_measured_at": "2026-12-19 01:25 UTC"
+     "_measured_at": "2026-12-19 01:25 UTC",
+     "_cached": true
     }
    }
   },
@@ -4068,7 +4072,8 @@
     "status": "LIVE",
     "via": "pagina",
     "_measured_ts": 1797643522.5654593,
-    "_measured_at": "2026-12-19 01:25 UTC"
+    "_measured_at": "2026-12-19 01:25 UTC",
+    "_cached": true
    },
    "youtube_status": "LIVE",
    "trends_status": "LIVE",
@@ -4086,7 +4091,7 @@
      "Google (EE. UU.): sube +42% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-12-19 01:25:23 UTC",
+   "measured_at": "2026-12-19 16:07:57 UTC",
    "trends": {
     "momentum_pct": 42.4,
     "low_volume": false,
@@ -4166,7 +4171,8 @@
      ],
      "status": "LIVE",
      "_measured_ts": 1797643523.0891583,
-     "_measured_at": "2026-12-19 01:25 UTC"
+     "_measured_at": "2026-12-19 01:25 UTC",
+     "_cached": true
     }
    }
   },
@@ -4412,42 +4418,42 @@
      "Amazon (EE. UU.): los 10 que más venden suman al menos 21K compras al mes · precio típico $14.99 · medido el 2026-12-19 01:10 UTC"
     ]
    },
-   "measured_at": "2026-12-19 01:34:36 UTC",
+   "measured_at": "2026-12-19 16:07:57 UTC",
    "trends": {
-    "momentum_pct": 22.9,
+    "momentum_pct": 13.3,
     "low_volume": true,
-    "peak_ratio": 0.11,
-    "mean_recent": 10.8
+    "peak_ratio": 0.09,
+    "mean_recent": 9.2
    },
    "trends_series": [
-    56,
     58,
-    18,
-    21,
-    0,
-    0,
-    23,
-    0,
-    18,
+    59,
     19,
-    14,
-    20,
-    0,
-    0,
-    0,
-    14,
+    16,
     12,
+    0,
+    24,
+    13,
+    19,
+    15,
+    13,
+    18,
+    0,
+    0,
     0,
     15,
     0,
-    13,
+    0,
+    18,
+    0,
     17,
-    16,
+    17,
+    13,
     14,
-    3,
-    10
+    1,
+    9
    ],
-   "trends_at": "2026-12-18 16:59 UTC",
+   "trends_at": "2026-12-19 16:07 UTC",
    "rising": [
     {
      "query": "nail snail baby nail trimmer",
@@ -5309,7 +5315,7 @@
      "Amazon (EE. UU.): los 10 que más venden suman al menos 32K compras al mes · precio típico $16.99 · medido el 2026-12-19 01:11 UTC"
     ]
    },
-   "measured_at": "2026-12-19 01:34:36 UTC",
+   "measured_at": "2026-12-19 16:07:57 UTC",
    "youtube": {
     "keyword": "sunset lamp",
     "shorts_found": 39,

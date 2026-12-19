@@ -1,8 +1,8 @@
 {
   "live_sources": {
     "responding": 3,
-    "live_now": 0,
-    "cached": 3,
+    "live_now": 1,
+    "cached": 2,
     "fallback": 1,
     "down": 0,
     "off": 4,
@@ -11,9 +11,9 @@
       {
         "id": "trends",
         "label": "Google Trends",
-        "state": "cache",
-        "live": 0,
-        "cached": 15,
+        "state": "viva",
+        "live": 9,
+        "cached": 6,
         "fallback": 0,
         "failed": 0,
         "reason": null
@@ -33,10 +33,10 @@
         "label": "Amazon EE. UU. (compras)",
         "state": "respaldo",
         "live": 0,
-        "cached": 10,
+        "cached": 12,
         "fallback": 0,
         "failed": 2,
-        "reason": "Amazon rechazó a esta máquina (HTTP 503); se reintenta en la próxima corrida"
+        "reason": "Amazon pidió verificación a esta máquina (o cambió su página); se reintenta en la próxima corrida"
       },
       {
         "id": "shopping",
@@ -89,11 +89,11 @@
     ]
   },
   "mode": "LIVE",
-  "generated_at": "2026-12-19 11:07:15 UTC",
+  "generated_at": "2026-12-19 16:07:57 UTC",
   "sources": {
     "trends": {
-      "LIVE": 0,
-      "CACHED": 9,
+      "LIVE": 9,
+      "CACHED": 0,
       "NO_LIVE_DATA": 0,
       "MANUAL": 0,
       "MOCK": 0,
