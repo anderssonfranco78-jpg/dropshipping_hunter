@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19 02:49:19 UTC",
+ "updated_at": "2026-12-19 11:07:15 UTC",
  "ideas": {
   "cat-water-fountain": {
    "youtube": {
@@ -402,7 +402,8 @@
     "status": "LIVE",
     "via": "pagina",
     "_measured_ts": 1797643510.07014,
-    "_measured_at": "2026-12-19 01:25 UTC"
+    "_measured_at": "2026-12-19 01:25 UTC",
+    "_cached": true
    },
    "youtube_status": "LIVE",
    "trends": {
@@ -454,7 +455,7 @@
      "Google (EE. UU.): estable -6% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-12-19 01:25:10 UTC",
+   "measured_at": "2026-12-19 11:07:15 UTC",
    "trends_at": "2026-12-17 11:59 UTC",
    "rising": [
     {
@@ -488,7 +489,8 @@
      ],
      "status": "LIVE",
      "_measured_ts": 1797643510.6021235,
-     "_measured_at": "2026-12-19 01:25 UTC"
+     "_measured_at": "2026-12-19 01:25 UTC",
+     "_cached": true
     }
    }
   },
@@ -681,7 +683,8 @@
     "status": "LIVE",
     "via": "pagina",
     "_measured_ts": 1797643488.0590265,
-    "_measured_at": "2026-12-19 01:24 UTC"
+    "_measured_at": "2026-12-19 01:24 UTC",
+    "_cached": true
    },
    "youtube_status": "LIVE",
    "trends": {
@@ -733,8 +736,8 @@
      "Google (EE. UU.): estable +8% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-12-19 01:24:55 UTC",
-   "trends_at": "2026-12-19 01:24:50 UTC",
+   "measured_at": "2026-12-19 11:07:15 UTC",
+   "trends_at": "2026-12-19 01:24 UTC",
    "rising": [
     {
      "query": "pure path pet hair remover reviews",
@@ -776,7 +779,8 @@
      ],
      "status": "LIVE",
      "_measured_ts": 1797643495.6409037,
-     "_measured_at": "2026-12-19 01:24 UTC"
+     "_measured_at": "2026-12-19 01:24 UTC",
+     "_cached": true
     }
    }
   },
@@ -826,7 +830,8 @@
     "status": "LIVE",
     "via": "pagina",
     "_measured_ts": 1797643499.5068016,
-    "_measured_at": "2026-12-19 01:24 UTC"
+    "_measured_at": "2026-12-19 01:24 UTC",
+    "_cached": true
    },
    "youtube_status": "LIVE",
    "trends": {
@@ -878,8 +883,8 @@
      "Google (EE. UU.): estable -0% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-12-19 01:25:06 UTC",
-   "trends_at": "2026-12-19 01:25:01 UTC",
+   "measured_at": "2026-12-19 11:07:15 UTC",
+   "trends_at": "2026-12-19 01:25 UTC",
    "rising": [
     {
      "query": "hoto grip cordless spin scrubber",
@@ -924,7 +929,8 @@
      ],
      "status": "LIVE",
      "_measured_ts": 1797643506.1108236,
-     "_measured_at": "2026-12-19 01:25 UTC"
+     "_measured_at": "2026-12-19 01:25 UTC",
+     "_cached": true
     }
    }
   },
@@ -1481,7 +1487,7 @@
      "Amazon (EE. UU.): los 10 que más venden suman al menos 170K compras al mes · precio típico $27.97 · medido el 2026-12-19 01:10 UTC"
     ]
    },
-   "measured_at": "2026-12-19 01:22:59 UTC",
+   "measured_at": "2026-12-19 11:07:10 UTC",
    "trends": {
     "momentum_pct": 56.0,
     "low_volume": false,
@@ -2388,7 +2394,8 @@
     "status": "LIVE",
     "via": "pagina",
     "_measured_ts": 1797643382.8118336,
-    "_measured_at": "2026-12-19 01:23 UTC"
+    "_measured_at": "2026-12-19 01:23 UTC",
+    "_cached": true
    },
    "youtube_status": "LIVE",
    "trends_status": "LIVE",
@@ -2406,7 +2413,7 @@
      "Google (EE. UU.): sube +60% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-12-19 01:23:05 UTC",
+   "measured_at": "2026-12-19 11:07:12 UTC",
    "trends": {
     "momentum_pct": 59.6,
     "low_volume": false,
@@ -2441,7 +2448,7 @@
     45,
     45
    ],
-   "trends_at": "2026-12-19 01:23:04 UTC",
+   "trends_at": "2026-12-19 01:23 UTC",
    "rising": [
     {
      "query": "triggerpoint grid foam roller",
@@ -2486,7 +2493,8 @@
      ],
      "status": "LIVE",
      "_measured_ts": 1797643385.3754663,
-     "_measured_at": "2026-12-19 01:23 UTC"
+     "_measured_at": "2026-12-19 01:23 UTC",
+     "_cached": true
     }
    }
   },
@@ -2536,7 +2544,8 @@
     "status": "LIVE",
     "via": "pagina",
     "_measured_ts": 1797643388.5859418,
-    "_measured_at": "2026-12-19 01:23 UTC"
+    "_measured_at": "2026-12-19 01:23 UTC",
+    "_cached": true
    },
    "youtube_status": "LIVE",
    "trends_status": "LIVE",
@@ -2554,7 +2563,7 @@
      "Google (EE. UU.): estable +7% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-12-19 01:23:12 UTC",
+   "measured_at": "2026-12-19 11:07:15 UTC",
    "trends": {
     "momentum_pct": 7.1,
     "low_volume": false,
@@ -2589,7 +2598,7 @@
     23,
     20
    ],
-   "trends_at": "2026-12-19 01:23:11 UTC",
+   "trends_at": "2026-12-19 01:23 UTC",
    "rising": [
     {
      "query": "vortalex posture corrector",
@@ -2634,7 +2643,8 @@
      ],
      "status": "LIVE",
      "_measured_ts": 1797643392.1947563,
-     "_measured_at": "2026-12-19 01:23 UTC"
+     "_measured_at": "2026-12-19 01:23 UTC",
+     "_cached": true
     }
    }
   },

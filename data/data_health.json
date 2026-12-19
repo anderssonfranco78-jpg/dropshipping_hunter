@@ -33,7 +33,7 @@
         "label": "Amazon EE. UU. (compras)",
         "state": "respaldo",
         "live": 0,
-        "cached": 13,
+        "cached": 10,
         "fallback": 0,
         "failed": 2,
         "reason": "Amazon rechazó a esta máquina (HTTP 503); se reintenta en la próxima corrida"
@@ -89,7 +89,7 @@
     ]
   },
   "mode": "LIVE",
-  "generated_at": "2026-12-19 02:49:19 UTC",
+  "generated_at": "2026-12-19 11:07:15 UTC",
   "sources": {
     "trends": {
       "LIVE": 0,
