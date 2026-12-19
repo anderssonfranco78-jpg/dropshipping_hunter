@@ -1036,6 +1036,10 @@
     var src = h.sources || {};
     var SRC = [['youtube', 'YouTube Shorts', 'Interés en video: vistas de los Shorts más vistos de cada producto (EE. UU.). Se lee la búsqueda pública de YouTube, sin cuenta.'],
       ['trends', 'Google Trends', 'Tendencia semanal de 12 meses de la categoría en EE. UU. Google a veces pide una pausa (429): entonces dice «sin datos» y se reintenta luego.'],
+      ['amazon', 'Amazon EE. UU.', 'Compras reales: cuántas unidades al mes venden en Amazon los productos iguales al tuyo. Amazon publica mínimos («10K+»), así que la suma es «al menos».'],
+      ['shopping', 'Google Shopping', 'Comprueba que la gente busque esa frase para comprar. Es un filtro: no suma puntos.'],
+      ['reddit', 'Reddit', 'Conversaciones de compradores. Apagado hasta tener una app aprobada por Reddit.'],
+      ['meta', 'Meta Ad Library', 'Anuncios activos. Meta solo entrega por su API los que también salieron en Europa, así que es un dato parcial.'],
       ['supplier', 'Costos (DSers)', 'Costo, envío y precio los anotas tú desde DSers (botón Editar). El Hunter no entra a AliExpress: lo bloquea.']];
     $('sources').innerHTML = SRC.map(function (s) {
       var d = src[s[0]] || {}, bad = d.NO_LIVE_DATA || 0, ok = (d.LIVE || 0) + (d.CACHED || 0), man = d.MANUAL || 0;
@@ -1540,6 +1544,10 @@
       '<div class="bdgs">' + badge('6 ideas por corrida', 'mut', 'timer', 'Google limita las consultas seguidas; así nunca bloquea al Hunter') + '</div>';
     var q = state.rq.toLowerCase().trim();
     var list = R.filter(function (x) { return (state.niche === 'ALL' || x.niche === state.niche) && (!q || (x.name + ' ' + x.niche + ' ' + x.video_keyword).toLowerCase().indexOf(q) >= 0); });
+    var DC = (D.discoveries || []);
+    $('rdHead').insertAdjacentHTML('beforeend', DC.length ? '<div style="flex-basis:100%;width:100%"><div class="sec-t"><i data-lucide="shopping-cart"></i>Suben en los más vendidos de Amazon EE. UU.</div><div class="rising">' + DC.map(function (x) {
+      return '<a href="' + esc(safeUrl(x.url)) + '" target="_blank" rel="noopener noreferrer" class="bdg info" title="' + esc(x.title) + '">#' + esc(x.rank) + ' ' + esc(x.department) + (x.rank_prev ? ' (antes #' + esc(x.rank_prev) + ')' : ' (nuevo)') + ' · ' + money(x.price) + ' · ' + esc(String(x.title).slice(0, 48)) + '</a>';
+    }).join('') + '</div></div>' : '');
     $('rdGrid').innerHTML = list.map(function (x, i) {
       var m = x.market || {}, y = x.youtube, t = x.trends, top = num(m.score) && m.score >= 65;
       var stats = x.measured_at ? '<div class="stats" style="margin:0">' +
@@ -1567,7 +1575,7 @@
       var x = r.rule_scores[k];
       return '<div><div class="rule-h"><span>' + esc(x.rule_id + '. ' + x.name) + '</span><span><b class="dm">' + Math.round(x.raw_score) + '</b> <em>· peso ' + Math.round(x.weight * 100) + '%</em></span></div><div class="bar"><i class="' + (x.passed ? '' : 'bad') + '" style="width:' + Math.max(2, Math.min(100, x.raw_score)) + '%"></i></div></div>';
     }).join('');
-    var signals = ['youtube', 'trends', 'supplier'].map(function (k) { var u = STATE_UI[(c.data_status || {})[k]] || STATE_UI.MANUAL; return row(esc(L[k] || k), badge(u.label, u.cls)); }).join('');
+    var signals = ['youtube', 'trends', 'amazon', 'shopping', 'reddit', 'meta', 'supplier'].map(function (k) { var u = STATE_UI[(c.data_status || {})[k]] || STATE_UI.MANUAL; return row(esc(L[k] || k), badge(u.label, u.cls)); }).join('');
     $('modalBody').innerHTML =
       '<div class="dlg-head"><div><div class="bdgs" style="margin-bottom:8px">' + vdBadge(vdOf(r)) + badge(t.label, t.cls, t.icon) + '</div><h2>' + esc(c.name) + '</h2><p>' + esc(c.category) + '</p></div>' +
         '<button type="button" class="icon-btn" data-close="modal" aria-label="Cerrar"><i data-lucide="x"></i></button></div>' +

@@ -68,6 +68,10 @@ def product_history(runs: List[Dict[str, Any]], product_id: str, points: int = 3
 
 
 def previous_bases(runs: List[Dict[str, Any]], product_id: str) -> List[str]:
-    """Base verdicts of earlier runs, newest first (feeds market.verdict for PAUSAR)."""
+    """Base verdicts of earlier MEASURED runs, newest first (feeds market.verdict for PAUSAR).
+
+    Runs stored with ``market: null`` had no source answering: they are skipped, not read as a bad result."""
     return [run["products"][product_id]["base"] for run in runs
-            if product_id in run["products"] and run["products"][product_id].get("base")]
+            if product_id in run["products"] and run["products"][product_id].get("base")
+            and (run["products"][product_id].get("market", 0) is not None
+                 or run["products"][product_id]["base"] == "DESCARTAR")]

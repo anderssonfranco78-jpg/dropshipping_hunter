@@ -8,9 +8,12 @@ Alert policy (no alarm fatigue):
 - RED    : real problems only -> KO-STOCK (< 100 units), stressed margin below the floor, a live
            source that SHOULD answer but failed (Google Trends, or the supplier when scraping was
            requested), and errors in data/user_products.json.
-- YELLOW : YouTube Shorts could not be read this run (it can block datacenter IPs).
+- YELLOW : any other automatic source (YouTube, Amazon, Google Shopping, Reddit, Meta) failed this run.
+           A source that failed for 3+ products is ONE line with its reason, not one per product.
            Stock never recorded / older than 7 days is NOT an alert: DSers checks it at import.
-- GREY   : retired sources (TikTok / Meta / Freight) -> UNAVAILABLE, never an alarm.
+- GREY   : retired sources (TikTok / Freight) or without credentials (Reddit / Meta) -> UNAVAILABLE.
+
+``live_sources`` in data_health.json answers "how many sources are really responding in this run".
 """
 
 from __future__ import annotations
@@ -23,7 +26,7 @@ from typing import Any, Dict, List, Optional, Tuple
 from hunter.history import load_runs, previous_bases, product_history, save_run
 from hunter.market import market_score, verdict
 from hunter.models import AuditResult
-from hunter.radar import load_state, radar_payload
+from hunter.radar import load_state, radar_discoveries, radar_payload
 from hunter.provenance import (
     CACHED, LIVE, MANUAL, MOCK, NO_LIVE_DATA, SIGNALS, STOCK_LOW, UNAVAILABLE,
 )
@@ -32,6 +35,9 @@ from hunter.stress import STRESSED_MARGIN_FLOOR_PCT
 SIGNAL_LABELS = {
     "trends": "Google Trends",
     "youtube": "YouTube Shorts",
+    "amazon": "Amazon EE. UU. (compras)",
+    "shopping": "Google Shopping",
+    "reddit": "Reddit",
     "tiktok": "TikTok Creative Center",
     "meta": "Meta Ad Library",
     "freight": "AliExpress Freight",
@@ -43,14 +49,46 @@ def _short(name: str) -> str:
     return name.split("—")[0].strip()
 
 
+YELLOW_SIGNALS = ("youtube", "amazon", "shopping", "reddit", "meta")
+AUTOMATIC_SOURCES = ("trends", "youtube", "amazon", "shopping", "reddit", "meta")
+RETIRED = {"tiktok": "TikTok cerró su página pública de anuncios",
+           "freight": "apagado a propósito: costo y envío se verifican en DSers/Alibaba"}
+
+
+def live_sources(report: Optional[Dict[str, Dict[str, Any]]], sources: Dict[str, Dict[str, int]]) -> Dict[str, Any]:
+    """Per source, what happened in THIS run: viva / cache / caida / apagada. Requests are counted, not guessed.
+
+    viva   = answered at least one real request now
+    cache  = nothing was asked because a real measurement < 20 h old (72 h for the radar's Trends) was reused
+    caida  = asked and refused
+    apagada= no credentials, or retired
+    """
+    rows = []
+    for name in AUTOMATIC_SOURCES:
+        row = (report or {}).get(name) or {}
+        live, cached, failed = row.get("live", 0), row.get("cached", 0), row.get("failed", 0)
+        if not report:  # no run report (audit-only): fall back to the products' own status
+            live, cached, failed = (sources[name][k] for k in (LIVE, CACHED, NO_LIVE_DATA))
+        state = "viva" if live else "caida" if failed else "cache" if cached else "apagada"
+        rows.append({"id": name, "label": SIGNAL_LABELS[name], "state": state, "live": live, "cached": cached,
+                     "failed": failed, "reason": row.get("reason") if state != "cache" else None})
+    rows += [{"id": k, "label": SIGNAL_LABELS[k], "state": "apagada", "live": 0, "cached": 0, "failed": 0,
+              "reason": why} for k, why in RETIRED.items()]
+    count = lambda st: sum(1 for x in rows if x["state"] == st)
+    return {"responding": count("viva") + count("cache"), "live_now": count("viva"), "cached": count("cache"),
+            "down": count("caida"), "off": count("apagada"), "total": len(rows), "detail": rows}
+
+
 def build_health(
-    results: List[AuditResult], offline: bool, input_errors: Optional[List[str]] = None
+    results: List[AuditResult], offline: bool, input_errors: Optional[List[str]] = None,
+    source_report: Optional[Dict[str, Dict[str, Any]]] = None,
 ) -> Dict[str, Any]:
     """Aggregate provenance and operational alerts across audited products."""
     states = (LIVE, CACHED, NO_LIVE_DATA, MANUAL, MOCK, UNAVAILABLE)
     sources: Dict[str, Dict[str, int]] = {s: {st: 0 for st in states} for s in SIGNALS}
     red: List[str] = [f"user_products.json — {e}" for e in (input_errors or [])]
     yellow: List[str] = []
+    failed: Dict[str, List[str]] = {}
 
     for r in results:
         c = r.candidate
@@ -58,8 +96,10 @@ def build_health(
         for sig, state in (c.data_status or {}).items():
             if sig in sources and state in sources[sig]:
                 sources[sig][state] += 1
-            if state == NO_LIVE_DATA:
-                (yellow if sig == "youtube" else red).append(f"{name}: {SIGNAL_LABELS.get(sig, sig)} — Sin datos en vivo")
+            if state == NO_LIVE_DATA and sig in YELLOW_SIGNALS:
+                failed.setdefault(sig, []).append(name)
+            elif state == NO_LIVE_DATA:
+                red.append(f"{name}: {SIGNAL_LABELS.get(sig, sig)} — Sin datos en vivo")
 
         if c.stock_status == STOCK_LOW:
             red.append(f"{name}: KO-STOCK — solo {c.supplier_stock} uds en almacén (mínimo 100). Descalificado.")
@@ -71,7 +111,16 @@ def build_health(
                 f"(< {STRESSED_MARGIN_FLOOR_PCT:.0f}%)"
             )
 
+    for sig, names in failed.items():
+        reason = ((source_report or {}).get(sig) or {}).get("reason")
+        why = f" ({reason})" if reason else ""
+        if len(names) >= 3:
+            yellow.append(f"{SIGNAL_LABELS[sig]}: sin datos en vivo para {len(names)} productos{why}")
+        else:
+            yellow += [f"{n}: {SIGNAL_LABELS[sig]} — Sin datos en vivo{why}" for n in names]
+
     return {
+        "live_sources": live_sources(source_report, sources),
         "mode": MOCK if offline else "LIVE",
         "generated_at": time.strftime("%Y-%m-%d %H:%M:%S UTC", time.gmtime()),
         "sources": sources,
@@ -89,10 +138,17 @@ BASE_ORDER = {"LANZAR": 0, "PROBAR": 1, "VIGILAR": 2, "DESCARTAR": 3}
 def market_inputs(c) -> Tuple[Optional[Dict[str, Any]], Optional[Dict[str, Any]]]:
     """Only measurements taken live in THIS run feed the market score (MOCK/failed -> None)."""
     status = c.data_status or {}
-    yt = c.youtube if status.get("youtube") == LIVE else None
+    yt = c.youtube if status.get("youtube") in (LIVE, CACHED) else None
     tr = ({"momentum_pct": c.google_trends_momentum, **(c.trends_meta or {})}
           if status.get("trends") in (LIVE, CACHED) else None)  # CACHED = last real measurement, <= 7 days
     return yt, tr
+
+
+def demand_inputs(c) -> Dict[str, Any]:
+    """Amazon / Shopping / Reddit / Meta measurements of this product, only the ones that really exist."""
+    status = c.data_status or {}
+    values = {"amazon": c.amazon, "shopping": c.shopping, "reddit": c.reddit, "meta": c.meta_ads}
+    return {k: v for k, v in values.items() if v and status.get(k) in (LIVE, CACHED)}
 
 
 def hooks_for(result: AuditResult) -> List[Dict[str, str]]:
@@ -121,7 +177,7 @@ def rank_results(results: List[AuditResult], data_dir: Path, offline: bool, gene
     for r in results:
         c = r.candidate
         cid = c.candidate_id
-        market = market_score(*market_inputs(c))
+        market = market_score(*market_inputs(c), demand_inputs(c))
         decision = verdict(r.tier, market["score"], c.in_store, previous_bases(runs, cid))
         overall = (round(0.5 * r.composite_score + 0.5 * market["score"])
                    if market["score"] is not None and r.tier != "DISQUALIFIED" else None)
@@ -164,9 +220,10 @@ def summarize(rows: List[Dict[str, Any]]) -> Dict[str, int]:
 
 
 def write_dashboard_files(
-    results: List[AuditResult], data_dir: Path, offline: bool, input_errors: Optional[List[str]] = None
+    results: List[AuditResult], data_dir: Path, offline: bool, input_errors: Optional[List[str]] = None,
+    source_report: Optional[Dict[str, Dict[str, Any]]] = None,
 ) -> Dict[str, Path]:
-    health = build_health(results, offline, input_errors)
+    health = build_health(results, offline, input_errors, source_report)
     health_path = data_dir / "data_health.json"
     health_path.write_text(json.dumps(health, indent=2, ensure_ascii=False), encoding="utf-8")
 
@@ -179,6 +236,7 @@ def write_dashboard_files(
         "results": rows,
         "summary": summarize(rows),
         "radar": radar,
+        "discoveries": radar_discoveries(data_dir),
         "radar_updated_at": load_state(data_dir).get("updated_at"),
         "runs": len(load_runs(data_dir)),
     }

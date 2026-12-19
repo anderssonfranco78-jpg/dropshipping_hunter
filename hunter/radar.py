@@ -21,6 +21,7 @@ from typing import Any, Dict, List, Optional
 
 from hunter.market import market_score
 from hunter.provenance import LIVE, NO_LIVE_DATA, NoLiveDataError
+from hunter.scrapers.amazon_demand import discoveries, load_snapshots
 
 logger = logging.getLogger("hunter.radar")
 
@@ -61,11 +62,12 @@ RADAR_TRENDS_FRESH_HOURS = 72  # a category's weekly curve barely moves in 3 day
 
 def run_radar(data_dir: Path, trends_scraper, youtube_scraper, batch: int = BATCH,
               rising_per_run: int = RISING_PER_RUN, google_paused: bool = False,
-              trends_fn=None, rising_fn=None) -> Dict[str, Any]:
+              trends_fn=None, rising_fn=None, demand_fn=None, demand_sources=()) -> Dict[str, Any]:
     """Measure the stalest ideas and persist data/radar.json. Never raises for a source failure.
 
     ``trends_fn(keyword, fresh_hours=...)`` / ``rising_fn(keyword)`` let the engine share its Google cache,
     circuit breaker and block pause with the radar (main.py passes HunterEngine._trends / .rising).
+    ``demand_fn(source, keyword)`` measures each of ``demand_sources`` (Amazon, Shopping, Reddit, Meta).
     """
     trends_fn = trends_fn or (lambda kw, fresh_hours=None: trends_scraper.get_trend_analysis(kw))
     rising_fn = rising_fn or trends_scraper.rising_queries
@@ -81,6 +83,7 @@ def run_radar(data_dir: Path, trends_scraper, youtube_scraper, batch: int = BATC
         try:
             entry["youtube"] = youtube_scraper.measure(idea["video_keyword"])
             entry["youtube_status"] = LIVE
+            entry["youtube_at"] = entry["youtube"].get("_measured_at") or _now()
         except NoLiveDataError as exc:
             entry["youtube_status"] = NO_LIVE_DATA
             logger.warning("[radar] %s youtube: %s", iid, exc)
@@ -111,8 +114,17 @@ def run_radar(data_dir: Path, trends_scraper, youtube_scraper, batch: int = BATC
         elif tk and not entry.get("trends"):
             entry["trends_status"] = NO_LIVE_DATA  # never measured; an older measurement keeps its status
 
+        demand: Dict[str, Any] = {}
+        for source in demand_sources:
+            try:
+                demand[source] = demand_fn(source, idea["video_keyword"])
+            except NoLiveDataError as exc:
+                logger.warning("[radar] %s %s: %s", iid, source, exc)
+        entry["demand"] = demand  # only what really answered
+
         entry["market"] = market_score(entry.get("youtube") if entry.get("youtube_status") == LIVE else None,
-                                       entry.get("trends") if entry.get("trends_status") == LIVE else None)
+                                       entry.get("trends") if entry.get("trends_status") == LIVE else None,
+                                       demand)
         entry["measured_at"] = _now()
         measured[iid] = entry
 
@@ -139,9 +151,16 @@ def radar_payload(data_dir: Path, evaluated_keywords: Optional[set] = None) -> L
             "trends_status": m.get("trends_status"),
             "trends_at": m.get("trends_at"),
             "rising": m.get("rising") or [],
+            "youtube_at": m.get("youtube_at"),
+            "demand": m.get("demand") or {},
             "market": m.get("market"),
             "evaluating": idea["video_keyword"].lower() in evaluated_keywords,
         })
     rows.sort(key=lambda r: (-1 if (r["market"] or {}).get("score") is None else (r["market"] or {}).get("score")),
               reverse=True)
     return rows
+
+
+def radar_discoveries(data_dir: Path) -> List[Dict[str, Any]]:
+    """Products entering or climbing Amazon's Best Sellers between two real snapshots (see amazon_demand)."""
+    return discoveries(load_snapshots(data_dir))

@@ -24,6 +24,7 @@ import logging
 import os
 import sys
 from pathlib import Path
+from types import SimpleNamespace
 from typing import Any, Dict, List, Optional, Tuple, Union
 
 # Windows console encoding safeguard
@@ -52,6 +53,7 @@ from hunter.provenance import LIVE, MOCK, NO_LIVE_DATA
 from hunter.scrapers.live_supplier_sync import VERIFIED_SUPPLIERS, LiveSupplierSync
 from hunter.user_products import load_user_products
 from hunter.radar import run_radar
+from hunter.scrapers.amazon_demand import update_bestsellers
 
 # Lazy/conditional import for visualizer
 try:
@@ -86,6 +88,8 @@ def setup_logging(verbose: bool = False, quiet: bool = False) -> None:
 
 # Errors found in data/user_products.json during the last harvest (shown as red alerts in the panel).
 INPUT_ERRORS: List[str] = []
+# What each source did during the last harvest (live / cached / failed / off + reason), for data_health.json.
+SOURCE_REPORT: Dict[str, Dict[str, Any]] = {}
 
 
 def run_harvest_stage(
@@ -106,11 +110,13 @@ def run_harvest_stage(
     logger.info("================================================================================")
     logger.info(" Mode: %s", "Deterministic Offline Mock" if offline_mode else "Live")
 
-    engine = HunterEngine(offline_mode=offline_mode, youtube=True)  # YouTube is never queried offline
+    engine = HunterEngine(offline_mode=offline_mode, youtube=True, demand=True)  # never queried offline
     trends_cache_path = data_dir / "trends_cache.json"
     if not offline_mode:
         engine.load_trends_cache(trends_cache_path)
+        engine.signals.load(data_dir / "signals_cache.json")
     INPUT_ERRORS.clear()
+    SOURCE_REPORT.clear()
     products_path = data_dir / "user_products.json"
     if products_path.exists():
         try:
@@ -149,16 +155,29 @@ def run_harvest_stage(
         logger.info(" [SUPPLIER] Scraping de AliExpress apagado (por defecto): se usan costo y stock del operador.")
 
     if radar and not offline_mode:
-        logger.info(" [RADAR] Midiendo ideas nuevas (YouTube Shorts + Google Trends)...")
+        logger.info(" [RADAR] Midiendo ideas nuevas (YouTube, Google, Amazon y las demás fuentes activas)...")
         try:
-            state = run_radar(data_dir, engine.trends_scraper, engine.youtube_scraper,
-                              google_paused=engine.google_paused, trends_fn=engine._trends, rising_fn=engine.rising)
+            youtube = SimpleNamespace(measure=lambda kw: engine.measured("youtube", kw))  # shared cache + breaker
+            state = run_radar(data_dir, engine.trends_scraper, youtube,
+                              google_paused=engine.google_paused, trends_fn=engine._trends, rising_fn=engine.rising,
+                              demand_fn=engine.measured, demand_sources=engine.demand_sources())
             logger.info(" [RADAR] %d ideas con medición guardada en data/radar.json", len(state["ideas"]))
         except Exception as exc:  # the radar must never break the main evaluation
             logger.error(" [RADAR] falló sin afectar la evaluación: %s", exc)
 
+        try:
+            best = update_bestsellers(data_dir, engine.amazon_scraper)
+            for outcome, n in (("live", best["ok"]), ("failed", 1 if best["error"] else 0)):
+                for _ in range(n):
+                    engine.signals.note("amazon", outcome, best["error"])
+            logger.info(" [RADAR] Best Sellers de Amazon: %d departamentos actualizados", best["ok"])
+        except Exception as exc:
+            logger.error(" [RADAR] Best Sellers falló sin afectar la evaluación: %s", exc)
+
     if not offline_mode:
         engine.save_trends_cache(trends_cache_path)
+        engine.signals.save(data_dir / "signals_cache.json")
+        SOURCE_REPORT.update(engine.signals.report)
 
     candidates_path = data_dir / "candidates.json"
     engine.save_candidates(candidates, output_path=candidates_path)
@@ -462,10 +481,16 @@ def main(argv: Optional[List[str]] = None) -> int:
         )
 
         # 3a. Data health + dashboard payload for index.html
-        files = write_dashboard_files(audit_results, data_dir, offline=args.offline, input_errors=INPUT_ERRORS)
+        files = write_dashboard_files(audit_results, data_dir, offline=args.offline, input_errors=INPUT_ERRORS,
+                                      source_report=SOURCE_REPORT)
         health = json.loads(files["health"].read_text(encoding="utf-8"))
-        for alert in health["alerts"]:
+        for alert in health["alerts_red"]:
             logger.error(" 🔴 %s", alert)
+        for alert in health["alerts_yellow"]:
+            logger.warning(" 🟡 %s", alert)
+        ls = health["live_sources"]
+        logger.info(" [FUENTES] %d de %d respondiendo (%d en vivo ahora, %d con medición reciente)",
+                    ls["responding"], ls["total"], ls["live_now"], ls["cached"])
 
         # 3. Visualize
         vis_dir = PROJECT_ROOT if data_dir == (PROJECT_ROOT / "data").resolve() else data_dir

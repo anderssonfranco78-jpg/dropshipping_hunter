@@ -24,9 +24,13 @@ from typing import Any, Dict, List, Optional, Union
 
 from hunter.models import RawCandidate
 from hunter.provenance import CACHED, LIVE, MOCK, NO_LIVE_DATA, UNAVAILABLE, NoLiveDataError
+from hunter.signal_cache import SignalCache
 from hunter.scrapers.aliexpress_freight import AliExpressFreightScraper
+from hunter.scrapers.amazon_demand import AmazonDemandScraper
 from hunter.scrapers.google_trends import GoogleTrendsScraper
 from hunter.scrapers.meta_ad_library import MetaAdLibraryScraper
+from hunter.scrapers.reddit_demand import OFF_REASON as REDDIT_OFF, RedditDemandScraper
+from hunter.scrapers.shopping_suggest import ShoppingSuggestScraper
 from hunter.scrapers.tiktok_creative import TikTokCreativeScraper
 from hunter.scrapers.youtube_shorts import YouTubeShortsScraper
 
@@ -57,7 +61,8 @@ class HunterEngine:
 
     DEFAULT_OUTPUT_PATH = Path(__file__).resolve().parent.parent / "data" / "candidates.json"
 
-    def __init__(self, offline_mode: bool = False, timeout: float = 12.0, youtube: bool = False):
+    def __init__(self, offline_mode: bool = False, timeout: float = 12.0, youtube: bool = False,
+                 demand: bool = False):
         """Initialize HunterEngine with sub-scrapers.
         
         Args:
@@ -65,10 +70,16 @@ class HunterEngine:
             timeout: Network timeout in seconds.
             youtube: also measure YouTube Shorts per product (main.py turns it on; tests leave it off
                 so they never touch the network). Never queried in offline mode.
+            demand: also measure Amazon, Google Shopping, Reddit and Meta (same rule as ``youtube``).
         """
         self.offline_mode = offline_mode
         self.youtube_enabled = youtube and not offline_mode
         self.youtube_scraper = YouTubeShortsScraper()
+        self.demand_enabled = demand and not offline_mode
+        self.amazon_scraper = AmazonDemandScraper()
+        self.shopping_scraper = ShoppingSuggestScraper()
+        self.reddit_scraper = RedditDemandScraper()
+        self.signals = SignalCache()  # data/signals_cache.json + what each source did in this run
         self.google_paused = False  # set on the first HTTP 429: Google is not asked again this run
         # Last REAL Google measurement per keyword (data/trends_cache.json). Used, dated, when Google
         # refuses a run, so a rate limit does not reshuffle the ranking. Never older than 7 days.
@@ -449,7 +460,7 @@ class HunterEngine:
             candidate.ad_active_days = max(ad["duration_days"] for ad in tiktok_ads)
 
         meta_res = signal("meta", lambda: self.meta_scraper.analyze_scaling_footprint(query=kw))
-        if meta_res is not None:
+        if meta_res is not None and not meta_res.get("partial"):  # a partial floor never replaces the count
             candidate.competitor_ad_count = meta_res["active_ad_count"]
 
         trends_res = signal("trends", lambda: self._trends(kw))
@@ -518,6 +529,7 @@ class HunterEngine:
         age = time.time() - (cached or {}).get("_measured_ts", 0)
         fresh = (fresh_hours if fresh_hours is not None else self.TRENDS_FRESH_HOURS) * 3600
         if not self.offline_mode and cached and age <= fresh:
+            self.signals.note("trends", "cached")
             return dict(cached, _cached=True, _why="reciente")
         try:
             if self.google_paused:
@@ -531,6 +543,7 @@ class HunterEngine:
                 self._last_google = time.time()
             result = self.trends_scraper.get_trend_analysis(keyword=keyword)
         except NoLiveDataError as exc:
+            self.signals.note("trends", "failed", exc.reason)
             if "429" in str(exc):
                 self.google_paused = True
                 if not self._in_cloud() and not self.offline_mode:
@@ -541,6 +554,7 @@ class HunterEngine:
                 logger.warning(f"Google no respondió para '{keyword}': se usa su medición real del {cached.get('_measured_at')}")
                 return dict(cached, _cached=True, _why="respaldo")
             raise
+        self.signals.note("trends", "live")
         if not self.offline_mode and result.get("status") == LIVE:
             self.trends_cache[key] = dict(result, _measured_ts=time.time(),
                                           _measured_at=time.strftime("%Y-%m-%d %H:%M UTC", time.gmtime()))
@@ -577,15 +591,51 @@ class HunterEngine:
         if not self.youtube_enabled or not kw:
             candidate.data_status["youtube"] = UNAVAILABLE
             return
+        self._apply(candidate, "youtube", "youtube", kw)
+
+    def measured(self, source: str, keyword: str) -> Dict[str, Any]:
+        """One keyword on one source: fresh cache, live request, or dated fallback. Raises NoLiveDataError."""
+        fetch = {"youtube": self.youtube_scraper.measure, "amazon": self.amazon_scraper.measure,
+                 "shopping": self.shopping_scraper.measure, "reddit": self.reddit_scraper.measure,
+                 "meta": self.meta_scraper.analyze_scaling_footprint}[source]
+        return self.signals.measure(source, keyword, fetch)
+
+    def demand_sources(self) -> List[str]:
+        """Demand sources usable in this run. The ones without credentials are off, not failed."""
+        if not self.demand_enabled:
+            return []
+        out = ["amazon", "shopping"]
+        for name, scraper, reason in (("reddit", self.reddit_scraper, REDDIT_OFF),
+                                      ("meta", self.meta_scraper, self.meta_scraper.OFF_REASON)):
+            if scraper.configured:
+                out.append(name)
+            elif name not in self.signals.report:
+                self.signals.note(name, "off", reason)
+        return out
+
+    def _apply(self, candidate: RawCandidate, source: str, attribute: str, keyword: str) -> None:
         try:
-            candidate.youtube = self.youtube_scraper.measure(kw)
-            candidate.data_status["youtube"] = LIVE
+            result = self.measured(source, keyword)
         except NoLiveDataError as exc:
-            candidate.data_status["youtube"] = NO_LIVE_DATA
-            logger.warning(f"[{candidate.candidate_id}] youtube: {exc}")
-        except Exception as exc:  # parsing bug: still never fabricate
-            candidate.data_status["youtube"] = NO_LIVE_DATA
-            logger.warning(f"[{candidate.candidate_id}] youtube: error inesperado: {exc}")
+            setattr(candidate, attribute, None)
+            candidate.data_status[source] = NO_LIVE_DATA
+            logger.warning(f"[{candidate.candidate_id}] {source}: {exc}")
+            return
+        setattr(candidate, attribute, result)
+        candidate.data_status[source] = CACHED if result.get("_cached") else LIVE
+
+    def _measure_demand(self, candidate: RawCandidate) -> None:
+        """Buying demand for the product phrase (Amazon, Google Shopping) + optional Reddit / Meta."""
+        kw = candidate.video_keyword or candidate.trends_keyword
+        active = self.demand_sources() if kw else []
+        for source, attribute in (("amazon", "amazon"), ("shopping", "shopping"), ("reddit", "reddit"),
+                                  ("meta", "meta_ads")):
+            if source in active:
+                self._apply(candidate, source, attribute, kw)
+            else:
+                setattr(candidate, attribute, None)
+                if source != "meta" or candidate.data_status.get("meta") not in (LIVE, NO_LIVE_DATA):
+                    candidate.data_status[source] = UNAVAILABLE  # --probe-all may already have asked Meta
 
     def harvest_products(self, candidates: List[RawCandidate], probe_all: bool = False) -> List[RawCandidate]:
         """Enrich operator products (data/user_products.json) with live signals.
@@ -602,6 +652,7 @@ class HunterEngine:
                     candidate.data_status[name] = UNAVAILABLE
                 logger.info(f"[{candidate.candidate_id}] sin trends_keyword: Google Trends no consultado")
             self._measure_youtube(candidate)
+            self._measure_demand(candidate)
             logger.info(f"[{candidate.candidate_id}] señales: {candidate.data_status}")
         logger.info(f"Harvest (productos del operador) completo: {len(candidates)} productos")
         return candidates

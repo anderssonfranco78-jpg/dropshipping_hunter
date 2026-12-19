@@ -1,15 +1,25 @@
-"""Meta Ad Library scraper for detecting multi-creative scaling footprints.
+"""Meta Ad Library through the official Graph API (``/ads_archive``, META_GRAPH_ACCESS_TOKEN).
 
-Detects advertisers running 15 to 50+ concurrent active ad creatives
-across Instagram Reels, Facebook Feed, and Stories.
+LIMIT SET BY META, not by this code (developers.facebook.com/docs/graph-api/reference/ads_archive, read
+2026-12-19): ads that reached no EU location are only returned if they are about social issues, elections or
+politics. So for ordinary products the API only shows US ads that ALSO ran in the EU. Consequences:
+- a count is a floor ("at least N"), flagged ``partial``, informative, and never used in any score;
+- zero results mean "Meta does not show them here", NOT "no competition" -> NoLiveDataError, never a 0.
+The full US list exists only on the website: https://www.facebook.com/ads/library/ (manual check).
+The old website endpoint this module used is blocked (403) and is no longer called. ``offline_mode`` keeps
+the dev/test fixtures.
 """
 
 from __future__ import annotations
 
 import logging
-import re
+import os
+from datetime import datetime, timezone
 from typing import Any, Dict, List, Optional
 
+import requests
+
+from hunter.provenance import LIVE, NoLiveDataError
 from hunter.scrapers.base import BaseScraper
 
 logger = logging.getLogger("hunter.scrapers.meta_ad_library")
@@ -19,8 +29,9 @@ class MetaAdLibraryScraper(BaseScraper):
     """Headless scraper for Meta Ad Library to measure competitor scaling footprint."""
 
     BASE_URL = "https://www.facebook.com/ads/library/"
-    ASYNC_SEARCH_URL = "https://www.facebook.com/ads/library/async/search_ads/"
-    GRAPHQL_URL = "https://www.facebook.com/api/graphql/"
+    API_URL = "https://graph.facebook.com/v27.0/ads_archive"
+    OFF_REASON = ("falta META_GRAPH_ACCESS_TOKEN. Aun con token, Meta solo entrega anuncios de EE. UU. que "
+                  "también salieron en la Unión Europea; la lista completa solo se ve en su web")
 
     def __init__(
         self,
@@ -53,31 +64,54 @@ class MetaAdLibraryScraper(BaseScraper):
             4-14 active ads: "TRACTION"
             >= 15 active ads: "SCALING_WINNER"
         """
-        params = {
-            "active_status": "active",
-            "ad_type": "all",
-            "country": country,
-            "q": query,
-            "media_type": media_type,
-            "search_type": "keyword_unordered",
+        if not self.offline_mode:
+            return self._official(query, country)
+        return self._evaluate_scaling_footprint(query, self._offline_fallback(fallback_key=query.lower().strip()))
+
+    @property
+    def configured(self) -> bool:
+        return bool(os.environ.get("META_GRAPH_ACCESS_TOKEN", "").strip())
+
+    def _official(self, query: str, country: str) -> Dict[str, Any]:
+        token = os.environ.get("META_GRAPH_ACCESS_TOKEN", "").strip()
+        if not token:
+            raise NoLiveDataError(self.name, self.OFF_REASON)
+        try:
+            resp = self.session.request(
+                "GET", self.API_URL, timeout=self.timeout, headers={"Authorization": f"Bearer {token}"},
+                params={
+                    "search_terms": query[:100], "ad_type": "ALL", "ad_active_status": "ACTIVE",
+                    "ad_reached_countries": f'["{country}"]', "limit": 100,
+                    # ad_snapshot_url is NOT requested on purpose: Meta embeds the access token in it
+                    "fields": "id,page_name,ad_delivery_start_time",
+                })
+            body = resp.json()
+        except (requests.RequestException, ValueError) as exc:
+            raise NoLiveDataError(self.name, f"sin respuesta válida: {type(exc).__name__}") from exc
+        if resp.status_code != 200 or "error" in body:
+            err = body.get("error") or {}
+            raise NoLiveDataError(self.name, (
+                f"Meta rechazó la consulta (código {err.get('code')}/{err.get('error_subcode')}): "
+                f"{err.get('error_user_msg') or err.get('message') or resp.status_code}")[:400])
+        ads = body.get("data") or []
+        if not ads:
+            raise NoLiveDataError(self.name, "la API no muestra anuncios comerciales que solo salen en EE. UU. "
+                                             "(0 resultados no significa 0 competencia)")
+        now, days = datetime.now(timezone.utc), []
+        for ad in ads:
+            try:
+                start = datetime.fromisoformat(str(ad.get("ad_delivery_start_time")).replace("Z", "+00:00"))
+                days.append((now - (start if start.tzinfo else start.replace(tzinfo=timezone.utc))).days)
+            except ValueError:
+                pass
+        return {
+            "query": query, "partial": True, "status": LIVE,
+            "active_ad_count": len(ads), "more": bool((body.get("paging") or {}).get("next")),
+            "advertisers": len({ad.get("page_name") for ad in ads}),
+            "max_days_active": max(days, default=None),
+            "sample_ads": [{"page_name": ad.get("page_name"), "url": f"{self.BASE_URL}?id={ad.get('id')}"}
+                           for ad in ads[:5]],
         }
-
-        headers = {
-            "Referer": f"{self.BASE_URL}?active_status=active&ad_type=all&country={country}",
-            "Origin": "https://www.facebook.com",
-            "Accept": "*/*",
-        }
-
-        # Attempt to query Meta Ad Library async search endpoint
-        response_json = self.fetch_json(
-            url=self.ASYNC_SEARCH_URL,
-            method="GET",
-            headers=headers,
-            params=params,
-            fallback_key=query.lower().strip(),
-        )
-
-        return self._evaluate_scaling_footprint(query, response_json)
 
     def _evaluate_scaling_footprint(
         self, query: str, payload: Dict[str, Any]

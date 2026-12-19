@@ -44,9 +44,23 @@ El stock **no hace falta anotarlo**: DSers lo revisa al importar y lo sincroniza
 |---|---|---|
 | `data/user_products.json` | **Tú** (a mano o con los botones del panel en tu PC) | Productos en evaluación: costos de DSers, palabras clave, «en_tienda» |
 | `data/radar_ideas.json` | **Tú** (opcional) | Ideas que el Radar debe medir |
-| `data/dashboard_data.js`, `data/radar.json`, `data/history/`, `data/trends_cache.json` | El robot | Lo que muestra el panel e historial de corridas |
+| `data/dashboard_data.js`, `data/radar.json`, `data/history/`, `data/trends_cache.json`, `data/signals_cache.json`, `data/amazon_bestsellers.json` | El robot | Lo que muestra el panel e historial de corridas |
 | `dossier_productos_ganadores.md` | El robot | Guiones completos de los 4 ganchos por producto |
 | `assets/images/` | Tú | Fotos de producto (ver `assets/images/README.md`) |
+
+## Fuentes de datos
+
+`data/data_health.json` → `live_sources` dice cuántas respondieron en cada corrida.
+
+| Fuente | Qué mide | Necesita | ¿Puntúa? |
+|---|---|---|---|
+| YouTube Shorts | Vistas, competencia y videos recientes | Nada; con `YOUTUBE_API_KEY` usa la API oficial (likes y cifras exactas) | Sí |
+| Google Trends | Tendencia de 12 meses en EE. UU. | Nada | Sí |
+| Amazon EE. UU. | Compras al mes de productos iguales, y qué sube en los más vendidos | Nada | Sí (20 %) |
+| Google Shopping | Si la gente busca la frase para comprar | Nada | No, es un filtro |
+| Reddit | Publicaciones y votos | `REDDIT_CLIENT_ID` y `REDDIT_CLIENT_SECRET` (su JSON público responde 403) | No |
+| Meta Ad Library | Anuncios activos, solo los que también salieron en la UE (límite de Meta) | `META_GRAPH_ACCESS_TOKEN` con identidad confirmada | No |
+| TikTok, AliExpress | Apagadas | — | No |
 
 ## Comandos
 

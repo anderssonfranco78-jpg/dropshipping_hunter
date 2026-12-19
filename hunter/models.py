@@ -62,6 +62,10 @@ class RawCandidate:
     trends_labels: Optional[List[str]] = None       # ISO start date of each trends_series point
     trends_meta: Optional[Dict[str, Any]] = None    # low_volume, peak_ratio, resolution... (this run)
     youtube: Optional[Dict[str, Any]] = None        # YouTube Shorts measurement (this run) or None
+    amazon: Optional[Dict[str, Any]] = None         # units bought per month on Amazon US
+    shopping: Optional[Dict[str, Any]] = None       # Google Shopping phrases (filter, no points)
+    reddit: Optional[Dict[str, Any]] = None         # Reddit interest (informative)
+    meta_ads: Optional[Dict[str, Any]] = None       # Meta Ad Library floor count (informative)
 
     def validate(self) -> List[str]:
         """Validate candidate fields against expected bounds and types.
@@ -167,7 +171,8 @@ class RawCandidate:
             in_store=bool(data.get("in_store", False)),
             trends_labels=(list(data["trends_labels"]) if isinstance(data.get("trends_labels"), list) else None),
             trends_meta=(dict(data["trends_meta"]) if isinstance(data.get("trends_meta"), dict) else None),
-            youtube=(dict(data["youtube"]) if isinstance(data.get("youtube"), dict) else None),
+            **{k: (dict(data[k]) if isinstance(data.get(k), dict) else None)
+               for k in ("youtube", "amazon", "shopping", "reddit", "meta_ads")},
         )
 
     def to_json(self, indent: int = 2) -> str:

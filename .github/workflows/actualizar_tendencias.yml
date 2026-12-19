@@ -51,9 +51,15 @@ jobs:
           python -m unittest discover -s tests -t .
 
       # Lee data/user_products.json (costos de DSers que anota el operador) y mide el mercado real:
-      # Google Trends (semanal, 12 meses) + YouTube Shorts, y unas pocas ideas del Radar.
+      # Google Trends, YouTube Shorts, compras en Amazon EE. UU. y Google Shopping, y unas pocas ideas del Radar.
+      # Los secrets son opcionales: sin ellos YouTube usa su página pública y Reddit/Meta quedan apagados.
       # Sin datos inventados: si una fuente falla queda "Sin datos". AliExpress/Selenium sigue apagado.
       - name: Ejecutar motor de auditoría
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          META_GRAPH_ACCESS_TOKEN: ${{ secrets.META_GRAPH_ACCESS_TOKEN }}
+          REDDIT_CLIENT_ID: ${{ secrets.REDDIT_CLIENT_ID }}
+          REDDIT_CLIENT_SECRET: ${{ secrets.REDDIT_CLIENT_SECRET }}
         run: |
           python main.py
 
@@ -76,6 +82,14 @@ jobs:
               h = json.loads(p.read_text(encoding="utf-8"))
               print(f"### 🤖 Dropshipping Hunter Cloud Run — `{h.get('generated_at', '—')}`")
               print(f"- **Modo:** `{h.get('mode')}` | **Alertas rojas:** `{len(h.get('alerts_red', []))}` | **Avisos:** `{len(h.get('alerts_yellow', []))}`")
+              ls = h.get("live_sources")
+              if ls:
+                  icons = {"viva": "🟢", "cache": "🔵", "caida": "🔴", "apagada": "⚪"}
+                  print(f"\n### 📡 Fuentes: {ls['responding']} de {ls['total']} respondiendo ({ls['live_now']} en vivo ahora)")
+                  print("| Fuente | Estado | Consultas en vivo | Motivo |")
+                  print("|---|---|---|---|")
+                  for x in ls["detail"]:
+                      print(f"| {x['label']} | {icons[x['state']]} {x['state']} | {x['live']} | {x.get('reason') or ''} |")
           c = Path("data/cuentas_metricas.json")
           if c.exists():
               cm = json.loads(c.read_text(encoding="utf-8"))

@@ -8,6 +8,11 @@ people in the US want it right now. This module adds the MARKET side from real m
 - Crowding: Shorts above 1M views. Many mega-videos = big players already own the topic.
 - Google Trends (weekly, 12 months): last 4 weeks vs the 12 before. Ignored when Google's volume is too
   low to measure (niche gadgets are found in short video, not on Google).
+- Purchase demand (Amazon US): units bought per month, summed over the 10 best selling listings that really
+  match the product. Log scale: 1K -> 40, 10K -> 65, 100K -> 90. It weighs 20% and only ADJUSTS a score that
+  already exists from video/Google: on its own it never produces one.
+Google Shopping, Reddit and Meta only add sentences: they do not separate good from bad products (Shopping),
+or are partial / optional (Reddit, Meta).
 
 Verdict (what to do with the product), shown in the panel:
     LANZAR      product passes the 7 rules (WINNER) and the market score is >= 65
@@ -74,8 +79,44 @@ def trend_score(trends: Optional[Dict[str, Any]]) -> Optional[int]:
     return 20
 
 
-def market_score(youtube: Optional[Dict[str, Any]], trends: Optional[Dict[str, Any]]) -> Dict[str, Any]:
-    """Combine the live signals. Every reason is a sentence the operator can read as-is."""
+BUY_WEIGHT = 0.2
+
+
+def buy_score(amazon: Optional[Dict[str, Any]]) -> Optional[int]:
+    """None when Amazon shows too few matching listings or no sales badge (absence is not proof of zero)."""
+    if not amazon or amazon.get("low_sample") or not amazon.get("units_month_top10"):
+        return None
+    return int(max(0, min(100, round(25 * math.log10(amazon["units_month_top10"]) - 35))))
+
+
+def _demand_reasons(demand: Dict[str, Any]) -> List[str]:
+    out: List[str] = []
+    amazon, shopping, reddit, meta = (demand.get(k) for k in ("amazon", "shopping", "reddit", "meta"))
+    if amazon:
+        if amazon.get("low_sample"):
+            out.append(f"Amazon: solo {amazon['matched']} productos iguales a la vista, muy pocos para medir ventas")
+        elif not amazon.get("units_month_top10"):
+            out.append(f"Amazon: {amazon['matched']} productos iguales, pero ninguno muestra cuántos vende")
+        else:
+            price = f" · precio típico ${amazon['median_price']:.2f}" if amazon.get("median_price") else ""
+            out.append(f"Amazon (EE. UU.): los 10 que más venden suman al menos "
+                       f"{_fmt_views(amazon['units_month_top10'])} compras al mes{price}")
+    if shopping and not shopping.get("suggestions"):
+        out.append("Google Shopping: nadie busca esa frase para comprar; prueba otra palabra clave")
+    if reddit and reddit.get("posts_year"):
+        out.append(f"Reddit: {reddit['posts_year']} publicaciones en un año, {_fmt_views(reddit['upvotes'])} votos")
+    if meta:
+        out.append(f"Meta: al menos {meta['active_ad_count']} anuncios activos (solo los que también salen en Europa)")
+    return out
+
+
+def market_score(youtube: Optional[Dict[str, Any]], trends: Optional[Dict[str, Any]],
+                 demand: Optional[Dict[str, Any]] = None) -> Dict[str, Any]:
+    """Combine the live signals. Every reason is a sentence the operator can read as-is.
+
+    ``demand`` = {"amazon", "shopping", "reddit", "meta"}: only real measurements, missing ones omitted/None.
+    """
+    bs = buy_score((demand or {}).get("amazon"))
     vs, ts, crowd = video_score(youtube), trend_score(trends), crowding(youtube)
     reasons: List[str] = []
     if vs is not None:
@@ -88,6 +129,9 @@ def market_score(youtube: Optional[Dict[str, Any]], trends: Optional[Dict[str, A
             "media": f"Competencia media: {youtube['over_1m']} Shorts pasan el millón de vistas",
             "baja": "Competencia baja: casi nadie pasa el millón de vistas todavía",
         }[crowd])
+        if youtube.get("recent_90d") is not None:
+            reasons.append(f"Últimos 90 días: {youtube['recent_90d']} Shorts nuevos, "
+                           f"{youtube['recent_over_10k']} ya pasan las 10K vistas")
     else:
         reasons.append("Shorts: sin datos en vivo en esta corrida")
     if ts is not None:
@@ -102,16 +146,20 @@ def market_score(youtube: Optional[Dict[str, Any]], trends: Optional[Dict[str, A
     else:
         reasons.append("Google: sin datos en vivo en esta corrida")
 
+    reasons += _demand_reasons(demand or {})
     if vs is None and ts is None:
         score = None
     else:
         penalty = {"alta": 15, "media": 5}.get(crowd or "", 0)
         base = vs if ts is None else ts if vs is None else 0.6 * vs + 0.4 * ts
+        if bs is not None:
+            base = (1 - BUY_WEIGHT) * base + BUY_WEIGHT * bs
         score = int(max(0, min(100, round(base - penalty))))
     return {
         "score": score,
         "video_score": vs,
         "trend_score": ts,
+        "buy_score": bs,
         "crowding": crowd,
         "partial": score is not None and (vs is None or ts is None),
         "reasons": reasons,
@@ -134,12 +182,17 @@ def verdict(tier: str, score: Optional[int], in_store: bool = False,
 
     if not in_store:
         return {"code": base, "base": base, "why": why}
-    history = [base] + list(recent_verdicts or [])
+    # A run without market data says nothing about the product: it never counts towards pausing it.
+    unmeasured = score is None and base != "DESCARTAR"
+    history = ([] if unmeasured else [base]) + list(recent_verdicts or [])
     if base == "DESCARTAR" or (len(history) >= RETIRE_AFTER_RUNS
                                and all(v in ("VIGILAR", "DESCARTAR") for v in history[:RETIRE_AFTER_RUNS])):
         return {"code": "PAUSAR", "base": base,
                 "why": "No hacerle publicidad / Pausar promoción: sus números ya no son buenos. "
                        "Déjalo publicado en Shopify (no lo borres); si vuelve a subir, el Hunter te avisa"}
+    if unmeasured:
+        return {"code": "MANTENER", "base": base,
+                "why": "Está en tu tienda: hoy no hubo datos de mercado y no se juzga sin medir"}
     if base == "VIGILAR":
         left = RETIRE_AFTER_RUNS - next((i for i, v in enumerate(history) if v not in ("VIGILAR", "DESCARTAR")), len(history))
         return {"code": "MANTENER", "base": base,

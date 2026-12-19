@@ -11,7 +11,8 @@ Pasos:
   2. Dispara workflow_dispatch de actualizar_tendencias.yml (rama main) en anderssonfranco78-jpg/dropshipping_hunter.
   3. Espera a que la corrida termine en GitHub Actions.
   4. git pull --ff-only --autostash (sin ventanas en Windows) para bajar data/.
-  5. Imprime el resumen de los 9 productos (tier, score, precio, costo, ganancia neta, margen, trends) + Top 6 del Radar.
+  5. Imprime cuántas fuentes responden, el resumen de los 9 productos (tier, score, precio, costo, ganancia neta,
+     margen, trends, compras/mes en Amazon) + Top 6 del Radar + productos que suben en Amazon.
 El token nunca se imprime ni se guarda.
 """
 
@@ -97,6 +98,29 @@ def find_dispatched_run(runs: List[Dict[str, Any]], since: datetime) -> Optional
     return max(cands, key=lambda r: r.get("created_at", ""), default=None)
 
 
+SOURCE_ICONS = {"viva": "🟢", "cache": "🔵", "caida": "🔴", "apagada": "⚪"}
+
+
+def source_lines(health: Dict[str, Any]) -> List[str]:
+    """'Fuentes: 4 de 8 respondiendo' + one line per source. Empty for health files of older versions."""
+    ls = health.get("live_sources") or {}
+    if not ls:
+        return []
+    out = [f"Fuentes: {ls['responding']} de {ls['total']} respondiendo "
+           f"({ls['live_now']} en vivo ahora, {ls['cached']} con medición de hace menos de un día)"]
+    for x in ls["detail"]:
+        text = {"viva": f"en vivo · {x['live']} consultas", "cache": f"medición reciente · {x['cached']} datos",
+                "caida": "no respondió", "apagada": "apagada"}[x["state"]]
+        why = f" — {x['reason']}" if x.get("reason") and x["state"] in ("caida", "apagada") else ""
+        out.append(f"  {SOURCE_ICONS[x['state']]} {x['label']:<26}{text}{why}")
+    return out
+
+
+def compact(n: Any) -> str:
+    n = int(n or 0)
+    return f"{n / 1000:.0f}K" if n >= 1000 else str(n)
+
+
 def summarize() -> str:
     data_dir = ROOT / "data"
     health_path = data_dir / "data_health.json"
@@ -106,17 +130,21 @@ def summarize() -> str:
 
     updated = "—"
     red_alerts: List[str] = []
+    h: Dict[str, Any] = {}
     if health_path.exists():
         h = json.loads(health_path.read_text(encoding="utf-8"))
         updated = str(h.get("generated_at", "—"))
         red_alerts = list(h.get("alerts_red") or [])
 
     lines = [f"Dropshipping Hunter · datos del {updated}", ""]
+    sources = source_lines(h)
+    if sources:
+        lines += sources + [""]
     if audit_path.exists():
         items = json.loads(audit_path.read_text(encoding="utf-8"))
         head = (
             f"{'Producto':<20}{'Veredicto':<15}{'Score':>6}  "
-            f"{'Venta':>7}  {'Costo':>7}  {'Neta':>7}  {'Margen':>7}  {'Trends':>7}"
+            f"{'Venta':>7}  {'Costo':>7}  {'Neta':>7}  {'Margen':>7}  {'Trends':>7}  {'Amazon/mes':>10}"
         )
         lines += [head, "-" * len(head)]
         for it in items:
@@ -124,16 +152,18 @@ def summarize() -> str:
             fin = it.get("financials") or {}
             name = str(c.get("name", "?")).split("—")[0].replace("™", "").strip()[:19]
             tier = str(it.get("tier", "?"))
-            label = "No Ads (KO-2)" if tier == "DISQUALIFIED" else tier
+            label = "No hacerle Ads" if tier == "DISQUALIFIED" else tier
             score = f"{float(it.get('composite_score') or 0):.1f}"
             price = float(c.get("suggested_price") or 0)
             cost = float(c.get("supplier_cost") or 0) + float(c.get("shipping_cost") or 0)
             net = float(fin.get("net_profit") or 0)
             margin = float(fin.get("net_margin_pct") or 0)
             trend = float(c.get("google_trends_momentum") or 0)
+            amz = c.get("amazon") or {}
+            bought = ">=" + compact(amz["units_month_top10"]) if amz.get("units_month_top10") else "—"
             lines.append(
                 f"{name:<20}{label:<15}{score:>6}  "
-                f"${price:>6.2f}  ${cost:>6.2f}  ${net:>6.2f}  {margin:>6.1f}%  {trend:>+6.1f}"
+                f"${price:>6.2f}  ${cost:>6.2f}  ${net:>6.2f}  {margin:>6.1f}%  {trend:>+6.1f}  {bought:>10}"
             )
         lines.append("-" * len(head))
 
@@ -144,16 +174,33 @@ def summarize() -> str:
             meta_map = {x["id"]: x for x in json.loads(ideas_path.read_text(encoding="utf-8")).get("ideas", [])}
         rows = []
         for k, v in (rad.get("ideas") or {}).items():
-            tr = v.get("trends") or {}
-            mom = tr.get("momentum_pct") if isinstance(tr, dict) else None
-            vol = tr.get("mean_recent") if isinstance(tr, dict) else None
-            if isinstance(mom, (int, float)):
-                m = meta_map.get(k, {})
-                rows.append((m.get("name", k), m.get("niche", ""), float(mom), float(vol or 0)))
-        rows.sort(key=lambda x: x[2], reverse=True)
+            market = v.get("market") or {}
+            if isinstance(market.get("score"), (int, float)):
+                rows.append((meta_map.get(k, {}), k, v, market["score"]))
+        rows.sort(key=lambda x: x[3], reverse=True)
         lines += ["", f"Top 6 Radar (ideas por validar en DSers · {rad.get('updated_at', '—')}):"]
-        for i, (rname, rniche, rmom, rvol) in enumerate(rows[:6], 1):
-            lines.append(f"  {i}. {rname} ({rniche}) · Trends {rmom:+.1f}% · vol {rvol:.1f}")
+        for i, (m, k, v, score) in enumerate(rows[:6], 1):
+            tr = v.get("trends") or {}
+            yt = v.get("youtube") if v.get("youtube_status") == "LIVE" else None
+            amz = (v.get("demand") or {}).get("amazon") or {}
+            bits = [f"mercado {score}/100"]
+            if yt:
+                bits.append(f"Shorts mediana {compact(yt.get('median_views_top10'))} vistas")
+            if isinstance(tr.get("momentum_pct"), (int, float)) and not tr.get("low_volume"):
+                bits.append(f"Trends {tr['momentum_pct']:+.0f}%")
+            if amz.get("units_month_top10"):
+                bits.append(f"Amazon >={compact(amz['units_month_top10'])}/mes")
+            lines.append(f"  {i}. {m.get('name', k)} ({m.get('niche', '')}) · " + " · ".join(bits))
+
+    sys.path.insert(0, str(ROOT))
+    from hunter.radar import radar_discoveries
+
+    found = radar_discoveries(data_dir)
+    if found:
+        lines += ["", "Suben en los más vendidos de Amazon EE. UU. (ideas sin evaluar):"]
+        for x in found[:6]:
+            move = "nuevo en el top 30" if x["rank_prev"] is None else f"del #{x['rank_prev']}"
+            lines.append(f"  #{x['rank']} {x['department']} ({move}) · ${x['price']:.2f} · {x['title'][:70]}")
 
     if red_alerts:
         lines += ["", "Alertas rojas:"] + [f"  - {a}" for a in red_alerts]
