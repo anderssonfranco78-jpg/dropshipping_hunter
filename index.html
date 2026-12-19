@@ -1044,7 +1044,7 @@
     $('sources').innerHTML = SRC.map(function (s) {
       var d = src[s[0]] || {}, bad = d.NO_LIVE_DATA || 0, ok = (d.LIVE || 0) + (d.CACHED || 0), man = d.MANUAL || 0;
       var cls = s[0] === 'supplier' ? 'mut' : bad && !ok ? 'bad' : bad ? 'warn' : ok ? 'ok' : 'off';
-      var txt = s[0] === 'supplier' ? (man ? man + ' anotados' : '—') : bad ? ok + ' ok · ' + bad + ' sin datos' : ok ? ok + ' en vivo' : 'sin medir';
+      var txt = s[0] === 'supplier' ? (man ? man + ' anotados' : '—') : bad ? ok + ' ok · ' + bad + ' sin datos' : d.LIVE ? ok + ' en vivo' : ok ? ok + ' guardados' : 'sin medir';
       return '<button type="button" class="src" data-src="' + esc(s[2]) + '"><span class="sdot ' + cls + '"></span><span class="src-name">' + esc(s[1]) + '</span><span class="src-val ' + cls + '">' + esc(txt) + '</span></button>';
     }).join('');
   }
