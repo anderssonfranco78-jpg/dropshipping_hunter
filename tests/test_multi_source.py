@@ -58,33 +58,57 @@ class TestYouTube(Base):
         self.assertEqual(extract_shorts(page), [{"title": "Brush", "views": 68_000, "age_days": 21,
                                                  "url": "https://www.youtube.com/shorts/abc"}])
 
-    def api(self, search, videos=None):
-        session = MagicMock()
-        session.get.side_effect = [search] + ([videos] if videos else [])
-        with patch.dict(os.environ, {"YOUTUBE_API_KEY": "clave-secreta"}):
-            return YouTubeShortsScraper(session=session), session
+    PAGE = [{"title": "a", "views": 1000, "url": "https://www.youtube.com/shorts/a", "age_days": 30},
+            {"title": "b", "views": 3000, "url": "https://www.youtube.com/shorts/b"}]
 
-    def test_api_measures_real_stats_and_drops_long_videos(self):
-        def video(vid, views, duration, **stats):
-            return {"id": vid, "snippet": {"title": vid, "publishedAt": "2020-01-01T00:00:00Z"},
-                    "statistics": {"viewCount": str(views), **stats}, "contentDetails": {"duration": duration}}
-        yt, session = self.api(
-            http(body={"items": [{"id": {"videoId": v}} for v in "abc"]}),
-            http(body={"items": [video("a", 1000, "PT45S", likeCount="50"), video("b", 3000, "PT2M5S"),
-                                 video("c", 9_000_000, "PT3M59S")]}))
-        r = yt.measure("cat brush")
-        self.assertEqual((r["via"], r["shorts_found"], r["max_views"], r["recent_90d"]), ("api", 2, 3000, 0))
-        self.assertEqual(r["likes_per_100_views"], 5.0)  # b hides its likes: not counted as zero
+    def scraper(self, page, *api_replies):
+        session = MagicMock()
+        session.get.side_effect = list(api_replies)
+        with patch.dict(os.environ, {"YOUTUBE_API_KEY": "clave-secreta"}):
+            yt = YouTubeShortsScraper(session=session)
+        yt._search = MagicMock(side_effect=page if isinstance(page, Exception) else
+                               lambda q: [dict(x) for x in page])
+        return yt, session
+
+    @staticmethod
+    def video(vid, views, duration="PT45S", **stats):
+        return {"id": vid, "snippet": {"title": vid, "publishedAt": "2020-01-01T00:00:00Z"},
+                "statistics": {"viewCount": str(views), **stats}, "contentDetails": {"duration": duration}}
+
+    def test_api_gives_exact_figures_for_the_same_sample(self):
+        yt, session = self.scraper(self.PAGE, http(body={"items": [self.video("a", 1042, likeCount="50")]}))
+        r = yt.measure("cat brush")  # b is missing in the API reply: its page figure stays
+        self.assertEqual((r["via"], r["comparable"], r["shorts_found"]), ("pagina+api", True, 2))
+        self.assertEqual([x["views"] for x in r["top"]], [3000, 1042])
+        self.assertEqual(r["likes_per_100_views"], round(5000 / 1042, 2))  # b has no likes: not counted as zero
+        self.assertEqual(session.get.call_count, 1)  # no search quota spent
         for call in session.get.call_args_list:  # the key travels in a header, never in the URL
             self.assertNotIn("clave-secreta", str(call.args) + str(call.kwargs["params"]))
 
-    def test_quota_exhausted_falls_back_to_the_page_once(self):
-        yt, _ = self.api(http(403, {"error": {"errors": [{"reason": "quotaExceeded"}]}}))
-        short = {"title": "x", "views": 5, "url": "u"}
-        with patch.object(yt, "_search", return_value=[short]), self.assertLogs("hunter.scrapers.youtube_shorts"):
+    def test_quota_exhausted_keeps_the_page_and_stops_asking(self):
+        yt, session = self.scraper(self.PAGE, http(403, {"error": {"errors": [{"reason": "quotaExceeded"}]}}))
+        with self.assertLogs("hunter.scrapers.youtube_shorts"):
             self.assertEqual(yt.measure("a")["via"], "pagina")
-            self.assertEqual(yt.measure("b")["via"], "pagina")  # API not asked again (only one fake reply)
+            self.assertEqual(yt.measure("b")["via"], "pagina")
+        self.assertEqual(session.get.call_count, 1)
         self.assertIn("quotaExceeded", yt.api_error)
+
+    def test_api_search_is_an_emergency_that_never_scores(self):
+        yt, _ = self.scraper(NoLiveDataError("YouTubeShorts", "cambió su página"),
+                             http(body={"items": [{"id": {"videoId": v}} for v in "ab"]}),
+                             http(body={"items": [self.video("a", 9_000_000), self.video("b", 5, "PT3M59S")]}))
+        r = yt.measure("cat brush")
+        self.assertEqual((r["via"], r["comparable"], r["shorts_found"]), ("api", False, 1))  # long video dropped
+        m = market_score(r, {"momentum_pct": 0.0, "low_volume": False})
+        self.assertEqual((m["video_score"], m["crowding"], m["score"]), (None, None, 65))
+        self.assertTrue(any("no puntúan" in x for x in m["reasons"]))
+
+    def test_emergency_reader_never_replaces_a_comparable_measurement(self):
+        c = SignalCache()
+        c.measure("youtube", "x", lambda kw: {"v": "pagina", "comparable": True})
+        c.entries["youtube|x"]["_measured_ts"] -= 2 * 86400
+        self.assertEqual(c.measure("youtube", "x", lambda kw: {"v": "api", "comparable": False})["v"], "pagina")
+        self.assertEqual(c.measure("youtube", "nuevo", lambda kw: {"v": "api", "comparable": False})["v"], "api")
 
 
 def card(asin, title, bought=None, price="$19.99"):

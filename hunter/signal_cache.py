@@ -46,6 +46,10 @@ class SignalCache:
                 self.note(source, "fallback")
                 return dict(cached, _cached=True)
             raise
+        if (result.get("comparable") is False and cached and cached.get("comparable") is not False
+                and age <= MAX_DAYS * 86400):  # an emergency reader never replaces a comparable measurement
+            self.note(source, "fallback")
+            return dict(cached, _cached=True)
         self.entries[key] = dict(result, _measured_ts=time.time(),
                                  _measured_at=time.strftime("%Y-%m-%d %H:%M UTC", time.gmtime()))
         return dict(self.entries[key])

@@ -2550,58 +2550,6 @@
   "_measured_ts": 1797643354.853462,
   "_measured_at": "2026-12-19 01:22 UTC"
  },
- "youtube|sleep headphones headband": {
-  "keyword": "sleep headphones headband",
-  "shorts_found": 48,
-  "median_views_top10": 99764,
-  "max_views": 3412182,
-  "over_100k": 5,
-  "over_1m": 2,
-  "recent_90d": 10,
-  "recent_over_10k": 0,
-  "likes_per_100_views": 1.45,
-  "top": [
-   {
-    "title": "SnoozeBand Original Sleep Headphones Review",
-    "views": 3412182,
-    "url": "https://www.youtube.com/shorts/zHcKVSwAZIA",
-    "likes": 1559,
-    "age_days": 1529
-   },
-   {
-    "title": "HONEST review of SONY vs Apple headphones!! #shorts",
-    "views": 2266234,
-    "url": "https://www.youtube.com/shorts/9j1d_gwe8u8",
-    "likes": 86208,
-    "age_days": 1389
-   },
-   {
-    "title": "Why do people wear wired AirPods instead of Bluetooth ( SYBAU )",
-    "views": 960129,
-    "url": "https://www.youtube.com/shorts/N4QWSJL5Zmw",
-    "likes": 14366,
-    "age_days": 451
-   },
-   {
-    "title": "soundcore A20 Bluetooth Sleep Earbuds Unboxing",
-    "views": 661439,
-    "url": "https://www.youtube.com/shorts/7G8n7aOyuGs",
-    "likes": 6322,
-    "age_days": 972
-   },
-   {
-    "title": "MUSICOZY Sleep Headphones Review: The Ultimate Sleep Aid for Insomnia Relief #shorts #shortvideo",
-    "views": 101377,
-    "url": "https://www.youtube.com/shorts/Q0uAcTAPQO8",
-    "likes": 791,
-    "age_days": 1006
-   }
-  ],
-  "status": "LIVE",
-  "via": "api",
-  "_measured_ts": 1797644072.5326457,
-  "_measured_at": "2026-12-19 01:34 UTC"
- },
  "youtube|solar garden lights": {
   "keyword": "solar garden lights",
   "shorts_found": 35,

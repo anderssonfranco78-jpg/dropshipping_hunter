@@ -50,14 +50,14 @@ def _fmt_views(n: int) -> str:
 
 
 def video_score(youtube: Optional[Dict[str, Any]]) -> Optional[int]:
-    if not youtube or youtube.get("median_views_top10") is None:
+    if not youtube or youtube.get("comparable") is False or youtube.get("median_views_top10") is None:
         return None
     v = max(1, int(youtube["median_views_top10"]))
     return int(max(0, min(100, round(25 * math.log10(v) - 45))))
 
 
 def crowding(youtube: Optional[Dict[str, Any]]) -> Optional[str]:
-    if not youtube or youtube.get("over_1m") is None:
+    if not youtube or youtube.get("comparable") is False or youtube.get("over_1m") is None:
         return None
     n = youtube["over_1m"]
     return "alta" if n >= 4 else "media" if n >= 2 else "baja"
@@ -133,6 +133,8 @@ def market_score(youtube: Optional[Dict[str, Any]], trends: Optional[Dict[str, A
         if youtube.get("recent_90d") is not None:
             reasons.append(f"Últimos 90 días: {youtube['recent_90d']} Shorts nuevos, "
                            f"{youtube['recent_over_10k']} ya pasan las 10K vistas")
+    elif youtube and youtube.get("comparable") is False:
+        reasons.append("Shorts: hoy solo respondió el buscador de emergencia; sus cifras no son comparables y no puntúan")
     else:
         reasons.append("Shorts: sin datos en vivo en esta corrida")
     if ts is not None:

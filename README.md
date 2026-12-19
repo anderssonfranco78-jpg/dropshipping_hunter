@@ -54,7 +54,7 @@ El stock **no hace falta anotarlo**: DSers lo revisa al importar y lo sincroniza
 
 | Fuente | Qué mide | Necesita | ¿Puntúa? |
 |---|---|---|---|
-| YouTube Shorts | Vistas, competencia y videos recientes | Nada; con `YOUTUBE_API_KEY` usa la API oficial (likes y cifras exactas) | Sí |
+| YouTube Shorts | Vistas, competencia y videos recientes | Nada; con `YOUTUBE_API_KEY` agrega cifras exactas y likes de esos mismos videos | Sí |
 | Google Trends | Tendencia de 12 meses en EE. UU. | Nada | Sí |
 | Amazon EE. UU. | Compras al mes de productos iguales, y qué sube en los más vendidos. A veces rechaza a la máquina de GitHub: se usa la última medición real (máx. 7 días) | Nada | Sí (20 %) |
 | Google Shopping | Si la gente busca la frase para comprar | Nada | No, es un filtro |

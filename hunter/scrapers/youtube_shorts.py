@@ -1,11 +1,14 @@
 """YouTube Shorts demand probe: how much short-form video about a product is watched in the US.
 
 The operator publishes organic YouTube Shorts / Instagram Reels / Facebook Reels, so the most relevant
-"is anyone interested?" signal is what already happens in short video. Two readers, same metrics:
+"is anyone interested?" signal is what already happens in short video. How it reads:
 
-1. YouTube Data API v3 when YOUTUBE_API_KEY (or YT_API_KEY) exists: exact views, likes and dates.
-   Quota: search.list has its own bucket of 100 calls/day, so ONE search per keyword + 1 videos.list unit.
-2. YouTube's public search page (no key) otherwise, or when the API refuses (quota, invalid key).
+1. YouTube's public search page (no key) always chooses the sample of Shorts.
+2. With YOUTUBE_API_KEY (or YT_API_KEY), videos.list replaces the rounded figures of THAT sample with exact
+   views, likes and dates (1 unit per 50 videos of a 10,000/day quota).
+3. Only if the page fails, the API searches (100 searches/day). That sample is NOT comparable: measured on 10
+   keywords on 2026-12-19 its median was up to 42x higher (1.3M vs 31K) because search.list favours big old
+   videos. It is stored with ``comparable: False``, shown, and never scored.
 
 ``regionCode=US`` means "shown to viewers in the US"; view counts are worldwide, YouTube does not split them.
 Metrics for a product keyword:
@@ -145,7 +148,7 @@ def summarize(keyword: str, shorts: List[Dict[str, Any]]) -> Dict[str, Any]:
 
 
 class YouTubeShortsScraper:
-    """Official API when there is a key, public search page otherwise. Cached for the run."""
+    """Public search page + exact figures from the official API when there is a key. Cached for the run."""
 
     API = "https://www.googleapis.com/youtube/v3/"
     SHORT_MAX_SEC = 180
@@ -170,21 +173,37 @@ class YouTubeShortsScraper:
             raise NoLiveDataError("YouTubeShorts", f"API respondió {resp.status_code} {reason}".strip())
         return body
 
+    def _exact(self, shorts: List[Dict[str, Any]]) -> bool:
+        """Exact views, likes and age for these same Shorts, in place. False = page figures are kept."""
+        by_id = {s["url"].rsplit("/", 1)[-1]: s for s in shorts}
+        ids = list(by_id)
+        try:
+            for i in range(0, len(ids), 50):
+                for v in self._videos(ids[i:i + 50]):
+                    by_id[v["id"]].update({k: v[k] for k in ("views", "likes", "age_days") if k in v})
+        except NoLiveDataError as exc:
+            self.api_error = exc.reason
+            logger.warning("[YouTubeShorts] %s: se usan las cifras de la página", exc.reason)
+            return False
+        return True
+
     def _search_api(self, keyword: str) -> List[Dict[str, Any]]:
         found = self._api("search", {"part": "id", "q": f"{keyword} #shorts", "type": "video", "maxResults": 50,
                                      "videoDuration": "short", "regionCode": "US", "relevanceLanguage": "en"})
         ids = [i["id"]["videoId"] for i in found.get("items") or [] if (i.get("id") or {}).get("videoId")]
-        if not ids:
-            return []
+        return [{k: v for k, v in x.items() if k not in ("id", "seconds")} for x in (self._videos(ids) if ids else [])
+                if 0 < x["seconds"] <= self.SHORT_MAX_SEC]
+
+    def _videos(self, ids: List[str]) -> List[Dict[str, Any]]:
         videos = self._api("videos", {"part": "snippet,statistics,contentDetails", "id": ",".join(ids)})
         out = []
         for v in videos.get("items") or []:
             stats, snip = v.get("statistics") or {}, v.get("snippet") or {}
             m = re.fullmatch(r"PT(?:(\d+)M)?(?:(\d+)S)?", (v.get("contentDetails") or {}).get("duration") or "")
             seconds = int(m[1] or 0) * 60 + int(m[2] or 0) if m else 0
-            if "viewCount" not in stats or not 0 < seconds <= self.SHORT_MAX_SEC:
+            if "viewCount" not in stats:
                 continue
-            item = {"title": snip.get("title", ""), "views": int(stats["viewCount"]),
+            item = {"id": v["id"], "seconds": seconds, "title": snip.get("title", ""), "views": int(stats["viewCount"]),
                     "url": f"https://www.youtube.com/shorts/{v['id']}"}
             if "likeCount" in stats:
                 item["likes"] = int(stats["likeCount"])
@@ -223,23 +242,25 @@ class YouTubeShortsScraper:
             return self._cache[key]
         merged: Dict[str, Dict[str, Any]] = {}
         errors = []
-        via = "pagina"
-        if self.api_key and not self.api_error:
-            try:
-                merged = {s["url"]: s for s in self._search_api(keyword)}
-                via = "api" if merged else via
-            except NoLiveDataError as exc:
-                self.api_error = exc.reason
-                logger.warning("[YouTubeShorts] %s: se sigue con la página pública", exc.reason)
-        for query in () if merged else (f"{keyword} #shorts", f"{keyword} shorts"):
+        for query in (f"{keyword} #shorts", f"{keyword} shorts"):
             try:
                 for short in self._search(query):
                     merged.setdefault(short["url"], short)
             except NoLiveDataError as exc:
                 errors.append(exc)
-        if not merged and errors:
+        shorts, via, comparable = list(merged.values()), "pagina", True
+        use_api = bool(self.api_key) and not self.api_error
+        if shorts and use_api and self._exact(shorts):
+            via = "pagina+api"
+        elif not shorts and use_api:
+            try:
+                shorts, via, comparable = self._search_api(keyword), "api", False
+            except NoLiveDataError as exc:
+                self.api_error = exc.reason
+                errors.append(exc)
+        if not shorts and errors:
             raise errors[0]
-        result = dict(summarize(keyword, list(merged.values())), via=via)
+        result = dict(summarize(keyword, shorts), via=via, comparable=comparable)
         logger.info("[YouTubeShorts] '%s': %d Shorts, mediana top10 %s vistas, %d > 1M",
                     keyword, result["shorts_found"], f"{result['median_views_top10']:,}", result["over_1m"])
         self._cache[key] = result
