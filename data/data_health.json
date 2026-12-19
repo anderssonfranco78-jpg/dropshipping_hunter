@@ -1,6 +1,88 @@
 {
+  "live_sources": {
+    "responding": 3,
+    "live_now": 2,
+    "cached": 1,
+    "down": 1,
+    "off": 4,
+    "total": 8,
+    "detail": [
+      {
+        "id": "trends",
+        "label": "Google Trends",
+        "state": "cache",
+        "live": 0,
+        "cached": 15,
+        "failed": 0,
+        "reason": null
+      },
+      {
+        "id": "youtube",
+        "label": "YouTube Shorts",
+        "state": "viva",
+        "live": 14,
+        "cached": 1,
+        "failed": 0,
+        "reason": null
+      },
+      {
+        "id": "amazon",
+        "label": "Amazon EE. UU. (compras)",
+        "state": "caida",
+        "live": 0,
+        "cached": 0,
+        "failed": 3,
+        "reason": "Best Sellers 'pet-supplies' sin productos legibles"
+      },
+      {
+        "id": "shopping",
+        "label": "Google Shopping",
+        "state": "viva",
+        "live": 14,
+        "cached": 1,
+        "failed": 0,
+        "reason": null
+      },
+      {
+        "id": "reddit",
+        "label": "Reddit",
+        "state": "apagada",
+        "live": 0,
+        "cached": 0,
+        "failed": 0,
+        "reason": "Reddit cerró su JSON público (403). Necesita una app aprobada: secrets REDDIT_CLIENT_ID y REDDIT_CLIENT_SECRET"
+      },
+      {
+        "id": "meta",
+        "label": "Meta Ad Library",
+        "state": "apagada",
+        "live": 0,
+        "cached": 0,
+        "failed": 0,
+        "reason": "falta META_GRAPH_ACCESS_TOKEN. Aun con token, Meta solo entrega anuncios de EE. UU. que también salieron en la Unión Europea; la lista completa solo se ve en su web"
+      },
+      {
+        "id": "tiktok",
+        "label": "TikTok Creative Center",
+        "state": "apagada",
+        "live": 0,
+        "cached": 0,
+        "failed": 0,
+        "reason": "TikTok cerró su página pública de anuncios"
+      },
+      {
+        "id": "freight",
+        "label": "AliExpress Freight",
+        "state": "apagada",
+        "live": 0,
+        "cached": 0,
+        "failed": 0,
+        "reason": "apagado a propósito: costo y envío se verifican en DSers/Alibaba"
+      }
+    ]
+  },
   "mode": "LIVE",
-  "generated_at": "2026-12-18 21:22:24 UTC",
+  "generated_at": "2026-12-19 01:14:19 UTC",
   "sources": {
     "trends": {
       "LIVE": 0,
@@ -11,6 +93,14 @@
       "UNAVAILABLE": 0
     },
     "youtube": {
+      "LIVE": 9,
+      "CACHED": 0,
+      "NO_LIVE_DATA": 0,
+      "MANUAL": 0,
+      "MOCK": 0,
+      "UNAVAILABLE": 0
+    },
+    "amazon": {
       "LIVE": 0,
       "CACHED": 0,
       "NO_LIVE_DATA": 9,
@@ -18,7 +108,15 @@
       "MOCK": 0,
       "UNAVAILABLE": 0
     },
-    "tiktok": {
+    "shopping": {
+      "LIVE": 9,
+      "CACHED": 0,
+      "NO_LIVE_DATA": 0,
+      "MANUAL": 0,
+      "MOCK": 0,
+      "UNAVAILABLE": 0
+    },
+    "reddit": {
       "LIVE": 0,
       "CACHED": 0,
       "NO_LIVE_DATA": 0,
@@ -27,6 +125,14 @@
       "UNAVAILABLE": 9
     },
     "meta": {
+      "LIVE": 0,
+      "CACHED": 0,
+      "NO_LIVE_DATA": 0,
+      "MANUAL": 0,
+      "MOCK": 0,
+      "UNAVAILABLE": 9
+    },
+    "tiktok": {
       "LIVE": 0,
       "CACHED": 0,
       "NO_LIVE_DATA": 0,
@@ -53,26 +159,10 @@
   },
   "alerts_red": [],
   "alerts_yellow": [
-    "BabyHalo Pro™: YouTube Shorts — Sin datos en vivo",
-    "SteamFur Pro™: YouTube Shorts — Sin datos en vivo",
-    "UltraSmile Pro™: YouTube Shorts — Sin datos en vivo",
-    "AeroForce X3™: YouTube Shorts — Sin datos en vivo",
-    "LuxeWeave Pro™: YouTube Shorts — Sin datos en vivo",
-    "SolarFirefly Pro™: YouTube Shorts — Sin datos en vivo",
-    "SpineRelief Pro™: YouTube Shorts — Sin datos en vivo",
-    "MagneGlide Pro™: YouTube Shorts — Sin datos en vivo",
-    "RapidDice Pro™: YouTube Shorts — Sin datos en vivo"
+    "Amazon EE. UU. (compras): sin datos en vivo para 9 productos (Best Sellers 'pet-supplies' sin productos legibles)"
   ],
   "alerts": [
-    "BabyHalo Pro™: YouTube Shorts — Sin datos en vivo",
-    "SteamFur Pro™: YouTube Shorts — Sin datos en vivo",
-    "UltraSmile Pro™: YouTube Shorts — Sin datos en vivo",
-    "AeroForce X3™: YouTube Shorts — Sin datos en vivo",
-    "LuxeWeave Pro™: YouTube Shorts — Sin datos en vivo",
-    "SolarFirefly Pro™: YouTube Shorts — Sin datos en vivo",
-    "SpineRelief Pro™: YouTube Shorts — Sin datos en vivo",
-    "MagneGlide Pro™: YouTube Shorts — Sin datos en vivo",
-    "RapidDice Pro™: YouTube Shorts — Sin datos en vivo"
+    "Amazon EE. UU. (compras): sin datos en vivo para 9 productos (Best Sellers 'pet-supplies' sin productos legibles)"
   ],
   "has_failures": false,
   "is_mock": false
