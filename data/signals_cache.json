@@ -174,6 +174,41 @@
   "_measured_ts": 1797642679.4848778,
   "_measured_at": "2026-12-19 01:11 UTC"
  },
+ "amazon|electric scalp massager": {
+  "keyword": "electric scalp massager",
+  "listings": 48,
+  "matched": 33,
+  "low_sample": false,
+  "units_month_top10": 13600,
+  "sellers_1k": 5,
+  "median_price": 32.0,
+  "top": [
+   {
+    "asin": "B0C781HTS4",
+    "title": "arboleaf Electric Scalp Massager Head Massager Scalp Stress Relax",
+    "units": 5000,
+    "price": 34.19,
+    "url": "https://www.amazon.com/dp/B0C781HTS4"
+   },
+   {
+    "asin": "B07Z8Y47HF",
+    "title": "COMFIER Scalp Massager for Hair Growth, Electric Head Massager, Tangle-Free",
+    "units": 3000,
+    "price": 33.14,
+    "url": "https://www.amazon.com/dp/B07Z8Y47HF"
+   },
+   {
+    "asin": "B0H68D3PN5",
+    "title": "arboleaf Scalp Massager Electric, Tangle-Free Kneading Head Massager | Soft Silicone 128 Massage nodes, 8 Removable Claws, 4 Modes, Cordless",
+    "units": 1000,
+    "price": 85.99,
+    "url": "https://www.amazon.com/dp/B0H68D3PN5"
+   }
+  ],
+  "status": "LIVE",
+  "_measured_ts": 1797645091.374631,
+  "_measured_at": "2026-12-19 01:51 UTC"
+ },
  "amazon|fabric shaver lint remover": {
   "keyword": "fabric shaver lint remover",
   "listings": 48,
@@ -208,6 +243,41 @@
   "status": "LIVE",
   "_measured_ts": 1797642629.8002388,
   "_measured_at": "2026-12-19 01:10 UTC"
+ },
+ "amazon|foot massager machine": {
+  "keyword": "foot massager machine",
+  "listings": 48,
+  "matched": 4,
+  "low_sample": false,
+  "units_month_top10": 17500,
+  "sellers_1k": 3,
+  "median_price": 69.98,
+  "top": [
+   {
+    "asin": "B0H6LJ7KMF",
+    "title": "Medcursor Foot Massager Machine with Heat, 2026 Deep Kneading & Rolling, Shiatsu Foot Massager for Pain Relief, Tired Feet & Plantar Fasciit",
+    "units": 10000,
+    "price": 62.98,
+    "url": "https://www.amazon.com/dp/B0H6LJ7KMF"
+   },
+   {
+    "asin": "B08D6691Q1",
+    "title": "Medcursor Foot Massager with Heat - Shiatsu Feet Massage Machine Delivers Relief for Tired Muscles & Plantar, Deep Kneading Therapy, Multi-L",
+    "units": 6000,
+    "price": 69.98,
+    "url": "https://www.amazon.com/dp/B08D6691Q1"
+   },
+   {
+    "asin": "B0DM265BQ4",
+    "title": "Shiatsu Foot Massager Machine with Heat & Remote, 2026 Upgraded Deep Kneading, for Plantar Fasciitis, Neuropathy, FSA Eligible, Birthday Gif",
+    "units": 1000,
+    "price": 69.99,
+    "url": "https://www.amazon.com/dp/B0DM265BQ4"
+   }
+  ],
+  "status": "LIVE",
+  "_measured_ts": 1797645098.7509837,
+  "_measured_at": "2026-12-19 01:51 UTC"
  },
  "amazon|lcd writing tablet kids": {
   "keyword": "lcd writing tablet kids",
@@ -334,6 +404,41 @@
   "status": "LIVE",
   "_measured_ts": 1797642644.9967794,
   "_measured_at": "2026-12-19 01:10 UTC"
+ },
+ "amazon|neck stretcher cervical traction": {
+  "keyword": "neck stretcher cervical traction",
+  "listings": 48,
+  "matched": 33,
+  "low_sample": false,
+  "units_month_top10": 11300,
+  "sellers_1k": 7,
+  "median_price": 29.99,
+  "top": [
+   {
+    "asin": "B07PHBBTC3",
+    "title": "S Cervical Neck Traction Device for Instant Neck Pain Relief - Inflatable & Adjustable Neck Stretcher Neck Support Brace, Neck Traction Pill",
+    "units": 3000,
+    "price": 22.98,
+    "url": "https://www.amazon.com/dp/B07PHBBTC3"
+   },
+   {
+    "asin": "B08V1LTYLY",
+    "title": "Cervical Neck Traction Device Over Door for Home Use, Portable Neck Stretcher Hammock for Neck Pain Relief, Physical Therapy AIDS for Neck D",
+    "units": 1000,
+    "price": 29.99,
+    "url": "https://www.amazon.com/dp/B08V1LTYLY"
+   },
+   {
+    "asin": "B095KQ9F41",
+    "title": "Cervical Neck Traction Device for Home Use, Portable Neck Stretcher Hammock Over Door for Neck Pain Relief, Neck Sling for Spine Decompressi",
+    "units": 1000,
+    "price": 29.99,
+    "url": "https://www.amazon.com/dp/B095KQ9F41"
+   }
+  ],
+  "status": "LIVE",
+  "_measured_ts": 1797645095.075837,
+  "_measured_at": "2026-12-19 01:51 UTC"
  },
  "amazon|oil sprayer for cooking": {
   "keyword": "oil sprayer for cooking",
@@ -2549,6 +2654,59 @@
   "via": "pagina",
   "_measured_ts": 1797643354.853462,
   "_measured_at": "2026-12-19 01:22 UTC"
+ },
+ "youtube|sleep headphones headband": {
+  "keyword": "sleep headphones headband",
+  "shorts_found": 29,
+  "median_views_top10": 23736,
+  "max_views": 3412182,
+  "over_100k": 2,
+  "over_1m": 1,
+  "recent_90d": 11,
+  "recent_over_10k": 1,
+  "likes_per_100_views": 0.13,
+  "top": [
+   {
+    "title": "SnoozeBand Original Sleep Headphones Review",
+    "views": 3412182,
+    "url": "https://www.youtube.com/shorts/zHcKVSwAZIA",
+    "age_days": 1529,
+    "likes": 1559
+   },
+   {
+    "title": "MUSICOZY Sleep Headphones Review: The Ultimate Sleep Aid for Insomnia Relief #shorts #shortvideo",
+    "views": 101377,
+    "url": "https://www.youtube.com/shorts/Q0uAcTAPQO8",
+    "age_days": 1006,
+    "likes": 791
+   },
+   {
+    "title": "Sleep & Train Like a Pro 🔥 2025 Bluetooth Headband Earphones Unboxed #techgadgets",
+    "views": 89463,
+    "url": "https://www.youtube.com/shorts/qiOqRUph9oY",
+    "age_days": 576,
+    "likes": 475
+   },
+   {
+    "title": "Headband Bluetooth Sleeping Headphones 🌐 #bluetooth #sleepmusic #shorts #headband #headphones",
+    "views": 48362,
+    "url": "https://www.youtube.com/shorts/0OIeDrSR0oQ",
+    "age_days": 610,
+    "likes": 241
+   },
+   {
+    "title": "MUSICOZY Sleep Headphones Bluetooth 5.2 Headband",
+    "views": 28727,
+    "url": "https://www.youtube.com/shorts/Frr2RWBx_h4",
+    "age_days": 854,
+    "likes": 164
+   }
+  ],
+  "status": "LIVE",
+  "via": "pagina+api",
+  "comparable": true,
+  "_measured_ts": 1797645087.4813592,
+  "_measured_at": "2026-12-19 01:51 UTC"
  },
  "youtube|solar garden lights": {
   "keyword": "solar garden lights",

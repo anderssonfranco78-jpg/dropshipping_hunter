@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19 01:34:36 UTC",
+ "updated_at": "2026-12-19 01:51:38 UTC",
  "ideas": {
   "cat-water-fountain": {
    "youtube": {
@@ -1825,25 +1825,27 @@
     "status": "LIVE",
     "via": "pagina",
     "_measured_ts": 1797642853.4323251,
-    "_measured_at": "2026-12-19 01:14 UTC"
+    "_measured_at": "2026-12-19 01:14 UTC",
+    "_cached": true
    },
    "youtube_status": "LIVE",
    "trends_status": "LIVE",
    "market": {
-    "score": 85,
+    "score": 79,
     "video_score": 100,
     "trend_score": 100,
-    "buy_score": null,
+    "buy_score": 71,
     "crowding": "alta",
     "partial": false,
     "reasons": [
      "Shorts: los 10 más vistos tienen una mediana de 1.2M vistas (el mayor, 7.1M)",
      "Competencia alta: 6 Shorts pasan el millón de vistas",
      "Últimos 90 días: 25 Shorts nuevos, 6 ya pasan las 10K vistas",
-     "Google (EE. UU.): sube +80% en las últimas 4 semanas vs las 12 anteriores"
+     "Google (EE. UU.): sube +80% en las últimas 4 semanas vs las 12 anteriores",
+     "Amazon (EE. UU.): los 10 que más venden suman al menos 17K compras al mes · precio típico $39.99 · medido el 2026-12-19 01:11 UTC"
     ]
    },
-   "measured_at": "2026-12-19 01:14:13 UTC",
+   "measured_at": "2026-12-19 01:51:27 UTC",
    "trends": {
     "momentum_pct": 80.2,
     "low_volume": false,
@@ -1908,6 +1910,42 @@
    "rising_at": "2026-11-22 03:41:14 UTC",
    "youtube_at": "2026-12-19 01:14 UTC",
    "demand": {
+    "amazon": {
+     "keyword": "electric milk frother",
+     "listings": 16,
+     "matched": 10,
+     "low_sample": false,
+     "units_month_top10": 17300,
+     "sellers_1k": 7,
+     "median_price": 39.99,
+     "top": [
+      {
+       "asin": "B0HMHCXG46",
+       "title": "350ml Electric Milk Frother: 4-in-1 Hot & Cold Foam Maker, 120s Fast Frothing Milk Steamer with Stainless Steel - Auto Shut-Off Warmer for L",
+       "units": 5000,
+       "price": 61.99,
+       "url": "https://www.amazon.com/dp/B0HMHCXG46"
+      },
+      {
+       "asin": "B0HR12ZGHM",
+       "title": "Automatic Electric Milk Frother and Steamer with Hot and Cold Foam",
+       "units": 3000,
+       "price": 56.99,
+       "url": "https://www.amazon.com/dp/B0HR12ZGHM"
+      },
+      {
+       "asin": "B0HN75V17X",
+       "title": "Milk Frother and Steamer, 4-in-1 Electric Milk Frother for Hot & Cold Foam, Quiet Coffee Frother and Milk Warmer for Latte,Cappuccino and Ma",
+       "units": 3000,
+       "price": 39.99,
+       "url": "https://www.amazon.com/dp/B0HN75V17X"
+      }
+     ],
+     "status": "LIVE",
+     "_measured_ts": 1797642679.4848778,
+     "_measured_at": "2026-12-19 01:11 UTC",
+     "_cached": true
+    },
     "shopping": {
      "keyword": "electric milk frother",
      "suggestions": 10,
@@ -1923,7 +1961,8 @@
      ],
      "status": "LIVE",
      "_measured_ts": 1797642853.9592266,
-     "_measured_at": "2026-12-19 01:14 UTC"
+     "_measured_at": "2026-12-19 01:14 UTC",
+     "_cached": true
     }
    }
   },
@@ -1973,25 +2012,27 @@
     "status": "LIVE",
     "via": "pagina",
     "_measured_ts": 1797642856.7026799,
-    "_measured_at": "2026-12-19 01:14 UTC"
+    "_measured_at": "2026-12-19 01:14 UTC",
+    "_cached": true
    },
    "youtube_status": "LIVE",
    "trends_status": "LIVE",
    "market": {
-    "score": 80,
+    "score": 71,
     "video_score": 67,
     "trend_score": 100,
-    "buy_score": null,
+    "buy_score": 32,
     "crowding": "baja",
     "partial": false,
     "reasons": [
      "Shorts: los 10 más vistos tienen una mediana de 30K vistas (el mayor, 629K)",
      "Competencia baja: casi nadie pasa el millón de vistas todavía",
      "Últimos 90 días: 16 Shorts nuevos, 0 ya pasan las 10K vistas",
-     "Google (EE. UU.): sube +70% en las últimas 4 semanas vs las 12 anteriores"
+     "Google (EE. UU.): sube +70% en las últimas 4 semanas vs las 12 anteriores",
+     "Amazon (EE. UU.): los 10 que más venden suman al menos 500 compras al mes · precio típico $24.99 · medido el 2026-12-19 01:11 UTC"
     ]
    },
-   "measured_at": "2026-12-19 01:14:17 UTC",
+   "measured_at": "2026-12-19 01:51:27 UTC",
    "trends": {
     "momentum_pct": 70.0,
     "low_volume": false,
@@ -2056,6 +2097,35 @@
    "rising_at": "2026-11-29 23:25:29 UTC",
    "youtube_at": "2026-12-19 01:14 UTC",
    "demand": {
+    "amazon": {
+     "keyword": "red light therapy wand",
+     "listings": 48,
+     "matched": 4,
+     "low_sample": false,
+     "units_month_top10": 500,
+     "sellers_1k": 0,
+     "median_price": 24.99,
+     "top": [
+      {
+       "asin": "B0DTN6VMRL",
+       "title": "Solawave LightBoost Red Light Therapy Wand Activating Serum, 1.7oz",
+       "units": 400,
+       "price": 38.0,
+       "url": "https://www.amazon.com/dp/B0DTN6VMRL"
+      },
+      {
+       "asin": "B0GXF664GZ",
+       "title": "PDRN Red Light Therapy Activation Serum – Works with Microcurrent Face Wand and Galvanic Current Devices, Reduce Wrinkles & Soothe Sensitive",
+       "units": 100,
+       "price": 24.99,
+       "url": "https://www.amazon.com/dp/B0GXF664GZ"
+      }
+     ],
+     "status": "LIVE",
+     "_measured_ts": 1797642687.5019917,
+     "_measured_at": "2026-12-19 01:11 UTC",
+     "_cached": true
+    },
     "shopping": {
      "keyword": "red light therapy wand",
      "suggestions": 9,
@@ -2071,7 +2141,8 @@
      ],
      "status": "LIVE",
      "_measured_ts": 1797642857.232235,
-     "_measured_at": "2026-12-19 01:14 UTC"
+     "_measured_at": "2026-12-19 01:14 UTC",
+     "_cached": true
     }
    }
   },
@@ -2121,25 +2192,27 @@
     "status": "LIVE",
     "via": "pagina",
     "_measured_ts": 1797643184.4383414,
-    "_measured_at": "2026-12-19 01:19 UTC"
+    "_measured_at": "2026-12-19 01:19 UTC",
+    "_cached": true
    },
    "youtube_status": "LIVE",
    "trends_status": "LIVE",
    "market": {
-    "score": 79,
+    "score": 74,
     "video_score": 100,
     "trend_score": 85,
-    "buy_score": null,
+    "buy_score": 68,
     "crowding": "alta",
     "partial": false,
     "reasons": [
      "Shorts: los 10 más vistos tienen una mediana de 4M vistas (el mayor, 78M)",
      "Competencia alta: 10 Shorts pasan el millón de vistas",
      "Últimos 90 días: 17 Shorts nuevos, 9 ya pasan las 10K vistas",
-     "Google (EE. UU.): sube +20% en las últimas 4 semanas vs las 12 anteriores"
+     "Google (EE. UU.): sube +20% en las últimas 4 semanas vs las 12 anteriores",
+     "Amazon (EE. UU.): los 10 que más venden suman al menos 14K compras al mes · precio típico $32.00"
     ]
    },
-   "measured_at": "2026-12-19 01:19:49 UTC",
+   "measured_at": "2026-12-19 01:51:31 UTC",
    "trends": {
     "momentum_pct": 20.0,
     "low_volume": false,
@@ -2174,7 +2247,7 @@
     28,
     29
    ],
-   "trends_at": "2026-12-19 01:19:46 UTC",
+   "trends_at": "2026-12-19 01:19 UTC",
    "rising": [
     {
      "query": "sharper image scalp massager",
@@ -2204,6 +2277,41 @@
    "rising_at": "2026-12-19 01:19:48 UTC",
    "youtube_at": "2026-12-19 01:19 UTC",
    "demand": {
+    "amazon": {
+     "keyword": "electric scalp massager",
+     "listings": 48,
+     "matched": 33,
+     "low_sample": false,
+     "units_month_top10": 13600,
+     "sellers_1k": 5,
+     "median_price": 32.0,
+     "top": [
+      {
+       "asin": "B0C781HTS4",
+       "title": "arboleaf Electric Scalp Massager Head Massager Scalp Stress Relax",
+       "units": 5000,
+       "price": 34.19,
+       "url": "https://www.amazon.com/dp/B0C781HTS4"
+      },
+      {
+       "asin": "B07Z8Y47HF",
+       "title": "COMFIER Scalp Massager for Hair Growth, Electric Head Massager, Tangle-Free",
+       "units": 3000,
+       "price": 33.14,
+       "url": "https://www.amazon.com/dp/B07Z8Y47HF"
+      },
+      {
+       "asin": "B0H68D3PN5",
+       "title": "arboleaf Scalp Massager Electric, Tangle-Free Kneading Head Massager | Soft Silicone 128 Massage nodes, 8 Removable Claws, 4 Modes, Cordless",
+       "units": 1000,
+       "price": 85.99,
+       "url": "https://www.amazon.com/dp/B0H68D3PN5"
+      }
+     ],
+     "status": "LIVE",
+     "_measured_ts": 1797645091.374631,
+     "_measured_at": "2026-12-19 01:51 UTC"
+    },
     "shopping": {
      "keyword": "electric scalp massager",
      "suggestions": 10,
@@ -2219,7 +2327,8 @@
      ],
      "status": "LIVE",
      "_measured_ts": 1797643189.0079799,
-     "_measured_at": "2026-12-19 01:19 UTC"
+     "_measured_at": "2026-12-19 01:19 UTC",
+     "_cached": true
     }
    }
   },
@@ -2565,25 +2674,27 @@
     "status": "LIVE",
     "via": "pagina",
     "_measured_ts": 1797643192.3230357,
-    "_measured_at": "2026-12-19 01:19 UTC"
+    "_measured_at": "2026-12-19 01:19 UTC",
+    "_cached": true
    },
    "youtube_status": "LIVE",
    "trends_status": "LIVE",
    "market": {
-    "score": 81,
+    "score": 78,
     "video_score": 92,
     "trend_score": 65,
-    "buy_score": null,
+    "buy_score": 66,
     "crowding": "baja",
     "partial": false,
     "reasons": [
      "Shorts: los 10 más vistos tienen una mediana de 299K vistas (el mayor, 5.9M)",
      "Competencia baja: casi nadie pasa el millón de vistas todavía",
      "Últimos 90 días: 14 Shorts nuevos, 5 ya pasan las 10K vistas",
-     "Google (EE. UU.): estable -0% en las últimas 4 semanas vs las 12 anteriores"
+     "Google (EE. UU.): estable -0% en las últimas 4 semanas vs las 12 anteriores",
+     "Amazon (EE. UU.): los 10 que más venden suman al menos 11K compras al mes · precio típico $29.99"
     ]
    },
-   "measured_at": "2026-12-19 01:19:56 UTC",
+   "measured_at": "2026-12-19 01:51:35 UTC",
    "trends": {
     "momentum_pct": -0.4,
     "low_volume": false,
@@ -2618,7 +2729,7 @@
     21,
     24
    ],
-   "trends_at": "2026-12-19 01:19:54 UTC",
+   "trends_at": "2026-12-19 01:19 UTC",
    "rising": [
     {
      "query": "mediness neck stretcher",
@@ -2648,6 +2759,41 @@
    "rising_at": "2026-12-19 01:19:55 UTC",
    "youtube_at": "2026-12-19 01:19 UTC",
    "demand": {
+    "amazon": {
+     "keyword": "neck stretcher cervical traction",
+     "listings": 48,
+     "matched": 33,
+     "low_sample": false,
+     "units_month_top10": 11300,
+     "sellers_1k": 7,
+     "median_price": 29.99,
+     "top": [
+      {
+       "asin": "B07PHBBTC3",
+       "title": "S Cervical Neck Traction Device for Instant Neck Pain Relief - Inflatable & Adjustable Neck Stretcher Neck Support Brace, Neck Traction Pill",
+       "units": 3000,
+       "price": 22.98,
+       "url": "https://www.amazon.com/dp/B07PHBBTC3"
+      },
+      {
+       "asin": "B08V1LTYLY",
+       "title": "Cervical Neck Traction Device Over Door for Home Use, Portable Neck Stretcher Hammock for Neck Pain Relief, Physical Therapy AIDS for Neck D",
+       "units": 1000,
+       "price": 29.99,
+       "url": "https://www.amazon.com/dp/B08V1LTYLY"
+      },
+      {
+       "asin": "B095KQ9F41",
+       "title": "Cervical Neck Traction Device for Home Use, Portable Neck Stretcher Hammock Over Door for Neck Pain Relief, Neck Sling for Spine Decompressi",
+       "units": 1000,
+       "price": 29.99,
+       "url": "https://www.amazon.com/dp/B095KQ9F41"
+      }
+     ],
+     "status": "LIVE",
+     "_measured_ts": 1797645095.075837,
+     "_measured_at": "2026-12-19 01:51 UTC"
+    },
     "shopping": {
      "keyword": "neck stretcher cervical traction",
      "suggestions": 3,
@@ -2658,7 +2804,8 @@
      ],
      "status": "LIVE",
      "_measured_ts": 1797643196.142717,
-     "_measured_at": "2026-12-19 01:19 UTC"
+     "_measured_at": "2026-12-19 01:19 UTC",
+     "_cached": true
     }
    }
   },
@@ -2708,25 +2855,27 @@
     "status": "LIVE",
     "via": "pagina",
     "_measured_ts": 1797643199.452537,
-    "_measured_at": "2026-12-19 01:19 UTC"
+    "_measured_at": "2026-12-19 01:19 UTC",
+    "_cached": true
    },
    "youtube_status": "LIVE",
    "trends_status": "LIVE",
    "market": {
-    "score": 85,
+    "score": 79,
     "video_score": 100,
     "trend_score": 100,
-    "buy_score": null,
+    "buy_score": 71,
     "crowding": "alta",
     "partial": false,
     "reasons": [
      "Shorts: los 10 más vistos tienen una mediana de 1.4M vistas (el mayor, 144M)",
      "Competencia alta: 7 Shorts pasan el millón de vistas",
      "Últimos 90 días: 18 Shorts nuevos, 9 ya pasan las 10K vistas",
-     "Google (EE. UU.): sube +122% en las últimas 4 semanas vs las 12 anteriores"
+     "Google (EE. UU.): sube +122% en las últimas 4 semanas vs las 12 anteriores",
+     "Amazon (EE. UU.): los 10 que más venden suman al menos 18K compras al mes · precio típico $69.98"
     ]
    },
-   "measured_at": "2026-12-19 01:20:00 UTC",
+   "measured_at": "2026-12-19 01:51:38 UTC",
    "trends": {
     "momentum_pct": 122.5,
     "low_volume": false,
@@ -2791,6 +2940,41 @@
    "rising_at": "2026-12-18 02:53:38 UTC",
    "youtube_at": "2026-12-19 01:19 UTC",
    "demand": {
+    "amazon": {
+     "keyword": "foot massager machine",
+     "listings": 48,
+     "matched": 4,
+     "low_sample": false,
+     "units_month_top10": 17500,
+     "sellers_1k": 3,
+     "median_price": 69.98,
+     "top": [
+      {
+       "asin": "B0H6LJ7KMF",
+       "title": "Medcursor Foot Massager Machine with Heat, 2026 Deep Kneading & Rolling, Shiatsu Foot Massager for Pain Relief, Tired Feet & Plantar Fasciit",
+       "units": 10000,
+       "price": 62.98,
+       "url": "https://www.amazon.com/dp/B0H6LJ7KMF"
+      },
+      {
+       "asin": "B08D6691Q1",
+       "title": "Medcursor Foot Massager with Heat - Shiatsu Feet Massage Machine Delivers Relief for Tired Muscles & Plantar, Deep Kneading Therapy, Multi-L",
+       "units": 6000,
+       "price": 69.98,
+       "url": "https://www.amazon.com/dp/B08D6691Q1"
+      },
+      {
+       "asin": "B0DM265BQ4",
+       "title": "Shiatsu Foot Massager Machine with Heat & Remote, 2026 Upgraded Deep Kneading, for Plantar Fasciitis, Neuropathy, FSA Eligible, Birthday Gif",
+       "units": 1000,
+       "price": 69.99,
+       "url": "https://www.amazon.com/dp/B0DM265BQ4"
+      }
+     ],
+     "status": "LIVE",
+     "_measured_ts": 1797645098.7509837,
+     "_measured_at": "2026-12-19 01:51 UTC"
+    },
     "shopping": {
      "keyword": "foot massager machine",
      "suggestions": 10,
@@ -2806,7 +2990,8 @@
      ],
      "status": "LIVE",
      "_measured_ts": 1797643200.0185485,
-     "_measured_at": "2026-12-19 01:20 UTC"
+     "_measured_at": "2026-12-19 01:20 UTC",
+     "_cached": true
     }
    }
   },
@@ -3846,11 +4031,77 @@
    }
   },
   "sleep-headband": {
-   "youtube": null,
-   "youtube_status": null,
+   "youtube": {
+    "keyword": "sleep headphones headband",
+    "shorts_found": 29,
+    "median_views_top10": 23736,
+    "max_views": 3412182,
+    "over_100k": 2,
+    "over_1m": 1,
+    "recent_90d": 11,
+    "recent_over_10k": 1,
+    "likes_per_100_views": 0.13,
+    "top": [
+     {
+      "title": "SnoozeBand Original Sleep Headphones Review",
+      "views": 3412182,
+      "url": "https://www.youtube.com/shorts/zHcKVSwAZIA",
+      "age_days": 1529,
+      "likes": 1559
+     },
+     {
+      "title": "MUSICOZY Sleep Headphones Review: The Ultimate Sleep Aid for Insomnia Relief #shorts #shortvideo",
+      "views": 101377,
+      "url": "https://www.youtube.com/shorts/Q0uAcTAPQO8",
+      "age_days": 1006,
+      "likes": 791
+     },
+     {
+      "title": "Sleep & Train Like a Pro 🔥 2025 Bluetooth Headband Earphones Unboxed #techgadgets",
+      "views": 89463,
+      "url": "https://www.youtube.com/shorts/qiOqRUph9oY",
+      "age_days": 576,
+      "likes": 475
+     },
+     {
+      "title": "Headband Bluetooth Sleeping Headphones 🌐 #bluetooth #sleepmusic #shorts #headband #headphones",
+      "views": 48362,
+      "url": "https://www.youtube.com/shorts/0OIeDrSR0oQ",
+      "age_days": 610,
+      "likes": 241
+     },
+     {
+      "title": "MUSICOZY Sleep Headphones Bluetooth 5.2 Headband",
+      "views": 28727,
+      "url": "https://www.youtube.com/shorts/Frr2RWBx_h4",
+      "age_days": 854,
+      "likes": 164
+     }
+    ],
+    "status": "LIVE",
+    "via": "pagina+api",
+    "comparable": true,
+    "_measured_ts": 1797645087.4813592,
+    "_measured_at": "2026-12-19 01:51 UTC"
+   },
+   "youtube_status": "LIVE",
    "trends_status": "LIVE",
-   "market": null,
-   "measured_at": "",
+   "market": {
+    "score": 78,
+    "video_score": 64,
+    "trend_score": 100,
+    "buy_score": 77,
+    "crowding": "baja",
+    "partial": false,
+    "reasons": [
+     "Shorts: los 10 más vistos tienen una mediana de 24K vistas (el mayor, 3.4M)",
+     "Competencia baja: casi nadie pasa el millón de vistas todavía",
+     "Últimos 90 días: 11 Shorts nuevos, 1 ya pasan las 10K vistas",
+     "Google (EE. UU.): sube +44% en las últimas 4 semanas vs las 12 anteriores",
+     "Amazon (EE. UU.): los 10 que más venden suman al menos 31K compras al mes · precio típico $20.99 · medido el 2026-12-19 01:34 UTC"
+    ]
+   },
+   "measured_at": "2026-12-19 01:51:27 UTC",
    "trends": {
     "momentum_pct": 43.9,
     "low_volume": false,
@@ -3901,7 +4152,7 @@
     }
    ],
    "rising_at": "2026-11-17 14:59:33 UTC",
-   "youtube_at": "2026-12-19 01:34 UTC",
+   "youtube_at": "2026-12-19 01:51 UTC",
    "demand": {
     "amazon": {
      "keyword": "sleep headphones headband",
@@ -3936,7 +4187,8 @@
      ],
      "status": "LIVE",
      "_measured_ts": 1797644075.5333712,
-     "_measured_at": "2026-12-19 01:34 UTC"
+     "_measured_at": "2026-12-19 01:34 UTC",
+     "_cached": true
     },
     "shopping": {
      "keyword": "sleep headphones headband",
@@ -3949,7 +4201,8 @@
      ],
      "status": "LIVE",
      "_measured_ts": 1797644076.0697827,
-     "_measured_at": "2026-12-19 01:34 UTC"
+     "_measured_at": "2026-12-19 01:34 UTC",
+     "_cached": true
     }
    }
   },
