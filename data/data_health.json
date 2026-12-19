@@ -1,8 +1,8 @@
 {
   "live_sources": {
     "responding": 4,
-    "live_now": 2,
-    "cached": 2,
+    "live_now": 1,
+    "cached": 3,
     "fallback": 0,
     "down": 0,
     "off": 4,
@@ -21,9 +21,9 @@
       {
         "id": "youtube",
         "label": "YouTube Shorts",
-        "state": "viva",
-        "live": 1,
-        "cached": 14,
+        "state": "cache",
+        "live": 0,
+        "cached": 15,
         "fallback": 0,
         "failed": 0,
         "reason": null
@@ -89,7 +89,7 @@
     ]
   },
   "mode": "LIVE",
-  "generated_at": "2026-12-19 01:51:38 UTC",
+  "generated_at": "2026-12-19 01:57:33 UTC",
   "sources": {
     "trends": {
       "LIVE": 0,

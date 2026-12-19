@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19 01:51:38 UTC",
+ "updated_at": "2026-12-19 01:57:33 UTC",
  "ideas": {
   "cat-water-fountain": {
    "youtube": {
@@ -3041,25 +3041,27 @@
     "status": "LIVE",
     "via": "pagina",
     "_measured_ts": 1797643203.450922,
-    "_measured_at": "2026-12-19 01:20 UTC"
+    "_measured_at": "2026-12-19 01:20 UTC",
+    "_cached": true
    },
    "youtube_status": "LIVE",
    "trends_status": "LIVE",
    "market": {
-    "score": 69,
+    "score": 73,
     "video_score": 49,
     "trend_score": 100,
-    "buy_score": null,
+    "buy_score": 87,
     "crowding": "baja",
     "partial": false,
     "reasons": [
      "Shorts: los 10 más vistos tienen una mediana de 6K vistas (el mayor, 205K)",
      "Competencia baja: casi nadie pasa el millón de vistas todavía",
      "Últimos 90 días: 31 Shorts nuevos, 0 ya pasan las 10K vistas",
-     "Google (EE. UU.): sube +104% en las últimas 4 semanas vs las 12 anteriores"
+     "Google (EE. UU.): sube +104% en las últimas 4 semanas vs las 12 anteriores",
+     "Amazon (EE. UU.): los 10 que más venden suman al menos 77K compras al mes · precio típico $59.90"
     ]
    },
-   "measured_at": "2026-12-19 01:20:04 UTC",
+   "measured_at": "2026-12-19 01:57:27 UTC",
    "trends": {
     "momentum_pct": 104.4,
     "low_volume": false,
@@ -3124,6 +3126,41 @@
    "rising_at": "2026-12-18 02:53:45 UTC",
    "youtube_at": "2026-12-19 01:20 UTC",
    "demand": {
+    "amazon": {
+     "keyword": "heated eye massager",
+     "listings": 48,
+     "matched": 43,
+     "low_sample": false,
+     "units_month_top10": 77000,
+     "sellers_1k": 19,
+     "median_price": 59.9,
+     "top": [
+      {
+       "asin": "B07SM61FCT",
+       "title": "RENPHO Eyeris 1 Eye Massager with Heat, Heated Eye Mask, Gifts for Women",
+       "units": 40000,
+       "price": 59.99,
+       "url": "https://www.amazon.com/dp/B07SM61FCT"
+      },
+      {
+       "asin": "B0C7KCQFBY",
+       "title": "RENPHO Eyeris 3 Eye Massager with Heat and Cooling, Massaging Eye Mask",
+       "units": 10000,
+       "price": 59.99,
+       "url": "https://www.amazon.com/dp/B0C7KCQFBY"
+      },
+      {
+       "asin": "B0DD1K3HD6",
+       "title": "Therabody SmartGoggles 2nd Gen | Heated Eye & Temple Massager",
+       "units": 6000,
+       "price": 159.99,
+       "url": "https://www.amazon.com/dp/B0DD1K3HD6"
+      }
+     ],
+     "status": "LIVE",
+     "_measured_ts": 1797645447.6906557,
+     "_measured_at": "2026-12-19 01:57 UTC"
+    },
     "shopping": {
      "keyword": "heated eye massager",
      "suggestions": 2,
@@ -3133,7 +3170,8 @@
      ],
      "status": "LIVE",
      "_measured_ts": 1797643204.024957,
-     "_measured_at": "2026-12-19 01:20 UTC"
+     "_measured_at": "2026-12-19 01:20 UTC",
+     "_cached": true
     }
    }
   },
@@ -3183,25 +3221,27 @@
     "status": "LIVE",
     "via": "pagina",
     "_measured_ts": 1797643207.577667,
-    "_measured_at": "2026-12-19 01:20 UTC"
+    "_measured_at": "2026-12-19 01:20 UTC",
+    "_cached": true
    },
    "youtube_status": "LIVE",
    "trends_status": "LIVE",
    "market": {
-    "score": 95,
+    "score": 92,
     "video_score": 100,
     "trend_score": 100,
-    "buy_score": null,
+    "buy_score": 86,
     "crowding": "media",
     "partial": false,
     "reasons": [
      "Shorts: los 10 más vistos tienen una mediana de 670K vistas (el mayor, 4.8M)",
      "Competencia media: 3 Shorts pasan el millón de vistas",
      "Últimos 90 días: 24 Shorts nuevos, 5 ya pasan las 10K vistas",
-     "Google (EE. UU.): sube +55% en las últimas 4 semanas vs las 12 anteriores"
+     "Google (EE. UU.): sube +55% en las últimas 4 semanas vs las 12 anteriores",
+     "Amazon (EE. UU.): los 10 que más venden suman al menos 67K compras al mes · precio típico $45.49"
     ]
    },
-   "measured_at": "2026-12-19 01:20:08 UTC",
+   "measured_at": "2026-12-19 01:57:30 UTC",
    "trends": {
     "momentum_pct": 55.1,
     "low_volume": false,
@@ -3241,6 +3281,41 @@
    "rising_at": "2026-11-22 13:41:46 UTC",
    "youtube_at": "2026-12-19 01:20 UTC",
    "demand": {
+    "amazon": {
+     "keyword": "mini massage gun",
+     "listings": 48,
+     "matched": 32,
+     "low_sample": false,
+     "units_month_top10": 67000,
+     "sellers_1k": 20,
+     "median_price": 45.49,
+     "top": [
+      {
+       "asin": "B0D1NZGMXS",
+       "title": "Massage Gun Deep Tissue Mini Muscle Massager for Pain Relief, Blue",
+       "units": 20000,
+       "price": 25.99,
+       "url": "https://www.amazon.com/dp/B0D1NZGMXS"
+      },
+      {
+       "asin": "B0D7CLCJKW",
+       "title": "RENPHO Mini Thermal Massage Gun with Heat, Christmas Gift, FSA Eligible HSA",
+       "units": 10000,
+       "price": 49.97,
+       "url": "https://www.amazon.com/dp/B0D7CLCJKW"
+      },
+      {
+       "asin": "B0DV7JN7ZD",
+       "title": "Theragun Therabody Mini 3rd Gen Massage Gun | Travel Essential, Black",
+       "units": 10000,
+       "price": 159.99,
+       "url": "https://www.amazon.com/dp/B0DV7JN7ZD"
+      }
+     ],
+     "status": "LIVE",
+     "_measured_ts": 1797645450.8529637,
+     "_measured_at": "2026-12-19 01:57 UTC"
+    },
     "shopping": {
      "keyword": "mini massage gun",
      "suggestions": 10,
@@ -3256,7 +3331,8 @@
      ],
      "status": "LIVE",
      "_measured_ts": 1797643208.1448138,
-     "_measured_at": "2026-12-19 01:20 UTC"
+     "_measured_at": "2026-12-19 01:20 UTC",
+     "_cached": true
     }
    }
   },
@@ -3306,7 +3382,8 @@
     "status": "LIVE",
     "via": "pagina",
     "_measured_ts": 1797643211.9664078,
-    "_measured_at": "2026-12-19 01:20 UTC"
+    "_measured_at": "2026-12-19 01:20 UTC",
+    "_cached": true
    },
    "youtube_status": "LIVE",
    "trends_status": "LIVE",
@@ -3314,17 +3391,18 @@
     "score": 79,
     "video_score": 73,
     "trend_score": 100,
-    "buy_score": null,
+    "buy_score": 86,
     "crowding": "media",
     "partial": false,
     "reasons": [
      "Shorts: los 10 más vistos tienen una mediana de 52K vistas (el mayor, 3M)",
      "Competencia media: 2 Shorts pasan el millón de vistas",
      "Últimos 90 días: 22 Shorts nuevos, 2 ya pasan las 10K vistas",
-     "Google (EE. UU.): sube +45% en las últimas 4 semanas vs las 12 anteriores"
+     "Google (EE. UU.): sube +45% en las últimas 4 semanas vs las 12 anteriores",
+     "Amazon (EE. UU.): los 10 que más venden suman al menos 72K compras al mes · precio típico $13.74"
     ]
    },
-   "measured_at": "2026-12-19 01:20:12 UTC",
+   "measured_at": "2026-12-19 01:57:33 UTC",
    "trends": {
     "momentum_pct": 44.6,
     "low_volume": false,
@@ -3364,6 +3442,41 @@
    "rising_at": "2026-11-30 04:41:51 UTC",
    "youtube_at": "2026-12-19 01:20 UTC",
    "demand": {
+    "amazon": {
+     "keyword": "car seat gap filler",
+     "listings": 48,
+     "matched": 46,
+     "low_sample": false,
+     "units_month_top10": 72000,
+     "sellers_1k": 17,
+     "median_price": 13.74,
+     "top": [
+      {
+       "asin": "B00BYH6C1E",
+       "title": "Drop Stop – 2 Original Car Seat Gap Fillers (Shark Tank) + Dash Pad & Light",
+       "units": 30000,
+       "price": 24.99,
+       "url": "https://www.amazon.com/dp/B00BYH6C1E"
+      },
+      {
+       "asin": "B0CBJTXH64",
+       "title": "Car Seat Gap Filler Organizer 2Pack Soft Foam 3IN1 Multifunctional",
+       "units": 10000,
+       "price": 19.68,
+       "url": "https://www.amazon.com/dp/B0CBJTXH64"
+      },
+      {
+       "asin": "B0HTTWPT75",
+       "title": "Car Seat Gap Filler 2 Pack, Universal Fit PU Leather Car Seat Gap Plug to Fill The Gap Between Seat and Console, Car Seat Crevice Blocker St",
+       "units": 8000,
+       "price": 6.99,
+       "url": "https://www.amazon.com/dp/B0HTTWPT75"
+      }
+     ],
+     "status": "LIVE",
+     "_measured_ts": 1797645453.7675817,
+     "_measured_at": "2026-12-19 01:57 UTC"
+    },
     "shopping": {
      "keyword": "car seat gap filler",
      "suggestions": 10,
@@ -3379,7 +3492,8 @@
      ],
      "status": "LIVE",
      "_measured_ts": 1797643212.533749,
-     "_measured_at": "2026-12-19 01:20 UTC"
+     "_measured_at": "2026-12-19 01:20 UTC",
+     "_cached": true
     }
    }
   },
@@ -3429,7 +3543,8 @@
     "status": "LIVE",
     "via": "pagina",
     "_measured_ts": 1797643257.9464197,
-    "_measured_at": "2026-12-19 01:20 UTC"
+    "_measured_at": "2026-12-19 01:20 UTC",
+    "_cached": true
    },
    "youtube_status": "LIVE",
    "trends_status": "LIVE",
@@ -3445,10 +3560,10 @@
      "Competencia alta: 5 Shorts pasan el millón de vistas",
      "Últimos 90 días: 18 Shorts nuevos, 6 ya pasan las 10K vistas",
      "Google (EE. UU.): estable +2% en las últimas 4 semanas vs las 12 anteriores",
-     "Amazon (EE. UU.): los 10 que más venden suman al menos 20K compras al mes · precio típico $99.00"
+     "Amazon (EE. UU.): los 10 que más venden suman al menos 20K compras al mes · precio típico $99.00 · medido el 2026-12-19 01:21 UTC"
     ]
    },
-   "measured_at": "2026-12-19 01:21:08 UTC",
+   "measured_at": "2026-12-19 01:57:33 UTC",
    "trends": {
     "momentum_pct": 2.2,
     "low_volume": false,
@@ -3483,7 +3598,7 @@
     19,
     19
    ],
-   "trends_at": "2026-12-19 01:21:00 UTC",
+   "trends_at": "2026-12-19 01:21 UTC",
    "rising": [
     {
      "query": "allstate car insurance quote",
@@ -3546,7 +3661,8 @@
      ],
      "status": "LIVE",
      "_measured_ts": 1797643267.298718,
-     "_measured_at": "2026-12-19 01:21 UTC"
+     "_measured_at": "2026-12-19 01:21 UTC",
+     "_cached": true
     },
     "shopping": {
      "keyword": "cordless car vacuum",
@@ -3563,7 +3679,8 @@
      ],
      "status": "LIVE",
      "_measured_ts": 1797643268.1773252,
-     "_measured_at": "2026-12-19 01:21 UTC"
+     "_measured_at": "2026-12-19 01:21 UTC",
+     "_cached": true
     }
    }
   },
@@ -3613,7 +3730,8 @@
     "status": "LIVE",
     "via": "pagina",
     "_measured_ts": 1797643271.1054685,
-    "_measured_at": "2026-12-19 01:21 UTC"
+    "_measured_at": "2026-12-19 01:21 UTC",
+    "_cached": true
    },
    "youtube_status": "LIVE",
    "trends_status": "LIVE",
@@ -3629,10 +3747,10 @@
      "Competencia media: 2 Shorts pasan el millón de vistas",
      "Últimos 90 días: 18 Shorts nuevos, 0 ya pasan las 10K vistas",
      "Google (EE. UU.): estable -6% en las últimas 4 semanas vs las 12 anteriores",
-     "Amazon (EE. UU.): los 10 que más venden suman al menos 73K compras al mes · precio típico $19.19"
+     "Amazon (EE. UU.): los 10 que más venden suman al menos 73K compras al mes · precio típico $19.19 · medido el 2026-12-19 01:21 UTC"
     ]
    },
-   "measured_at": "2026-12-19 01:21:18 UTC",
+   "measured_at": "2026-12-19 01:57:33 UTC",
    "trends": {
     "momentum_pct": -6.5,
     "low_volume": false,
@@ -3667,7 +3785,7 @@
     20,
     20
    ],
-   "trends_at": "2026-12-19 01:21:12 UTC",
+   "trends_at": "2026-12-19 01:21 UTC",
    "rising": [
     {
      "query": "phone mount in car",
@@ -3718,7 +3836,8 @@
      ],
      "status": "LIVE",
      "_measured_ts": 1797643278.4058542,
-     "_measured_at": "2026-12-19 01:21 UTC"
+     "_measured_at": "2026-12-19 01:21 UTC",
+     "_cached": true
     },
     "shopping": {
      "keyword": "magnetic phone car mount",
@@ -3730,7 +3849,8 @@
      ],
      "status": "LIVE",
      "_measured_ts": 1797643278.991264,
-     "_measured_at": "2026-12-19 01:21 UTC"
+     "_measured_at": "2026-12-19 01:21 UTC",
+     "_cached": true
     }
    }
   },
@@ -4767,7 +4887,8 @@
     "status": "LIVE",
     "via": "pagina",
     "_measured_ts": 1797643282.76472,
-    "_measured_at": "2026-12-19 01:21 UTC"
+    "_measured_at": "2026-12-19 01:21 UTC",
+    "_cached": true
    },
    "youtube_status": "LIVE",
    "trends": {
@@ -4805,7 +4926,7 @@
     19
    ],
    "trends_status": "LIVE",
-   "trends_at": "2026-12-19 01:21:24 UTC",
+   "trends_at": "2026-12-19 01:21 UTC",
    "rising": [
     {
      "query": "led lantern",
@@ -4845,10 +4966,10 @@
      "Competencia baja: casi nadie pasa el millón de vistas todavía",
      "Últimos 90 días: 20 Shorts nuevos, 4 ya pasan las 10K vistas",
      "Google (EE. UU.): sube +16% en las últimas 4 semanas vs las 12 anteriores",
-     "Amazon (EE. UU.): los 10 que más venden suman al menos 4K compras al mes"
+     "Amazon (EE. UU.): los 10 que más venden suman al menos 4K compras al mes · medido el 2026-12-19 01:21 UTC"
     ]
    },
-   "measured_at": "2026-12-19 01:21:28 UTC",
+   "measured_at": "2026-12-19 01:57:33 UTC",
    "youtube_at": "2026-12-19 01:21 UTC",
    "demand": {
     "amazon": {
@@ -4884,7 +5005,8 @@
      ],
      "status": "LIVE",
      "_measured_ts": 1797643287.6207387,
-     "_measured_at": "2026-12-19 01:21 UTC"
+     "_measured_at": "2026-12-19 01:21 UTC",
+     "_cached": true
     },
     "shopping": {
      "keyword": "rechargeable camping lantern",
@@ -4896,7 +5018,8 @@
      ],
      "status": "LIVE",
      "_measured_ts": 1797643288.2099495,
-     "_measured_at": "2026-12-19 01:21 UTC"
+     "_measured_at": "2026-12-19 01:21 UTC",
+     "_cached": true
     }
    }
   },

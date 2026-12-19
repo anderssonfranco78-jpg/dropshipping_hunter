@@ -34,6 +34,41 @@
   "_measured_ts": 1797642622.5570314,
   "_measured_at": "2026-12-19 01:10 UTC"
  },
+ "amazon|car seat gap filler": {
+  "keyword": "car seat gap filler",
+  "listings": 48,
+  "matched": 46,
+  "low_sample": false,
+  "units_month_top10": 72000,
+  "sellers_1k": 17,
+  "median_price": 13.74,
+  "top": [
+   {
+    "asin": "B00BYH6C1E",
+    "title": "Drop Stop – 2 Original Car Seat Gap Fillers (Shark Tank) + Dash Pad & Light",
+    "units": 30000,
+    "price": 24.99,
+    "url": "https://www.amazon.com/dp/B00BYH6C1E"
+   },
+   {
+    "asin": "B0CBJTXH64",
+    "title": "Car Seat Gap Filler Organizer 2Pack Soft Foam 3IN1 Multifunctional",
+    "units": 10000,
+    "price": 19.68,
+    "url": "https://www.amazon.com/dp/B0CBJTXH64"
+   },
+   {
+    "asin": "B0HTTWPT75",
+    "title": "Car Seat Gap Filler 2 Pack, Universal Fit PU Leather Car Seat Gap Plug to Fill The Gap Between Seat and Console, Car Seat Crevice Blocker St",
+    "units": 8000,
+    "price": 6.99,
+    "url": "https://www.amazon.com/dp/B0HTTWPT75"
+   }
+  ],
+  "status": "LIVE",
+  "_measured_ts": 1797645453.7675817,
+  "_measured_at": "2026-12-19 01:57 UTC"
+ },
  "amazon|cat water fountain": {
   "keyword": "cat water fountain",
   "listings": 48,
@@ -279,6 +314,41 @@
   "_measured_ts": 1797645098.7509837,
   "_measured_at": "2026-12-19 01:51 UTC"
  },
+ "amazon|heated eye massager": {
+  "keyword": "heated eye massager",
+  "listings": 48,
+  "matched": 43,
+  "low_sample": false,
+  "units_month_top10": 77000,
+  "sellers_1k": 19,
+  "median_price": 59.9,
+  "top": [
+   {
+    "asin": "B07SM61FCT",
+    "title": "RENPHO Eyeris 1 Eye Massager with Heat, Heated Eye Mask, Gifts for Women",
+    "units": 40000,
+    "price": 59.99,
+    "url": "https://www.amazon.com/dp/B07SM61FCT"
+   },
+   {
+    "asin": "B0C7KCQFBY",
+    "title": "RENPHO Eyeris 3 Eye Massager with Heat and Cooling, Massaging Eye Mask",
+    "units": 10000,
+    "price": 59.99,
+    "url": "https://www.amazon.com/dp/B0C7KCQFBY"
+   },
+   {
+    "asin": "B0DD1K3HD6",
+    "title": "Therabody SmartGoggles 2nd Gen | Heated Eye & Temple Massager",
+    "units": 6000,
+    "price": 159.99,
+    "url": "https://www.amazon.com/dp/B0DD1K3HD6"
+   }
+  ],
+  "status": "LIVE",
+  "_measured_ts": 1797645447.6906557,
+  "_measured_at": "2026-12-19 01:57 UTC"
+ },
  "amazon|lcd writing tablet kids": {
   "keyword": "lcd writing tablet kids",
   "listings": 48,
@@ -404,6 +474,41 @@
   "status": "LIVE",
   "_measured_ts": 1797642644.9967794,
   "_measured_at": "2026-12-19 01:10 UTC"
+ },
+ "amazon|mini massage gun": {
+  "keyword": "mini massage gun",
+  "listings": 48,
+  "matched": 32,
+  "low_sample": false,
+  "units_month_top10": 67000,
+  "sellers_1k": 20,
+  "median_price": 45.49,
+  "top": [
+   {
+    "asin": "B0D1NZGMXS",
+    "title": "Massage Gun Deep Tissue Mini Muscle Massager for Pain Relief, Blue",
+    "units": 20000,
+    "price": 25.99,
+    "url": "https://www.amazon.com/dp/B0D1NZGMXS"
+   },
+   {
+    "asin": "B0D7CLCJKW",
+    "title": "RENPHO Mini Thermal Massage Gun with Heat, Christmas Gift, FSA Eligible HSA",
+    "units": 10000,
+    "price": 49.97,
+    "url": "https://www.amazon.com/dp/B0D7CLCJKW"
+   },
+   {
+    "asin": "B0DV7JN7ZD",
+    "title": "Theragun Therabody Mini 3rd Gen Massage Gun | Travel Essential, Black",
+    "units": 10000,
+    "price": 159.99,
+    "url": "https://www.amazon.com/dp/B0DV7JN7ZD"
+   }
+  ],
+  "status": "LIVE",
+  "_measured_ts": 1797645450.8529637,
+  "_measured_at": "2026-12-19 01:57 UTC"
  },
  "amazon|neck stretcher cervical traction": {
   "keyword": "neck stretcher cervical traction",
