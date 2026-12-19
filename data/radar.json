@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19 01:23:12 UTC",
+ "updated_at": "2026-12-19 01:25:23 UTC",
  "ideas": {
   "cat-water-fountain": {
    "youtube": {
@@ -354,40 +354,51 @@
    "youtube": {
     "keyword": "dog lick mat",
     "shorts_found": 32,
-    "median_views_top10": 30000,
-    "max_views": 20000000,
+    "median_views_top10": 12500,
+    "max_views": 1300000,
     "over_100k": 2,
     "over_1m": 1,
+    "recent_90d": 25,
+    "recent_over_10k": 1,
+    "likes_per_100_views": null,
     "top": [
      {
-      "title": "Enrichment Mat ASMR 🤍🎧 #ragdollcat #asmr #asmrsounds #catfeeding #catfood #enrichment #cats",
-      "views": 20000000,
-      "url": "https://www.youtube.com/shorts/isbwu_PjG7g"
+      "title": "Cat Lickmat Enrichment #catasmr #catenrichment",
+      "views": 1300000,
+      "url": "https://www.youtube.com/shorts/gjOMcoYGlkc",
+      "age_days": 365
      },
      {
       "title": "*ASMR* PUPPY LICK MAT! #asmr #restock #dog #petproducts #amazonstorefront",
-      "views": 445000,
-      "url": "https://www.youtube.com/shorts/MYuszDwVx7A"
+      "views": 446000,
+      "url": "https://www.youtube.com/shorts/MYuszDwVx7A",
+      "age_days": 730
      },
      {
-      "title": "Slow Feeder + Lick Mat: The Secret to a Calm, Happy pet #slowfeeder #catlick #bestpetsupplies #cat",
-      "views": 61000,
-      "url": "https://www.youtube.com/shorts/yiBwNShMNRQ"
+      "title": "POV: you found the perfect dog dad gift 🎁🐶 #shorts",
+      "views": 33000,
+      "url": "https://www.youtube.com/shorts/41M7d9xxPw4",
+      "age_days": 1
      },
      {
-      "title": "Lick Mats For Your Dog",
-      "views": 44000,
-      "url": "https://www.youtube.com/shorts/Gb8mqM4Tjxc"
+      "title": "Perfect lick mat for any dog! #shorts #dachshund #lickmat #enrichment #dogenrichment #dogs",
+      "views": 19000,
+      "url": "https://www.youtube.com/shorts/MBO-h6SpZtM",
+      "age_days": 1095
      },
      {
-      "title": "How to use a Lickmat (the right way)",
-      "views": 34000,
-      "url": "https://www.youtube.com/shorts/1rm4J3cMB_I"
+      "title": "Enrichment lick mat for dogs #shorts",
+      "views": 14000,
+      "url": "https://www.youtube.com/shorts/dpSc2MAdaFk",
+      "age_days": 1095
      }
     ],
-    "status": "LIVE"
+    "status": "LIVE",
+    "via": "pagina",
+    "_measured_ts": 1797643510.07014,
+    "_measured_at": "2026-12-19 01:25 UTC"
    },
-   "youtube_status": "NO_LIVE_DATA",
+   "youtube_status": "LIVE",
    "trends": {
     "momentum_pct": -6.5,
     "low_volume": false,
@@ -424,17 +435,20 @@
    ],
    "trends_status": "LIVE",
    "market": {
-    "score": 65,
-    "video_score": null,
+    "score": 60,
+    "video_score": 57,
     "trend_score": 65,
-    "crowding": null,
-    "partial": true,
+    "buy_score": null,
+    "crowding": "baja",
+    "partial": false,
     "reasons": [
-     "Shorts: sin datos en vivo en esta corrida",
+     "Shorts: los 10 más vistos tienen una mediana de 12K vistas (el mayor, 1.3M)",
+     "Competencia baja: casi nadie pasa el millón de vistas todavía",
+     "Últimos 90 días: 25 Shorts nuevos, 1 ya pasan las 10K vistas",
      "Google (EE. UU.): estable -6% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-12-18 21:22:04 UTC",
+   "measured_at": "2026-12-19 01:25:10 UTC",
    "trends_at": "2026-12-17 11:59 UTC",
    "rising": [
     {
@@ -450,46 +464,77 @@
      "growth": "+50%"
     }
    ],
-   "rising_at": "2026-12-17 11:59:28 UTC"
+   "rising_at": "2026-12-17 11:59:28 UTC",
+   "youtube_at": "2026-12-19 01:25 UTC",
+   "demand": {
+    "shopping": {
+     "keyword": "dog lick mat",
+     "suggestions": 9,
+     "phrases": [
+      "dog lick mat",
+      "dog lick mat nearby",
+      "dog lick mat spreads",
+      "dog lick mat ideas",
+      "dog lick mat ideas frozen",
+      "dog lick mat with suction cups",
+      "dog lick mat kmart",
+      "small dog lick mat"
+     ],
+     "status": "LIVE",
+     "_measured_ts": 1797643510.6021235,
+     "_measured_at": "2026-12-19 01:25 UTC"
+    }
+   }
   },
   "laser-cat-toy": {
    "youtube": {
     "keyword": "automatic laser cat toy",
-    "shorts_found": 29,
-    "median_views_top10": 170000,
+    "shorts_found": 32,
+    "median_views_top10": 150500,
     "max_views": 22000000,
-    "over_100k": 6,
+    "over_100k": 5,
     "over_1m": 2,
+    "recent_90d": 30,
+    "recent_over_10k": 14,
+    "likes_per_100_views": null,
     "top": [
      {
       "title": "The best cat toy | interactive cat laser toy 😹🐭",
       "views": 22000000,
-      "url": "https://www.youtube.com/shorts/HDtMFiuLKmY"
-     },
-     {
-      "title": "The best cat toy | interactive cat laser toy 😹🐭",
-      "views": 4400000,
-      "url": "https://www.youtube.com/shorts/0_EF_HP5HTU"
+      "url": "https://www.youtube.com/shorts/HDtMFiuLKmY",
+      "age_days": 21
      },
      {
       "title": "Comment \"CAT\" for more info 🐱👇#cattoy #catmom #indoorcat #catorange #usa",
-      "views": 967000,
-      "url": "https://www.youtube.com/shorts/3daYakI01CI"
+      "views": 1000000,
+      "url": "https://www.youtube.com/shorts/3daYakI01CI",
+      "age_days": 28
      },
      {
       "title": "Comment \"ADD\" for the ultimate indoor cat laser toy! #Shorts #Cats #Pets #Gadgets",
-      "views": 757000,
-      "url": "https://www.youtube.com/shorts/j4p9Icsn18Y"
+      "views": 892000,
+      "url": "https://www.youtube.com/shorts/j4p9Icsn18Y",
+      "age_days": 21
+     },
+     {
+      "title": "Link in bio 😹🐭 interactive cat toy, cat projector, cat laser toy, indoor cat toys, toys for bor",
+      "views": 472000,
+      "url": "https://www.youtube.com/shorts/oSbq5JAxALM",
+      "age_days": 6
      },
      {
       "title": "The best cat toy | interactive cat laser toy 😹🐭",
-      "views": 215000,
-      "url": "https://www.youtube.com/shorts/JYYnj8VQJLQ"
+      "views": 232000,
+      "url": "https://www.youtube.com/shorts/JYYnj8VQJLQ",
+      "age_days": 21
      }
     ],
-    "status": "LIVE"
+    "status": "LIVE",
+    "via": "pagina",
+    "_measured_ts": 1797643514.6782222,
+    "_measured_at": "2026-12-19 01:25 UTC"
    },
-   "youtube_status": "NO_LIVE_DATA",
+   "youtube_status": "LIVE",
    "trends": {
     "momentum_pct": 74.4,
     "low_volume": false,
@@ -526,17 +571,20 @@
    ],
    "trends_status": "LIVE",
    "market": {
-    "score": 100,
-    "video_score": null,
+    "score": 85,
+    "video_score": 84,
     "trend_score": 100,
-    "crowding": null,
-    "partial": true,
+    "buy_score": null,
+    "crowding": "media",
+    "partial": false,
     "reasons": [
-     "Shorts: sin datos en vivo en esta corrida",
+     "Shorts: los 10 más vistos tienen una mediana de 150K vistas (el mayor, 22M)",
+     "Competencia media: 2 Shorts pasan el millón de vistas",
+     "Últimos 90 días: 30 Shorts nuevos, 14 ya pasan las 10K vistas",
      "Google (EE. UU.): sube +74% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-12-18 21:22:07 UTC",
+   "measured_at": "2026-12-19 01:25:15 UTC",
    "trends_at": "2026-12-17 11:59 UTC",
    "rising": [
     {
@@ -564,105 +612,130 @@
      "growth": "+160%"
     }
    ],
-   "rising_at": "2026-12-17 11:59:36 UTC"
+   "rising_at": "2026-12-17 11:59:36 UTC",
+   "youtube_at": "2026-12-19 01:25 UTC",
+   "demand": {
+    "shopping": {
+     "keyword": "automatic laser cat toy",
+     "suggestions": 3,
+     "phrases": [
+      "automatic laser cat toy",
+      "automatic laser cat toy with timer",
+      "auto laser cat toy"
+     ],
+     "status": "LIVE",
+     "_measured_ts": 1797643515.2083948,
+     "_measured_at": "2026-12-19 01:25 UTC"
+    }
+   }
   },
   "pet-hair-roller": {
    "youtube": {
     "keyword": "pet hair remover roller",
-    "shorts_found": 36,
-    "median_views_top10": 115500,
-    "max_views": 389000000,
-    "over_100k": 5,
-    "over_1m": 1,
+    "shorts_found": 32,
+    "median_views_top10": 276000,
+    "max_views": 752000,
+    "over_100k": 7,
+    "over_1m": 0,
+    "recent_90d": 24,
+    "recent_over_10k": 3,
+    "likes_per_100_views": null,
     "top": [
      {
-      "title": "This is the best and fastest way to remove pet hair! I use this everywhere #cleaning #petbrush #cat",
-      "views": 389000000,
-      "url": "https://www.youtube.com/shorts/sdNKcmKzcko"
+      "title": "Pet Hair Remover for Clothes🐈shasha hair dress la iruntha ithulathan remove pannuven #cat #shorts",
+      "views": 752000,
+      "url": "https://www.youtube.com/shorts/6Yvbksv0fa8",
+      "age_days": 365
      },
      {
-      "title": "🐾 Tired of pet hair everywhere? Meet the ultimate pet hair removal brush!",
-      "views": 370000,
-      "url": "https://www.youtube.com/shorts/4_Lne4sQ2Q8"
+      "title": "ShaSha unnalathan itha vangiruken!Pet hair remover lint roller for clothes furniture sofa #shorts",
+      "views": 368000,
+      "url": "https://www.youtube.com/shorts/fXNOkCJU4uI",
+      "age_days": 120
+     },
+     {
+      "title": "Use This Roller Instead of Lint Roller!",
+      "views": 339000,
+      "url": "https://www.youtube.com/shorts/nE3JrIYTwpc",
+      "age_days": 1095
      },
      {
       "title": "IKEA Lint Roller #ikea #cleanreview",
-      "views": 325000,
-      "url": "https://www.youtube.com/shorts/LvVW2dKQ1XQ"
+      "views": 334000,
+      "url": "https://www.youtube.com/shorts/LvVW2dKQ1XQ",
+      "age_days": 730
      },
      {
       "title": "Testing The Best Pet Pet Hair Remover! Does It Work?",
-      "views": 289000,
-      "url": "https://www.youtube.com/shorts/d_nn2-z_6ls"
-     },
-     {
-      "title": "Testing the world’s most popular fur removing product! #bestpetsupplies #amazonfinds",
-      "views": 188000,
-      "url": "https://www.youtube.com/shorts/7nCh3gGMlcg"
+      "views": 290000,
+      "url": "https://www.youtube.com/shorts/d_nn2-z_6ls",
+      "age_days": 1095
      }
     ],
-    "status": "LIVE"
+    "status": "LIVE",
+    "via": "pagina",
+    "_measured_ts": 1797643488.0590265,
+    "_measured_at": "2026-12-19 01:24 UTC"
    },
-   "youtube_status": "NO_LIVE_DATA",
+   "youtube_status": "LIVE",
    "trends": {
-    "momentum_pct": 6.2,
+    "momentum_pct": 8.1,
     "low_volume": false,
     "peak_ratio": 0.14,
-    "mean_recent": 14.2
+    "mean_recent": 14.5
    },
    "trends_series": [
     54,
-    49,
-    24,
+    48,
+    25,
     20,
+    15,
+    16,
+    13,
+    12,
+    15,
+    14,
+    12,
     17,
-    16,
-    13,
-    13,
-    15,
-    14,
-    11,
-    16,
     14,
     12,
     14,
     13,
-    14,
-    15,
     13,
+    14,
     13,
     12,
+    13,
     14,
     14,
     16,
-    14,
+    15,
     13
    ],
    "trends_status": "LIVE",
    "market": {
-    "score": 65,
-    "video_score": null,
+    "score": 81,
+    "video_score": 91,
     "trend_score": 65,
-    "crowding": null,
-    "partial": true,
+    "buy_score": null,
+    "crowding": "baja",
+    "partial": false,
     "reasons": [
-     "Shorts: sin datos en vivo en esta corrida",
-     "Google (EE. UU.): estable +6% en las últimas 4 semanas vs las 12 anteriores"
+     "Shorts: los 10 más vistos tienen una mediana de 276K vistas (el mayor, 752K)",
+     "Competencia baja: casi nadie pasa el millón de vistas todavía",
+     "Últimos 90 días: 24 Shorts nuevos, 3 ya pasan las 10K vistas",
+     "Google (EE. UU.): estable +8% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-12-18 16:59:55 UTC",
-   "trends_at": "2026-12-15 22:04 UTC",
+   "measured_at": "2026-12-19 01:24:55 UTC",
+   "trends_at": "2026-12-19 01:24:50 UTC",
    "rising": [
     {
+     "query": "pure path pet hair remover reviews",
+     "growth": "Breakout"
+    },
+    {
      "query": "odoban pet oxy stain remover",
-     "growth": "Breakout"
-    },
-    {
-     "query": "nair body cream hair remover",
-     "growth": "Breakout"
-    },
-    {
-     "query": "fur-zoff pet hair remover",
      "growth": "Breakout"
     },
     {
@@ -671,53 +744,85 @@
     },
     {
      "query": "pure path pet hair remover",
-     "growth": "+500%"
+     "growth": "+550%"
     },
     {
      "query": "chomchom roller pet hair remover",
      "growth": "+250%"
+    },
+    {
+     "query": "chomchom pet hair remover",
+     "growth": "+200%"
     }
    ],
-   "rising_at": "2026-12-15 22:04:23 UTC"
+   "rising_at": "2026-12-19 01:24:51 UTC",
+   "youtube_at": "2026-12-19 01:24 UTC",
+   "demand": {
+    "shopping": {
+     "keyword": "pet hair remover roller",
+     "suggestions": 5,
+     "phrases": [
+      "pet hair remover roller",
+      "pet hair remover roller for clothes",
+      "black+decker pet hair remover roller hmsct0001",
+      "chomchom roller pet hair remover",
+      "lint roller pet hair remover"
+     ],
+     "status": "LIVE",
+     "_measured_ts": 1797643495.6409037,
+     "_measured_at": "2026-12-19 01:24 UTC"
+    }
+   }
   },
   "spin-scrubber": {
    "youtube": {
     "keyword": "electric spin scrubber",
-    "shorts_found": 42,
-    "median_views_top10": 266500,
-    "max_views": 2400000,
-    "over_100k": 6,
+    "shorts_found": 35,
+    "median_views_top10": 304000,
+    "max_views": 2100000,
+    "over_100k": 7,
     "over_1m": 3,
+    "recent_90d": 28,
+    "recent_over_10k": 4,
+    "likes_per_100_views": null,
     "top": [
-     {
-      "title": "Checkout this cool electric floor mop 😲 #shorts",
-      "views": 2400000,
-      "url": "https://www.youtube.com/shorts/Jsn6RQ5EziQ"
-     },
      {
       "title": "Multi-Functional 5-in-1 Electric Spin Scrubber | Magic Power Cleaning Tool for Home 🧼✨",
       "views": 2100000,
-      "url": "https://www.youtube.com/shorts/1gudMQbGsv0"
+      "url": "https://www.youtube.com/shorts/1gudMQbGsv0",
+      "age_days": 365
      },
      {
       "title": "New RYOBI USB Power Scrubber 🫧",
       "views": 2100000,
-      "url": "https://www.youtube.com/shorts/es5ssAzZbnY"
+      "url": "https://www.youtube.com/shorts/es5ssAzZbnY",
+      "age_days": 1095
+     },
+     {
+      "title": "700 vs 5000 Electric Scrubber #ElectricScrubber #ScrubberMachine #SpinScrubber #Cleaning",
+      "views": 1500000,
+      "url": "https://www.youtube.com/shorts/9QCpdXe1Rmg",
+      "age_days": 90
      },
      {
       "title": "Home Cleaning Hacks | Easy Home Cleaning Tools | Agaro Spin Scrubber 🥳 #homefinds #finds #flipkart",
-      "views": 907000,
-      "url": "https://www.youtube.com/shorts/_tBx4F-4DBg"
+      "views": 927000,
+      "url": "https://www.youtube.com/shorts/_tBx4F-4DBg",
+      "age_days": 365
      },
      {
       "title": "Electric Spin Scrubber AMAZON FINDS",
-      "views": 416000,
-      "url": "https://www.youtube.com/shorts/1wNm9y-8-7A"
+      "views": 419000,
+      "url": "https://www.youtube.com/shorts/1wNm9y-8-7A",
+      "age_days": 1095
      }
     ],
-    "status": "LIVE"
+    "status": "LIVE",
+    "via": "pagina",
+    "_measured_ts": 1797643499.5068016,
+    "_measured_at": "2026-12-19 01:24 UTC"
    },
-   "youtube_status": "NO_LIVE_DATA",
+   "youtube_status": "LIVE",
    "trends": {
     "momentum_pct": -0.3,
     "low_volume": false,
@@ -725,51 +830,58 @@
     "mean_recent": 23.8
    },
    "trends_series": [
-    72,
-    69,
-    41,
-    41,
+    71,
+    68,
+    40,
+    40,
+    30,
+    30,
     34,
     28,
     31,
+    34,
+    27,
     29,
-    31,
-    34,
-    28,
-    31,
     26,
     18,
     25,
-    23,
+    21,
     24,
     26,
     22,
-    18,
+    20,
+    23,
+    25,
+    27,
     23,
     22,
-    25,
-    23,
-    24,
     23
    ],
    "trends_status": "LIVE",
    "market": {
-    "score": 65,
-    "video_score": null,
+    "score": 76,
+    "video_score": 92,
     "trend_score": 65,
-    "crowding": null,
-    "partial": true,
+    "buy_score": null,
+    "crowding": "media",
+    "partial": false,
     "reasons": [
-     "Shorts: sin datos en vivo en esta corrida",
+     "Shorts: los 10 más vistos tienen una mediana de 304K vistas (el mayor, 2.1M)",
+     "Competencia media: 3 Shorts pasan el millón de vistas",
+     "Últimos 90 días: 28 Shorts nuevos, 4 ya pasan las 10K vistas",
      "Google (EE. UU.): estable -0% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-12-18 16:59:58 UTC",
-   "trends_at": "2026-12-15 22:04 UTC",
+   "measured_at": "2026-12-19 01:25:06 UTC",
+   "trends_at": "2026-12-19 01:25:01 UTC",
    "rising": [
     {
+     "query": "hoto grip cordless spin scrubber",
+     "growth": "Breakout"
+    },
+    {
      "query": "hoto flexi cordless spin scrubber",
-     "growth": "+900%"
+     "growth": "+1,150%"
     },
     {
      "query": "hoto wand cordless spin scrubber",
@@ -777,7 +889,7 @@
     },
     {
      "query": "hoto electric spin scrubber",
-     "growth": "+100%"
+     "growth": "+110%"
     },
     {
      "query": "casabella power spin scrubber",
@@ -786,13 +898,29 @@
     {
      "query": "electric spin scrubber brush",
      "growth": "+50%"
-    },
-    {
-     "query": "cordless spin scrubber",
-     "growth": "+40%"
     }
    ],
-   "rising_at": "2026-12-15 22:04:30 UTC"
+   "rising_at": "2026-12-19 01:25:03 UTC",
+   "youtube_at": "2026-12-19 01:24 UTC",
+   "demand": {
+    "shopping": {
+     "keyword": "electric spin scrubber",
+     "suggestions": 10,
+     "phrases": [
+      "electric spin scrubber",
+      "electric spin scrubber for bathroom",
+      "electric spin scrubber cordless cleaning brush shop",
+      "electric spin scrubber amazon",
+      "electric spin scrubber nearby",
+      "electric spin scrubber cordless",
+      "electric spin scrubber near me",
+      "electric spin scrubber brush"
+     ],
+     "status": "LIVE",
+     "_measured_ts": 1797643506.1108236,
+     "_measured_at": "2026-12-19 01:25 UTC"
+    }
+   }
   },
   "magnetic-window-cleaner": {
    "youtube": {
@@ -3385,54 +3513,68 @@
   "magnetic-power-bank": {
    "youtube": {
     "keyword": "magnetic power bank",
-    "shorts_found": 39,
-    "median_views_top10": 762500,
-    "max_views": 2300000,
-    "over_100k": 11,
-    "over_1m": 4,
+    "shorts_found": 34,
+    "median_views_top10": 1400000,
+    "max_views": 2700000,
+    "over_100k": 17,
+    "over_1m": 7,
+    "recent_90d": 12,
+    "recent_over_10k": 7,
+    "likes_per_100_views": null,
     "top": [
      {
-      "title": "Anker’s MagSafe PowerBank has HOW MUCH power!? ⚡️ 5,000 mAh of pure bliss (link in description)",
-      "views": 2300000,
-      "url": "https://www.youtube.com/shorts/LlYPE7vSiRc"
+      "title": "MagGo: Why carry multiple chargers when you can smash them down into one? 🔨💥",
+      "views": 2700000,
+      "url": "https://www.youtube.com/shorts/12s5YIHQAkA",
+      "age_days": 730
      },
      {
-      "title": "Ugreen Magnetic PowerBank #bidzph #bidzphunbox #Ugreen #ugreenph #powerbank",
-      "views": 1500000,
-      "url": "https://www.youtube.com/shorts/mFlcu2-gk9E"
+      "title": "All you ever needed: Check out our NEW Anker Power Bank!",
+      "views": 2200000,
+      "url": "https://www.youtube.com/shorts/_zK3X-FsM3s",
+      "age_days": 365
      },
      {
-      "title": "Ambrane Aerosync PB 11 Wireless Powerbank Unboxing #shorts",
-      "views": 1300000,
-      "url": "https://www.youtube.com/shorts/k1oZgmGfd3Y"
+      "title": "MKBHD Reviews Anker Power Bank!  #magsafecharger #portablebattery #unboxing",
+      "views": 1900000,
+      "url": "https://www.youtube.com/shorts/5KVFZg_943w",
+      "age_days": 730
+     },
+     {
+      "title": "Charging a Phone Case Sounds Insane 😅#phonecase #powerbank #wirelesscharging #phonehacks",
+      "views": 1800000,
+      "url": "https://www.youtube.com/shorts/7eyStRkOxAk",
+      "age_days": 30
      },
      {
       "title": "The World’s Fastest and Coolest Wireless Power Bank?? ANKER Maggo 2 Pro #Anker #ad #wirelesscharger",
-      "views": 1200000,
-      "url": "https://www.youtube.com/shorts/zkara1jdi4Q"
-     },
-     {
-      "title": "Portronics Boosty 10K PowerBank with 15W Wireless Magnetic Charging #Unboxing #Shorts #Gadgets",
-      "views": 835000,
-      "url": "https://www.youtube.com/shorts/MUEd_qCx4s4"
+      "views": 1400000,
+      "url": "https://www.youtube.com/shorts/zkara1jdi4Q",
+      "age_days": 14
      }
     ],
-    "status": "LIVE"
+    "status": "LIVE",
+    "via": "pagina",
+    "_measured_ts": 1797643518.6937692,
+    "_measured_at": "2026-12-19 01:25 UTC"
    },
-   "youtube_status": "NO_LIVE_DATA",
+   "youtube_status": "LIVE",
    "trends_status": "LIVE",
    "market": {
-    "score": 100,
-    "video_score": null,
+    "score": 85,
+    "video_score": 100,
     "trend_score": 100,
-    "crowding": null,
-    "partial": true,
+    "buy_score": null,
+    "crowding": "alta",
+    "partial": false,
     "reasons": [
-     "Shorts: sin datos en vivo en esta corrida",
+     "Shorts: los 10 más vistos tienen una mediana de 1.4M vistas (el mayor, 2.7M)",
+     "Competencia alta: 7 Shorts pasan el millón de vistas",
+     "Últimos 90 días: 12 Shorts nuevos, 7 ya pasan las 10K vistas",
      "Google (EE. UU.): sube +31% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-12-18 21:22:12 UTC",
+   "measured_at": "2026-12-19 01:25:19 UTC",
    "trends": {
     "momentum_pct": 30.8,
     "low_volume": false,
@@ -3494,59 +3636,93 @@
      "growth": "+90%"
     }
    ],
-   "rising_at": "2026-12-17 17:36:01 UTC"
+   "rising_at": "2026-12-17 17:36:01 UTC",
+   "youtube_at": "2026-12-19 01:25 UTC",
+   "demand": {
+    "shopping": {
+     "keyword": "magnetic power bank",
+     "suggestions": 10,
+     "phrases": [
+      "magnetic power bank",
+      "magnetic power bank for iphone",
+      "magnetic power bank with kickstand",
+      "magnetic power bank nearby",
+      "magnetic power bank for android",
+      "magnetic power bank 20000mah",
+      "magnetic power bank charger",
+      "magnetic power bank for samsung"
+     ],
+     "status": "LIVE",
+     "_measured_ts": 1797643519.2263162,
+     "_measured_at": "2026-12-19 01:25 UTC"
+    }
+   }
   },
   "galaxy-projector": {
    "youtube": {
     "keyword": "galaxy projector",
-    "shorts_found": 34,
-    "median_views_top10": 2450000,
+    "shorts_found": 31,
+    "median_views_top10": 158500,
     "max_views": 12000000,
-    "over_100k": 12,
-    "over_1m": 7,
+    "over_100k": 6,
+    "over_1m": 3,
+    "recent_90d": 24,
+    "recent_over_10k": 6,
+    "likes_per_100_views": null,
     "top": [
      {
       "title": "Every ADHD girl need this 🥹✨🌌 #starprojector #relaxing #galaxy #cozyroom #night",
       "views": 12000000,
-      "url": "https://www.youtube.com/shorts/lviS-hwlQMc"
+      "url": "https://www.youtube.com/shorts/lviS-hwlQMc",
+      "age_days": 120
      },
      {
       "title": "Galaxy Projector 🌌✨",
-      "views": 9800000,
-      "url": "https://www.youtube.com/shorts/gYBHT0DxwFQ"
-     },
-     {
-      "title": "I bought a galaxy projector in 2026… #c#carterpcstech #galaxylamps #roomvibes",
-      "views": 6700000,
-      "url": "https://www.youtube.com/shorts/tYr7n4lmAwA"
-     },
-     {
-      "title": "Woah.. my room actually looks like outer space now?! 🌌✨ #projectorgalaxy #starprojector",
-      "views": 4800000,
-      "url": "https://www.youtube.com/shorts/UxgZUng7kFk"
+      "views": 10000000,
+      "url": "https://www.youtube.com/shorts/gYBHT0DxwFQ",
+      "age_days": 60
      },
      {
       "title": "⭐ Product Link in Comments ⭐360 Galaxy Night Light Projector⁠ #gift #shorts #viral",
       "views": 3300000,
-      "url": "https://www.youtube.com/shorts/H8vxFGcPVfI"
+      "url": "https://www.youtube.com/shorts/H8vxFGcPVfI",
+      "age_days": 1095
+     },
+     {
+      "title": "Galaxy lite home planetarium projector I and II generation for option",
+      "views": 514000,
+      "url": "https://www.youtube.com/shorts/6FzvxdM8Sns",
+      "age_days": 730
+     },
+     {
+      "title": "Wait Until You See This? #projector #lamp #shorts #trending",
+      "views": 160000,
+      "url": "https://www.youtube.com/shorts/9EfDnOYrvTI",
+      "age_days": 90
      }
     ],
-    "status": "LIVE"
+    "status": "LIVE",
+    "via": "pagina",
+    "_measured_ts": 1797643522.5654593,
+    "_measured_at": "2026-12-19 01:25 UTC"
    },
-   "youtube_status": "NO_LIVE_DATA",
+   "youtube_status": "LIVE",
    "trends_status": "LIVE",
    "market": {
-    "score": 100,
-    "video_score": null,
+    "score": 86,
+    "video_score": 85,
     "trend_score": 100,
-    "crowding": null,
-    "partial": true,
+    "buy_score": null,
+    "crowding": "media",
+    "partial": false,
     "reasons": [
-     "Shorts: sin datos en vivo en esta corrida",
+     "Shorts: los 10 más vistos tienen una mediana de 158K vistas (el mayor, 12M)",
+     "Competencia media: 3 Shorts pasan el millón de vistas",
+     "Últimos 90 días: 24 Shorts nuevos, 6 ya pasan las 10K vistas",
      "Google (EE. UU.): sube +42% en las últimas 4 semanas vs las 12 anteriores"
     ]
    },
-   "measured_at": "2026-12-18 21:22:16 UTC",
+   "measured_at": "2026-12-19 01:25:23 UTC",
    "trends": {
     "momentum_pct": 42.4,
     "low_volume": false,
@@ -3608,7 +3784,27 @@
      "growth": "Breakout"
     }
    ],
-   "rising_at": "2026-12-17 17:36:20 UTC"
+   "rising_at": "2026-12-17 17:36:20 UTC",
+   "youtube_at": "2026-12-19 01:25 UTC",
+   "demand": {
+    "shopping": {
+     "keyword": "galaxy projector",
+     "suggestions": 10,
+     "phrases": [
+      "galaxy projector",
+      "galaxy projector light",
+      "galaxy projector nearby",
+      "galaxy projector night light",
+      "galaxy projector amazon",
+      "galaxy projector pro",
+      "galaxy projector for room",
+      "galaxy projector for bedroom"
+     ],
+     "status": "LIVE",
+     "_measured_ts": 1797643523.0891583,
+     "_measured_at": "2026-12-19 01:25 UTC"
+    }
+   }
   },
   "sleep-headband": {
    "youtube": {
