@@ -282,6 +282,8 @@ class TestIntegration(Base):
     def test_refused_source_with_older_real_data_is_fallback_not_responding(self):
         ls = live_sources({"amazon": {"failed": 2, "fallback": 9, "reason": "HTTP 503"}}, {s: {} for s in SIGNALS})
         row = next(x for x in ls["detail"] if x["id"] == "amazon")
+        fresh = live_sources({"amazon": {"failed": 2, "cached": 9}}, {s: {} for s in SIGNALS})
+        self.assertEqual((fresh["fallback"], fresh["down"]), (1, 0))  # same when the stored data is from today
         self.assertEqual((row["state"], row["reason"], ls["fallback"], ls["responding"]), ("respaldo", "HTTP 503", 1, 0))
 
     def test_radar_stores_demand_and_survives_a_dead_source(self):

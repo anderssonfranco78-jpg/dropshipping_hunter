@@ -60,7 +60,7 @@ def live_sources(report: Optional[Dict[str, Dict[str, Any]]], sources: Dict[str,
 
     viva   = answered at least one real request now
     cache  = nothing was asked because a real measurement < 20 h old (72 h for the radar's Trends) was reused
-    respaldo = asked and refused; the last real measurement (<= 7 days, dated) is shown meanwhile
+    respaldo = asked and refused; real measurements already stored (<= 7 days, dated) are shown meanwhile
     caida  = asked and refused, nothing to show
     apagada= no credentials, or retired
     """
@@ -70,7 +70,7 @@ def live_sources(report: Optional[Dict[str, Dict[str, Any]]], sources: Dict[str,
         live, cached, failed = row.get("live", 0), row.get("cached", 0), row.get("failed", 0)
         if not report:  # no run report (audit-only): fall back to the products' own status
             live, cached, failed = (sources[name][k] for k in (LIVE, CACHED, NO_LIVE_DATA))
-        state = "viva" if live else "respaldo" if row.get("fallback") else "caida" if failed else "cache" if cached else "apagada"
+        state = "viva" if live else "respaldo" if row.get("fallback") or (failed and cached) else "caida" if failed else "cache" if cached else "apagada"
         rows.append({"id": name, "label": SIGNAL_LABELS[name], "state": state, "live": live, "cached": cached,
                      "fallback": row.get("fallback", 0), "failed": failed, "reason": row.get("reason") if state != "cache" else None})
     rows += [{"id": k, "label": SIGNAL_LABELS[k], "state": "apagada", "live": 0, "cached": 0, "failed": 0,

@@ -110,7 +110,7 @@ def source_lines(health: Dict[str, Any]) -> List[str]:
            f"({ls['live_now']} en vivo ahora, {ls['cached']} con medición de hace menos de un día)"]
     for x in ls["detail"]:
         text = {"viva": f"en vivo · {x['live']} consultas", "cache": f"medición reciente · {x['cached']} datos",
-                "respaldo": f"no respondió ahora · se usan {x.get('fallback', 0)} mediciones reales de días previos",
+                "respaldo": f"no respondió ahora · se usan {x.get('fallback', 0) + x['cached']} mediciones reales ya guardadas",
                 "caida": "no respondió", "apagada": "apagada"}[x["state"]]
         why = f" — {x['reason']}" if x.get("reason") and x["state"] in ("respaldo", "caida", "apagada") else ""
         out.append(f"  {SOURCE_ICONS[x['state']]} {x['label']:<26}{text}{why}")
