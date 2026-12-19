@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19 16:07:57 UTC",
+ "updated_at": "2026-12-19 20:38:22 UTC",
  "ideas": {
   "cat-water-fountain": {
    "youtube": {
@@ -1863,7 +1863,7 @@
      "Amazon (EE. UU.): los 10 que más venden suman al menos 17K compras al mes · precio típico $39.99 · medido el 2026-12-19 01:11 UTC"
     ]
    },
-   "measured_at": "2026-12-19 01:51:27 UTC",
+   "measured_at": "2026-12-19 20:38:22 UTC",
    "trends": {
     "momentum_pct": 80.2,
     "low_volume": false,
@@ -2050,7 +2050,7 @@
      "Amazon (EE. UU.): los 10 que más venden suman al menos 500 compras al mes · precio típico $24.99 · medido el 2026-12-19 01:11 UTC"
     ]
    },
-   "measured_at": "2026-12-19 01:51:27 UTC",
+   "measured_at": "2026-12-19 20:38:22 UTC",
    "trends": {
     "momentum_pct": 70.0,
     "low_volume": false,
@@ -2227,10 +2227,10 @@
      "Competencia alta: 10 Shorts pasan el millón de vistas",
      "Últimos 90 días: 17 Shorts nuevos, 9 ya pasan las 10K vistas",
      "Google (EE. UU.): sube +20% en las últimas 4 semanas vs las 12 anteriores",
-     "Amazon (EE. UU.): los 10 que más venden suman al menos 14K compras al mes · precio típico $32.00"
+     "Amazon (EE. UU.): los 10 que más venden suman al menos 14K compras al mes · precio típico $32.00 · medido el 2026-12-19 01:51 UTC"
     ]
    },
-   "measured_at": "2026-12-19 01:51:31 UTC",
+   "measured_at": "2026-12-19 20:38:22 UTC",
    "trends": {
     "momentum_pct": 20.0,
     "low_volume": false,
@@ -2328,7 +2328,8 @@
      ],
      "status": "LIVE",
      "_measured_ts": 1797645091.374631,
-     "_measured_at": "2026-12-19 01:51 UTC"
+     "_measured_at": "2026-12-19 01:51 UTC",
+     "_cached": true
     },
     "shopping": {
      "keyword": "electric scalp massager",
@@ -4228,7 +4229,8 @@
     "via": "pagina+api",
     "comparable": true,
     "_measured_ts": 1797645087.4813592,
-    "_measured_at": "2026-12-19 01:51 UTC"
+    "_measured_at": "2026-12-19 01:51 UTC",
+    "_cached": true
    },
    "youtube_status": "LIVE",
    "trends_status": "LIVE",
@@ -4247,7 +4249,7 @@
      "Amazon (EE. UU.): los 10 que más venden suman al menos 31K compras al mes · precio típico $20.99 · medido el 2026-12-19 01:34 UTC"
     ]
    },
-   "measured_at": "2026-12-19 01:51:27 UTC",
+   "measured_at": "2026-12-19 20:38:22 UTC",
    "trends": {
     "momentum_pct": 43.9,
     "low_volume": false,
@@ -4537,7 +4539,7 @@
      "Amazon (EE. UU.): los 10 que más venden suman al menos 2K compras al mes · precio típico $22.09 · medido el 2026-12-19 01:10 UTC"
     ]
    },
-   "measured_at": "2026-12-19 01:34:36 UTC",
+   "measured_at": "2026-12-19 20:38:22 UTC",
    "trends": {
     "momentum_pct": 111.8,
     "low_volume": false,
@@ -4767,46 +4769,46 @@
      "Shorts: los 10 más vistos tienen una mediana de 1.9M vistas (el mayor, 18M)",
      "Competencia alta: 9 Shorts pasan el millón de vistas",
      "Últimos 90 días: 23 Shorts nuevos, 21 ya pasan las 10K vistas",
-     "Google (EE. UU.): sube +20% en las últimas 4 semanas vs las 12 anteriores",
+     "Google (EE. UU.): sube +19% en las últimas 4 semanas vs las 12 anteriores",
      "Amazon (EE. UU.): los 10 que más venden suman al menos 63K compras al mes · precio típico $18.98 · medido el 2026-12-19 01:10 UTC"
     ]
    },
-   "measured_at": "2026-12-19 01:34:36 UTC",
+   "measured_at": "2026-12-19 20:38:22 UTC",
    "trends": {
-    "momentum_pct": 20.0,
+    "momentum_pct": 19.3,
     "low_volume": false,
-    "peak_ratio": 0.49,
-    "mean_recent": 49.0
+    "peak_ratio": 0.51,
+    "mean_recent": 51.0
    },
    "trends_series": [
-    77,
-    75,
-    50,
+    81,
+    79,
+    53,
+    44,
+    40,
+    40,
     43,
+    40,
     39,
-    39,
-    36,
+    37,
     38,
-    37,
-    37,
     43,
-    38,
-    39,
-    39,
     41,
-    38,
-    42,
-    38,
-    38,
+    44,
     42,
     44,
-    48,
+    45,
+    39,
+    38,
+    45,
+    44,
+    50,
     51,
-    51,
-    51,
-    43
+    54,
+    53,
+    46
    ],
-   "trends_at": "2026-12-18 16:59 UTC",
+   "trends_at": "2026-12-19 16:07 UTC",
    "rising": [],
    "rising_at": "2026-11-10 13:51:37 UTC",
    "youtube_at": "2026-12-19 01:13 UTC",
