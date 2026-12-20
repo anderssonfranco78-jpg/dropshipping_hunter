@@ -74,35 +74,35 @@
   "listings": 48,
   "matched": 44,
   "low_sample": false,
-  "units_month_top10": 110000,
-  "sellers_1k": 32,
-  "median_price": 27.99,
+  "units_month_top10": 111000,
+  "sellers_1k": 35,
+  "median_price": null,
   "top": [
    {
     "asin": "B0FPFZ7XFJ",
     "title": "Veken Innovation Award Winner Stainless Steel Cat Water Fountain, 108oz, C1",
     "units": 40000,
-    "price": 27.99,
+    "price": null,
     "url": "https://www.amazon.com/dp/B0FPFZ7XFJ"
    },
    {
     "asin": "B08NCDBT7Q",
     "title": "Veken Innovation Award Winner 95oz/2.8L Cat Water Fountain, C1 Classic",
     "units": 10000,
-    "price": 19.99,
+    "price": null,
     "url": "https://www.amazon.com/dp/B08NCDBT7Q"
    },
    {
     "asin": "B0FJMF2T4J",
-    "title": "FeelNeedy Stainless Steel Cat Water Fountain, 118oz/3.5L Pet Water Fountain, 20dB Quiet Pump for Timid Pets, LED Water Level Indicator, Dish",
+    "title": "Cat Water Fountain Stainless Steel: 74oz/2.2L Cat Fountain for Drinking",
     "units": 10000,
-    "price": 19.99,
+    "price": null,
     "url": "https://www.amazon.com/dp/B0FJMF2T4J"
    }
   ],
   "status": "LIVE",
-  "_measured_ts": 1797643297.3815598,
-  "_measured_at": "2026-12-19 01:21 UTC"
+  "_measured_ts": 1797765430.5074396,
+  "_measured_at": "2026-12-20 11:17 UTC"
  },
  "amazon|cordless car vacuum": {
   "keyword": "cordless car vacuum",
@@ -142,11 +142,11 @@
  "amazon|dog paw cleaner cup": {
   "keyword": "dog paw cleaner cup",
   "listings": 48,
-  "matched": 15,
+  "matched": 16,
   "low_sample": false,
-  "units_month_top10": 450,
+  "units_month_top10": 750,
   "sellers_1k": 0,
-  "median_price": 14.49,
+  "median_price": null,
   "top": [
    {
     "asin": "B0B92VS7SH",
@@ -156,23 +156,23 @@
     "url": "https://www.amazon.com/dp/B0B92VS7SH"
    },
    {
-    "asin": "B0DRLGC68J",
-    "title": "Dog Paw Cleaner,Paw Cleaner for Dog,Pets Foot wash Cup-Dog wash paw Cup-Pet Foot Cleaner for Small Medium Breed Dogs/Cats Pet Clean Paws Mir",
-    "units": 50,
-    "price": 7.89,
-    "url": "https://www.amazon.com/dp/B0DRLGC68J"
+    "asin": "B0B17J6D2W",
+    "title": "Rechargeable Automatic Dog Paw Cleaner, 2 in 1 Portable Dog Paw Washer Cup",
+    "units": 200,
+    "price": null,
+    "url": "https://www.amazon.com/dp/B0B17J6D2W"
    },
    {
-    "asin": "B0H8P59P57",
-    "title": "Dog Paw Cleaner Cup for Large Dogs, Fits 2.5\"-3.5\" Wide Paws, Soft Silicone Bristles, Removable Liner, Wrist Strap, Blue",
-    "units": 50,
-    "price": 14.99,
-    "url": "https://www.amazon.com/dp/B0H8P59P57"
+    "asin": "B0GT539J93",
+    "title": "Electric Dog Paw Cleaner Cup – Rechargeable Paw Cleaning Device with Soft Silicone Bristles, Automatic 360° Dog Paw Washer, Portable Pet Foo",
+    "units": 100,
+    "price": null,
+    "url": "https://www.amazon.com/dp/B0GT539J93"
    }
   ],
   "status": "LIVE",
-  "_measured_ts": 1797643307.299209,
-  "_measured_at": "2026-12-19 01:21 UTC"
+  "_measured_ts": 1797765436.590286,
+  "_measured_at": "2026-12-20 11:17 UTC"
  },
  "amazon|electric milk frother": {
   "keyword": "electric milk frother",
@@ -410,35 +410,35 @@
   "listings": 16,
   "matched": 13,
   "low_sample": false,
-  "units_month_top10": 73000,
+  "units_month_top10": 74000,
   "sellers_1k": 13,
-  "median_price": 19.19,
+  "median_price": null,
   "top": [
    {
     "asin": "B0DN1S1YLV",
     "title": "Compact Foldable Car Phone Holder for Magsafe [78+LBS Strongest Suction & 3900gf Strongest Magnetic] 360° Adjustable Car Phone Mount, Bedsta",
     "units": 10000,
-    "price": 19.99,
+    "price": null,
     "url": "https://www.amazon.com/dp/B0DN1S1YLV"
    },
    {
     "asin": "B0GHY6D5B2",
     "title": "Miracase for MagSafe Car Mount [3800gf Strong Magnet & 90+LBS Suction Base] Magnetic Phone Holders for Your Car, 360° Adjustable Dash& Winds",
     "units": 10000,
-    "price": 19.79,
+    "price": null,
     "url": "https://www.amazon.com/dp/B0GHY6D5B2"
    },
    {
     "asin": "B0F6D28F7R",
     "title": "LISEN Suction Phone Mount, for MagSafe Car Mount [3800gf Strong Magnet&90+LBS Suction] 360° Adjustable Vacuum Magnetic Phone Holders for You",
     "units": 10000,
-    "price": 16.99,
+    "price": null,
     "url": "https://www.amazon.com/dp/B0F6D28F7R"
    }
   ],
   "status": "LIVE",
-  "_measured_ts": 1797643278.4058542,
-  "_measured_at": "2026-12-19 01:21 UTC"
+  "_measured_ts": 1797765415.3161695,
+  "_measured_at": "2026-12-20 11:16 UTC"
  },
  "amazon|magnetic window cleaner": {
   "keyword": "magnetic window cleaner",
@@ -583,37 +583,37 @@
  "amazon|rechargeable camping lantern": {
   "keyword": "rechargeable camping lantern",
   "listings": 48,
-  "matched": 13,
+  "matched": 34,
   "low_sample": false,
-  "units_month_top10": 3700,
-  "sellers_1k": 2,
+  "units_month_top10": 31000,
+  "sellers_1k": 17,
   "median_price": null,
   "top": [
    {
-    "asin": "B0H3P53C6K",
+    "asin": "B0915B6X66",
     "title": "Collapsible Portable LED Camping Lantern XTAUTO Lightweight Waterproof Solar USB Rechargeable LED Flashlight Survival Kits for Indoor Outdoo",
-    "units": 1000,
+    "units": 10000,
     "price": null,
-    "url": "https://www.amazon.com/dp/B0H3P53C6K"
+    "url": "https://www.amazon.com/dp/B0915B6X66"
    },
    {
-    "asin": "B0HQHHDJQY",
-    "title": "Solar Camping Lantern, USB Rechargeable Collapsible Hanging Lights",
-    "units": 1000,
+    "asin": "B0DW47WDML",
+    "title": "Lichamp 4-Pack Solar Camping Lantern, USB Rechargeable LED Lanterns Battery Powered Pop Up Flashlight Lamps with Three Modes Power for Power",
+    "units": 5000,
     "price": null,
-    "url": "https://www.amazon.com/dp/B0HQHHDJQY"
+    "url": "https://www.amazon.com/dp/B0DW47WDML"
    },
    {
-    "asin": "B0H3P1WVWD",
-    "title": "Collapsible Portable LED Camping Lantern XTAUTO Lightweight Waterproof Solar USB Rechargeable LED Flashlight Survival Kits for Indoor Outdoo",
-    "units": 500,
+    "asin": "B0FL22QSGP",
+    "title": "Glocusent LED Rechargeable Camping Lantern, Camping Light with 5000mAh",
+    "units": 4000,
     "price": null,
-    "url": "https://www.amazon.com/dp/B0H3P1WVWD"
+    "url": "https://www.amazon.com/dp/B0FL22QSGP"
    }
   ],
   "status": "LIVE",
-  "_measured_ts": 1797643287.6207387,
-  "_measured_at": "2026-12-19 01:21 UTC"
+  "_measured_ts": 1797765422.452969,
+  "_measured_at": "2026-12-20 11:17 UTC"
  },
  "amazon|red light therapy wand": {
   "keyword": "red light therapy wand",
@@ -937,8 +937,8 @@
    "cat water fountain ceramic"
   ],
   "status": "LIVE",
-  "_measured_ts": 1797643297.9609666,
-  "_measured_at": "2026-12-19 01:21 UTC"
+  "_measured_ts": 1797765431.0435274,
+  "_measured_at": "2026-12-20 11:17 UTC"
  },
  "shopping|cordless car vacuum": {
   "keyword": "cordless car vacuum",
@@ -981,8 +981,8 @@
    "dog paw cleaner cup"
   ],
   "status": "LIVE",
-  "_measured_ts": 1797643307.8753128,
-  "_measured_at": "2026-12-19 01:21 UTC"
+  "_measured_ts": 1797765437.1314692,
+  "_measured_at": "2026-12-20 11:17 UTC"
  },
  "shopping|electric milk frother": {
   "keyword": "electric milk frother",
@@ -1149,8 +1149,8 @@
    "coolpow magnetic phone car mount"
   ],
   "status": "LIVE",
-  "_measured_ts": 1797643278.991264,
-  "_measured_at": "2026-12-19 01:21 UTC"
+  "_measured_ts": 1797765415.924892,
+  "_measured_at": "2026-12-20 11:16 UTC"
  },
  "shopping|magnetic power bank": {
   "keyword": "magnetic power bank",
@@ -1289,8 +1289,8 @@
    "brightest rechargeable camping lantern"
   ],
   "status": "LIVE",
-  "_measured_ts": 1797643288.2099495,
-  "_measured_at": "2026-12-19 01:21 UTC"
+  "_measured_ts": 1797765423.0284035,
+  "_measured_at": "2026-12-20 11:17 UTC"
  },
  "shopping|red light therapy wand": {
   "keyword": "red light therapy wand",
@@ -1589,49 +1589,55 @@
  "youtube|cat water fountain": {
   "keyword": "cat water fountain",
   "shorts_found": 41,
-  "median_views_top10": 437000,
-  "max_views": 14000000,
-  "over_100k": 7,
-  "over_1m": 3,
-  "recent_90d": 32,
-  "recent_over_10k": 5,
-  "likes_per_100_views": null,
+  "median_views_top10": 983930,
+  "max_views": 14413853,
+  "over_100k": 9,
+  "over_1m": 4,
+  "recent_90d": 31,
+  "recent_over_10k": 4,
+  "likes_per_100_views": 3.29,
   "top": [
    {
     "title": "We bought Pancake a second water fountain because he flipped the first 😂💦 He saw another challenge",
-    "views": 14000000,
+    "views": 14413853,
     "url": "https://www.youtube.com/shorts/ZAIyLMDzr7A",
-    "age_days": 60
+    "age_days": 64,
+    "likes": 596559
    },
    {
     "title": "Anti-Gravity Water Fountain For Cats #goodtoknow #vet #medicine #educational #funfacts #lifehacks",
-    "views": 11000000,
+    "views": 11897969,
     "url": "https://www.youtube.com/shorts/dKXyh-A32Kk",
-    "age_days": 60
+    "age_days": 85,
+    "likes": 249394
+   },
+   {
+    "title": "Cat ka Pehla Water Fountain | SUBSCRIBE #shorts #viral #viralshorts #cat #pets #cute #funny",
+    "views": 8178522,
+    "url": "https://www.youtube.com/shorts/lMIZn0b_3gc",
+    "age_days": 903,
+    "likes": 352023
    },
    {
     "title": "I Bought a Water Fountain for My Cats… Now They Won’t Stop Drinking Water! 😂🐱 #catfountain",
-    "views": 1100000,
+    "views": 1115791,
     "url": "https://www.youtube.com/shorts/LHKOi1z72RA",
-    "age_days": 30
+    "age_days": 36,
+    "likes": 32880
    },
    {
-    "title": "Keep your cats hydrated! Get it now from Shopee! #shopeemy #shorts #cat #cats #catlover",
-    "views": 982000,
-    "url": "https://www.youtube.com/shorts/q7zOO8DwnHY",
-    "age_days": 1095
-   },
-   {
-    "title": "Meesho Water Fountain | Meesho Best Home Decor Finds | Must Have | #meesho #shorts #homedecor",
-    "views": 486000,
-    "url": "https://www.youtube.com/shorts/1s1dT6hc6UU",
-    "age_days": 730
+    "title": "Catit pixi fountain ♥️ Review & Unboxing #shorts #catit #review",
+    "views": 984978,
+    "url": "https://www.youtube.com/shorts/uh_smT50z9Y",
+    "age_days": 420,
+    "likes": 14672
    }
   ],
   "status": "LIVE",
-  "via": "pagina",
-  "_measured_ts": 1797643291.7901263,
-  "_measured_at": "2026-12-19 01:21 UTC"
+  "via": "pagina+api",
+  "comparable": true,
+  "_measured_ts": 1797765427.0070024,
+  "_measured_at": "2026-12-20 11:17 UTC"
  },
  "youtube|cordless car vacuum": {
   "keyword": "cordless car vacuum",
@@ -1735,50 +1741,55 @@
  },
  "youtube|dog paw cleaner cup": {
   "keyword": "dog paw cleaner cup",
-  "shorts_found": 30,
-  "median_views_top10": 45000,
-  "max_views": 43000000,
-  "over_100k": 3,
-  "over_1m": 2,
-  "recent_90d": 28,
-  "recent_over_10k": 9,
-  "likes_per_100_views": null,
+  "shorts_found": 29,
+  "median_views_top10": 45383,
+  "max_views": 708735,
+  "over_100k": 2,
+  "over_1m": 0,
+  "recent_90d": 21,
+  "recent_over_10k": 7,
+  "likes_per_100_views": 0.64,
   "top": [
    {
-    "title": "Dog paw Cleaner 🐾",
-    "views": 43000000,
-    "url": "https://www.youtube.com/shorts/OsTk6ZC1qyI",
-    "age_days": 300
-   },
-   {
-    "title": "Automatic dog paw washer cup",
-    "views": 2600000,
-    "url": "https://www.youtube.com/shorts/Tv8VbPnTCd8",
-    "age_days": 30
+    "title": "An automatic paw cleaner 🙌🐾 #dog #dogs #paw #paws #clean",
+    "views": 708735,
+    "url": "https://www.youtube.com/shorts/j_aMdxdU0IA",
+    "age_days": 707,
+    "likes": 4879
    },
    {
     "title": "Muddy Paws Gone in 10 Seconds 🐾✨ Paw Cleaner Cup",
-    "views": 550000,
+    "views": 551309,
     "url": "https://www.youtube.com/shorts/uuMY522MI4w",
-    "age_days": 30
+    "age_days": 32,
+    "likes": 2742
    },
    {
-    "title": "I Just Mopped… 😭 How to Clean Muddy Dog Paws in 10 Seconds! #bestpetsupplies#shorts #dogshorts",
-    "views": 60000,
-    "url": "https://www.youtube.com/shorts/iNZbaamLK7o",
-    "age_days": 2
+    "title": "This paw cleaner is a lifesaver 🐶🐾 #dogs #pawcleaner #australianshepherd #pets #dogmom",
+    "views": 64260,
+    "url": "https://www.youtube.com/shorts/3v_ilC0e-No",
+    "age_days": 31
+   },
+   {
+    "title": "The world’s first reusable paw cleaner #shorts",
+    "views": 63847,
+    "url": "https://www.youtube.com/shorts/hpRUL-3XTZE",
+    "age_days": 1626,
+    "likes": 635
    },
    {
     "title": "Muddy paws? 🐾 This paw cleaner cup for dogs #shorts",
-    "views": 49000,
+    "views": 49645,
     "url": "https://www.youtube.com/shorts/w_7DDnZijRA",
-    "age_days": 60
+    "age_days": 71,
+    "likes": 420
    }
   ],
   "status": "LIVE",
-  "via": "pagina",
-  "_measured_ts": 1797643301.6593385,
-  "_measured_at": "2026-12-19 01:21 UTC"
+  "via": "pagina+api",
+  "comparable": true,
+  "_measured_ts": 1797765433.978086,
+  "_measured_at": "2026-12-20 11:17 UTC"
  },
  "youtube|electric milk frother": {
   "keyword": "electric milk frother",
@@ -2275,50 +2286,56 @@
  },
  "youtube|magnetic phone car mount": {
   "keyword": "magnetic phone car mount",
-  "shorts_found": 31,
-  "median_views_top10": 173000,
-  "max_views": 7300000,
-  "over_100k": 6,
-  "over_1m": 2,
+  "shorts_found": 41,
+  "median_views_top10": 422492,
+  "max_views": 7313698,
+  "over_100k": 13,
+  "over_1m": 3,
   "recent_90d": 18,
-  "recent_over_10k": 0,
-  "likes_per_100_views": null,
+  "recent_over_10k": 1,
+  "likes_per_100_views": 0.49,
   "top": [
    {
     "title": "Magnetic phone car mount magnet cell phone holder for dashboard| By Amazon ProBox",
-    "views": 7300000,
+    "views": 7313698,
     "url": "https://www.youtube.com/shorts/02-PNHwELa4",
-    "age_days": 1095
+    "age_days": 1280,
+    "likes": 35995
    },
    {
     "title": "Portronics Hold X Magnetic Vacuum Suction Mobile Holder",
-    "views": 1200000,
+    "views": 1291634,
     "url": "https://www.youtube.com/shorts/_xdih3hEhj4",
-    "age_days": 365
+    "age_days": 435,
+    "likes": 4822
    },
    {
-    "title": "360° Rotation Foldable Mobile Phone Holder #phoneholder #mobileholder #phonestand #stand",
-    "views": 519000,
-    "url": "https://www.youtube.com/shorts/D_KycHLqpi4",
-    "age_days": 365
+    "title": "Vacuum Magnetic Phone Holder, 360° 📱 #shorts #youtubeshorts #fyp",
+    "views": 1011495,
+    "url": "https://www.youtube.com/shorts/Qv7yQ8GBP-Y",
+    "age_days": 485,
+    "likes": 4097
+   },
+   {
+    "title": "How to Mount a Phone in Car | Magnetic Phone Holder #magnet #phoneholdercar",
+    "views": 519646,
+    "url": "https://www.youtube.com/shorts/sMwd-SMZ9ME",
+    "age_days": 1029,
+    "likes": 2368
    },
    {
     "title": "Hold a Phone With Super Magnetic Vacuum Suction Phone Holder #phoneholder #magnetic",
-    "views": 439000,
+    "views": 440180,
     "url": "https://www.youtube.com/shorts/xOlA4Vyxcbk",
-    "age_days": 365
-   },
-   {
-    "title": "Here’s The Best MAGNETIC STEALTH Phone Mount I’ve Found!! #phoneMount #automotive #magnetic",
-    "views": 188000,
-    "url": "https://www.youtube.com/shorts/NhMzZJb3V7M",
-    "age_days": 730
+    "age_days": 581,
+    "likes": 2864
    }
   ],
   "status": "LIVE",
-  "via": "pagina",
-  "_measured_ts": 1797643271.1054685,
-  "_measured_at": "2026-12-19 01:21 UTC"
+  "via": "pagina+api",
+  "comparable": true,
+  "_measured_ts": 1797765412.7170837,
+  "_measured_at": "2026-12-20 11:16 UTC"
  },
  "youtube|magnetic power bank": {
   "keyword": "magnetic power bank",
@@ -2716,50 +2733,56 @@
  },
  "youtube|rechargeable camping lantern": {
   "keyword": "rechargeable camping lantern",
-  "shorts_found": 32,
-  "median_views_top10": 139500,
-  "max_views": 1500000,
-  "over_100k": 5,
-  "over_1m": 1,
-  "recent_90d": 20,
-  "recent_over_10k": 4,
-  "likes_per_100_views": null,
+  "shorts_found": 40,
+  "median_views_top10": 70753,
+  "max_views": 1541763,
+  "over_100k": 3,
+  "over_1m": 2,
+  "recent_90d": 21,
+  "recent_over_10k": 2,
+  "likes_per_100_views": 0.61,
   "top": [
    {
     "title": "Best Portable Solar LED Camping Light & Waterproof Emergency Hanging Bulb! ☀️💡 #shorts #light",
-    "views": 1500000,
+    "views": 1541763,
     "url": "https://www.youtube.com/shorts/PppOaW4rI8Y",
-    "age_days": 90
+    "age_days": 113,
+    "likes": 8429
+   },
+   {
+    "title": "Rechargeable Portable Lantern | Long Battery + Dimming #PortableLantern #UsefulGadgets #shorts",
+    "views": 1014688,
+    "url": "https://www.youtube.com/shorts/B1yWBsFIIm0",
+    "age_days": 30,
+    "likes": 3932
    },
    {
     "title": "Yardwe Led Camping Lantern Solar Panel Hand-Powered Tent 🌐 #solarlight #lamp #campinglife #shorts",
-    "views": 377000,
+    "views": 377425,
     "url": "https://www.youtube.com/shorts/cqSZRf1oIdU",
-    "age_days": 365
+    "age_days": 579,
+    "likes": 1905
    },
    {
-    "title": "Solar Powered Rechargeable Emergency LED Light Bulb, Portable Waterproof Hanging Camping Lantern",
-    "views": 260000,
-    "url": "https://www.youtube.com/shorts/fM-LVRJ6fz8",
-    "age_days": 365
+    "title": "Solar Rechargeable Led Camping Lantern Light | Camping Lantern #shorts",
+    "views": 90581,
+    "url": "https://www.youtube.com/shorts/Al7xj5KgraU",
+    "age_days": 873,
+    "likes": 654
    },
    {
-    "title": "🔋 Rechargeable Camping Light | Solar + USB Power #trending",
-    "views": 200000,
-    "url": "https://www.youtube.com/shorts/4n4FqaF51s4",
-    "age_days": 60
-   },
-   {
-    "title": "Backpacking Fuel BONUS Use : The BRS Outdoor DREAMLIKE LANTERN",
-    "views": 189000,
-    "url": "https://www.youtube.com/shorts/sBtHt7mwy9M",
-    "age_days": 8
+    "title": "Refillable Gas Camping Light | Outdoor Lantern #shorts #lantern #gaslight",
+    "views": 71419,
+    "url": "https://www.youtube.com/shorts/TYYkdOo9w24",
+    "age_days": 1101,
+    "likes": 666
    }
   ],
   "status": "LIVE",
-  "via": "pagina",
-  "_measured_ts": 1797643282.76472,
-  "_measured_at": "2026-12-19 01:21 UTC"
+  "via": "pagina+api",
+  "comparable": true,
+  "_measured_ts": 1797765419.73526,
+  "_measured_at": "2026-12-20 11:16 UTC"
  },
  "youtube|red light therapy wand": {
   "keyword": "red light therapy wand",
