@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19 20:38:22 UTC",
+ "updated_at": "2026-12-20 02:32:57 UTC",
  "ideas": {
   "cat-water-fountain": {
    "youtube": {
@@ -2654,70 +2654,75 @@
   "neck-stretcher": {
    "youtube": {
     "keyword": "neck stretcher cervical traction",
-    "shorts_found": 33,
-    "median_views_top10": 299000,
-    "max_views": 5900000,
-    "over_100k": 10,
-    "over_1m": 1,
-    "recent_90d": 14,
+    "shorts_found": 29,
+    "median_views_top10": 397345,
+    "max_views": 11669166,
+    "over_100k": 12,
+    "over_1m": 2,
+    "recent_90d": 11,
     "recent_over_10k": 5,
-    "likes_per_100_views": null,
+    "likes_per_100_views": 1.36,
     "top": [
      {
+      "title": "Stop living with neck stiffness: Try this decompression move #chiropractic #relief #shorts",
+      "views": 11669166,
+      "url": "https://www.youtube.com/shorts/bhLS0E7wY7w",
+      "age_days": 1178,
+      "likes": 239012
+     },
+     {
       "title": "Cervical Traction in Action – Easing Neck Pressure One Click at a Time 🪑💆",
-      "views": 5900000,
+      "views": 5957303,
       "url": "https://www.youtube.com/shorts/5PARbwZXGOI",
-      "age_days": 150
+      "age_days": 165,
+      "likes": 6757
      },
      {
       "title": "Deep Cervical Traction Without the Thrust #ystrap",
-      "views": 915000,
+      "views": 934187,
       "url": "https://www.youtube.com/shorts/twCBT25autQ",
-      "age_days": 730
+      "age_days": 850,
+      "likes": 12827
      },
      {
       "title": "Ever Seen This Neck-Stretching Machine?",
-      "views": 560000,
+      "views": 561157,
       "url": "https://www.youtube.com/shorts/2hrRnffV2c4",
-      "age_days": 365
+      "age_days": 576,
+      "likes": 4532
      },
      {
       "title": "Most Satisfying Neck Stretch 😱 #shorts",
-      "views": 418000,
+      "views": 418519,
       "url": "https://www.youtube.com/shorts/NZ9iampU0Fs",
-      "age_days": 1460
-     },
-     {
-      "title": "Door-Mounted Cervical Traction Device – Relieve Neck Pain at Home!",
-      "views": 375000,
-      "url": "https://www.youtube.com/shorts/H6J7iTuBjjA",
-      "age_days": 365
+      "age_days": 1733,
+      "likes": 8437
      }
     ],
     "status": "LIVE",
-    "via": "pagina",
-    "_measured_ts": 1797643192.3230357,
-    "_measured_at": "2026-12-19 01:19 UTC",
-    "_cached": true
+    "via": "pagina+api",
+    "comparable": true,
+    "_measured_ts": 1797733937.5351949,
+    "_measured_at": "2026-12-20 02:32 UTC"
    },
    "youtube_status": "LIVE",
    "trends_status": "LIVE",
    "market": {
-    "score": 78,
-    "video_score": 92,
+    "score": 74,
+    "video_score": 95,
     "trend_score": 65,
-    "buy_score": 66,
-    "crowding": "baja",
+    "buy_score": 65,
+    "crowding": "media",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 299K vistas (el mayor, 5.9M)",
-     "Competencia baja: casi nadie pasa el millón de vistas todavía",
-     "Últimos 90 días: 14 Shorts nuevos, 5 ya pasan las 10K vistas",
+     "Shorts: los 10 más vistos tienen una mediana de 397K vistas (el mayor, 11.7M)",
+     "Competencia media: 2 Shorts pasan el millón de vistas",
+     "Últimos 90 días: 11 Shorts nuevos, 5 ya pasan las 10K vistas",
      "Google (EE. UU.): estable -0% en las últimas 4 semanas vs las 12 anteriores",
-     "Amazon (EE. UU.): los 10 que más venden suman al menos 11K compras al mes · precio típico $29.99"
+     "Amazon (EE. UU.): los 10 que más venden suman al menos 10K compras al mes · precio típico $29.99"
     ]
    },
-   "measured_at": "2026-12-19 01:51:35 UTC",
+   "measured_at": "2026-12-20 02:32:20 UTC",
    "trends": {
     "momentum_pct": -0.4,
     "low_volume": false,
@@ -2780,15 +2785,15 @@
     }
    ],
    "rising_at": "2026-12-19 01:19:55 UTC",
-   "youtube_at": "2026-12-19 01:19 UTC",
+   "youtube_at": "2026-12-20 02:32 UTC",
    "demand": {
     "amazon": {
      "keyword": "neck stretcher cervical traction",
      "listings": 48,
-     "matched": 33,
+     "matched": 32,
      "low_sample": false,
-     "units_month_top10": 11300,
-     "sellers_1k": 7,
+     "units_month_top10": 10400,
+     "sellers_1k": 6,
      "median_price": 29.99,
      "top": [
       {
@@ -2814,8 +2819,8 @@
       }
      ],
      "status": "LIVE",
-     "_measured_ts": 1797645095.075837,
-     "_measured_at": "2026-12-19 01:51 UTC"
+     "_measured_ts": 1797733940.448153,
+     "_measured_at": "2026-12-20 02:32 UTC"
     },
     "shopping": {
      "keyword": "neck stretcher cervical traction",
@@ -2826,79 +2831,83 @@
       "neck stretcher red light therapy cervical traction"
      ],
      "status": "LIVE",
-     "_measured_ts": 1797643196.142717,
-     "_measured_at": "2026-12-19 01:19 UTC",
-     "_cached": true
+     "_measured_ts": 1797733940.9781737,
+     "_measured_at": "2026-12-20 02:32 UTC"
     }
    }
   },
   "foot-massager": {
    "youtube": {
     "keyword": "foot massager machine",
-    "shorts_found": 37,
-    "median_views_top10": 1350000,
-    "max_views": 144000000,
-    "over_100k": 15,
-    "over_1m": 7,
-    "recent_90d": 18,
-    "recent_over_10k": 9,
-    "likes_per_100_views": null,
+    "shorts_found": 34,
+    "median_views_top10": 6141669,
+    "max_views": 144636494,
+    "over_100k": 18,
+    "over_1m": 10,
+    "recent_90d": 12,
+    "recent_over_10k": 5,
+    "likes_per_100_views": 0.55,
     "top": [
      {
       "title": "Larger Shower Foot Scrubber Mat Non-Slip Suction Cup Exfoliating Massage Cleaner! 🦶🛀",
-      "views": 144000000,
+      "views": 144636494,
       "url": "https://www.youtube.com/shorts/MZmDSftP_SM",
-      "age_days": 90
+      "age_days": 95,
+      "likes": 510353
      },
      {
       "title": "Foot Massage Cushion #satisfying #shot",
-      "views": 131000000,
+      "views": 131333390,
       "url": "https://www.youtube.com/shorts/vcEh30GmBEk",
-      "age_days": 1095
+      "age_days": 1099,
+      "likes": 890654
      },
      {
       "title": "This Hair Massager Is Surprisingly Satisfying 😍✨ #Shorts",
-      "views": 28000000,
+      "views": 28970327,
       "url": "https://www.youtube.com/shorts/itEvK4cKG9s",
-      "age_days": 90
+      "age_days": 111,
+      "likes": 68973
      },
      {
-      "title": "Mini Massager Foot Pain Relief Uses Physiotherapy #shorts #shortvideo #physiotherapy",
-      "views": 2000000,
-      "url": "https://www.youtube.com/shorts/muh4awUNlJg",
-      "age_days": 1095
+      "title": "No Parlour, No Problem – Bring the Foot Spa Home! 🫧⋆｡",
+      "views": 24717888,
+      "url": "https://www.youtube.com/shorts/fNexsE9qYGI",
+      "age_days": 610,
+      "likes": 340635
      },
      {
-      "title": "Using a Mini Massage Gun for Foot and Ankle Rehab",
-      "views": 1600000,
-      "url": "https://www.youtube.com/shorts/WLWkx2V__kU",
-      "age_days": 1095
+      "title": "🫪Snake inside leg massager🤔 #shorts #meeshofinds #amazonfinds #homefinds",
+      "views": 8911959,
+      "url": "https://www.youtube.com/shorts/ZvoIBEQOXRM",
+      "age_days": 56,
+      "likes": 49451
      }
     ],
     "status": "LIVE",
-    "via": "pagina",
-    "_measured_ts": 1797643199.452537,
-    "_measured_at": "2026-12-19 01:19 UTC",
-    "_cached": true
+    "via": "pagina+api",
+    "comparable": true,
+    "_measured_ts": 1797733944.7654784,
+    "_measured_at": "2026-12-20 02:32 UTC"
    },
    "youtube_status": "LIVE",
    "trends_status": "LIVE",
    "market": {
-    "score": 79,
+    "score": 80,
     "video_score": 100,
     "trend_score": 100,
-    "buy_score": 71,
+    "buy_score": 77,
     "crowding": "alta",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 1.4M vistas (el mayor, 144M)",
-     "Competencia alta: 7 Shorts pasan el millón de vistas",
-     "Últimos 90 días: 18 Shorts nuevos, 9 ya pasan las 10K vistas",
+     "Shorts: los 10 más vistos tienen una mediana de 6.1M vistas (el mayor, 144.6M)",
+     "Competencia alta: 10 Shorts pasan el millón de vistas",
+     "Últimos 90 días: 12 Shorts nuevos, 5 ya pasan las 10K vistas",
      "Google (EE. UU.): sube +122% en las últimas 4 semanas vs las 12 anteriores",
-     "Amazon (EE. UU.): los 10 que más venden suman al menos 18K compras al mes · precio típico $69.98"
+     "Amazon (EE. UU.): los 10 que más venden suman al menos 29K compras al mes · precio típico $69.99"
     ]
    },
-   "measured_at": "2026-12-19 01:51:38 UTC",
+   "measured_at": "2026-12-20 02:32:28 UTC",
    "trends": {
     "momentum_pct": 122.5,
     "low_volume": false,
@@ -2961,28 +2970,28 @@
     }
    ],
    "rising_at": "2026-12-18 02:53:38 UTC",
-   "youtube_at": "2026-12-19 01:19 UTC",
+   "youtube_at": "2026-12-20 02:32 UTC",
    "demand": {
     "amazon": {
      "keyword": "foot massager machine",
      "listings": 48,
-     "matched": 4,
+     "matched": 5,
      "low_sample": false,
-     "units_month_top10": 17500,
+     "units_month_top10": 29300,
      "sellers_1k": 3,
-     "median_price": 69.98,
+     "median_price": 69.99,
      "top": [
       {
        "asin": "B0H6LJ7KMF",
        "title": "Medcursor Foot Massager Machine with Heat, 2026 Deep Kneading & Rolling, Shiatsu Foot Massager for Pain Relief, Tired Feet & Plantar Fasciit",
-       "units": 10000,
+       "units": 20000,
        "price": 62.98,
        "url": "https://www.amazon.com/dp/B0H6LJ7KMF"
       },
       {
        "asin": "B08D6691Q1",
        "title": "Medcursor Foot Massager with Heat - Shiatsu Feet Massage Machine Delivers Relief for Tired Muscles & Plantar, Deep Kneading Therapy, Multi-L",
-       "units": 6000,
+       "units": 7000,
        "price": 69.98,
        "url": "https://www.amazon.com/dp/B08D6691Q1"
       },
@@ -2995,8 +3004,8 @@
       }
      ],
      "status": "LIVE",
-     "_measured_ts": 1797645098.7509837,
-     "_measured_at": "2026-12-19 01:51 UTC"
+     "_measured_ts": 1797733948.328009,
+     "_measured_at": "2026-12-20 02:32 UTC"
     },
     "shopping": {
      "keyword": "foot massager machine",
@@ -3012,79 +3021,83 @@
       "foot massager machine near me"
      ],
      "status": "LIVE",
-     "_measured_ts": 1797643200.0185485,
-     "_measured_at": "2026-12-19 01:20 UTC",
-     "_cached": true
+     "_measured_ts": 1797733948.852741,
+     "_measured_at": "2026-12-20 02:32 UTC"
     }
    }
   },
   "heated-eye-massager": {
    "youtube": {
     "keyword": "heated eye massager",
-    "shorts_found": 41,
-    "median_views_top10": 5550,
-    "max_views": 205000,
-    "over_100k": 1,
-    "over_1m": 0,
-    "recent_90d": 31,
-    "recent_over_10k": 0,
-    "likes_per_100_views": null,
+    "shorts_found": 35,
+    "median_views_top10": 26130,
+    "max_views": 8625906,
+    "over_100k": 4,
+    "over_1m": 1,
+    "recent_90d": 25,
+    "recent_over_10k": 1,
+    "likes_per_100_views": 1.2,
     "top": [
      {
+      "title": "Dark Circles Endgame 😳➡️💆‍♂️ - Agaro Eye Massager",
+      "views": 8625906,
+      "url": "https://www.youtube.com/shorts/0qFkTy-Ku44",
+      "age_days": 393,
+      "likes": 104051
+     },
+     {
       "title": "The Best Eye Massager Ever 😍",
-      "views": 205000,
+      "views": 205531,
       "url": "https://www.youtube.com/shorts/thdjBqLyFNc",
-      "age_days": 1095
+      "age_days": 1279,
+      "likes": 685
      },
      {
-      "title": "Tired eyes from scrolling? These Japanese self heating eye masks come in clutch! #shorts",
-      "views": 51000,
-      "url": "https://www.youtube.com/shorts/lGzki0TCXCg",
-      "age_days": 1095
+      "title": "The Best Eye Massager?",
+      "views": 169713,
+      "url": "https://www.youtube.com/shorts/DBtiyUcxgw4",
+      "age_days": 140,
+      "likes": 3706
      },
      {
-      "title": "BAGS BE GONE WITH THE STYLPRO HEATED EYE MASSAGER🤍 #shorts",
-      "views": 30000,
-      "url": "https://www.youtube.com/shorts/glNxtxq6TJE",
-      "age_days": 730
+      "title": "Eye Massager 😳 Relax Tired Eyes in Minutes Gadget #shorts #amazonelevate #amazongreatindianfestival",
+      "views": 118128,
+      "url": "https://www.youtube.com/shorts/8G32SeWXYQg",
+      "age_days": 73,
+      "likes": 1519
      },
      {
-      "title": "Testing out the VIRAL EYE MASSAGE technique 👀 #shorts",
-      "views": 25000,
-      "url": "https://www.youtube.com/shorts/otht78Ss-cQ",
-      "age_days": 730
-     },
-     {
-      "title": "LENA Heating/Cooling/Vibration Eye Massager | Remove Puffiness and Wrinkles! #shorts",
-      "views": 6000,
-      "url": "https://www.youtube.com/shorts/Qu_xfr15ctM",
-      "age_days": 1460
+      "title": "This Eye Massager does wonders for your self-care routine!",
+      "views": 46050,
+      "url": "https://www.youtube.com/shorts/oz0hXuyg1dc",
+      "age_days": 739,
+      "likes": 192
      }
     ],
     "status": "LIVE",
-    "via": "pagina",
-    "_measured_ts": 1797643203.450922,
-    "_measured_at": "2026-12-19 01:20 UTC",
-    "_cached": true
+    "via": "pagina+api",
+    "comparable": true,
+    "_measured_ts": 1797733952.4692166,
+    "_measured_at": "2026-12-20 02:32 UTC"
    },
    "youtube_status": "LIVE",
    "trends_status": "LIVE",
    "market": {
-    "score": 73,
-    "video_score": 49,
+    "score": 81,
+    "video_score": 65,
     "trend_score": 100,
     "buy_score": 87,
     "crowding": "baja",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 6K vistas (el mayor, 205K)",
+     "Shorts: los 10 más vistos tienen una mediana de 26K vistas (el mayor, 8.6M)",
      "Competencia baja: casi nadie pasa el millón de vistas todavía",
-     "Últimos 90 días: 31 Shorts nuevos, 0 ya pasan las 10K vistas",
+     "Últimos 90 días: 25 Shorts nuevos, 1 ya pasan las 10K vistas",
      "Google (EE. UU.): sube +104% en las últimas 4 semanas vs las 12 anteriores",
-     "Amazon (EE. UU.): los 10 que más venden suman al menos 77K compras al mes · precio típico $59.90"
+     "Amazon (EE. UU.): los 10 que más venden suman al menos 77K compras al mes · precio típico $52.99"
     ]
    },
-   "measured_at": "2026-12-19 01:57:27 UTC",
+   "measured_at": "2026-12-20 02:32:36 UTC",
    "trends": {
     "momentum_pct": 104.4,
     "low_volume": false,
@@ -3147,16 +3160,16 @@
     }
    ],
    "rising_at": "2026-12-18 02:53:45 UTC",
-   "youtube_at": "2026-12-19 01:20 UTC",
+   "youtube_at": "2026-12-20 02:32 UTC",
    "demand": {
     "amazon": {
      "keyword": "heated eye massager",
      "listings": 48,
-     "matched": 43,
+     "matched": 44,
      "low_sample": false,
      "units_month_top10": 77000,
-     "sellers_1k": 19,
-     "median_price": 59.9,
+     "sellers_1k": 20,
+     "median_price": 52.99,
      "top": [
       {
        "asin": "B07SM61FCT",
@@ -3167,7 +3180,7 @@
       },
       {
        "asin": "B0C7KCQFBY",
-       "title": "RENPHO Eyeris 3 Eye Massager with Heat and Cooling, Massaging Eye Mask",
+       "title": "Eye Massager with Heat and Cooling for Migraine Dry Eyes Relief, Rechargeable Bluetooth Music Migraines Relief Eye Massager Improve Sleeping",
        "units": 10000,
        "price": 59.99,
        "url": "https://www.amazon.com/dp/B0C7KCQFBY"
@@ -3181,8 +3194,8 @@
       }
      ],
      "status": "LIVE",
-     "_measured_ts": 1797645447.6906557,
-     "_measured_at": "2026-12-19 01:57 UTC"
+     "_measured_ts": 1797733955.9213753,
+     "_measured_at": "2026-12-20 02:32 UTC"
     },
     "shopping": {
      "keyword": "heated eye massager",
@@ -3192,79 +3205,83 @@
       "heated massage eye mask"
      ],
      "status": "LIVE",
-     "_measured_ts": 1797643204.024957,
-     "_measured_at": "2026-12-19 01:20 UTC",
-     "_cached": true
+     "_measured_ts": 1797733956.4507463,
+     "_measured_at": "2026-12-20 02:32 UTC"
     }
    }
   },
   "mini-massage-gun": {
    "youtube": {
     "keyword": "mini massage gun",
-    "shorts_found": 34,
-    "median_views_top10": 670500,
-    "max_views": 4800000,
-    "over_100k": 8,
-    "over_1m": 3,
-    "recent_90d": 24,
-    "recent_over_10k": 5,
-    "likes_per_100_views": null,
+    "shorts_found": 41,
+    "median_views_top10": 2792037,
+    "max_views": 4893348,
+    "over_100k": 17,
+    "over_1m": 9,
+    "recent_90d": 19,
+    "recent_over_10k": 2,
+    "likes_per_100_views": 1.05,
     "top": [
      {
       "title": "UltraGun - A Powerful Massage Gun | UltraCare PRO",
-      "views": 4800000,
+      "views": 4893348,
       "url": "https://www.youtube.com/shorts/-iTaF26yQ_Q",
-      "age_days": 1095
+      "age_days": 1149,
+      "likes": 28557
      },
      {
-      "title": "What you need to know about massage guns! #shorts",
-      "views": 1700000,
-      "url": "https://www.youtube.com/shorts/4DqNTpV2lcc",
-      "age_days": 1460
+      "title": "Massage Gun 🔫 for Everyday Pain Relief!💆‍♂️",
+      "views": 4219268,
+      "url": "https://www.youtube.com/shorts/y091xrQT_ag",
+      "age_days": 572,
+      "likes": 56711
      },
      {
-      "title": "Using a Mini Massage Gun for Foot and Ankle Rehab",
-      "views": 1600000,
-      "url": "https://www.youtube.com/shorts/WLWkx2V__kU",
-      "age_days": 1095
+      "title": "How To Use Massage Gun for Rounded Shoulders Posture Shoulder Pain Hypervolt Theragun",
+      "views": 4157066,
+      "url": "https://www.youtube.com/shorts/P9H4BVpnqjI",
+      "age_days": 1616,
+      "likes": 51261
      },
      {
-      "title": "Mini Massage Gun | Say Goodbye to Back Pain: How a Massage Gun Can Help",
-      "views": 990000,
-      "url": "https://www.youtube.com/shorts/1lxcxe8DzyM",
-      "age_days": 365
+      "title": "cheapest massage gun, full body massage gun, face massage machine, best massager #massager",
+      "views": 4001984,
+      "url": "https://www.youtube.com/shorts/9mBTlNNy6KU",
+      "age_days": 705,
+      "likes": 13964
      },
      {
-      "title": "Lifelong Gun Massager Machine📈  hand meddager machine , gun Massager #Unboxingtech",
-      "views": 727000,
-      "url": "https://www.youtube.com/shorts/YuRtj4unYw8",
-      "age_days": 730
+      "title": "The Vibration of this will blow your mind 🤯Massage gun | Honest product reviews episode 13 #shorts",
+      "views": 3578230,
+      "url": "https://www.youtube.com/shorts/8sXb_onx338",
+      "age_days": 585,
+      "likes": 105204
      }
     ],
     "status": "LIVE",
-    "via": "pagina",
-    "_measured_ts": 1797643207.577667,
-    "_measured_at": "2026-12-19 01:20 UTC",
-    "_cached": true
+    "via": "pagina+api",
+    "comparable": true,
+    "_measured_ts": 1797733959.7757223,
+    "_measured_at": "2026-12-20 02:32 UTC"
    },
    "youtube_status": "LIVE",
    "trends_status": "LIVE",
    "market": {
-    "score": 92,
+    "score": 82,
     "video_score": 100,
     "trend_score": 100,
     "buy_score": 86,
-    "crowding": "media",
+    "crowding": "alta",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 670K vistas (el mayor, 4.8M)",
-     "Competencia media: 3 Shorts pasan el millón de vistas",
-     "Últimos 90 días: 24 Shorts nuevos, 5 ya pasan las 10K vistas",
+     "Shorts: los 10 más vistos tienen una mediana de 2.8M vistas (el mayor, 4.9M)",
+     "Competencia alta: 9 Shorts pasan el millón de vistas",
+     "Últimos 90 días: 19 Shorts nuevos, 2 ya pasan las 10K vistas",
      "Google (EE. UU.): sube +55% en las últimas 4 semanas vs las 12 anteriores",
-     "Amazon (EE. UU.): los 10 que más venden suman al menos 67K compras al mes · precio típico $45.49"
+     "Amazon (EE. UU.): los 10 que más venden suman al menos 71K compras al mes · precio típico $44.97"
     ]
    },
-   "measured_at": "2026-12-19 01:57:30 UTC",
+   "measured_at": "2026-12-20 02:32:42 UTC",
    "trends": {
     "momentum_pct": 55.1,
     "low_volume": false,
@@ -3302,16 +3319,16 @@
    "trends_at": "2026-12-18 02:53 UTC",
    "rising": [],
    "rising_at": "2026-11-22 13:41:46 UTC",
-   "youtube_at": "2026-12-19 01:20 UTC",
+   "youtube_at": "2026-12-20 02:32 UTC",
    "demand": {
     "amazon": {
      "keyword": "mini massage gun",
      "listings": 48,
-     "matched": 32,
+     "matched": 33,
      "low_sample": false,
-     "units_month_top10": 67000,
-     "sellers_1k": 20,
-     "median_price": 45.49,
+     "units_month_top10": 71000,
+     "sellers_1k": 21,
+     "median_price": 44.97,
      "top": [
       {
        "asin": "B0D1NZGMXS",
@@ -3322,7 +3339,7 @@
       },
       {
        "asin": "B0D7CLCJKW",
-       "title": "RENPHO Mini Thermal Massage Gun with Heat, Christmas Gift, FSA Eligible HSA",
+       "title": "Mini Massage Gun Deep Tissue with Heat& Red Light, Model MG101 | Visual Pressure Display & AI Mode, Pocket-Size Muscle Massager for Back Pai",
        "units": 10000,
        "price": 49.97,
        "url": "https://www.amazon.com/dp/B0D7CLCJKW"
@@ -3336,8 +3353,8 @@
       }
      ],
      "status": "LIVE",
-     "_measured_ts": 1797645450.8529637,
-     "_measured_at": "2026-12-19 01:57 UTC"
+     "_measured_ts": 1797733962.4179451,
+     "_measured_at": "2026-12-20 02:32 UTC"
     },
     "shopping": {
      "keyword": "mini massage gun",
@@ -3353,79 +3370,83 @@
       "mini massage gun price"
      ],
      "status": "LIVE",
-     "_measured_ts": 1797643208.1448138,
-     "_measured_at": "2026-12-19 01:20 UTC",
-     "_cached": true
+     "_measured_ts": 1797733962.943109,
+     "_measured_at": "2026-12-20 02:32 UTC"
     }
    }
   },
   "car-gap-filler": {
    "youtube": {
     "keyword": "car seat gap filler",
-    "shorts_found": 31,
-    "median_views_top10": 52000,
-    "max_views": 3000000,
-    "over_100k": 2,
-    "over_1m": 2,
-    "recent_90d": 22,
+    "shorts_found": 35,
+    "median_views_top10": 55429,
+    "max_views": 9798301,
+    "over_100k": 3,
+    "over_1m": 3,
+    "recent_90d": 24,
     "recent_over_10k": 2,
-    "likes_per_100_views": null,
+    "likes_per_100_views": 0.8,
     "top": [
      {
+      "title": "Product Link in Bio ( 258 ) ▶️Auto Seat Gap Organizer with Wireless Charger",
+      "views": 9798301,
+      "url": "https://www.youtube.com/shorts/1lTLQjdKeQk",
+      "age_days": 1204,
+      "likes": 109357
+     },
+     {
       "title": "Seat Gap Filler: Stop Losing Things Between Your Seats in 2024! #shorts",
-      "views": 3000000,
+      "views": 3022120,
       "url": "https://www.youtube.com/shorts/zYs0I63sw1w",
-      "age_days": 730
+      "age_days": 750,
+      "likes": 588
      },
      {
       "title": "Things keep falling into car seat gap？#CarHacks #SeatGapFiller #shorts",
-      "views": 1200000,
+      "views": 1251527,
       "url": "https://www.youtube.com/shorts/yTRkWJaoajw",
-      "age_days": 21
+      "age_days": 24,
+      "likes": 4315
      },
      {
       "title": "Seatseal car seat gap filler, super convenient and cheap!",
-      "views": 86000,
+      "views": 86534,
       "url": "https://www.youtube.com/shorts/L8bdjHkhIUE",
-      "age_days": 365
+      "age_days": 494,
+      "likes": 206
      },
      {
       "title": "Car Seat Gap Filler Link in bio Trendly.pk! #shorts #viral",
-      "views": 77000,
+      "views": 78060,
       "url": "https://www.youtube.com/shorts/bcd1gZDuNa0",
-      "age_days": 13
-     },
-     {
-      "title": "How to DIY car seat gap filler #shorts #car #hacks",
-      "views": 75000,
-      "url": "https://www.youtube.com/shorts/AX1wbOPyWgQ",
-      "age_days": 1460
+      "age_days": 14,
+      "likes": 225
      }
     ],
     "status": "LIVE",
-    "via": "pagina",
-    "_measured_ts": 1797643211.9664078,
-    "_measured_at": "2026-12-19 01:20 UTC",
-    "_cached": true
+    "via": "pagina+api",
+    "comparable": true,
+    "_measured_ts": 1797733966.3120337,
+    "_measured_at": "2026-12-20 02:32 UTC"
    },
    "youtube_status": "LIVE",
    "trends_status": "LIVE",
    "market": {
-    "score": 79,
-    "video_score": 73,
+    "score": 80,
+    "video_score": 74,
     "trend_score": 100,
-    "buy_score": 86,
+    "buy_score": 88,
     "crowding": "media",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 52K vistas (el mayor, 3M)",
-     "Competencia media: 2 Shorts pasan el millón de vistas",
-     "Últimos 90 días: 22 Shorts nuevos, 2 ya pasan las 10K vistas",
+     "Shorts: los 10 más vistos tienen una mediana de 55K vistas (el mayor, 9.8M)",
+     "Competencia media: 3 Shorts pasan el millón de vistas",
+     "Últimos 90 días: 24 Shorts nuevos, 2 ya pasan las 10K vistas",
      "Google (EE. UU.): sube +45% en las últimas 4 semanas vs las 12 anteriores",
-     "Amazon (EE. UU.): los 10 que más venden suman al menos 72K compras al mes · precio típico $13.74"
+     "Amazon (EE. UU.): los 10 que más venden suman al menos 81K compras al mes · precio típico $13.74"
     ]
    },
-   "measured_at": "2026-12-19 01:57:33 UTC",
+   "measured_at": "2026-12-20 02:32:50 UTC",
    "trends": {
     "momentum_pct": 44.6,
     "low_volume": false,
@@ -3463,15 +3484,15 @@
    "trends_at": "2026-12-18 02:53 UTC",
    "rising": [],
    "rising_at": "2026-11-30 04:41:51 UTC",
-   "youtube_at": "2026-12-19 01:20 UTC",
+   "youtube_at": "2026-12-20 02:32 UTC",
    "demand": {
     "amazon": {
      "keyword": "car seat gap filler",
      "listings": 48,
      "matched": 46,
      "low_sample": false,
-     "units_month_top10": 72000,
-     "sellers_1k": 17,
+     "units_month_top10": 81000,
+     "sellers_1k": 18,
      "median_price": 13.74,
      "top": [
       {
@@ -3489,16 +3510,16 @@
        "url": "https://www.amazon.com/dp/B0CBJTXH64"
       },
       {
-       "asin": "B0HTTWPT75",
-       "title": "Car Seat Gap Filler 2 Pack, Universal Fit PU Leather Car Seat Gap Plug to Fill The Gap Between Seat and Console, Car Seat Crevice Blocker St",
-       "units": 8000,
-       "price": 6.99,
-       "url": "https://www.amazon.com/dp/B0HTTWPT75"
+       "asin": "B0HMBFHVH1",
+       "title": "Car Seat Gap Filler Organizer 2Pack Soft Foam 3IN1 Multifunctional | Seat Side Gap Filler Strip with Storage Slot & Hook Accessory Universal",
+       "units": 10000,
+       "price": 17.99,
+       "url": "https://www.amazon.com/dp/B0HMBFHVH1"
       }
      ],
      "status": "LIVE",
-     "_measured_ts": 1797645453.7675817,
-     "_measured_at": "2026-12-19 01:57 UTC"
+     "_measured_ts": 1797733970.2374876,
+     "_measured_at": "2026-12-20 02:32 UTC"
     },
     "shopping": {
      "keyword": "car seat gap filler",
@@ -3514,9 +3535,8 @@
       "car seat gap filler mercedes"
      ],
      "status": "LIVE",
-     "_measured_ts": 1797643212.533749,
-     "_measured_at": "2026-12-19 01:20 UTC",
-     "_cached": true
+     "_measured_ts": 1797733970.759905,
+     "_measured_at": "2026-12-20 02:32 UTC"
     }
    }
   },
@@ -3524,69 +3544,74 @@
    "youtube": {
     "keyword": "cordless car vacuum",
     "shorts_found": 34,
-    "median_views_top10": 1855500,
-    "max_views": 108000000,
+    "median_views_top10": 2141311,
+    "max_views": 13104336,
     "over_100k": 13,
-    "over_1m": 5,
+    "over_1m": 6,
     "recent_90d": 18,
-    "recent_over_10k": 6,
-    "likes_per_100_views": null,
+    "recent_over_10k": 4,
+    "likes_per_100_views": 0.83,
     "top": [
      {
-      "title": "Portable vacuum 3in1 only 300 Rs 😱❤️ #rechargeable #vacuum #3in1vacuum #trendyourstyle",
-      "views": 108000000,
-      "url": "https://www.youtube.com/shorts/L0X79KR9J6M",
-      "age_days": 730
-     },
-     {
       "title": "Mini Car Vacuum, Clean Fine Car Dust In One Click #creative #viral #shorts #amazing",
-      "views": 13000000,
+      "views": 13104336,
       "url": "https://www.youtube.com/shorts/IJ6-PMq_sRk",
-      "age_days": 90
+      "age_days": 121,
+      "likes": 52211
      },
      {
       "title": "Product Link in Bio ( # 2333 ) ▶️  Hyper Clean Wireless Portable Vacuum Cleaner",
-      "views": 7900000,
+      "views": 7972763,
       "url": "https://www.youtube.com/shorts/YMCH2IdMJ0g",
-      "age_days": 365
+      "age_days": 498,
+      "likes": 25183
      },
      {
       "title": "I tested Cheap Vs Expensive Vacuum! #car #viral #shorts",
-      "views": 3600000,
+      "views": 3605003,
       "url": "https://www.youtube.com/shorts/e0KQ31K5S-A",
-      "age_days": 1095
+      "age_days": 1390,
+      "likes": 171882
      },
      {
       "title": "Portable TEXUM TVC Vacuum Cleaner Unboxing🔥",
-      "views": 2800000,
+      "views": 2860469,
       "url": "https://www.youtube.com/shorts/Z-OTg4-VbEM",
-      "age_days": 365
+      "age_days": 452,
+      "likes": 10439
+     },
+     {
+      "title": "Rechargeable Turbo Blower VS 2in1 Vacuum Cleaner Machine Unboxing",
+      "views": 2322260,
+      "url": "https://www.youtube.com/shorts/NRGieFg9kS8",
+      "age_days": 321,
+      "likes": 9118
      }
     ],
     "status": "LIVE",
-    "via": "pagina",
-    "_measured_ts": 1797643257.9464197,
-    "_measured_at": "2026-12-19 01:20 UTC",
-    "_cached": true
+    "via": "pagina+api",
+    "comparable": true,
+    "_measured_ts": 1797733974.4850833,
+    "_measured_at": "2026-12-20 02:32 UTC"
    },
    "youtube_status": "LIVE",
    "trends_status": "LIVE",
    "market": {
-    "score": 68,
+    "score": 72,
     "video_score": 100,
     "trend_score": 65,
-    "buy_score": 73,
+    "buy_score": 93,
     "crowding": "alta",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 1.9M vistas (el mayor, 108M)",
-     "Competencia alta: 5 Shorts pasan el millón de vistas",
-     "Últimos 90 días: 18 Shorts nuevos, 6 ya pasan las 10K vistas",
+     "Shorts: los 10 más vistos tienen una mediana de 2.1M vistas (el mayor, 13.1M)",
+     "Competencia alta: 6 Shorts pasan el millón de vistas",
+     "Últimos 90 días: 18 Shorts nuevos, 4 ya pasan las 10K vistas",
      "Google (EE. UU.): estable +2% en las últimas 4 semanas vs las 12 anteriores",
-     "Amazon (EE. UU.): los 10 que más venden suman al menos 20K compras al mes · precio típico $99.00 · medido el 2026-12-19 01:21 UTC"
+     "Amazon (EE. UU.): los 10 que más venden suman al menos 132K compras al mes · precio típico $49.99"
     ]
    },
-   "measured_at": "2026-12-19 01:57:33 UTC",
+   "measured_at": "2026-12-20 02:32:57 UTC",
    "trends": {
     "momentum_pct": 2.2,
     "low_volume": false,
@@ -3649,43 +3674,42 @@
     }
    ],
    "rising_at": "2026-12-19 01:21:04 UTC",
-   "youtube_at": "2026-12-19 01:20 UTC",
+   "youtube_at": "2026-12-20 02:32 UTC",
    "demand": {
     "amazon": {
      "keyword": "cordless car vacuum",
      "listings": 16,
-     "matched": 7,
+     "matched": 9,
      "low_sample": false,
-     "units_month_top10": 20200,
-     "sellers_1k": 3,
-     "median_price": 99.0,
+     "units_month_top10": 132000,
+     "sellers_1k": 9,
+     "median_price": 49.99,
      "top": [
       {
-       "asin": "B008R3F0J8",
-       "title": "BLACK+DECKER dustbuster 20V Hand Vacuum Cordless Rechargeable, Car Vacuum Portable, Powerful Suction AdvancedClean Hand Vac with Extendible ",
+       "asin": "B006LXOJC0",
+       "title": "BLACK+DECKER dustbuster AdvancedClean Handheld Vacuum Cordless, Compact Home and Car Vacuum with Crevice Tool, Rotating Nozzle and Charging ",
+       "units": 70000,
+       "price": 49.99,
+       "url": "https://www.amazon.com/dp/B006LXOJC0"
+      },
+      {
+       "asin": "B0DXVJ5Y39",
+       "title": "Fanttik Slim V10 APEX Cordless Car Vacuum, 4-in-1 Portable Mini Handheld Vac, Upgraded Smart Digital Display, 19kPa Suction Power, 2 Suction",
+       "units": 20000,
+       "price": 69.99,
+       "url": "https://www.amazon.com/dp/B0DXVJ5Y39"
+      },
+      {
+       "asin": "B0HDNSNG4K",
+       "title": "Cordless Handheld Vacuum Cleaner, 2-in-1 Vacuum & Blower, 36000Pa Suction Brushless Motor, Car Vacuum with LED Light, Lightweight, Covers fo",
        "units": 10000,
-       "price": null,
-       "url": "https://www.amazon.com/dp/B008R3F0J8"
-      },
-      {
-       "asin": "B09YXZ4L8T",
-       "title": "DEWALT 20V Handheld Vacuum Cordless, Car Vacuum with HEPA Filter, 6 Attachments and LED Light, High Performance Dry Only Small Shop Vac, Bat",
-       "units": 8000,
-       "price": 99.0,
-       "url": "https://www.amazon.com/dp/B09YXZ4L8T"
-      },
-      {
-       "asin": "B0HHXRWHC6",
-       "title": "Cordless Car Vacuum, Mini Handheld Vacuum for Car and Home",
-       "units": 1000,
-       "price": null,
-       "url": "https://www.amazon.com/dp/B0HHXRWHC6"
+       "price": 44.99,
+       "url": "https://www.amazon.com/dp/B0HDNSNG4K"
       }
      ],
      "status": "LIVE",
-     "_measured_ts": 1797643267.298718,
-     "_measured_at": "2026-12-19 01:21 UTC",
-     "_cached": true
+     "_measured_ts": 1797733977.2072444,
+     "_measured_at": "2026-12-20 02:32 UTC"
     },
     "shopping": {
      "keyword": "cordless car vacuum",
@@ -3701,9 +3725,8 @@
       "cordless car vacuum pet hair"
      ],
      "status": "LIVE",
-     "_measured_ts": 1797643268.1773252,
-     "_measured_at": "2026-12-19 01:21 UTC",
-     "_cached": true
+     "_measured_ts": 1797733977.72925,
+     "_measured_at": "2026-12-20 02:32 UTC"
     }
    }
   },

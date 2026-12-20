@@ -1,8 +1,8 @@
 {
   "live_sources": {
     "responding": 4,
-    "live_now": 0,
-    "cached": 4,
+    "live_now": 3,
+    "cached": 1,
     "fallback": 0,
     "down": 0,
     "off": 4,
@@ -21,9 +21,9 @@
       {
         "id": "youtube",
         "label": "YouTube Shorts",
-        "state": "cache",
-        "live": 0,
-        "cached": 15,
+        "state": "viva",
+        "live": 15,
+        "cached": 0,
         "fallback": 0,
         "failed": 0,
         "reason": null
@@ -31,9 +31,9 @@
       {
         "id": "amazon",
         "label": "Amazon EE. UU. (compras)",
-        "state": "cache",
-        "live": 0,
-        "cached": 15,
+        "state": "viva",
+        "live": 15,
+        "cached": 0,
         "fallback": 0,
         "failed": 0,
         "reason": null
@@ -41,9 +41,9 @@
       {
         "id": "shopping",
         "label": "Google Shopping",
-        "state": "cache",
-        "live": 0,
-        "cached": 15,
+        "state": "viva",
+        "live": 15,
+        "cached": 0,
         "fallback": 0,
         "failed": 0,
         "reason": null
@@ -89,7 +89,7 @@
     ]
   },
   "mode": "LIVE",
-  "generated_at": "2026-12-19 20:38:22 UTC",
+  "generated_at": "2026-12-20 02:33:20 UTC",
   "sources": {
     "trends": {
       "LIVE": 0,
@@ -100,24 +100,24 @@
       "UNAVAILABLE": 0
     },
     "youtube": {
-      "LIVE": 0,
-      "CACHED": 9,
+      "LIVE": 9,
+      "CACHED": 0,
       "NO_LIVE_DATA": 0,
       "MANUAL": 0,
       "MOCK": 0,
       "UNAVAILABLE": 0
     },
     "amazon": {
-      "LIVE": 0,
-      "CACHED": 9,
+      "LIVE": 9,
+      "CACHED": 0,
       "NO_LIVE_DATA": 0,
       "MANUAL": 0,
       "MOCK": 0,
       "UNAVAILABLE": 0
     },
     "shopping": {
-      "LIVE": 0,
-      "CACHED": 9,
+      "LIVE": 9,
+      "CACHED": 0,
       "NO_LIVE_DATA": 0,
       "MANUAL": 0,
       "MOCK": 0,

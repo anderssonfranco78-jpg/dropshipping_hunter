@@ -31,9 +31,9 @@
     },
     "data_status": {
       "trends": "CACHED",
-      "youtube": "CACHED",
-      "amazon": "CACHED",
-      "shopping": "CACHED",
+      "youtube": "LIVE",
+      "amazon": "LIVE",
+      "shopping": "LIVE",
       "reddit": "UNAVAILABLE",
       "meta": "UNAVAILABLE",
       "tiktok": "UNAVAILABLE",
@@ -170,65 +170,91 @@
     },
     "youtube": {
       "keyword": "steamy cat brush",
-      "shorts_found": 32,
-      "median_views_top10": 254000,
-      "max_views": 20000000,
-      "over_100k": 6,
+      "shorts_found": 30,
+      "median_views_top10": 299801,
+      "max_views": 20781506,
+      "over_100k": 8,
       "over_1m": 3,
-      "recent_90d": 22,
-      "recent_over_10k": 5,
-      "likes_per_100_views": null,
+      "recent_90d": 17,
+      "recent_over_10k": 3,
+      "likes_per_100_views": 0.91,
       "top": [
         {
           "title": "Ditch Dry, Damaged-Looking Hair! 💨 Electric Steam Brush #shorts",
-          "views": 20000000,
+          "views": 20781506,
           "url": "https://www.youtube.com/shorts/63tkpVZVO0M",
-          "age_days": 90
+          "age_days": 102,
+          "likes": 78131
         },
         {
           "title": "🐶 Why Is Everyone Switching to This Steam Pet Brush?! 👀🔥",
-          "views": 3800000,
+          "views": 3809627,
           "url": "https://www.youtube.com/shorts/n-GflRw0sXI",
-          "age_days": 365
+          "age_days": 591,
+          "likes": 19187
         },
         {
           "title": "I Tried a Steam Brush on my Feisty Cat 😳",
-          "views": 2800000,
+          "views": 2841014,
           "url": "https://www.youtube.com/shorts/0kU6kGTG0Q8",
-          "age_days": 730
+          "age_days": 840,
+          "likes": 149241
         },
         {
           "title": "Steam Grooming Brush: For Cats and Dogs",
-          "views": 821000,
+          "views": 822008,
           "url": "https://www.youtube.com/shorts/-OKLMmMRIhY",
-          "age_days": 730
+          "age_days": 908,
+          "likes": 4877
         },
         {
           "title": "Amazon Pet Find 🐱 This Steam Brush Combines Mist Spray & Grooming! #petgroomingtips #cat #shorts",
-          "views": 379000,
+          "views": 379956,
           "url": "https://www.youtube.com/shorts/_2lfgkAAx4I",
-          "age_days": 30
+          "age_days": 56,
+          "likes": 885
         }
       ],
       "status": "LIVE",
-      "via": "pagina",
-      "_measured_ts": 1797642798.4220946,
-      "_measured_at": "2026-12-19 01:13 UTC",
-      "_cached": true
+      "via": "pagina+api",
+      "comparable": true,
+      "_measured_ts": 1797733875.3810747,
+      "_measured_at": "2026-12-20 02:31 UTC"
     },
     "amazon": {
       "keyword": "steamy cat brush",
       "listings": 48,
-      "matched": 6,
+      "matched": 45,
       "low_sample": false,
-      "units_month_top10": 0,
-      "sellers_1k": 0,
-      "median_price": 16.99,
-      "top": [],
+      "units_month_top10": 8100,
+      "sellers_1k": 3,
+      "median_price": 9.99,
+      "top": [
+        {
+          "asin": "B0FGPLYLXM",
+          "title": "Cat Brush for Shedding,Pet Steam Brush for Cat-1 Waterless Shampoo",
+          "units": 3000,
+          "price": 17.99,
+          "url": "https://www.amazon.com/dp/B0FGPLYLXM"
+        },
+        {
+          "asin": "B0F43RJZRL",
+          "title": "Pecute Self-Cleaning Steam Dog Cat Brush for Heavy Shedding/Long Coats",
+          "units": 1000,
+          "price": 12.99,
+          "url": "https://www.amazon.com/dp/B0F43RJZRL"
+        },
+        {
+          "asin": "B0GLFG2JFS",
+          "title": "Self Cleaning Shedding Steam Cat Brush, Silicone Scraper Included",
+          "units": 1000,
+          "price": 9.99,
+          "url": "https://www.amazon.com/dp/B0GLFG2JFS"
+        }
+      ],
       "status": "LIVE",
-      "_measured_ts": 1797642593.4352524,
-      "_measured_at": "2026-12-19 01:09 UTC",
-      "_cached": true
+      "_measured_ts": 1797733879.4097424,
+      "_measured_at": "2026-12-20 02:31 UTC"
     },
     "shopping": {
       "keyword": "steamy cat brush",
@@ -237,9 +263,8 @@
         "generic+steamy+cat+grooming+brush"
       ],
       "status": "LIVE",
-      "_measured_ts": 1797642801.9607496,
-      "_measured_at": "2026-12-19 01:13 UTC",
-      "_cached": true
+      "_measured_ts": 1797733880.0310562,
+      "_measured_at": "2026-12-20 02:31 UTC"
     },
     "reddit": null,
     "meta_ads": null
@@ -276,9 +301,9 @@
     },
     "data_status": {
       "trends": "CACHED",
-      "youtube": "CACHED",
-      "amazon": "CACHED",
-      "shopping": "CACHED",
+      "youtube": "LIVE",
+      "amazon": "LIVE",
+      "shopping": "LIVE",
       "reddit": "UNAVAILABLE",
       "meta": "UNAVAILABLE",
       "tiktok": "UNAVAILABLE",
@@ -415,60 +440,65 @@
     },
     "youtube": {
       "keyword": "ultrasonic tooth cleaner",
-      "shorts_found": 29,
-      "median_views_top10": 432500,
-      "max_views": 162000000,
-      "over_100k": 9,
-      "over_1m": 4,
-      "recent_90d": 14,
-      "recent_over_10k": 1,
-      "likes_per_100_views": null,
+      "shorts_found": 32,
+      "median_views_top10": 962451,
+      "max_views": 162105386,
+      "over_100k": 10,
+      "over_1m": 5,
+      "recent_90d": 13,
+      "recent_over_10k": 0,
+      "likes_per_100_views": 3.7,
       "top": [
         {
           "title": "Toothbrush from France 🇫🇷  #shorts",
-          "views": 162000000,
+          "views": 162105386,
           "url": "https://www.youtube.com/shorts/L_8uNmiLW70",
-          "age_days": 1825
+          "age_days": 2116,
+          "likes": 6440802
         },
         {
           "title": "Scaling tartar and calculus #dental #dentist #dentistry",
-          "views": 5500000,
+          "views": 5531337,
           "url": "https://www.youtube.com/shorts/sbLkVniGnhE",
-          "age_days": 730
+          "age_days": 856,
+          "likes": 26351
         },
         {
-          "title": "ASMR teeth scaling at the dentist #shorts",
-          "views": 1800000,
-          "url": "https://www.youtube.com/shorts/1yVrHg-Pr-c",
-          "age_days": 730
+          "title": "Smile Therapy- Ultrasonic Tooth Cleaner",
+          "views": 3134467,
+          "url": "https://www.youtube.com/shorts/MKD6ZfFwqyk",
+          "age_days": 822,
+          "likes": 3449
+        },
+        {
+          "title": "Water Flossing at home like the dentist. ✨ #oralhygienetips #waterflosser #asmr #amazonfinds",
+          "views": 1949971,
+          "url": "https://www.youtube.com/shorts/c1rqK9gjYv0",
+          "age_days": 1006,
+          "likes": 7286
         },
         {
           "title": "Scaling teeth to remove tartar and calculus #shorts",
-          "views": 1400000,
+          "views": 1482493,
           "url": "https://www.youtube.com/shorts/1RWeozzKyos",
-          "age_days": 365
-        },
-        {
-          "title": "Clean family teeth with ultrasonic tooth cleaner! #oralhygiene",
-          "views": 441000,
-          "url": "https://www.youtube.com/shorts/ZjvT_HFFc60",
-          "age_days": 365
+          "age_days": 716,
+          "likes": 9987
         }
       ],
       "status": "LIVE",
-      "via": "pagina",
-      "_measured_ts": 1797642805.537496,
-      "_measured_at": "2026-12-19 01:13 UTC",
-      "_cached": true
+      "via": "pagina+api",
+      "comparable": true,
+      "_measured_ts": 1797733882.8029883,
+      "_measured_at": "2026-12-20 02:31 UTC"
     },
     "amazon": {
       "keyword": "ultrasonic tooth cleaner",
-      "listings": 53,
-      "matched": 17,
+      "listings": 48,
+      "matched": 5,
       "low_sample": false,
-      "units_month_top10": 16000,
-      "sellers_1k": 7,
-      "median_price": 37.99,
+      "units_month_top10": 9300,
+      "sellers_1k": 3,
+      "median_price": 33.99,
       "top": [
         {
           "asin": "B0FFG49HC7",
@@ -478,24 +508,23 @@
           "url": "https://www.amazon.com/dp/B0FFG49HC7"
         },
         {
-          "asin": "B0HKR1CR51",
-          "title": "Ultrasonic Retainer Cleaner, Dental Cleaning Pod with U-V Lights, 45kHz Retainer Cleaner Machine for Dentures, Toothbrush Heads, Jewelry, Al",
-          "units": 2000,
-          "price": 29.99,
-          "url": "https://www.amazon.com/dp/B0HKR1CR51"
+          "asin": "B0CXDSFDJ5",
+          "title": "Sonic Pro Dental Cleaning Pod, 43kHz Ultrasonic Retainer Cleaner Machine for Dentures, Mouth Guards, Braces, Toothbrush Heads, Jewelry & All",
+          "units": 1000,
+          "price": 71.95,
+          "url": "https://www.amazon.com/dp/B0CXDSFDJ5"
         },
         {
-          "asin": "B0HMCWB6FZ",
-          "title": "Ultrasonic Retainer Cleaner Machine, 52kHz Ultrasonic Denture Cleaner for Night Guards, Braces, Aligner, Toothbrush, Jewelry, Scaler Tips, D",
+          "asin": "B0F18Q1VHQ",
+          "title": "Upgraded Ultrasonic Retainer Cleaner Machine, 45kHz Ultrasonic Dentures Cleaner for Night Guards, Braces, Aligner, Toothbrush, Jewelry and M",
           "units": 1000,
-          "price": 39.99,
-          "url": "https://www.amazon.com/dp/B0HMCWB6FZ"
+          "price": 33.99,
+          "url": "https://www.amazon.com/dp/B0F18Q1VHQ"
         }
       ],
       "status": "LIVE",
-      "_measured_ts": 1797642600.87298,
-      "_measured_at": "2026-12-19 01:10 UTC",
-      "_cached": true
+      "_measured_ts": 1797733886.295684,
+      "_measured_at": "2026-12-20 02:31 UTC"
     },
     "shopping": {
       "keyword": "ultrasonic tooth cleaner",
@@ -511,9 +540,8 @@
         "ultrasonic tooth cleaner uk"
       ],
       "status": "LIVE",
-      "_measured_ts": 1797642809.117474,
-      "_measured_at": "2026-12-19 01:13 UTC",
-      "_cached": true
+      "_measured_ts": 1797733886.8545437,
+      "_measured_at": "2026-12-20 02:31 UTC"
     },
     "reddit": null,
     "meta_ads": null
@@ -554,9 +582,9 @@
     },
     "data_status": {
       "trends": "CACHED",
-      "youtube": "CACHED",
-      "amazon": "CACHED",
-      "shopping": "CACHED",
+      "youtube": "LIVE",
+      "amazon": "LIVE",
+      "shopping": "LIVE",
       "reddit": "UNAVAILABLE",
       "meta": "UNAVAILABLE",
       "tiktok": "UNAVAILABLE",
@@ -694,59 +722,64 @@
     "youtube": {
       "keyword": "lumbar traction belt",
       "shorts_found": 32,
-      "median_views_top10": 261000,
-      "max_views": 79000000,
-      "over_100k": 6,
-      "over_1m": 4,
-      "recent_90d": 16,
-      "recent_over_10k": 2,
-      "likes_per_100_views": null,
+      "median_views_top10": 87242,
+      "max_views": 79093057,
+      "over_100k": 5,
+      "over_1m": 3,
+      "recent_90d": 15,
+      "recent_over_10k": 0,
+      "likes_per_100_views": 0.76,
       "top": [
         {
           "title": "Back and Spine Pain Relief With Lumber Traction at #yogapeae",
-          "views": 79000000,
+          "views": 79093057,
           "url": "https://www.youtube.com/shorts/VsfXV5vUhUk",
-          "age_days": 1095
+          "age_days": 1308,
+          "likes": 456086
         },
         {
           "title": "Stop living with neck stiffness: Try this decompression move #chiropractic #relief #shorts",
-          "views": 11000000,
+          "views": 11669166,
           "url": "https://www.youtube.com/shorts/bhLS0E7wY7w",
-          "age_days": 1095
-        },
-        {
-          "title": "Easy Way to Decompress Your Back #Shorts",
-          "views": 9600000,
-          "url": "https://www.youtube.com/shorts/PNFvCw3uygY",
-          "age_days": 1095
+          "age_days": 1178,
+          "likes": 239012
         },
         {
           "title": "Decompression back relief belt | flipkart finds #shorts",
-          "views": 1100000,
+          "views": 1131844,
           "url": "https://www.youtube.com/shorts/5kTpIVpGTPA",
-          "age_days": 90
+          "age_days": 96,
+          "likes": 3177
         },
         {
-          "title": "Decompress Your Lower Back at Home #Shorts",
-          "views": 390000,
-          "url": "https://www.youtube.com/shorts/3VKai4c84wI",
-          "age_days": 1460
+          "title": "Traction Treatment For Sciatica| Sciatica Treatment #sciatica #shorts",
+          "views": 252962,
+          "url": "https://www.youtube.com/shorts/oq1nC0LObDE",
+          "age_days": 1235,
+          "likes": 1383
+        },
+        {
+          "title": "Spine and back traction using Lamber Belt at #yogapeacesansthan",
+          "views": 132884,
+          "url": "https://www.youtube.com/shorts/bdHrn9_9vj4",
+          "age_days": 1281,
+          "likes": 574
         }
       ],
       "status": "LIVE",
-      "via": "pagina",
-      "_measured_ts": 1797642813.0049303,
-      "_measured_at": "2026-12-19 01:13 UTC",
-      "_cached": true
+      "via": "pagina+api",
+      "comparable": true,
+      "_measured_ts": 1797733889.8983357,
+      "_measured_at": "2026-12-20 02:31 UTC"
     },
     "amazon": {
       "keyword": "lumbar traction belt",
-      "listings": 48,
-      "matched": 12,
+      "listings": 53,
+      "matched": 9,
       "low_sample": false,
       "units_month_top10": 100,
       "sellers_1k": 0,
-      "median_price": 35.98,
+      "median_price": 39.99,
       "top": [
         {
           "asin": "B08595HN2G",
@@ -757,9 +790,8 @@
         }
       ],
       "status": "LIVE",
-      "_measured_ts": 1797642607.3455546,
-      "_measured_at": "2026-12-19 01:10 UTC",
-      "_cached": true
+      "_measured_ts": 1797733892.9966052,
+      "_measured_at": "2026-12-20 02:31 UTC"
     },
     "shopping": {
       "keyword": "lumbar traction belt",
@@ -769,9 +801,8 @@
         "lumbar traction belt price"
       ],
       "status": "LIVE",
-      "_measured_ts": 1797642813.551262,
-      "_measured_at": "2026-12-19 01:13 UTC",
-      "_cached": true
+      "_measured_ts": 1797733893.532627,
+      "_measured_at": "2026-12-20 02:31 UTC"
     },
     "reddit": null,
     "meta_ads": null
@@ -808,9 +839,9 @@
     },
     "data_status": {
       "trends": "CACHED",
-      "youtube": "CACHED",
-      "amazon": "CACHED",
-      "shopping": "CACHED",
+      "youtube": "LIVE",
+      "amazon": "LIVE",
+      "shopping": "LIVE",
       "reddit": "UNAVAILABLE",
       "meta": "UNAVAILABLE",
       "tiktok": "UNAVAILABLE",
@@ -947,65 +978,84 @@
     },
     "youtube": {
       "keyword": "turbo jet fan",
-      "shorts_found": 33,
-      "median_views_top10": 1650000,
-      "max_views": 80000000,
-      "over_100k": 14,
+      "shorts_found": 29,
+      "median_views_top10": 1734555,
+      "max_views": 80602413,
+      "over_100k": 11,
       "over_1m": 6,
-      "recent_90d": 8,
-      "recent_over_10k": 4,
-      "likes_per_100_views": null,
+      "recent_90d": 6,
+      "recent_over_10k": 3,
+      "likes_per_100_views": 0.65,
       "top": [
         {
           "title": "Metal Jet Fan from Electric Turbochargers | The H Lab #shorts",
-          "views": 80000000,
+          "views": 80602413,
           "url": "https://www.youtube.com/shorts/XnfuuZndsSA",
-          "age_days": 730
+          "age_days": 739,
+          "likes": 341241
         },
         {
           "title": "How a Fan Becomes a Jet Engine #shorts",
-          "views": 6700000,
+          "views": 6765493,
           "url": "https://www.youtube.com/shorts/-u3uyR8zrjk",
-          "age_days": 30
+          "age_days": 42,
+          "likes": 152193
         },
         {
           "title": "Viral Jet Blower 😍⚡️ #gadgets #shorts",
-          "views": 4000000,
+          "views": 4012575,
           "url": "https://www.youtube.com/shorts/9ksItmxawD0",
-          "age_days": 150
+          "age_days": 155,
+          "likes": 45563
         },
         {
           "title": "This Turbo Jet Fan From Amazon is🔥",
-          "views": 2900000,
+          "views": 2955404,
           "url": "https://www.youtube.com/shorts/mlWwPS1daBM",
-          "age_days": 365
+          "age_days": 717,
+          "likes": 66538
         },
         {
           "title": "Crazy Powerful Turbo Jet Fan! 🔥",
-          "views": 2300000,
+          "views": 2399227,
           "url": "https://www.youtube.com/shorts/D6LcDtfEMfI",
-          "age_days": 730
+          "age_days": 900,
+          "likes": 20397
         }
       ],
       "status": "LIVE",
-      "via": "pagina",
-      "_measured_ts": 1797642817.460095,
-      "_measured_at": "2026-12-19 01:13 UTC",
-      "_cached": true
+      "via": "pagina+api",
+      "comparable": true,
+      "_measured_ts": 1797733896.1733797,
+      "_measured_at": "2026-12-20 02:31 UTC"
     },
     "amazon": {
       "keyword": "turbo jet fan",
       "listings": 16,
-      "matched": 1,
+      "matched": 2,
       "low_sample": true,
-      "units_month_top10": 0,
-      "sellers_1k": 0,
-      "median_price": 39.89,
-      "top": [],
+      "units_month_top10": 2000,
+      "sellers_1k": 2,
+      "median_price": 19.99,
+      "top": [
+        {
+          "asin": "B0F1BF5NBB",
+          "title": "X3 Cordless Air Duster 130,000RPM High-Speed Mini Blower, 4-Gear Adjustable Power Turbo Jet Fan, Portable Dust Blower for Cleaning Electroni",
+          "units": 1000,
+          "price": 17.99,
+          "url": "https://www.amazon.com/dp/B0F1BF5NBB"
+        },
+        {
+          "asin": "B0D97T6TJ4",
+          "title": "Compressed Air Duster -Turbo Fan,150000RPM Cordless Electric air Duster for Keyboard PC Cleaning,No Canned,Jet Dry Blower Air Blower for Hom",
+          "units": 1000,
+          "price": 21.99,
+          "url": "https://www.amazon.com/dp/B0D97T6TJ4"
+        }
+      ],
       "status": "LIVE",
-      "_measured_ts": 1797642614.4737043,
-      "_measured_at": "2026-12-19 01:10 UTC",
-      "_cached": true
+      "_measured_ts": 1797733899.336648,
+      "_measured_at": "2026-12-20 02:31 UTC"
     },
     "shopping": {
       "keyword": "turbo jet fan",
@@ -1021,9 +1071,8 @@
         "mini turbo jet fan motor"
       ],
       "status": "LIVE",
-      "_measured_ts": 1797642817.997966,
-      "_measured_at": "2026-12-19 01:13 UTC",
-      "_cached": true
+      "_measured_ts": 1797733899.868594,
+      "_measured_at": "2026-12-20 02:31 UTC"
     },
     "reddit": null,
     "meta_ads": null
@@ -1060,9 +1109,9 @@
     },
     "data_status": {
       "trends": "CACHED",
-      "youtube": "CACHED",
-      "amazon": "CACHED",
-      "shopping": "CACHED",
+      "youtube": "LIVE",
+      "amazon": "LIVE",
+      "shopping": "LIVE",
       "reddit": "UNAVAILABLE",
       "meta": "UNAVAILABLE",
       "tiktok": "UNAVAILABLE",
@@ -1199,87 +1248,90 @@
     },
     "youtube": {
       "keyword": "baby nail trimmer electric",
-      "shorts_found": 29,
-      "median_views_top10": 1150000,
-      "max_views": 3300000,
-      "over_100k": 15,
-      "over_1m": 6,
-      "recent_90d": 14,
-      "recent_over_10k": 7,
-      "likes_per_100_views": null,
+      "shorts_found": 30,
+      "median_views_top10": 1716155,
+      "max_views": 3342080,
+      "over_100k": 16,
+      "over_1m": 9,
+      "recent_90d": 11,
+      "recent_over_10k": 6,
+      "likes_per_100_views": 0.78,
       "top": [
         {
           "title": "बड़े काम की चीज  #pregnancy #postpartum #babynailcutter  #newborn #newmom",
-          "views": 3300000,
+          "views": 3342080,
           "url": "https://www.youtube.com/shorts/3_wXtvzNVgs",
-          "age_days": 365
+          "age_days": 663
         },
         {
           "title": "Baby Nail Trimmer That Made Life Easier 👶✨",
-          "views": 3100000,
+          "views": 3132499,
           "url": "https://www.youtube.com/shorts/tMd94sgbRzU",
-          "age_days": 150
+          "age_days": 177,
+          "likes": 61251
         },
         {
           "title": "How Can You Trim Your Baby's Nails Safely? Try Baby Nail Trimmer Electric!#Shorts",
-          "views": 2800000,
+          "views": 2823491,
           "url": "https://www.youtube.com/shorts/sKgphzfiJ00",
-          "age_days": 730
+          "age_days": 784,
+          "likes": 18392
         },
         {
-          "title": "How to Safely Trim Your Baby's Nails? Baby Electric Nail Trimmer Unveiled!  #cutebaby",
-          "views": 1400000,
-          "url": "https://www.youtube.com/shorts/N3bTTBu7v90",
-          "age_days": 1095
+          "title": "Baby Nail Cutter | Best Product Baby | Baby stuff #shorts #viral",
+          "views": 2340971,
+          "url": "https://www.youtube.com/shorts/BSrKZKBtFWI",
+          "age_days": 1743,
+          "likes": 14162
         },
         {
-          "title": "How Can I Safely Cut My Baby’s Nails? Try the Baby Nail Scissors Set!#Shorts",
-          "views": 1200000,
-          "url": "https://www.youtube.com/shorts/OWV5EPwbC4s",
-          "age_days": 365
+          "title": "Baby Nail Trimmer Kit: Gentle Care Designed for Delicate Newborn Nails #Baby",
+          "views": 1973226,
+          "url": "https://www.youtube.com/shorts/ds9mrTv-JQk",
+          "age_days": 155,
+          "likes": 5969
         }
       ],
       "status": "LIVE",
-      "via": "pagina",
-      "_measured_ts": 1797642821.2465267,
-      "_measured_at": "2026-12-19 01:13 UTC",
-      "_cached": true
+      "via": "pagina+api",
+      "comparable": true,
+      "_measured_ts": 1797733902.726911,
+      "_measured_at": "2026-12-20 02:31 UTC"
     },
     "amazon": {
       "keyword": "baby nail trimmer electric",
       "listings": 48,
-      "matched": 40,
+      "matched": 39,
       "low_sample": false,
-      "units_month_top10": 21300,
-      "sellers_1k": 5,
-      "median_price": 14.99,
+      "units_month_top10": 57000,
+      "sellers_1k": 14,
+      "median_price": 16.19,
       "top": [
         {
-          "asin": "B0BV4SXTFZ",
-          "title": "Frida Electric Nail Buffer, Safe Baby Nail File & Trimmer Kit, White",
-          "units": 7000,
-          "price": 27.99,
-          "url": "https://www.amazon.com/dp/B0BV4SXTFZ"
+          "asin": "B0CL4G33BX",
+          "title": "Momcozy Baby Nail File Electric, Gentle Night Light Baby Nail Trimmer",
+          "units": 10000,
+          "price": 24.99,
+          "url": "https://www.amazon.com/dp/B0CL4G33BX"
         },
         {
-          "asin": "B07MXNVLMD",
-          "title": "Electric Nail File Drill for Baby No Sharp Claws Hurt, 6 in 1 Safety Cutter Trimmer Clipper for Toes and Fingers (Blue)",
-          "units": 4000,
-          "price": 8.97,
-          "url": "https://www.amazon.com/dp/B07MXNVLMD"
+          "asin": "B0HQPV2CP8",
+          "title": "Momcozy Baby Nail File Electric, Gentle Night Light Baby Nail Trimmer | Lowest 3500RPM Safe Baby Nail File,7 Grinding Pads Replacement, Suit",
+          "units": 10000,
+          "price": 29.99,
+          "url": "https://www.amazon.com/dp/B0HQPV2CP8"
         },
         {
-          "asin": "B077QBJNVM",
-          "title": "Royal Angels Upgraded 21 in 1 Baby Nail Trimmer with Labeled Case, 12 Extra Replacement Pads, Safe Electric Baby Nail File Kit for Newborns ",
-          "units": 3000,
-          "price": 14.99,
-          "url": "https://www.amazon.com/dp/B077QBJNVM"
+          "asin": "B0HKCFN1BQ",
+          "title": "Momcozy Baby Nail File Electric, Gentle Night Light Baby Nail Trimmer | Lowest 3500RPM Safe Baby Nail File,7 Grinding Pads Replacement, Suit",
+          "units": 10000,
+          "price": 12.8,
+          "url": "https://www.amazon.com/dp/B0HKCFN1BQ"
         }
       ],
       "status": "LIVE",
-      "_measured_ts": 1797642622.5570314,
-      "_measured_at": "2026-12-19 01:10 UTC",
-      "_cached": true
+      "_measured_ts": 1797733906.6319947,
+      "_measured_at": "2026-12-20 02:31 UTC"
     },
     "shopping": {
       "keyword": "baby nail trimmer electric",
@@ -1291,9 +1343,8 @@
         "olababy rechargeable electric baby nail trimmer"
       ],
       "status": "LIVE",
-      "_measured_ts": 1797642821.7842987,
-      "_measured_at": "2026-12-19 01:13 UTC",
-      "_cached": true
+      "_measured_ts": 1797733907.1650164,
+      "_measured_at": "2026-12-20 02:31 UTC"
     },
     "reddit": null,
     "meta_ads": null
@@ -1330,9 +1381,9 @@
     },
     "data_status": {
       "trends": "CACHED",
-      "youtube": "CACHED",
-      "amazon": "CACHED",
-      "shopping": "CACHED",
+      "youtube": "LIVE",
+      "amazon": "LIVE",
+      "shopping": "LIVE",
       "reddit": "UNAVAILABLE",
       "meta": "UNAVAILABLE",
       "tiktok": "UNAVAILABLE",
@@ -1470,86 +1521,89 @@
     "youtube": {
       "keyword": "fabric shaver lint remover",
       "shorts_found": 35,
-      "median_views_top10": 552500,
-      "max_views": 5800000,
+      "median_views_top10": 571150,
+      "max_views": 6023229,
       "over_100k": 9,
       "over_1m": 2,
-      "recent_90d": 24,
-      "recent_over_10k": 11,
-      "likes_per_100_views": null,
+      "recent_90d": 23,
+      "recent_over_10k": 13,
+      "likes_per_100_views": 2.35,
       "top": [
         {
           "title": "Cheap Vs Expensive Lint Remover #shorts",
-          "views": 5800000,
+          "views": 6023229,
           "url": "https://www.youtube.com/shorts/QXPvnPcnS6o",
-          "age_days": 330
+          "age_days": 350,
+          "likes": 145687
         },
         {
           "title": "Depilling Advice & Tools Recommendations",
-          "views": 5200000,
+          "views": 5277167,
           "url": "https://www.youtube.com/shorts/m0xqKXx3Ywg",
-          "age_days": 365
+          "age_days": 660,
+          "likes": 142909
         },
         {
           "title": "Clothes Lint Remover Gadget! #shorts #unboxing",
-          "views": 687000,
+          "views": 694064,
           "url": "https://www.youtube.com/shorts/BHXnzpKhlhs",
-          "age_days": 365
-        },
-        {
-          "title": "This viral lint remover makes old clothes look new 😍 #viralproducts #productreview #amazonproducts",
-          "views": 589000,
-          "url": "https://www.youtube.com/shorts/lLwN00JLxt4",
-          "age_days": 365
+          "age_days": 416
         },
         {
           "title": "This Affordable Lint Remover Keeps Your Winter Clothes Neat 🧶 Nova Lint Remover 🧥 #shorts",
-          "views": 555000,
+          "views": 612509,
           "url": "https://www.youtube.com/shorts/9S-v4AdUEDs",
-          "age_days": 9
+          "age_days": 10,
+          "likes": 4271
+        },
+        {
+          "title": "This viral lint remover makes old clothes look new 😍 #viralproducts #productreview #amazonproducts",
+          "views": 591024,
+          "url": "https://www.youtube.com/shorts/lLwN00JLxt4",
+          "age_days": 430,
+          "likes": 10711
         }
       ],
       "status": "LIVE",
-      "via": "pagina",
-      "_measured_ts": 1797642824.7033591,
-      "_measured_at": "2026-12-19 01:13 UTC",
-      "_cached": true
+      "via": "pagina+api",
+      "comparable": true,
+      "_measured_ts": 1797733910.6824648,
+      "_measured_at": "2026-12-20 02:31 UTC"
     },
     "amazon": {
       "keyword": "fabric shaver lint remover",
       "listings": 48,
-      "matched": 38,
+      "matched": 42,
       "low_sample": false,
-      "units_month_top10": 47000,
-      "sellers_1k": 10,
-      "median_price": 13.07,
+      "units_month_top10": 216000,
+      "sellers_1k": 29,
+      "median_price": 16.49,
       "top": [
+        {
+          "asin": "B01NAQD0KD",
+          "title": "BEAUTURAL Fabric Shaver and Lint Remover, Portable Sweater Defuzzer",
+          "units": 80000,
+          "price": 9.48,
+          "url": "https://www.amazon.com/dp/B01NAQD0KD"
+        },
+        {
+          "asin": "B0CJRM936N",
+          "title": "Fabric Shaver, Lint Remover Rechargeable, Electric Portable Sweater Defuzzer with 3 Speeds, 6 Leaf Blades, Digital LED Display to Remove Pil",
+          "units": 60000,
+          "price": 13.99,
+          "url": "https://www.amazon.com/dp/B0CJRM936N"
+        },
         {
           "asin": "B008I25368",
           "title": "Conair Fabric Shaver and Lint Remover, Battery-Operated Portable Clothes Shaver with 3 Settings, Fuzz Remover for Sweaters, Clothing and Fur",
           "units": 20000,
           "price": 8.59,
           "url": "https://www.amazon.com/dp/B008I25368"
-        },
-        {
-          "asin": "B0CBL9ZHBX",
-          "title": "Electrolux Rechargeable Fabric Shaver | 3-Speed Lint Remover for Clothes & Furniture | Eliminates Fuzz & Pilling | Electric Lint Shaver with",
-          "units": 8000,
-          "price": null,
-          "url": "https://www.amazon.com/dp/B0CBL9ZHBX"
-        },
-        {
-          "asin": "B0BH4LN6XG",
-          "title": "Amazon Basics Battery Operated Fabric Shaver for Clothes, Remove Pilling, Lint and Fuzz Removal, 6-Leaf Blades with Safety Lock, Portable, I",
-          "units": 4000,
-          "price": 11.58,
-          "url": "https://www.amazon.com/dp/B0BH4LN6XG"
         }
       ],
       "status": "LIVE",
-      "_measured_ts": 1797642629.8002388,
-      "_measured_at": "2026-12-19 01:10 UTC",
-      "_cached": true
+      "_measured_ts": 1797733914.0989835,
+      "_measured_at": "2026-12-20 02:31 UTC"
     },
     "shopping": {
       "keyword": "fabric shaver lint remover",
@@ -1564,9 +1618,8 @@
         "singer compact fabric shaver and lint remover"
       ],
       "status": "LIVE",
-      "_measured_ts": 1797642825.2386296,
-      "_measured_at": "2026-12-19 01:13 UTC",
-      "_cached": true
+      "_measured_ts": 1797733914.6359239,
+      "_measured_at": "2026-12-20 02:31 UTC"
     },
     "reddit": null,
     "meta_ads": null
@@ -1603,9 +1656,9 @@
     },
     "data_status": {
       "trends": "CACHED",
-      "youtube": "CACHED",
-      "amazon": "CACHED",
-      "shopping": "CACHED",
+      "youtube": "LIVE",
+      "amazon": "LIVE",
+      "shopping": "LIVE",
       "reddit": "UNAVAILABLE",
       "meta": "UNAVAILABLE",
       "tiktok": "UNAVAILABLE",
@@ -1742,87 +1795,91 @@
     },
     "youtube": {
       "keyword": "solar garden lights",
-      "shorts_found": 35,
-      "median_views_top10": 1900000,
-      "max_views": 18000000,
-      "over_100k": 20,
-      "over_1m": 9,
-      "recent_90d": 23,
-      "recent_over_10k": 21,
-      "likes_per_100_views": null,
+      "shorts_found": 36,
+      "median_views_top10": 1941837,
+      "max_views": 18738217,
+      "over_100k": 21,
+      "over_1m": 10,
+      "recent_90d": 20,
+      "recent_over_10k": 15,
+      "likes_per_100_views": 0.76,
       "top": [
         {
           "title": "Smart Christmas Lights for Your Yard Trees 🎄 #christmas #decoration",
-          "views": 18000000,
+          "views": 18738217,
           "url": "https://www.youtube.com/shorts/7qlenVf5SUE",
-          "age_days": 30
+          "age_days": 36,
+          "likes": 113399
         },
         {
           "title": "Outdoor Solar Light #gadgets #products #youtubeshorts #shorts",
-          "views": 8000000,
+          "views": 8071681,
           "url": "https://www.youtube.com/shorts/Ik5zGy5NBMM",
-          "age_days": 1095
+          "age_days": 1158,
+          "likes": 57456
         },
         {
-          "title": "This ₹200 Solar Light Made My Night Garden Time So Much Better! 🌙🌿✨",
-          "views": 3600000,
-          "url": "https://www.youtube.com/shorts/G16a4jB8ktA",
-          "age_days": 90
+          "title": "Best solar lights for balcony and terrace garden 🪴 #sustainability #solarenergy",
+          "views": 2433164,
+          "url": "https://www.youtube.com/shorts/3z1jL4xTRDc",
+          "age_days": 172,
+          "likes": 24440
         },
         {
           "title": "🔥 100W Solar Flood Light | Super Bright Lighting ☀️💡 No Electricity Bill #shorts  #shortsfeed",
-          "views": 2300000,
+          "views": 2312752,
           "url": "https://www.youtube.com/shorts/Mehf1jhIbLc",
-          "age_days": 90
+          "age_days": 106,
+          "likes": 15629
         },
         {
           "title": "Waterproof LED Solar light,Wall Garden,Pathway, Backyard #solarlight #outdoorlighting #light #decor",
-          "views": 2100000,
+          "views": 2167030,
           "url": "https://www.youtube.com/shorts/nqGMMa9l92I",
-          "age_days": 365
+          "age_days": 540,
+          "likes": 14457
         }
       ],
       "status": "LIVE",
-      "via": "pagina",
-      "_measured_ts": 1797642828.7752292,
-      "_measured_at": "2026-12-19 01:13 UTC",
-      "_cached": true
+      "via": "pagina+api",
+      "comparable": true,
+      "_measured_ts": 1797733918.471795,
+      "_measured_at": "2026-12-20 02:31 UTC"
     },
     "amazon": {
       "keyword": "solar garden lights",
       "listings": 48,
-      "matched": 34,
+      "matched": 32,
       "low_sample": false,
-      "units_month_top10": 63000,
-      "sellers_1k": 23,
-      "median_price": 18.98,
+      "units_month_top10": 69000,
+      "sellers_1k": 24,
+      "median_price": 24.48,
       "top": [
         {
           "asin": "B0CPHZL35M",
           "title": "GIGALUMI 2 Pack Solar Firework Lights Outdoor, Christmas Garden Decorations",
           "units": 10000,
-          "price": null,
+          "price": 13.99,
           "url": "https://www.amazon.com/dp/B0CPHZL35M"
-        },
-        {
-          "asin": "B0B6B8TDRW",
-          "title": "Miniature Frog Garden Statue Gifts Fall Christmas Decorations Fairy Garden Accessories Outdoor Lights Solar Garden Frog Decor Art Housewarmi",
-          "units": 10000,
-          "price": null,
-          "url": "https://www.amazon.com/dp/B0B6B8TDRW"
         },
         {
           "asin": "B091ZFL4X5",
           "title": "Solar Turtle Garden Statue - Succulent & 7 LED Lights, Outdoor Decor",
           "units": 10000,
-          "price": null,
+          "price": 22.41,
           "url": "https://www.amazon.com/dp/B091ZFL4X5"
+        },
+        {
+          "asin": "B0DT95J4QC",
+          "title": "HMCITY 120 LED Outdoor Solar Lights with Motion Sensor and 3 Lighting Modes, IP65 Waterproof Wide Solar Wall Lights Ideal for Garden Patio Y",
+          "units": 10000,
+          "price": 23.99,
+          "url": "https://www.amazon.com/dp/B0DT95J4QC"
         }
       ],
       "status": "LIVE",
-      "_measured_ts": 1797642637.2696643,
-      "_measured_at": "2026-12-19 01:10 UTC",
-      "_cached": true
+      "_measured_ts": 1797733921.3518894,
+      "_measured_at": "2026-12-20 02:32 UTC"
     },
     "shopping": {
       "keyword": "solar garden lights",
@@ -1838,9 +1895,8 @@
         "solar garden lights home depot"
       ],
       "status": "LIVE",
-      "_measured_ts": 1797642829.3034592,
-      "_measured_at": "2026-12-19 01:13 UTC",
-      "_cached": true
+      "_measured_ts": 1797733921.876363,
+      "_measured_at": "2026-12-20 02:32 UTC"
     },
     "reddit": null,
     "meta_ads": null
@@ -1877,9 +1933,9 @@
     },
     "data_status": {
       "trends": "CACHED",
-      "youtube": "CACHED",
-      "amazon": "CACHED",
-      "shopping": "CACHED",
+      "youtube": "LIVE",
+      "amazon": "LIVE",
+      "shopping": "LIVE",
       "reddit": "UNAVAILABLE",
       "meta": "UNAVAILABLE",
       "tiktok": "UNAVAILABLE",
@@ -2016,87 +2072,91 @@
     },
     "youtube": {
       "keyword": "magnetic window cleaner",
-      "shorts_found": 34,
-      "median_views_top10": 5150000,
-      "max_views": 149000000,
-      "over_100k": 11,
-      "over_1m": 7,
-      "recent_90d": 20,
+      "shorts_found": 36,
+      "median_views_top10": 21259840,
+      "max_views": 149552051,
+      "over_100k": 13,
+      "over_1m": 8,
+      "recent_90d": 19,
       "recent_over_10k": 11,
-      "likes_per_100_views": null,
+      "likes_per_100_views": 0.97,
       "top": [
         {
           "title": "Magnetic Window Cleaner Brush for Double-Sided Glass Cleaning⬇️ @MaviGadgets",
-          "views": 149000000,
+          "views": 149552051,
           "url": "https://www.youtube.com/shorts/csaYZ223GSs",
-          "age_days": 1460
+          "age_days": 1559,
+          "likes": 2986118
+        },
+        {
+          "title": "Clean both sides easily Double Side Magnetic Window Cleaner Brush Tool ( #2121 ) 1️⃣",
+          "views": 94117759,
+          "url": "https://www.youtube.com/shorts/NdZk6SIIEnk",
+          "age_days": 364,
+          "likes": 245775
+        },
+        {
+          "title": "▶️ Clean both sides easily Double Side Magnetic Window Cleaner Brush Tool ( # 2121 )",
+          "views": 89234265,
+          "url": "https://www.youtube.com/shorts/d0d-PeCaGTY",
+          "age_days": 213,
+          "likes": 237589
         },
         {
           "title": "1️⃣ Clean both sides easily Double Side Magnetic Window Cleaner Brush Tool ( # 2121 )",
-          "views": 47000000,
+          "views": 48886351,
           "url": "https://www.youtube.com/shorts/TK9xrNzhCqM",
-          "age_days": 21
+          "age_days": 24,
+          "likes": 335933
         },
         {
           "title": "▶️ Clean both sides easily Double Side Magnetic Window Cleaner Brush Tool ( # 2121 )",
-          "views": 27000000,
+          "views": 27347102,
           "url": "https://www.youtube.com/shorts/KpW-e3zhSbg",
-          "age_days": 210
-        },
-        {
-          "title": "Does this magnetic window cleaner really work?",
-          "views": 15000000,
-          "url": "https://www.youtube.com/shorts/-CW9PIm3XJI",
-          "age_days": 1460
-        },
-        {
-          "title": "▶️ Clean both sides easily Double Side Magnetic Window Cleaner Brush Tool ( # 2121 )",
-          "views": 7800000,
-          "url": "https://www.youtube.com/shorts/ejgjv9bU8qE",
-          "age_days": 210
+          "age_days": 229,
+          "likes": 91181
         }
       ],
       "status": "LIVE",
-      "via": "pagina",
-      "_measured_ts": 1797642832.967645,
-      "_measured_at": "2026-12-19 01:13 UTC",
-      "_cached": true
+      "via": "pagina+api",
+      "comparable": true,
+      "_measured_ts": 1797733925.5567741,
+      "_measured_at": "2026-12-20 02:32 UTC"
     },
     "amazon": {
       "keyword": "magnetic window cleaner",
       "listings": 48,
-      "matched": 31,
+      "matched": 34,
       "low_sample": false,
-      "units_month_top10": 2050,
-      "sellers_1k": 0,
-      "median_price": 20.99,
+      "units_month_top10": 12200,
+      "sellers_1k": 1,
+      "median_price": 26.32,
       "top": [
         {
-          "asin": "B0HKMMC24K",
-          "title": "Dual Magnetic Car Windshield Cleaner, Streak-Free Cleaning, Auto Glass Cleaner, Double Sided Design, Magnetic Technology (2 PCS)",
-          "units": 500,
-          "price": 58.99,
-          "url": "https://www.amazon.com/dp/B0HKMMC24K"
+          "asin": "B07YW8SCZ9",
+          "title": "Double-Sided Window Cleaner Glass Wiper Magnetic Cleaning Tools, 5-Gears Adjustable Magnetic Glider Washing Brush Tools, for High-Rise Doubl",
+          "units": 10000,
+          "price": 13.98,
+          "url": "https://www.amazon.com/dp/B07YW8SCZ9"
         },
         {
           "asin": "B0HMH7VQ4P",
           "title": "Magnetic Windshield Cleaner,Windshield Cleaner Tool for Car",
-          "units": 400,
+          "units": 500,
           "price": 18.99,
           "url": "https://www.amazon.com/dp/B0HMH7VQ4P"
         },
         {
-          "asin": "B0HMHRQJ9J",
-          "title": "Magnetic Windshield Cleaner, Dual Magnetic Car Windshield Cleaner, Extendable Handle with Reusable Microfiber Pads for Hard-to-Reach Auto Gl",
+          "asin": "B0HKMMC24K",
+          "title": "Dual Magnetic Car Windshield Cleaner, Streak-Free Cleaning, Auto Glass Cleaner, Double Sided Design, Magnetic Technology (2 PCS)",
           "units": 400,
-          "price": 16.99,
-          "url": "https://www.amazon.com/dp/B0HMHRQJ9J"
+          "price": 58.99,
+          "url": "https://www.amazon.com/dp/B0HKMMC24K"
         }
       ],
       "status": "LIVE",
-      "_measured_ts": 1797642644.9967794,
-      "_measured_at": "2026-12-19 01:10 UTC",
-      "_cached": true
+      "_measured_ts": 1797733928.4807656,
+      "_measured_at": "2026-12-20 02:32 UTC"
     },
     "shopping": {
       "keyword": "magnetic window cleaner",
@@ -2112,9 +2172,8 @@
         "magnetic window cleaner bunnings"
       ],
       "status": "LIVE",
-      "_measured_ts": 1797642833.494864,
-      "_measured_at": "2026-12-19 01:13 UTC",
-      "_cached": true
+      "_measured_ts": 1797733929.0055656,
+      "_measured_at": "2026-12-20 02:32 UTC"
     },
     "reddit": null,
     "meta_ads": null
@@ -2151,9 +2210,9 @@
     },
     "data_status": {
       "trends": "CACHED",
-      "youtube": "CACHED",
-      "amazon": "CACHED",
-      "shopping": "CACHED",
+      "youtube": "LIVE",
+      "amazon": "LIVE",
+      "shopping": "LIVE",
       "reddit": "UNAVAILABLE",
       "meta": "UNAVAILABLE",
       "tiktok": "UNAVAILABLE",
@@ -2290,65 +2349,70 @@
     },
     "youtube": {
       "keyword": "vegetable chopper",
-      "shorts_found": 36,
-      "median_views_top10": 1300000,
-      "max_views": 48000000,
-      "over_100k": 15,
+      "shorts_found": 33,
+      "median_views_top10": 1350942,
+      "max_views": 48765460,
+      "over_100k": 16,
       "over_1m": 6,
-      "recent_90d": 25,
-      "recent_over_10k": 13,
-      "likes_per_100_views": null,
+      "recent_90d": 20,
+      "recent_over_10k": 6,
+      "likes_per_100_views": 1.32,
       "top": [
         {
           "title": "Viral Vegetable Slicer Test 🥕",
-          "views": 48000000,
+          "views": 48765460,
           "url": "https://www.youtube.com/shorts/s7W-fLzgfaA",
-          "age_days": 90
+          "age_days": 105,
+          "likes": 798454
         },
         {
           "title": "Vegetable Cutter Peeler #shorts #gadgets #vegetablecutter #products",
-          "views": 16000000,
+          "views": 16851872,
           "url": "https://www.youtube.com/shorts/Kx7kRNKrr8Y",
-          "age_days": 210
+          "age_days": 220,
+          "likes": 158846
         },
         {
           "title": "Handpress Vegetable Chopper || Viral chopper Review #shortsfeed #shorts #viral",
-          "views": 2900000,
+          "views": 3002132,
           "url": "https://www.youtube.com/shorts/DCMlBk3hUps",
-          "age_days": 730
+          "age_days": 925,
+          "likes": 8941
         },
         {
           "title": "Premium Manual Pull Food Chopper | Multi-Function Kitchen Chopper #shorts",
-          "views": 2300000,
+          "views": 2388795,
           "url": "https://www.youtube.com/shorts/DFJ_lX16p5w",
-          "age_days": 90
+          "age_days": 106,
+          "likes": 13623
         },
         {
           "title": "This veggie chopper is a game changer for your kitchen.",
-          "views": 1500000,
+          "views": 1544984,
           "url": "https://www.youtube.com/shorts/8yZju_vk_CY",
-          "age_days": 1460
+          "age_days": 1502,
+          "likes": 7660
         }
       ],
       "status": "LIVE",
-      "via": "pagina",
-      "_measured_ts": 1797642836.5438168,
-      "_measured_at": "2026-12-19 01:13 UTC",
-      "_cached": true
+      "via": "pagina+api",
+      "comparable": true,
+      "_measured_ts": 1797733931.6132464,
+      "_measured_at": "2026-12-20 02:32 UTC"
     },
     "amazon": {
       "keyword": "vegetable chopper",
       "listings": 48,
-      "matched": 40,
+      "matched": 39,
       "low_sample": false,
-      "units_month_top10": 170000,
+      "units_month_top10": 181000,
       "sellers_1k": 26,
       "median_price": 27.97,
       "top": [
         {
           "asin": "B0764HS4SL",
           "title": "Fullstar Pro Original Vegetable Chopper & Spiralizer, All-in-1 Kitchen Tool",
-          "units": 70000,
+          "units": 80000,
           "price": 24.99,
           "url": "https://www.amazon.com/dp/B0764HS4SL"
         },
@@ -2368,9 +2432,8 @@
         }
       ],
       "status": "LIVE",
-      "_measured_ts": 1797642651.8773794,
-      "_measured_at": "2026-12-19 01:10 UTC",
-      "_cached": true
+      "_measured_ts": 1797733934.2623687,
+      "_measured_at": "2026-12-20 02:32 UTC"
     },
     "shopping": {
       "keyword": "vegetable chopper",
@@ -2386,9 +2449,8 @@
         "vegetable chopper costco"
       ],
       "status": "LIVE",
-      "_measured_ts": 1797642837.071646,
-      "_measured_at": "2026-12-19 01:13 UTC",
-      "_cached": true
+      "_measured_ts": 1797733934.7844765,
+      "_measured_at": "2026-12-20 02:32 UTC"
     },
     "reddit": null,
     "meta_ads": null
