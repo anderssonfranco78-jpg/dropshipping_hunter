@@ -139,6 +139,41 @@
   "_measured_ts": 1797733977.2072444,
   "_measured_at": "2026-12-20 02:32 UTC"
  },
+ "amazon|dog lick mat": {
+  "keyword": "dog lick mat",
+  "listings": 48,
+  "matched": 44,
+  "low_sample": false,
+  "units_month_top10": 26000,
+  "sellers_1k": 14,
+  "median_price": 9.99,
+  "top": [
+   {
+    "asin": "B09FPTDBRZ",
+    "title": "LUKITO Lick Mat for Dogs & Cats 2 Pack, Slow Feeder Licking Pad with Suction Cups for for Anxiety Relief and Boredom Reducer, Perfect for Ba",
+    "units": 8000,
+    "price": 8.99,
+    "url": "https://www.amazon.com/dp/B09FPTDBRZ"
+   },
+   {
+    "asin": "B0DK6VVQJ3",
+    "title": "2 Pack Lick Mat for Dogs, Cats & Puppies with Suction CupsLick Mat for Dogs",
+    "units": 6000,
+    "price": 6.19,
+    "url": "https://www.amazon.com/dp/B0DK6VVQJ3"
+   },
+   {
+    "asin": "B0D6VVZG78",
+    "title": "9 Pack Dog Enrichment Toy Set with Puzzle Toy & Lick Mats",
+    "units": 3000,
+    "price": 18.49,
+    "url": "https://www.amazon.com/dp/B0D6VVZG78"
+   }
+  ],
+  "status": "LIVE",
+  "_measured_ts": 1797783918.294165,
+  "_measured_at": "2026-12-20 16:25 UTC"
+ },
  "amazon|dog paw cleaner cup": {
   "keyword": "dog paw cleaner cup",
   "listings": 48,
@@ -348,6 +383,41 @@
   "status": "LIVE",
   "_measured_ts": 1797733955.9213753,
   "_measured_at": "2026-12-20 02:32 UTC"
+ },
+ "amazon|ice roller face": {
+  "keyword": "ice roller face",
+  "listings": 48,
+  "matched": 38,
+  "low_sample": false,
+  "units_month_top10": 61000,
+  "sellers_1k": 17,
+  "median_price": 9.99,
+  "top": [
+   {
+    "asin": "B09R1KX4C2",
+    "title": "BAIMEI IcyMe Ice Roller for Face & Gua Sha Set, Depuff & Migraine Relief",
+    "units": 20000,
+    "price": 7.19,
+    "url": "https://www.amazon.com/dp/B09R1KX4C2"
+   },
+   {
+    "asin": "B0CP39FLF2",
+    "title": "Ice Roller for Face & Eyes,Cooling Facial Massager for Puffiness",
+    "units": 10000,
+    "price": 7.18,
+    "url": "https://www.amazon.com/dp/B0CP39FLF2"
+   },
+   {
+    "asin": "B07VHCNHF6",
+    "title": "Kitsch Ice Roller for Face – Cooling Face Rollers for Women & Men - Pink",
+    "units": 10000,
+    "price": 17.99,
+    "url": "https://www.amazon.com/dp/B07VHCNHF6"
+   }
+  ],
+  "status": "LIVE",
+  "_measured_ts": 1797783908.311143,
+  "_measured_at": "2026-12-20 16:25 UTC"
  },
  "amazon|lcd writing tablet kids": {
   "keyword": "lcd writing tablet kids",
@@ -580,6 +650,76 @@
   "_measured_ts": 1797642672.2339716,
   "_measured_at": "2026-12-19 01:11 UTC"
  },
+ "amazon|pet hair remover roller": {
+  "keyword": "pet hair remover roller",
+  "listings": 48,
+  "matched": 31,
+  "low_sample": false,
+  "units_month_top10": 136000,
+  "sellers_1k": 20,
+  "median_price": 15.22,
+  "top": [
+   {
+    "asin": "B07R5S96P2",
+    "title": "Lint Rollers for Pet Hair, Sticky, Remover for Couch, Clothes Furniture and Carpet. Lint Roller Dog Hair Remover Cat Hair, Animal Hair, Pet ",
+    "units": 40000,
+    "price": 9.99,
+    "url": "https://www.amazon.com/dp/B07R5S96P2"
+   },
+   {
+    "asin": "B00BAGTNAQ",
+    "title": "ChomChom Roller Pet Hair Remover – Original Size Reusable Lint Roller for Cat & Dog Hair on Furniture, Couch, Carpet, Car, Rugs & Bedding – ",
+    "units": 20000,
+    "price": 24.99,
+    "url": "https://www.amazon.com/dp/B00BAGTNAQ"
+   },
+   {
+    "asin": "B0HKHH6NJG",
+    "title": "Evercare Pet Hair Lint Rollers All Purpose Use 100 Easy-Tear Sheets Per Roll Reusable Sticky Roller Pets Cat & Dog Hair Remover Contoured Ha",
+    "units": 20000,
+    "price": 23.39,
+    "url": "https://www.amazon.com/dp/B0HKHH6NJG"
+   }
+  ],
+  "status": "LIVE",
+  "_measured_ts": 1797783925.671312,
+  "_measured_at": "2026-12-20 16:25 UTC"
+ },
+ "amazon|portable blender": {
+  "keyword": "portable blender",
+  "listings": 22,
+  "matched": 17,
+  "low_sample": false,
+  "units_month_top10": 40600,
+  "sellers_1k": 8,
+  "median_price": 42.99,
+  "top": [
+   {
+    "asin": "B0DB6KW9SQ",
+    "title": "Ninja Blast Max Portable Blender, Twist & Go, 22oz, Grey, BC251GY",
+    "units": 8000,
+    "price": 69.99,
+    "url": "https://www.amazon.com/dp/B0DB6KW9SQ"
+   },
+   {
+    "asin": "B0DB8ZN253",
+    "title": "Ninja Blast Max Portable Blender, Twist & Go, 22oz, Navy, BC251NV",
+    "units": 8000,
+    "price": 69.99,
+    "url": "https://www.amazon.com/dp/B0DB8ZN253"
+   },
+   {
+    "asin": "B0C2FF4JD1",
+    "title": "Ninja Blast Portable Blender, Cordless, 18oz Vessel, Black, BC151BK",
+    "units": 7000,
+    "price": 49.99,
+    "url": "https://www.amazon.com/dp/B0C2FF4JD1"
+   }
+  ],
+  "status": "LIVE",
+  "_measured_ts": 1797783900.9857364,
+  "_measured_at": "2026-12-20 16:25 UTC"
+ },
  "amazon|rechargeable camping lantern": {
   "keyword": "rechargeable camping lantern",
   "listings": 48,
@@ -642,6 +782,41 @@
   "status": "LIVE",
   "_measured_ts": 1797642687.5019917,
   "_measured_at": "2026-12-19 01:11 UTC"
+ },
+ "amazon|shower head filter": {
+  "keyword": "shower head filter",
+  "listings": 48,
+  "matched": 28,
+  "low_sample": false,
+  "units_month_top10": 72000,
+  "sellers_1k": 27,
+  "median_price": 35.98,
+  "top": [
+   {
+    "asin": "B07Q4MYZNC",
+    "title": "FEELSO Shower Head with Shower Filter, Filtered Shower Head for Hard Water",
+    "units": 10000,
+    "price": 25.73,
+    "url": "https://www.amazon.com/dp/B07Q4MYZNC"
+   },
+   {
+    "asin": "B01MUBU0YC",
+    "title": "MyHalos® Filtered Shower Head, High-Pressure Shower Filter for Hard Water | Removes Chlorine & Heavy Metals, Water Softener, Water Filter, F",
+    "units": 10000,
+    "price": 36.99,
+    "url": "https://www.amazon.com/dp/B01MUBU0YC"
+   },
+   {
+    "asin": "B0FNWXG9Q7",
+    "title": "Magichome High Pressure Handheld Filtered Shower Head, 10 Modes, Chrome",
+    "units": 10000,
+    "price": 18.99,
+    "url": "https://www.amazon.com/dp/B0FNWXG9Q7"
+   }
+  ],
+  "status": "LIVE",
+  "_measured_ts": 1797783893.275795,
+  "_measured_at": "2026-12-20 16:24 UTC"
  },
  "amazon|sleep headphones headband": {
   "keyword": "sleep headphones headband",
@@ -971,8 +1146,8 @@
    "small dog lick mat"
   ],
   "status": "LIVE",
-  "_measured_ts": 1797643510.6021235,
-  "_measured_at": "2026-12-19 01:25 UTC"
+  "_measured_ts": 1797783918.8257399,
+  "_measured_at": "2026-12-20 16:25 UTC"
  },
  "shopping|dog paw cleaner cup": {
   "keyword": "dog paw cleaner cup",
@@ -1110,8 +1285,8 @@
    "ice face roller kmart"
   ],
   "status": "LIVE",
-  "_measured_ts": 1797643385.3754663,
-  "_measured_at": "2026-12-19 01:23 UTC"
+  "_measured_ts": 1797783908.8428843,
+  "_measured_at": "2026-12-20 16:25 UTC"
  },
  "shopping|lcd writing tablet kids": {
   "keyword": "lcd writing tablet kids",
@@ -1243,8 +1418,8 @@
    "lint roller pet hair remover"
   ],
   "status": "LIVE",
-  "_measured_ts": 1797643495.6409037,
-  "_measured_at": "2026-12-19 01:24 UTC"
+  "_measured_ts": 1797783926.2044752,
+  "_measured_at": "2026-12-20 16:25 UTC"
  },
  "shopping|portable blender": {
   "keyword": "portable blender",
@@ -1260,8 +1435,8 @@
    "portable blender 10 oz mini personal blender cuisinart"
   ],
   "status": "LIVE",
-  "_measured_ts": 1797643379.3428051,
-  "_measured_at": "2026-12-19 01:22 UTC"
+  "_measured_ts": 1797783901.5212703,
+  "_measured_at": "2026-12-20 16:25 UTC"
  },
  "shopping|posture corrector": {
   "keyword": "posture corrector",
@@ -1323,8 +1498,8 @@
    "shower head filter near me"
   ],
   "status": "LIVE",
-  "_measured_ts": 1797643366.848548,
-  "_measured_at": "2026-12-19 01:22 UTC"
+  "_measured_ts": 1797783893.8846834,
+  "_measured_at": "2026-12-20 16:24 UTC"
  },
  "shopping|sleep headphones headband": {
   "keyword": "sleep headphones headband",
@@ -1694,50 +1869,56 @@
  },
  "youtube|dog lick mat": {
   "keyword": "dog lick mat",
-  "shorts_found": 32,
-  "median_views_top10": 12500,
-  "max_views": 1300000,
+  "shorts_found": 30,
+  "median_views_top10": 9051,
+  "max_views": 1316354,
   "over_100k": 2,
   "over_1m": 1,
-  "recent_90d": 25,
-  "recent_over_10k": 1,
-  "likes_per_100_views": null,
+  "recent_90d": 18,
+  "recent_over_10k": 0,
+  "likes_per_100_views": 3.37,
   "top": [
    {
     "title": "Cat Lickmat Enrichment #catasmr #catenrichment",
-    "views": 1300000,
+    "views": 1316354,
     "url": "https://www.youtube.com/shorts/gjOMcoYGlkc",
-    "age_days": 365
+    "age_days": 689,
+    "likes": 48234
    },
    {
     "title": "*ASMR* PUPPY LICK MAT! #asmr #restock #dog #petproducts #amazonstorefront",
-    "views": 446000,
+    "views": 446842,
     "url": "https://www.youtube.com/shorts/MYuszDwVx7A",
-    "age_days": 730
-   },
-   {
-    "title": "POV: you found the perfect dog dad gift 🎁🐶 #shorts",
-    "views": 33000,
-    "url": "https://www.youtube.com/shorts/41M7d9xxPw4",
-    "age_days": 1
+    "age_days": 851,
+    "likes": 11333
    },
    {
     "title": "Perfect lick mat for any dog! #shorts #dachshund #lickmat #enrichment #dogenrichment #dogs",
-    "views": 19000,
+    "views": 19586,
     "url": "https://www.youtube.com/shorts/MBO-h6SpZtM",
-    "age_days": 1095
+    "age_days": 1238,
+    "likes": 913
    },
    {
     "title": "Enrichment lick mat for dogs #shorts",
-    "views": 14000,
+    "views": 14705,
     "url": "https://www.youtube.com/shorts/dpSc2MAdaFk",
-    "age_days": 1095
+    "age_days": 1336,
+    "likes": 374
+   },
+   {
+    "title": "Benefits Of Lick Mats For Dogs #shorts",
+    "views": 11203,
+    "url": "https://www.youtube.com/shorts/gOpe_vJBv7o",
+    "age_days": 864,
+    "likes": 467
    }
   ],
   "status": "LIVE",
-  "via": "pagina",
-  "_measured_ts": 1797643510.07014,
-  "_measured_at": "2026-12-19 01:25 UTC"
+  "via": "pagina+api",
+  "comparable": true,
+  "_measured_ts": 1797783912.1877182,
+  "_measured_at": "2026-12-20 16:25 UTC"
  },
  "youtube|dog paw cleaner cup": {
   "keyword": "dog paw cleaner cup",
@@ -2139,50 +2320,54 @@
  },
  "youtube|ice roller face": {
   "keyword": "ice roller face",
-  "shorts_found": 40,
-  "median_views_top10": 2000000,
-  "max_views": 17000000,
-  "over_100k": 15,
-  "over_1m": 8,
+  "shorts_found": 37,
+  "median_views_top10": 2090833,
+  "max_views": 17255880,
+  "over_100k": 16,
+  "over_1m": 10,
   "recent_90d": 9,
-  "recent_over_10k": 3,
-  "likes_per_100_views": null,
+  "recent_over_10k": 2,
+  "likes_per_100_views": 1.56,
   "top": [
    {
     "title": "Best skincare hacks for bright & glowing skin✨*Ice Rollers*#skincare #homeremedies #glowingskin#tips",
-    "views": 17000000,
+    "views": 17255880,
     "url": "https://www.youtube.com/shorts/nX6DXcLlDKY",
-    "age_days": 240
+    "age_days": 276,
+    "likes": 141832
    },
    {
     "title": "Ice Roller #meesho #unboxing #unboxingvideo #iceroller #meeshounboxing",
-    "views": 14000000,
+    "views": 14198492,
     "url": "https://www.youtube.com/shorts/dlVI2DIn3cg",
-    "age_days": 365
+    "age_days": 614
    },
    {
-    "title": "Stop Buying Ice Rollers | Instead Use This",
-    "views": 8900000,
-    "url": "https://www.youtube.com/shorts/Ftt3PJLe8t0",
-    "age_days": 1460
+    "title": "How to use Ice Cubes on face? | Ice cubes skincare| #short #shorts #shortvideo",
+    "views": 4124212,
+    "url": "https://www.youtube.com/shorts/4yTFSVTlOh8",
+    "age_days": 1411,
+    "likes": 88636
    },
    {
     "title": "77/-rs Meesho Ice Roller 😱🤯🧊🍓 #short #shorts #viral #viralshort #makeuphacks #meesho #iceroller #ice",
-    "views": 3800000,
+    "views": 3864899,
     "url": "https://www.youtube.com/shorts/vxQ3QJJgF30",
-    "age_days": 1095
+    "age_days": 1219,
+    "likes": 167188
    },
    {
     "title": "Ice roller✨💗 #skincare #brightskin #iceroller #beauty #homeremedies #skincareroutine  #shorts",
-    "views": 2600000,
+    "views": 2685206,
     "url": "https://www.youtube.com/shorts/2bSCfEv3_F8",
-    "age_days": 180
+    "age_days": 194
    }
   ],
   "status": "LIVE",
-  "via": "pagina",
-  "_measured_ts": 1797643382.8118336,
-  "_measured_at": "2026-12-19 01:23 UTC"
+  "via": "pagina+api",
+  "comparable": true,
+  "_measured_ts": 1797783905.2680502,
+  "_measured_at": "2026-12-20 16:25 UTC"
  },
  "youtube|lcd writing tablet kids": {
   "keyword": "lcd writing tablet kids",
@@ -2592,97 +2777,109 @@
  },
  "youtube|pet hair remover roller": {
   "keyword": "pet hair remover roller",
-  "shorts_found": 32,
-  "median_views_top10": 276000,
-  "max_views": 752000,
-  "over_100k": 7,
+  "shorts_found": 26,
+  "median_views_top10": 118773,
+  "max_views": 752849,
+  "over_100k": 5,
   "over_1m": 0,
-  "recent_90d": 24,
-  "recent_over_10k": 3,
-  "likes_per_100_views": null,
+  "recent_90d": 20,
+  "recent_over_10k": 0,
+  "likes_per_100_views": 1.5,
   "top": [
    {
     "title": "Pet Hair Remover for Clothes🐈shasha hair dress la iruntha ithulathan remove pannuven #cat #shorts",
-    "views": 752000,
+    "views": 752849,
     "url": "https://www.youtube.com/shorts/6Yvbksv0fa8",
-    "age_days": 365
+    "age_days": 434,
+    "likes": 9849
    },
    {
     "title": "ShaSha unnalathan itha vangiruken!Pet hair remover lint roller for clothes furniture sofa #shorts",
-    "views": 368000,
+    "views": 368285,
     "url": "https://www.youtube.com/shorts/fXNOkCJU4uI",
-    "age_days": 120
-   },
-   {
-    "title": "Use This Roller Instead of Lint Roller!",
-    "views": 339000,
-    "url": "https://www.youtube.com/shorts/nE3JrIYTwpc",
-    "age_days": 1095
+    "age_days": 125,
+    "likes": 5187
    },
    {
     "title": "IKEA Lint Roller #ikea #cleanreview",
-    "views": 334000,
+    "views": 336638,
     "url": "https://www.youtube.com/shorts/LvVW2dKQ1XQ",
-    "age_days": 730
+    "age_days": 866,
+    "likes": 2460
    },
    {
     "title": "Testing The Best Pet Pet Hair Remover! Does It Work?",
-    "views": 290000,
+    "views": 290442,
     "url": "https://www.youtube.com/shorts/d_nn2-z_6ls",
-    "age_days": 1095
+    "age_days": 1391,
+    "likes": 4834
+   },
+   {
+    "title": "Testing the world’s most popular fur removing product! #bestpetsupplies #amazonfinds",
+    "views": 190756,
+    "url": "https://www.youtube.com/shorts/7nCh3gGMlcg",
+    "age_days": 1313,
+    "likes": 7377
    }
   ],
   "status": "LIVE",
-  "via": "pagina",
-  "_measured_ts": 1797643488.0590265,
-  "_measured_at": "2026-12-19 01:24 UTC"
+  "via": "pagina+api",
+  "comparable": true,
+  "_measured_ts": 1797783921.944976,
+  "_measured_at": "2026-12-20 16:25 UTC"
  },
  "youtube|portable blender": {
   "keyword": "portable blender",
-  "shorts_found": 38,
-  "median_views_top10": 2300000,
-  "max_views": 587000000,
-  "over_100k": 22,
-  "over_1m": 9,
-  "recent_90d": 27,
-  "recent_over_10k": 23,
-  "likes_per_100_views": null,
+  "shorts_found": 39,
+  "median_views_top10": 2616297,
+  "max_views": 587356963,
+  "over_100k": 23,
+  "over_1m": 11,
+  "recent_90d": 23,
+  "recent_over_10k": 16,
+  "likes_per_100_views": 0.65,
   "top": [
    {
     "title": "Orange in portable Blender",
-    "views": 587000000,
+    "views": 587356963,
     "url": "https://www.youtube.com/shorts/r6R7VzXvxNo",
-    "age_days": 365
+    "age_days": 561,
+    "likes": 2957993
    },
    {
     "title": "Portable Blender Juicer ASMR !!",
-    "views": 55000000,
+    "views": 55022697,
     "url": "https://www.youtube.com/shorts/0elXyyaCEE8",
-    "age_days": 365
+    "age_days": 694,
+    "likes": 984107
    },
    {
-    "title": "Healthy Smoothie For Gaining in Portable Blender 💪🏻😍 #shorts #shortvideo",
-    "views": 3400000,
-    "url": "https://www.youtube.com/shorts/a5QFwAQXJkI",
-    "age_days": 365
+    "title": "Best Portable Bullet Blender !! #shorts #blender #telugu #viral #india #juices",
+    "views": 9269825,
+    "url": "https://www.youtube.com/shorts/OLxHPLjUpsc",
+    "age_days": 1261,
+    "likes": 260151
+   },
+   {
+    "title": "🤯 This Tiny Portable Blender 😍 Is a Game Changer! 🥤 #Shorts",
+    "views": 5691693,
+    "url": "https://www.youtube.com/shorts/CUzGCCeXeuc",
+    "age_days": 71,
+    "likes": 53778
    },
    {
     "title": "⚡ Tiny Blender, Big Power! 🔥 400ML USB Rechargeable Portable Blender Smoothie & Juice Maker",
-    "views": 2700000,
+    "views": 2810233,
     "url": "https://www.youtube.com/shorts/pyquKvPNnrA",
-    "age_days": 60
-   },
-   {
-    "title": "Oreo Cookie Shake in Portable Blender 🍪✨️ #shorts #asmr",
-    "views": 2400000,
-    "url": "https://www.youtube.com/shorts/HGaLjWKiuh4",
-    "age_days": 365
+    "age_days": 85,
+    "likes": 28031
    }
   ],
   "status": "LIVE",
-  "via": "pagina",
-  "_measured_ts": 1797643370.9980686,
-  "_measured_at": "2026-12-19 01:22 UTC"
+  "via": "pagina+api",
+  "comparable": true,
+  "_measured_ts": 1797783897.390673,
+  "_measured_at": "2026-12-20 16:24 UTC"
  },
  "youtube|posture corrector": {
   "keyword": "posture corrector",
@@ -2833,50 +3030,55 @@
  },
  "youtube|shower head filter": {
   "keyword": "shower head filter",
-  "shorts_found": 32,
-  "median_views_top10": 163500,
-  "max_views": 5300000,
-  "over_100k": 6,
-  "over_1m": 3,
-  "recent_90d": 16,
-  "recent_over_10k": 1,
-  "likes_per_100_views": null,
+  "shorts_found": 30,
+  "median_views_top10": 87225,
+  "max_views": 1870019,
+  "over_100k": 5,
+  "over_1m": 2,
+  "recent_90d": 14,
+  "recent_over_10k": 0,
+  "likes_per_100_views": 3.39,
   "top": [
    {
-    "title": "I got the best shower head 🚿",
-    "views": 5300000,
-    "url": "https://www.youtube.com/shorts/W-967YXyx-A",
-    "age_days": 1460
-   },
-   {
     "title": "Come replace my shower head filter that I used for a year 🚿 #acne #bacne #shorts",
-    "views": 1800000,
+    "views": 1870019,
     "url": "https://www.youtube.com/shorts/J8W5ItzbGBc",
-    "age_days": 1095
+    "age_days": 1107,
+    "likes": 88197
    },
    {
     "title": "Replacing my showerhead filter! #shorts #amazonfinds #asmrsounds",
-    "views": 1700000,
+    "views": 1713016,
     "url": "https://www.youtube.com/shorts/gAJo4YHWVL0",
-    "age_days": 1095
+    "age_days": 1433,
+    "likes": 42549
    },
    {
     "title": "WaterScience Shower And Tap Filter For Hard Water #shorts",
-    "views": 946000,
+    "views": 948548,
     "url": "https://www.youtube.com/shorts/qwAh8mQhDL0",
-    "age_days": 730
+    "age_days": 792
    },
    {
-    "title": "Should your shower have a water filter too?",
-    "views": 217000,
-    "url": "https://www.youtube.com/shorts/bPkMK6Gr6sw",
-    "age_days": 90
+    "title": "Do shower head filters really work? Let's find out!",
+    "views": 133816,
+    "url": "https://www.youtube.com/shorts/Zrf_TaKhfgo",
+    "age_days": 918,
+    "likes": 640
+   },
+   {
+    "title": "A Clean Shower Starts with This Powerful Filter!",
+    "views": 110947,
+    "url": "https://www.youtube.com/shorts/POiFEjNAetY",
+    "age_days": 557,
+    "likes": 398
    }
   ],
   "status": "LIVE",
-  "via": "pagina",
-  "_measured_ts": 1797643354.853462,
-  "_measured_at": "2026-12-19 01:22 UTC"
+  "via": "pagina+api",
+  "comparable": true,
+  "_measured_ts": 1797783889.150909,
+  "_measured_at": "2026-12-20 16:24 UTC"
  },
  "youtube|sleep headphones headband": {
   "keyword": "sleep headphones headband",
