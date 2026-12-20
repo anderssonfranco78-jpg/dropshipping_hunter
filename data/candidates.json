@@ -30,7 +30,7 @@
       ]
     },
     "data_status": {
-      "trends": "LIVE",
+      "trends": "CACHED",
       "youtube": "CACHED",
       "amazon": "CACHED",
       "shopping": "CACHED",
@@ -164,7 +164,9 @@
       "peak_ratio": 0.13,
       "mean_recent": 12.8,
       "mean_prior": 14.4,
-      "resolution": "WEEK"
+      "resolution": "WEEK",
+      "measured_at": "2026-12-20 16:23 UTC",
+      "cache": "reciente"
     },
     "youtube": {
       "keyword": "steamy cat brush",
@@ -301,7 +303,7 @@
       ]
     },
     "data_status": {
-      "trends": "LIVE",
+      "trends": "CACHED",
       "youtube": "CACHED",
       "amazon": "CACHED",
       "shopping": "CACHED",
@@ -435,7 +437,9 @@
       "peak_ratio": 0.21,
       "mean_recent": 20.8,
       "mean_prior": 19.8,
-      "resolution": "WEEK"
+      "resolution": "WEEK",
+      "measured_at": "2026-12-20 16:24 UTC",
+      "cache": "reciente"
     },
     "youtube": {
       "keyword": "ultrasonic tooth cleaner",
@@ -583,7 +587,7 @@
       ]
     },
     "data_status": {
-      "trends": "LIVE",
+      "trends": "CACHED",
       "youtube": "CACHED",
       "amazon": "CACHED",
       "shopping": "CACHED",
@@ -717,7 +721,9 @@
       "peak_ratio": 0.27,
       "mean_recent": 27.2,
       "mean_prior": 32.1,
-      "resolution": "WEEK"
+      "resolution": "WEEK",
+      "measured_at": "2026-12-20 16:24 UTC",
+      "cache": "reciente"
     },
     "youtube": {
       "keyword": "lumbar traction belt",
@@ -841,7 +847,7 @@
       ]
     },
     "data_status": {
-      "trends": "LIVE",
+      "trends": "CACHED",
       "youtube": "CACHED",
       "amazon": "CACHED",
       "shopping": "CACHED",
@@ -975,7 +981,9 @@
       "peak_ratio": 0.34,
       "mean_recent": 33.5,
       "mean_prior": 25.2,
-      "resolution": "WEEK"
+      "resolution": "WEEK",
+      "measured_at": "2026-12-20 16:24 UTC",
+      "cache": "reciente"
     },
     "youtube": {
       "keyword": "turbo jet fan",
@@ -1112,7 +1120,7 @@
       ]
     },
     "data_status": {
-      "trends": "LIVE",
+      "trends": "CACHED",
       "youtube": "CACHED",
       "amazon": "CACHED",
       "shopping": "CACHED",
@@ -1246,7 +1254,9 @@
       "peak_ratio": 0.05,
       "mean_recent": 4.8,
       "mean_prior": 10.6,
-      "resolution": "WEEK"
+      "resolution": "WEEK",
+      "measured_at": "2026-12-20 16:24 UTC",
+      "cache": "reciente"
     },
     "youtube": {
       "keyword": "baby nail trimmer electric",
@@ -1385,7 +1395,7 @@
       ]
     },
     "data_status": {
-      "trends": "LIVE",
+      "trends": "CACHED",
       "youtube": "CACHED",
       "amazon": "CACHED",
       "shopping": "CACHED",
@@ -1519,7 +1529,9 @@
       "peak_ratio": 0.26,
       "mean_recent": 26.0,
       "mean_prior": 18.2,
-      "resolution": "WEEK"
+      "resolution": "WEEK",
+      "measured_at": "2026-12-20 16:24 UTC",
+      "cache": "reciente"
     },
     "youtube": {
       "keyword": "fabric shaver lint remover",
@@ -1661,7 +1673,7 @@
       ]
     },
     "data_status": {
-      "trends": "LIVE",
+      "trends": "CACHED",
       "youtube": "CACHED",
       "amazon": "CACHED",
       "shopping": "CACHED",
@@ -1795,7 +1807,9 @@
       "peak_ratio": 0.44,
       "mean_recent": 44.0,
       "mean_prior": 42.3,
-      "resolution": "WEEK"
+      "resolution": "WEEK",
+      "measured_at": "2026-12-20 16:24 UTC",
+      "cache": "reciente"
     },
     "youtube": {
       "keyword": "solar garden lights",
@@ -1939,7 +1953,7 @@
       ]
     },
     "data_status": {
-      "trends": "LIVE",
+      "trends": "CACHED",
       "youtube": "CACHED",
       "amazon": "CACHED",
       "shopping": "CACHED",
@@ -2073,7 +2087,9 @@
       "peak_ratio": 0.24,
       "mean_recent": 23.8,
       "mean_prior": 28.6,
-      "resolution": "WEEK"
+      "resolution": "WEEK",
+      "measured_at": "2026-12-20 16:24 UTC",
+      "cache": "reciente"
     },
     "youtube": {
       "keyword": "magnetic window cleaner",
@@ -2217,7 +2233,7 @@
       ]
     },
     "data_status": {
-      "trends": "LIVE",
+      "trends": "CACHED",
       "youtube": "CACHED",
       "amazon": "CACHED",
       "shopping": "CACHED",
@@ -2351,7 +2367,9 @@
       "peak_ratio": 0.47,
       "mean_recent": 47.2,
       "mean_prior": 30.3,
-      "resolution": "WEEK"
+      "resolution": "WEEK",
+      "measured_at": "2026-12-20 16:24 UTC",
+      "cache": "reciente"
     },
     "youtube": {
       "keyword": "vegetable chopper",

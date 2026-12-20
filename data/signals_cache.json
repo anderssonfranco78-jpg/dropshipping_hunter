@@ -1,4 +1,39 @@
 {
+ "amazon|automatic laser cat toy": {
+  "keyword": "automatic laser cat toy",
+  "listings": 48,
+  "matched": 21,
+  "low_sample": false,
+  "units_month_top10": 45300,
+  "sellers_1k": 6,
+  "median_price": 28.99,
+  "top": [
+   {
+    "asin": "B0C7GMX4FT",
+    "title": "YVE LIFE Interactive Cat Toys Laser for Indoor Cats,Automatic Kitten Toys",
+    "units": 30000,
+    "price": 21.99,
+    "url": "https://www.amazon.com/dp/B0C7GMX4FT"
+   },
+   {
+    "asin": "B0C7GKY7GN",
+    "title": "YVE LIFE Interactive Cat Toys Laser for Indoor Cats,Automatic Kitten Toys",
+    "units": 6000,
+    "price": 25.0,
+    "url": "https://www.amazon.com/dp/B0C7GKY7GN"
+   },
+   {
+    "asin": "B0CGD49CKX",
+    "title": "ORSDA Cat Laser Toy, 2-in-1 Interactive Automatic Motion Activated Moving 8 Holes Feather, USB Rechargeable Electronic Smart Sensor Kitten T",
+    "units": 4000,
+    "price": 35.99,
+    "url": "https://www.amazon.com/dp/B0CGD49CKX"
+   }
+  ],
+  "status": "LIVE",
+  "_measured_ts": 1797799824.038383,
+  "_measured_at": "2026-12-20 20:50 UTC"
+ },
  "amazon|baby nail trimmer electric": {
   "keyword": "baby nail trimmer electric",
   "listings": 48,
@@ -279,6 +314,41 @@
   "_measured_ts": 1797645091.374631,
   "_measured_at": "2026-12-19 01:51 UTC"
  },
+ "amazon|electric spin scrubber": {
+  "keyword": "electric spin scrubber",
+  "listings": 20,
+  "matched": 18,
+  "low_sample": false,
+  "units_month_top10": 70000,
+  "sellers_1k": 10,
+  "median_price": 39.99,
+  "top": [
+   {
+    "asin": "B0C1NJDTTX",
+    "title": "Electric Spin Scrubber, Cordless Cleaning Brush for Bathroom,Home",
+    "units": 30000,
+    "price": 39.99,
+    "url": "https://www.amazon.com/dp/B0C1NJDTTX"
+   },
+   {
+    "asin": "B0DPC1GS6Q",
+    "title": "Electric Spin Scrubber, Cordless Shower Scrubber for Bathroom",
+    "units": 10000,
+    "price": 24.99,
+    "url": "https://www.amazon.com/dp/B0DPC1GS6Q"
+   },
+   {
+    "asin": "B0B7RSV894",
+    "title": "Electric Spin Scrubber, Cordless Cleaning Brush for Bathroom,Home | IPX7 waterproof power scrubber with LCD display, multi heads, extendable",
+    "units": 10000,
+    "price": 39.99,
+    "url": "https://www.amazon.com/dp/B0B7RSV894"
+   }
+  ],
+  "status": "LIVE",
+  "_measured_ts": 1797799802.8606153,
+  "_measured_at": "2026-12-20 20:50 UTC"
+ },
  "amazon|fabric shaver lint remover": {
   "keyword": "fabric shaver lint remover",
   "listings": 48,
@@ -510,6 +580,41 @@
   "_measured_ts": 1797765415.3161695,
   "_measured_at": "2026-12-20 11:16 UTC"
  },
+ "amazon|magnetic power bank": {
+  "keyword": "magnetic power bank",
+  "listings": 16,
+  "matched": 13,
+  "low_sample": false,
+  "units_month_top10": 84000,
+  "sellers_1k": 12,
+  "median_price": 49.99,
+  "top": [
+   {
+    "asin": "B0HMKPPM6V",
+    "title": "for Magsafe Portable Charger,5000mAh Slim Magnetic Power Bank for iPhone 18",
+    "units": 10000,
+    "price": 35.47,
+    "url": "https://www.amazon.com/dp/B0HMKPPM6V"
+   },
+   {
+    "asin": "B0DRVSB42V",
+    "title": "podoru for MagSafe Power Bank 10000 mAh, Foldable Magnetic Portable Charger | 22.5W PD Fast Charging, with USB-C Cable LED Display, Wireless",
+    "units": 10000,
+    "price": 15.99,
+    "url": "https://www.amazon.com/dp/B0DRVSB42V"
+   },
+   {
+    "asin": "B0DWHDM15Q",
+    "title": "Ridge 20W Magnetic Power Bank Battery Pack 10,000mAh - Fast Charging - Portable Charger Flight-Safe Travel Powerbank - Built-in Cables & Mag",
+    "units": 10000,
+    "price": 68.99,
+    "url": "https://www.amazon.com/dp/B0DWHDM15Q"
+   }
+  ],
+  "status": "LIVE",
+  "_measured_ts": 1797799844.7604983,
+  "_measured_at": "2026-12-20 20:50 UTC"
+ },
  "amazon|magnetic window cleaner": {
   "keyword": "magnetic window cleaner",
   "listings": 48,
@@ -618,11 +723,11 @@
  "amazon|oil sprayer for cooking": {
   "keyword": "oil sprayer for cooking",
   "listings": 48,
-  "matched": 42,
+  "matched": 39,
   "low_sample": false,
-  "units_month_top10": 130000,
-  "sellers_1k": 24,
-  "median_price": 14.39,
+  "units_month_top10": 131000,
+  "sellers_1k": 18,
+  "median_price": 13.99,
   "top": [
    {
     "asin": "B0CJF94M8J",
@@ -647,8 +752,8 @@
    }
   ],
   "status": "LIVE",
-  "_measured_ts": 1797642672.2339716,
-  "_measured_at": "2026-12-19 01:11 UTC"
+  "_measured_ts": 1797799831.6339433,
+  "_measured_at": "2026-12-20 20:50 UTC"
  },
  "amazon|pet hair remover roller": {
   "keyword": "pet hair remover roller",
@@ -719,6 +824,41 @@
   "status": "LIVE",
   "_measured_ts": 1797783900.9857364,
   "_measured_at": "2026-12-20 16:25 UTC"
+ },
+ "amazon|posture corrector": {
+  "keyword": "posture corrector",
+  "listings": 48,
+  "matched": 42,
+  "low_sample": false,
+  "units_month_top10": 42900,
+  "sellers_1k": 9,
+  "median_price": 25.49,
+  "top": [
+   {
+    "asin": "B07ZQPKTVV",
+    "title": "ComfyBrace Posture Corrector for Men and Women, Back Brace Straightener",
+    "units": 20000,
+    "price": 26.97,
+    "url": "https://www.amazon.com/dp/B07ZQPKTVV"
+   },
+   {
+    "asin": "B07VST9VYH",
+    "title": "Posture Corrector for Men and Women, Adjustable Breathable Back Brace, Upper Back Shoulder Support Belt, Comfortable Posture Reminder for Of",
+    "units": 6000,
+    "price": 18.99,
+    "url": "https://www.amazon.com/dp/B07VST9VYH"
+   },
+   {
+    "asin": "B0C1BVQFT9",
+    "title": "Upgraded Posture Corrector Back Brace for Men and Women, New Version Lumbar Support for Posture Improving and Pain Relief, Full Back Support",
+    "units": 5000,
+    "price": 33.99,
+    "url": "https://www.amazon.com/dp/B0C1BVQFT9"
+   }
+  ],
+  "status": "LIVE",
+  "_measured_ts": 1797799810.8004115,
+  "_measured_at": "2026-12-20 20:50 UTC"
  },
  "amazon|rechargeable camping lantern": {
   "keyword": "rechargeable camping lantern",
@@ -926,10 +1066,10 @@
  "amazon|sunset lamp": {
   "keyword": "sunset lamp",
   "listings": 48,
-  "matched": 32,
+  "matched": 40,
   "low_sample": false,
-  "units_month_top10": 32000,
-  "sellers_1k": 12,
+  "units_month_top10": 45000,
+  "sellers_1k": 19,
   "median_price": 16.99,
   "top": [
    {
@@ -947,16 +1087,16 @@
     "url": "https://www.amazon.com/dp/B0BDRSG2BT"
    },
    {
-    "asin": "B0BDRXFQYX",
-    "title": "Sunset Lamp, Sun Light Projector for Aesthetic Room Decor,RGB Color Changing Night Light Mood Lighting for Bedroom,Gifts for Girl Kid Adults",
-    "units": 3000,
-    "price": 16.99,
-    "url": "https://www.amazon.com/dp/B0BDRXFQYX"
+    "asin": "B0BRN3SF9V",
+    "title": "Sunset Lamp Projector Multicolor Changing LED Projection Lamps",
+    "units": 7000,
+    "price": 18.99,
+    "url": "https://www.amazon.com/dp/B0BRN3SF9V"
    }
   ],
   "status": "LIVE",
-  "_measured_ts": 1797642665.9174402,
-  "_measured_at": "2026-12-19 01:11 UTC"
+  "_measured_ts": 1797799852.897937,
+  "_measured_at": "2026-12-20 20:50 UTC"
  },
  "amazon|turbo jet fan": {
   "keyword": "turbo jet fan",
@@ -1065,8 +1205,8 @@
    "auto laser cat toy"
   ],
   "status": "LIVE",
-  "_measured_ts": 1797643515.2083948,
-  "_measured_at": "2026-12-19 01:25 UTC"
+  "_measured_ts": 1797799824.5749617,
+  "_measured_at": "2026-12-20 20:50 UTC"
  },
  "shopping|baby nail trimmer electric": {
   "keyword": "baby nail trimmer electric",
@@ -1207,8 +1347,8 @@
    "electric spin scrubber brush"
   ],
   "status": "LIVE",
-  "_measured_ts": 1797643506.1108236,
-  "_measured_at": "2026-12-19 01:25 UTC"
+  "_measured_ts": 1797799803.4613855,
+  "_measured_at": "2026-12-20 20:50 UTC"
  },
  "shopping|fabric shaver lint remover": {
   "keyword": "fabric shaver lint remover",
@@ -1341,8 +1481,8 @@
    "magnetic power bank for samsung"
   ],
   "status": "LIVE",
-  "_measured_ts": 1797643519.2263162,
-  "_measured_at": "2026-12-19 01:25 UTC"
+  "_measured_ts": 1797799845.2957084,
+  "_measured_at": "2026-12-20 20:50 UTC"
  },
  "shopping|magnetic window cleaner": {
   "keyword": "magnetic window cleaner",
@@ -1404,8 +1544,8 @@
    "avocado oil spray for cooking"
   ],
   "status": "LIVE",
-  "_measured_ts": 1797642849.7447848,
-  "_measured_at": "2026-12-19 01:14 UTC"
+  "_measured_ts": 1797799832.1715121,
+  "_measured_at": "2026-12-20 20:50 UTC"
  },
  "shopping|pet hair remover roller": {
   "keyword": "pet hair remover roller",
@@ -1452,8 +1592,8 @@
    "posture corrector brace"
   ],
   "status": "LIVE",
-  "_measured_ts": 1797643392.1947563,
-  "_measured_at": "2026-12-19 01:23 UTC"
+  "_measured_ts": 1797799811.3459318,
+  "_measured_at": "2026-12-20 20:50 UTC"
  },
  "shopping|rechargeable camping lantern": {
   "keyword": "rechargeable camping lantern",
@@ -1555,8 +1695,8 @@
    "sunset lamp five below"
   ],
   "status": "LIVE",
-  "_measured_ts": 1797642845.0652666,
-  "_measured_at": "2026-12-19 01:14 UTC"
+  "_measured_ts": 1797799853.428825,
+  "_measured_at": "2026-12-20 20:50 UTC"
  },
  "shopping|turbo jet fan": {
   "keyword": "turbo jet fan",
@@ -1611,50 +1751,56 @@
  },
  "youtube|automatic laser cat toy": {
   "keyword": "automatic laser cat toy",
-  "shorts_found": 32,
-  "median_views_top10": 150500,
-  "max_views": 22000000,
-  "over_100k": 5,
-  "over_1m": 2,
-  "recent_90d": 30,
-  "recent_over_10k": 14,
-  "likes_per_100_views": null,
+  "shorts_found": 30,
+  "median_views_top10": 200746,
+  "max_views": 23068112,
+  "over_100k": 6,
+  "over_1m": 3,
+  "recent_90d": 27,
+  "recent_over_10k": 11,
+  "likes_per_100_views": 0.4,
   "top": [
    {
     "title": "The best cat toy | interactive cat laser toy 😹🐭",
-    "views": 22000000,
+    "views": 23068112,
     "url": "https://www.youtube.com/shorts/HDtMFiuLKmY",
-    "age_days": 21
-   },
-   {
-    "title": "Comment \"CAT\" for more info 🐱👇#cattoy #catmom #indoorcat #catorange #usa",
-    "views": 1000000,
-    "url": "https://www.youtube.com/shorts/3daYakI01CI",
-    "age_days": 28
-   },
-   {
-    "title": "Comment \"ADD\" for the ultimate indoor cat laser toy! #Shorts #Cats #Pets #Gadgets",
-    "views": 892000,
-    "url": "https://www.youtube.com/shorts/j4p9Icsn18Y",
-    "age_days": 21
-   },
-   {
-    "title": "Link in bio 😹🐭 interactive cat toy, cat projector, cat laser toy, indoor cat toys, toys for bor",
-    "views": 472000,
-    "url": "https://www.youtube.com/shorts/oSbq5JAxALM",
-    "age_days": 6
+    "age_days": 26,
+    "likes": 91523
    },
    {
     "title": "The best cat toy | interactive cat laser toy 😹🐭",
-    "views": 232000,
+    "views": 9934748,
+    "url": "https://www.youtube.com/shorts/0_EF_HP5HTU",
+    "age_days": 24,
+    "likes": 28412
+   },
+   {
+    "title": "Comment \"CAT\" for more info 🐱👇#cattoy #catmom #indoorcat #catorange #usa",
+    "views": 1014850,
+    "url": "https://www.youtube.com/shorts/3daYakI01CI",
+    "age_days": 30,
+    "likes": 13329
+   },
+   {
+    "title": "Comment \"ADD\" for the ultimate indoor cat laser toy! #Shorts #Cats #Pets #Gadgets",
+    "views": 897784,
+    "url": "https://www.youtube.com/shorts/j4p9Icsn18Y",
+    "age_days": 26,
+    "likes": 4359
+   },
+   {
+    "title": "The best cat toy | interactive cat laser toy 😹🐭",
+    "views": 237508,
     "url": "https://www.youtube.com/shorts/JYYnj8VQJLQ",
-    "age_days": 21
+    "age_days": 26,
+    "likes": 1147
    }
   ],
   "status": "LIVE",
-  "via": "pagina",
-  "_measured_ts": 1797643514.6782222,
-  "_measured_at": "2026-12-19 01:25 UTC"
+  "via": "pagina+api",
+  "comparable": true,
+  "_measured_ts": 1797799815.7593448,
+  "_measured_at": "2026-12-20 20:50 UTC"
  },
  "youtube|baby nail trimmer electric": {
   "keyword": "baby nail trimmer electric",
@@ -2068,50 +2214,55 @@
  },
  "youtube|electric spin scrubber": {
   "keyword": "electric spin scrubber",
-  "shorts_found": 35,
-  "median_views_top10": 304000,
-  "max_views": 2100000,
-  "over_100k": 7,
-  "over_1m": 3,
+  "shorts_found": 33,
+  "median_views_top10": 13421,
+  "max_views": 2195030,
+  "over_100k": 3,
+  "over_1m": 1,
   "recent_90d": 28,
-  "recent_over_10k": 4,
-  "likes_per_100_views": null,
+  "recent_over_10k": 1,
+  "likes_per_100_views": 0.39,
   "top": [
    {
     "title": "Multi-Functional 5-in-1 Electric Spin Scrubber | Magic Power Cleaning Tool for Home 🧼✨",
-    "views": 2100000,
+    "views": 2195030,
     "url": "https://www.youtube.com/shorts/1gudMQbGsv0",
-    "age_days": 365
+    "age_days": 511,
+    "likes": 7590
    },
    {
-    "title": "New RYOBI USB Power Scrubber 🫧",
-    "views": 2100000,
-    "url": "https://www.youtube.com/shorts/es5ssAzZbnY",
-    "age_days": 1095
-   },
-   {
-    "title": "700 vs 5000 Electric Scrubber #ElectricScrubber #ScrubberMachine #SpinScrubber #Cleaning",
-    "views": 1500000,
-    "url": "https://www.youtube.com/shorts/9QCpdXe1Rmg",
-    "age_days": 90
-   },
-   {
-    "title": "Home Cleaning Hacks | Easy Home Cleaning Tools | Agaro Spin Scrubber 🥳 #homefinds #finds #flipkart",
-    "views": 927000,
-    "url": "https://www.youtube.com/shorts/_tBx4F-4DBg",
-    "age_days": 365
+    "title": "AGARO Royal Electric Spin Scrubber,Cleaning Brush Scrubber for Home, 350RPM Mins 8 Replaceable Brush",
+    "views": 605063,
+    "url": "https://www.youtube.com/shorts/NI4Sm6_dFzE",
+    "age_days": 577,
+    "likes": 1513
    },
    {
     "title": "Electric Spin Scrubber AMAZON FINDS",
-    "views": 419000,
+    "views": 420440,
     "url": "https://www.youtube.com/shorts/1wNm9y-8-7A",
-    "age_days": 1095
+    "age_days": 1439,
+    "likes": 3439
+   },
+   {
+    "title": "Electric Spin Scrubber Demo | Steamira Cleaning Brush #Shorts",
+    "views": 18540,
+    "url": "https://www.youtube.com/shorts/pniMuRubJuk",
+    "age_days": 29,
+    "likes": 56
+   },
+   {
+    "title": "Electric Spin Scrubber #shorts #gadgets #cleaning #products",
+    "views": 17862,
+    "url": "https://www.youtube.com/shorts/h-PwH1XE76Y",
+    "age_days": 128
    }
   ],
   "status": "LIVE",
-  "via": "pagina",
-  "_measured_ts": 1797643499.5068016,
-  "_measured_at": "2026-12-19 01:24 UTC"
+  "via": "pagina+api",
+  "comparable": true,
+  "_measured_ts": 1797799799.5880167,
+  "_measured_at": "2026-12-20 20:49 UTC"
  },
  "youtube|fabric shaver lint remover": {
   "keyword": "fabric shaver lint remover",
@@ -2524,50 +2675,56 @@
  },
  "youtube|magnetic power bank": {
   "keyword": "magnetic power bank",
-  "shorts_found": 34,
-  "median_views_top10": 1400000,
-  "max_views": 2700000,
-  "over_100k": 17,
-  "over_1m": 7,
-  "recent_90d": 12,
-  "recent_over_10k": 7,
-  "likes_per_100_views": null,
+  "shorts_found": 41,
+  "median_views_top10": 638430,
+  "max_views": 1549552,
+  "over_100k": 10,
+  "over_1m": 3,
+  "recent_90d": 21,
+  "recent_over_10k": 5,
+  "likes_per_100_views": 1.38,
   "top": [
    {
-    "title": "MagGo: Why carry multiple chargers when you can smash them down into one? 🔨💥",
-    "views": 2700000,
-    "url": "https://www.youtube.com/shorts/12s5YIHQAkA",
-    "age_days": 730
-   },
-   {
-    "title": "All you ever needed: Check out our NEW Anker Power Bank!",
-    "views": 2200000,
-    "url": "https://www.youtube.com/shorts/_zK3X-FsM3s",
-    "age_days": 365
-   },
-   {
-    "title": "MKBHD Reviews Anker Power Bank!  #magsafecharger #portablebattery #unboxing",
-    "views": 1900000,
-    "url": "https://www.youtube.com/shorts/5KVFZg_943w",
-    "age_days": 730
-   },
-   {
-    "title": "Charging a Phone Case Sounds Insane 😅#phonecase #powerbank #wirelesscharging #phonehacks",
-    "views": 1800000,
-    "url": "https://www.youtube.com/shorts/7eyStRkOxAk",
-    "age_days": 30
+    "title": "Ugreen Magnetic PowerBank #bidzph #bidzphunbox #Ugreen #ugreenph #powerbank",
+    "views": 1549552,
+    "url": "https://www.youtube.com/shorts/mFlcu2-gk9E",
+    "age_days": 871,
+    "likes": 8809
    },
    {
     "title": "The World’s Fastest and Coolest Wireless Power Bank?? ANKER Maggo 2 Pro #Anker #ad #wirelesscharger",
-    "views": 1400000,
+    "views": 1455701,
     "url": "https://www.youtube.com/shorts/zkara1jdi4Q",
-    "age_days": 14
+    "age_days": 17,
+    "likes": 52625
+   },
+   {
+    "title": "Ambrane Aerosync PB 11 Wireless Powerbank Unboxing #shorts",
+    "views": 1410689,
+    "url": "https://www.youtube.com/shorts/k1oZgmGfd3Y",
+    "age_days": 861,
+    "likes": 11586
+   },
+   {
+    "title": "Portronics Boosty 10K PowerBank with 15W Wireless Magnetic Charging #Unboxing #Shorts #Gadgets",
+    "views": 863692,
+    "url": "https://www.youtube.com/shorts/MUEd_qCx4s4",
+    "age_days": 808,
+    "likes": 5714
+   },
+   {
+    "title": "This magnetic power bank changed how I charge forever#magneticpowerbank #magsafecharger #wireless",
+    "views": 723742,
+    "url": "https://www.youtube.com/shorts/18OYm7Qf2Js",
+    "age_days": 418,
+    "likes": 3346
    }
   ],
   "status": "LIVE",
-  "via": "pagina",
-  "_measured_ts": 1797643518.6937692,
-  "_measured_at": "2026-12-19 01:25 UTC"
+  "via": "pagina+api",
+  "comparable": true,
+  "_measured_ts": 1797799836.1211956,
+  "_measured_at": "2026-12-20 20:50 UTC"
  },
  "youtube|magnetic window cleaner": {
   "keyword": "magnetic window cleaner",
@@ -2730,50 +2887,56 @@
  },
  "youtube|oil sprayer for cooking": {
   "keyword": "oil sprayer for cooking",
-  "shorts_found": 40,
-  "median_views_top10": 1104000,
-  "max_views": 2800000,
-  "over_100k": 16,
-  "over_1m": 5,
-  "recent_90d": 28,
-  "recent_over_10k": 12,
-  "likes_per_100_views": null,
+  "shorts_found": 38,
+  "median_views_top10": 397706,
+  "max_views": 2058225,
+  "over_100k": 9,
+  "over_1m": 3,
+  "recent_90d": 25,
+  "recent_over_10k": 7,
+  "likes_per_100_views": 2.53,
   "top": [
    {
-    "title": "Stop Wasting Cooking Oil! 😱 2-in-1 Oil Sprayer Bottle Everyone Needs 🍳#KitchenGadgets #CookingHacks",
-    "views": 2800000,
-    "url": "https://www.youtube.com/shorts/ZDJavBw4PIU",
-    "age_days": 180
+    "title": "Testing a 2 in 1 Oil Dispenser and Sprayer from Amazon!",
+    "views": 2058225,
+    "url": "https://www.youtube.com/shorts/d6SRz7v1KCg",
+    "age_days": 959,
+    "likes": 158589
    },
    {
     "title": "2-in-1 Oil Sprayer….#kitchen #reelitfeelit #reelkrofeeelkro #reelkrofeel #explore #viral #home",
-    "views": 1900000,
+    "views": 2012912,
     "url": "https://www.youtube.com/shorts/3-uzfOhrffg",
-    "age_days": 13
-   },
-   {
-    "title": "🫪Body Spray For Dosa🤔 #shorts #meeshofinds #amazonfinds #kitchenfinds #homefinds",
-    "views": 1800000,
-    "url": "https://www.youtube.com/shorts/A40fBL8zGo8",
-    "age_days": 6
+    "age_days": 15,
+    "likes": 10706
    },
    {
     "title": "olive oil spray & dispenser online shopping finds 🛍️🛒 #oildispenser #oliveoil #utilityproducts",
-    "views": 1700000,
+    "views": 1761697,
     "url": "https://www.youtube.com/shorts/UgXlrSlRKNY",
-    "age_days": 365
+    "age_days": 549,
+    "likes": 7665
    },
    {
-    "title": "2-in-1 Oil Sprayer से तेल डालना हुआ आसान | Kitchen Gadget",
-    "views": 1500000,
-    "url": "https://www.youtube.com/shorts/mszxstuCoAI",
-    "age_days": 60
+    "title": "Oil Dispenser For Cooking #shorts",
+    "views": 505075,
+    "url": "https://www.youtube.com/shorts/V3WsN0FO6Rs",
+    "age_days": 180,
+    "likes": 2599
+   },
+   {
+    "title": "Oil spray bottle for cooking review|Glass oil dispenser bottle",
+    "views": 406174,
+    "url": "https://www.youtube.com/shorts/XvX2uNsDo_E",
+    "age_days": 558,
+    "likes": 1637
    }
   ],
   "status": "LIVE",
-  "via": "pagina",
-  "_measured_ts": 1797642849.2091794,
-  "_measured_at": "2026-12-19 01:14 UTC"
+  "via": "pagina+api",
+  "comparable": true,
+  "_measured_ts": 1797799828.2843559,
+  "_measured_at": "2026-12-20 20:50 UTC"
  },
  "youtube|pet hair remover roller": {
   "keyword": "pet hair remover roller",
@@ -2884,49 +3047,55 @@
  "youtube|posture corrector": {
   "keyword": "posture corrector",
   "shorts_found": 33,
-  "median_views_top10": 6150000,
-  "max_views": 90000000,
-  "over_100k": 14,
-  "over_1m": 7,
-  "recent_90d": 19,
+  "median_views_top10": 1082921,
+  "max_views": 90057217,
+  "over_100k": 12,
+  "over_1m": 5,
+  "recent_90d": 18,
   "recent_over_10k": 4,
-  "likes_per_100_views": null,
+  "likes_per_100_views": 2.37,
   "top": [
    {
     "title": "Posture corrector",
-    "views": 90000000,
+    "views": 90057217,
     "url": "https://www.youtube.com/shorts/U4__0IRP31s",
-    "age_days": 730
+    "age_days": 1088,
+    "likes": 3734631
    },
    {
     "title": "Cross Back Adjustable Supportive Bra Posture Corrector ( # 2565  ) 1️⃣",
-    "views": 74000000,
+    "views": 74340577,
     "url": "https://www.youtube.com/shorts/XLZooRAuxIQ",
-    "age_days": 365
+    "age_days": 478,
+    "likes": 299921
    },
    {
-    "title": "Posture Hack #shorts",
-    "views": 36000000,
-    "url": "https://www.youtube.com/shorts/1rVdbHYz3C0",
-    "age_days": 1460
+    "title": "Adjustable Back Posture Corrector Slouching Relieve Pain Belt for Women Men #correctposture",
+    "views": 3756872,
+    "url": "https://www.youtube.com/shorts/coS-Tr_vilM",
+    "age_days": 825,
+    "likes": 13274
    },
    {
-    "title": "Scoliosis Back Brace 💪🦴 #shorts",
-    "views": 7200000,
-    "url": "https://www.youtube.com/shorts/hsYOi_SZAWc",
-    "age_days": 365
+    "title": "You need a Posture Corrector!",
+    "views": 2189533,
+    "url": "https://www.youtube.com/shorts/WafjXjYEyn4",
+    "age_days": 893,
+    "likes": 13834
    },
    {
-    "title": "Posture correcting chair from Amazon | amazon finds | shorts #amazonfinds #shorts",
-    "views": 7000000,
-    "url": "https://www.youtube.com/shorts/DgkfwCUCyz0",
-    "age_days": 365
+    "title": "How To Wear MyBackPal Posture Corrector 2.0 #posturebrace #posturecorrection #backbrace",
+    "views": 1403430,
+    "url": "https://www.youtube.com/shorts/7aqUn_6EYlw",
+    "age_days": 1151,
+    "likes": 11129
    }
   ],
   "status": "LIVE",
-  "via": "pagina",
-  "_measured_ts": 1797643388.5859418,
-  "_measured_at": "2026-12-19 01:23 UTC"
+  "via": "pagina+api",
+  "comparable": true,
+  "_measured_ts": 1797799807.7804704,
+  "_measured_at": "2026-12-20 20:50 UTC"
  },
  "youtube|rechargeable camping lantern": {
   "keyword": "rechargeable camping lantern",
@@ -3241,50 +3410,55 @@
  },
  "youtube|sunset lamp": {
   "keyword": "sunset lamp",
-  "shorts_found": 39,
-  "median_views_top10": 422000,
-  "max_views": 2200000,
+  "shorts_found": 43,
+  "median_views_top10": 249734,
+  "max_views": 1004501,
   "over_100k": 11,
-  "over_1m": 2,
-  "recent_90d": 23,
-  "recent_over_10k": 0,
-  "likes_per_100_views": null,
+  "over_1m": 1,
+  "recent_90d": 25,
+  "recent_over_10k": 3,
+  "likes_per_100_views": 1.71,
   "top": [
    {
-    "title": "Finally bought the viral sunset lamp🥹❤️#millionviews #sunset #trending #pov",
-    "views": 2200000,
-    "url": "https://www.youtube.com/shorts/AhKU8LYRljU",
-    "age_days": 365
-   },
-   {
     "title": "Viral Sunset Lamp ✨ #viral #sunsetlamp #meesho #ashortaday #sgorts",
-    "views": 1000000,
+    "views": 1004501,
     "url": "https://www.youtube.com/shorts/hkXUawTNjTo",
-    "age_days": 365
-   },
-   {
-    "title": "aesthetic 😭🤌🏻 #shorts #sunsetlamp",
-    "views": 821000,
-    "url": "https://www.youtube.com/shorts/gtmhtOjbFBg",
-    "age_days": 300
+    "age_days": 519,
+    "likes": 18269
    },
    {
     "title": "Viral Sunset Lamp | Amazon Finds | Unboxing #amazon #amazonfinds #sunsetlamp #shorts",
-    "views": 554000,
+    "views": 556110,
     "url": "https://www.youtube.com/shorts/2UeqENAoNQw",
-    "age_days": 1095
+    "age_days": 1395,
+    "likes": 11311
    },
    {
     "title": "Sunset Lamp!☀️ | Meesho Finds | #sunsetlamp #meesho #aesthetic #sunset #viralvideo #shorts #foryou",
-    "views": 503000,
+    "views": 504310,
     "url": "https://www.youtube.com/shorts/KrKBaNSRGEU",
-    "age_days": 730
+    "age_days": 812,
+    "likes": 8841
+   },
+   {
+    "title": "Simple Light Setup with a sunset lamp #shorts #photography #filmmaking",
+    "views": 322664,
+    "url": "https://www.youtube.com/shorts/5pGmsB6Lm2A",
+    "age_days": 697,
+    "likes": 3363
+   },
+   {
+    "title": "Best Sunset Lamp Under 300 🔥 || Tech Diary #techdiary",
+    "views": 255157,
+    "url": "https://www.youtube.com/shorts/Igy77JcN93k",
+    "age_days": 89
    }
   ],
   "status": "LIVE",
-  "via": "pagina",
-  "_measured_ts": 1797642844.534284,
-  "_measured_at": "2026-12-19 01:14 UTC"
+  "via": "pagina+api",
+  "comparable": true,
+  "_measured_ts": 1797799849.520585,
+  "_measured_at": "2026-12-20 20:50 UTC"
  },
  "youtube|turbo jet fan": {
   "keyword": "turbo jet fan",

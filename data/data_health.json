@@ -12,8 +12,8 @@
         "id": "trends",
         "label": "Google Trends",
         "state": "viva",
-        "live": 10,
-        "cached": 5,
+        "live": 2,
+        "cached": 13,
         "fallback": 0,
         "failed": 0,
         "reason": null
@@ -22,8 +22,8 @@
         "id": "youtube",
         "label": "YouTube Shorts",
         "state": "viva",
-        "live": 5,
-        "cached": 10,
+        "live": 6,
+        "cached": 9,
         "fallback": 0,
         "failed": 0,
         "reason": null
@@ -32,8 +32,8 @@
         "id": "amazon",
         "label": "Amazon EE. UU. (compras)",
         "state": "viva",
-        "live": 5,
-        "cached": 10,
+        "live": 6,
+        "cached": 9,
         "fallback": 0,
         "failed": 0,
         "reason": null
@@ -42,8 +42,8 @@
         "id": "shopping",
         "label": "Google Shopping",
         "state": "viva",
-        "live": 5,
-        "cached": 10,
+        "live": 6,
+        "cached": 9,
         "fallback": 0,
         "failed": 0,
         "reason": null
@@ -89,11 +89,11 @@
     ]
   },
   "mode": "LIVE",
-  "generated_at": "2026-12-20 16:25:26 UTC",
+  "generated_at": "2026-12-20 20:50:53 UTC",
   "sources": {
     "trends": {
-      "LIVE": 9,
-      "CACHED": 0,
+      "LIVE": 0,
+      "CACHED": 9,
       "NO_LIVE_DATA": 0,
       "MANUAL": 0,
       "MOCK": 0,
