@@ -30,10 +30,10 @@
       ]
     },
     "data_status": {
-      "trends": "LIVE",
-      "youtube": "CACHED",
-      "amazon": "LIVE",
-      "shopping": "CACHED",
+      "trends": "CACHED",
+      "youtube": "LIVE",
+      "amazon": "CACHED",
+      "shopping": "LIVE",
       "reddit": "UNAVAILABLE",
       "meta": "UNAVAILABLE",
       "tiktok": "UNAVAILABLE",
@@ -164,61 +164,62 @@
       "peak_ratio": 0.13,
       "mean_recent": 13.0,
       "mean_prior": 14.9,
-      "resolution": "WEEK"
+      "resolution": "WEEK",
+      "measured_at": "2026-12-21 13:38 UTC",
+      "cache": "reciente"
     },
     "youtube": {
       "keyword": "steamy cat brush",
-      "shorts_found": 25,
-      "median_views_top10": 158499,
-      "max_views": 20781684,
+      "shorts_found": 31,
+      "median_views_top10": 158563,
+      "max_views": 20781820,
       "over_100k": 6,
       "over_1m": 3,
-      "recent_90d": 12,
+      "recent_90d": 13,
       "recent_over_10k": 2,
       "likes_per_100_views": 0.92,
       "top": [
         {
           "title": "Ditch Dry, Damaged-Looking Hair! 💨 Electric Steam Brush #shorts",
-          "views": 20781684,
+          "views": 20781820,
           "url": "https://www.youtube.com/shorts/63tkpVZVO0M",
-          "age_days": 103,
-          "likes": 78104
+          "age_days": 104,
+          "likes": 78101
         },
         {
           "title": "🐶 Why Is Everyone Switching to This Steam Pet Brush?! 👀🔥",
-          "views": 3809690,
+          "views": 3809759,
           "url": "https://www.youtube.com/shorts/n-GflRw0sXI",
-          "age_days": 592,
-          "likes": 19183
+          "age_days": 593,
+          "likes": 19184
         },
         {
           "title": "I Tried a Steam Brush on my Feisty Cat 😳",
-          "views": 2841643,
+          "views": 2842033,
           "url": "https://www.youtube.com/shorts/0kU6kGTG0Q8",
-          "age_days": 841,
-          "likes": 149244
+          "age_days": 842,
+          "likes": 149245
         },
         {
           "title": "Steam Grooming Brush: For Cats and Dogs",
-          "views": 822462,
+          "views": 822821,
           "url": "https://www.youtube.com/shorts/-OKLMmMRIhY",
-          "age_days": 909,
-          "likes": 4881
+          "age_days": 910,
+          "likes": 4882
         },
         {
           "title": "My Cat Tries The Viral Steam Cat Brush | The Dodo",
-          "views": 187096,
+          "views": 187224,
           "url": "https://www.youtube.com/shorts/bFgsR8xpyOw",
-          "age_days": 715,
-          "likes": 9274
+          "age_days": 716,
+          "likes": 9276
         }
       ],
       "status": "LIVE",
       "via": "pagina+api",
       "comparable": true,
-      "_measured_ts": 1797821402.0018122,
-      "_measured_at": "2026-12-21 02:50 UTC",
-      "_cached": true
+      "_measured_ts": 1797897132.0719218,
+      "_measured_at": "2026-12-21 23:52 UTC"
     },
     "amazon": {
       "keyword": "steamy cat brush",
@@ -253,7 +254,8 @@
       ],
       "status": "LIVE",
       "_measured_ts": 1797860338.6533992,
-      "_measured_at": "2026-12-21 13:38 UTC"
+      "_measured_at": "2026-12-21 13:38 UTC",
+      "_cached": true
     },
     "shopping": {
       "keyword": "steamy cat brush",
@@ -262,9 +264,8 @@
         "generic+steamy+cat+grooming+brush"
       ],
       "status": "LIVE",
-      "_measured_ts": 1797821404.4229941,
-      "_measured_at": "2026-12-21 02:50 UTC",
-      "_cached": true
+      "_measured_ts": 1797897132.6777096,
+      "_measured_at": "2026-12-21 23:52 UTC"
     },
     "reddit": null,
     "meta_ads": null
@@ -300,10 +301,10 @@
       ]
     },
     "data_status": {
-      "trends": "LIVE",
-      "youtube": "CACHED",
-      "amazon": "LIVE",
-      "shopping": "CACHED",
+      "trends": "CACHED",
+      "youtube": "LIVE",
+      "amazon": "CACHED",
+      "shopping": "LIVE",
       "reddit": "UNAVAILABLE",
       "meta": "UNAVAILABLE",
       "tiktok": "UNAVAILABLE",
@@ -434,61 +435,62 @@
       "peak_ratio": 0.2,
       "mean_recent": 20.5,
       "mean_prior": 20.2,
-      "resolution": "WEEK"
+      "resolution": "WEEK",
+      "measured_at": "2026-12-21 13:39 UTC",
+      "cache": "reciente"
     },
     "youtube": {
       "keyword": "ultrasonic tooth cleaner",
-      "shorts_found": 33,
-      "median_views_top10": 963161,
-      "max_views": 162108723,
-      "over_100k": 10,
-      "over_1m": 5,
-      "recent_90d": 15,
-      "recent_over_10k": 1,
-      "likes_per_100_views": 3.7,
+      "shorts_found": 29,
+      "median_views_top10": 137824,
+      "max_views": 5549528,
+      "over_100k": 6,
+      "over_1m": 3,
+      "recent_90d": 12,
+      "recent_over_10k": 3,
+      "likes_per_100_views": 0.5,
       "top": [
         {
-          "title": "Toothbrush from France 🇫🇷  #shorts",
-          "views": 162108723,
-          "url": "https://www.youtube.com/shorts/L_8uNmiLW70",
-          "age_days": 2117,
-          "likes": 6440522
-        },
-        {
           "title": "Scaling tartar and calculus #dental #dentist #dentistry",
-          "views": 5541186,
+          "views": 5549528,
           "url": "https://www.youtube.com/shorts/sbLkVniGnhE",
-          "age_days": 857,
-          "likes": 26380
-        },
-        {
-          "title": "Smile Therapy- Ultrasonic Tooth Cleaner",
-          "views": 3136378,
-          "url": "https://www.youtube.com/shorts/MKD6ZfFwqyk",
-          "age_days": 823,
-          "likes": 3448
+          "age_days": 858,
+          "likes": 26411
         },
         {
           "title": "Water Flossing at home like the dentist. ✨ #oralhygienetips #waterflosser #asmr #amazonfinds",
-          "views": 1953230,
+          "views": 1955873,
           "url": "https://www.youtube.com/shorts/c1rqK9gjYv0",
-          "age_days": 1007,
-          "likes": 7288
+          "age_days": 1008,
+          "likes": 7296
         },
         {
           "title": "Scaling teeth to remove tartar and calculus #shorts",
-          "views": 1483019,
+          "views": 1483338,
           "url": "https://www.youtube.com/shorts/1RWeozzKyos",
-          "age_days": 717,
-          "likes": 9986
+          "age_days": 718,
+          "likes": 9985
+        },
+        {
+          "title": "scaling teeth with ultrasonic water #shorts #dentist",
+          "views": 216942,
+          "url": "https://www.youtube.com/shorts/cZcg6Y48NjY",
+          "age_days": 906,
+          "likes": 1498
+        },
+        {
+          "title": "Teeth Scaling and Plaque Removal Oddly Satisfying Dental Cleaning #plaqueremoval​ #dentistry​",
+          "views": 149333,
+          "url": "https://www.youtube.com/shorts/k8_Kg7Qu8XU",
+          "age_days": 100,
+          "likes": 314
         }
       ],
       "status": "LIVE",
       "via": "pagina+api",
       "comparable": true,
-      "_measured_ts": 1797821408.343054,
-      "_measured_at": "2026-12-21 02:50 UTC",
-      "_cached": true
+      "_measured_ts": 1797897135.935339,
+      "_measured_at": "2026-12-21 23:52 UTC"
     },
     "amazon": {
       "keyword": "ultrasonic tooth cleaner",
@@ -523,7 +525,8 @@
       ],
       "status": "LIVE",
       "_measured_ts": 1797860345.0787761,
-      "_measured_at": "2026-12-21 13:39 UTC"
+      "_measured_at": "2026-12-21 13:39 UTC",
+      "_cached": true
     },
     "shopping": {
       "keyword": "ultrasonic tooth cleaner",
@@ -539,9 +542,8 @@
         "ultrasonic tooth cleaner uk"
       ],
       "status": "LIVE",
-      "_measured_ts": 1797821411.6180046,
-      "_measured_at": "2026-12-21 02:50 UTC",
-      "_cached": true
+      "_measured_ts": 1797897136.4809906,
+      "_measured_at": "2026-12-21 23:52 UTC"
     },
     "reddit": null,
     "meta_ads": null
@@ -581,10 +583,10 @@
       ]
     },
     "data_status": {
-      "trends": "LIVE",
-      "youtube": "CACHED",
-      "amazon": "LIVE",
-      "shopping": "CACHED",
+      "trends": "CACHED",
+      "youtube": "LIVE",
+      "amazon": "CACHED",
+      "shopping": "LIVE",
       "reddit": "UNAVAILABLE",
       "meta": "UNAVAILABLE",
       "tiktok": "UNAVAILABLE",
@@ -715,61 +717,62 @@
       "peak_ratio": 0.25,
       "mean_recent": 25.2,
       "mean_prior": 29.2,
-      "resolution": "WEEK"
+      "resolution": "WEEK",
+      "measured_at": "2026-12-21 13:39 UTC",
+      "cache": "reciente"
     },
     "youtube": {
       "keyword": "lumbar traction belt",
-      "shorts_found": 29,
-      "median_views_top10": 17245,
-      "max_views": 79093797,
-      "over_100k": 3,
+      "shorts_found": 32,
+      "median_views_top10": 29305,
+      "max_views": 14074416,
+      "over_100k": 2,
       "over_1m": 2,
-      "recent_90d": 15,
+      "recent_90d": 11,
       "recent_over_10k": 0,
-      "likes_per_100_views": 0.77,
+      "likes_per_100_views": 0.28,
       "top": [
         {
-          "title": "Back and Spine Pain Relief With Lumber Traction at #yogapeae",
-          "views": 79093797,
-          "url": "https://www.youtube.com/shorts/VsfXV5vUhUk",
-          "age_days": 1309,
-          "likes": 456073
+          "title": "Stretch Your Spine Automatically",
+          "views": 14074416,
+          "url": "https://www.youtube.com/shorts/IK9sl-o50d0",
+          "age_days": 419,
+          "likes": 38854
         },
         {
-          "title": "Stop living with neck stiffness: Try this decompression move #chiropractic #relief #shorts",
-          "views": 11670092,
-          "url": "https://www.youtube.com/shorts/bhLS0E7wY7w",
-          "age_days": 1179,
-          "likes": 239006
-        },
-        {
-          "title": "Spine and back traction using Lamber Belt at #yogapeacesansthan",
-          "views": 133139,
-          "url": "https://www.youtube.com/shorts/bdHrn9_9vj4",
-          "age_days": 1282,
-          "likes": 575
+          "title": "Decompression back relief belt | flipkart finds #shorts",
+          "views": 1131868,
+          "url": "https://www.youtube.com/shorts/5kTpIVpGTPA",
+          "age_days": 98,
+          "likes": 3176
         },
         {
           "title": "Manual lumbar traction for lower back pain with Mulligan belt #shortsyoutube #backpain #jaipur",
-          "views": 41729,
+          "views": 41842,
           "url": "https://www.youtube.com/shorts/aXKJ9QbdTMg",
-          "age_days": 817,
-          "likes": 254
+          "age_days": 818,
+          "likes": 255
         },
         {
-          "title": "Lumbar Traction for Back Pain | How to Use Lumbar Traction Machine Safely",
-          "views": 17813,
-          "url": "https://www.youtube.com/shorts/BV0C2TqzRMM",
-          "age_days": 133,
-          "likes": 147
+          "title": "Lumbar Traction uses /Low Back Pain treatment #shorts",
+          "views": 41611,
+          "url": "https://www.youtube.com/shorts/1GHYx7_eFSY",
+          "age_days": 1545,
+          "likes": 316
+        },
+        {
+          "title": "HOORAY! This traction belt cured my back pain 😮💨",
+          "views": 40596,
+          "url": "https://www.youtube.com/shorts/rb76KUYMj9c",
+          "age_days": 1045,
+          "likes": 371
         }
       ],
       "status": "LIVE",
       "via": "pagina+api",
       "comparable": true,
-      "_measured_ts": 1797821414.7949045,
-      "_measured_at": "2026-12-21 02:50 UTC",
-      "_cached": true
+      "_measured_ts": 1797897139.6991343,
+      "_measured_at": "2026-12-21 23:52 UTC"
     },
     "amazon": {
       "keyword": "lumbar traction belt",
@@ -790,7 +793,8 @@
       ],
       "status": "LIVE",
       "_measured_ts": 1797860349.9045842,
-      "_measured_at": "2026-12-21 13:39 UTC"
+      "_measured_at": "2026-12-21 13:39 UTC",
+      "_cached": true
     },
     "shopping": {
       "keyword": "lumbar traction belt",
@@ -800,9 +804,8 @@
         "lumbar traction belt price"
       ],
       "status": "LIVE",
-      "_measured_ts": 1797821415.3170888,
-      "_measured_at": "2026-12-21 02:50 UTC",
-      "_cached": true
+      "_measured_ts": 1797897140.2294474,
+      "_measured_at": "2026-12-21 23:52 UTC"
     },
     "reddit": null,
     "meta_ads": null
@@ -838,10 +841,10 @@
       ]
     },
     "data_status": {
-      "trends": "LIVE",
-      "youtube": "CACHED",
-      "amazon": "LIVE",
-      "shopping": "CACHED",
+      "trends": "CACHED",
+      "youtube": "LIVE",
+      "amazon": "CACHED",
+      "shopping": "LIVE",
       "reddit": "UNAVAILABLE",
       "meta": "UNAVAILABLE",
       "tiktok": "UNAVAILABLE",
@@ -972,61 +975,62 @@
       "peak_ratio": 0.34,
       "mean_recent": 33.5,
       "mean_prior": 24.9,
-      "resolution": "WEEK"
+      "resolution": "WEEK",
+      "measured_at": "2026-12-21 13:39 UTC",
+      "cache": "reciente"
     },
     "youtube": {
       "keyword": "turbo jet fan",
-      "shorts_found": 29,
-      "median_views_top10": 966179,
-      "max_views": 80602617,
-      "over_100k": 9,
-      "over_1m": 5,
-      "recent_90d": 10,
-      "recent_over_10k": 4,
-      "likes_per_100_views": 0.63,
+      "shorts_found": 34,
+      "median_views_top10": 2232232,
+      "max_views": 80602805,
+      "over_100k": 12,
+      "over_1m": 7,
+      "recent_90d": 8,
+      "recent_over_10k": 5,
+      "likes_per_100_views": 0.65,
       "top": [
         {
           "title": "Metal Jet Fan from Electric Turbochargers | The H Lab #shorts",
-          "views": 80602617,
+          "views": 80602805,
           "url": "https://www.youtube.com/shorts/XnfuuZndsSA",
-          "age_days": 740,
-          "likes": 341227
+          "age_days": 741,
+          "likes": 341226
         },
         {
           "title": "How a Fan Becomes a Jet Engine #shorts",
-          "views": 6782041,
+          "views": 6795576,
           "url": "https://www.youtube.com/shorts/-u3uyR8zrjk",
-          "age_days": 43,
-          "likes": 152467
+          "age_days": 44,
+          "likes": 152664
+        },
+        {
+          "title": "Viral Jet Blower 😍⚡️ #gadgets #shorts",
+          "views": 4022936,
+          "url": "https://www.youtube.com/shorts/9ksItmxawD0",
+          "age_days": 157,
+          "likes": 45614
         },
         {
           "title": "This Turbo Jet Fan From Amazon is🔥",
-          "views": 2956512,
+          "views": 2957434,
           "url": "https://www.youtube.com/shorts/mlWwPS1daBM",
-          "age_days": 718,
-          "likes": 66544
+          "age_days": 719,
+          "likes": 66554
         },
         {
           "title": "Crazy Powerful Turbo Jet Fan! 🔥",
-          "views": 2401510,
+          "views": 2403202,
           "url": "https://www.youtube.com/shorts/D6LcDtfEMfI",
-          "age_days": 901,
-          "likes": 20397
-        },
-        {
-          "title": "Mini Turbo Jet Fan Powerful Blower | Air Blower #shorts #airblower",
-          "views": 1070180,
-          "url": "https://www.youtube.com/shorts/LEDdRGg_HU4",
-          "age_days": 1159,
-          "likes": 8933
+          "age_days": 902,
+          "likes": 20402
         }
       ],
       "status": "LIVE",
       "via": "pagina+api",
       "comparable": true,
-      "_measured_ts": 1797821418.961201,
-      "_measured_at": "2026-12-21 02:50 UTC",
-      "_cached": true
+      "_measured_ts": 1797897143.6220071,
+      "_measured_at": "2026-12-21 23:52 UTC"
     },
     "amazon": {
       "keyword": "turbo jet fan",
@@ -1039,7 +1043,8 @@
       "top": [],
       "status": "LIVE",
       "_measured_ts": 1797860355.7984757,
-      "_measured_at": "2026-12-21 13:39 UTC"
+      "_measured_at": "2026-12-21 13:39 UTC",
+      "_cached": true
     },
     "shopping": {
       "keyword": "turbo jet fan",
@@ -1055,9 +1060,8 @@
         "mini turbo jet fan motor"
       ],
       "status": "LIVE",
-      "_measured_ts": 1797821419.4851305,
-      "_measured_at": "2026-12-21 02:50 UTC",
-      "_cached": true
+      "_measured_ts": 1797897144.153952,
+      "_measured_at": "2026-12-21 23:52 UTC"
     },
     "reddit": null,
     "meta_ads": null
@@ -1093,10 +1097,10 @@
       ]
     },
     "data_status": {
-      "trends": "LIVE",
-      "youtube": "CACHED",
-      "amazon": "LIVE",
-      "shopping": "CACHED",
+      "trends": "CACHED",
+      "youtube": "LIVE",
+      "amazon": "CACHED",
+      "shopping": "LIVE",
       "reddit": "UNAVAILABLE",
       "meta": "UNAVAILABLE",
       "tiktok": "UNAVAILABLE",
@@ -1227,60 +1231,61 @@
       "peak_ratio": 0.11,
       "mean_recent": 11.0,
       "mean_prior": 10.5,
-      "resolution": "WEEK"
+      "resolution": "WEEK",
+      "measured_at": "2026-12-21 13:39 UTC",
+      "cache": "reciente"
     },
     "youtube": {
       "keyword": "baby nail trimmer electric",
-      "shorts_found": 28,
-      "median_views_top10": 877569,
-      "max_views": 3137803,
+      "shorts_found": 36,
+      "median_views_top10": 1496788,
+      "max_views": 7090461,
       "over_100k": 11,
-      "over_1m": 5,
-      "recent_90d": 11,
-      "recent_over_10k": 4,
-      "likes_per_100_views": 0.97,
+      "over_1m": 9,
+      "recent_90d": 8,
+      "recent_over_10k": 3,
+      "likes_per_100_views": 1.5,
       "top": [
         {
-          "title": "Baby Nail Trimmer That Made Life Easier 👶✨",
-          "views": 3137803,
-          "url": "https://www.youtube.com/shorts/tMd94sgbRzU",
-          "age_days": 178,
-          "likes": 61333
+          "title": "The best tool to trim baby's nails #shorts #baby",
+          "views": 7090461,
+          "url": "https://www.youtube.com/shorts/LYZp2gFloWw",
+          "age_days": 1826,
+          "likes": 223096
+        },
+        {
+          "title": "Smart Electric Nail Clipper 😍 #shorts #gadgets",
+          "views": 5585564,
+          "url": "https://www.youtube.com/shorts/vaumTnm2QsA",
+          "age_days": 149
         },
         {
           "title": "How Can You Trim Your Baby's Nails Safely? Try Baby Nail Trimmer Electric!#Shorts",
-          "views": 2823503,
+          "views": 2823522,
           "url": "https://www.youtube.com/shorts/sKgphzfiJ00",
-          "age_days": 785,
+          "age_days": 786,
           "likes": 18392
         },
         {
-          "title": "How to Safely Trim Your Baby's Nails? Baby Electric Nail Trimmer Unveiled!  #cutebaby",
-          "views": 1460954,
-          "url": "https://www.youtube.com/shorts/N3bTTBu7v90",
-          "age_days": 1213,
-          "likes": 3683
+          "title": "Baby Nail Cutter | Best Product Baby | Baby stuff #shorts #viral",
+          "views": 2343335,
+          "url": "https://www.youtube.com/shorts/BSrKZKBtFWI",
+          "age_days": 1745,
+          "likes": 14168
         },
         {
-          "title": "How Can I Safely Cut My Baby’s Nails? Try the Baby Nail Scissors Set!#Shorts",
-          "views": 1226649,
-          "url": "https://www.youtube.com/shorts/OWV5EPwbC4s",
-          "age_days": 655,
-          "likes": 3718
-        },
-        {
-          "title": "This Electric Nail Clipper Is Designed To Prevent Over-Cutting #nailcutter #gadgets #tech #shorts",
-          "views": 1120631,
-          "url": "https://www.youtube.com/shorts/EHGlo5BM7ck",
-          "age_days": 81
+          "title": "Baby Nail Trimmer #baby  #shorts",
+          "views": 1531175,
+          "url": "https://www.youtube.com/shorts/jgv97XpKHng",
+          "age_days": 1627,
+          "likes": 8569
         }
       ],
       "status": "LIVE",
       "via": "pagina+api",
       "comparable": true,
-      "_measured_ts": 1797821423.4858599,
-      "_measured_at": "2026-12-21 02:50 UTC",
-      "_cached": true
+      "_measured_ts": 1797897147.8686516,
+      "_measured_at": "2026-12-21 23:52 UTC"
     },
     "amazon": {
       "keyword": "baby nail trimmer electric",
@@ -1315,7 +1320,8 @@
       ],
       "status": "LIVE",
       "_measured_ts": 1797860362.7092233,
-      "_measured_at": "2026-12-21 13:39 UTC"
+      "_measured_at": "2026-12-21 13:39 UTC",
+      "_cached": true
     },
     "shopping": {
       "keyword": "baby nail trimmer electric",
@@ -1327,9 +1333,8 @@
         "olababy rechargeable electric baby nail trimmer"
       ],
       "status": "LIVE",
-      "_measured_ts": 1797821424.0123625,
-      "_measured_at": "2026-12-21 02:50 UTC",
-      "_cached": true
+      "_measured_ts": 1797897148.3994346,
+      "_measured_at": "2026-12-21 23:52 UTC"
     },
     "reddit": null,
     "meta_ads": null
@@ -1365,10 +1370,10 @@
       ]
     },
     "data_status": {
-      "trends": "LIVE",
-      "youtube": "CACHED",
-      "amazon": "LIVE",
-      "shopping": "CACHED",
+      "trends": "CACHED",
+      "youtube": "LIVE",
+      "amazon": "CACHED",
+      "shopping": "LIVE",
       "reddit": "UNAVAILABLE",
       "meta": "UNAVAILABLE",
       "tiktok": "UNAVAILABLE",
@@ -1499,60 +1504,62 @@
       "peak_ratio": 0.26,
       "mean_recent": 26.2,
       "mean_prior": 17.7,
-      "resolution": "WEEK"
+      "resolution": "WEEK",
+      "measured_at": "2026-12-21 13:39 UTC",
+      "cache": "reciente"
     },
     "youtube": {
       "keyword": "fabric shaver lint remover",
-      "shorts_found": 37,
-      "median_views_top10": 563873,
-      "max_views": 6053872,
-      "over_100k": 10,
-      "over_1m": 2,
-      "recent_90d": 23,
-      "recent_over_10k": 12,
-      "likes_per_100_views": 2.34,
+      "shorts_found": 43,
+      "median_views_top10": 52274,
+      "max_views": 5280197,
+      "over_100k": 2,
+      "over_1m": 1,
+      "recent_90d": 33,
+      "recent_over_10k": 5,
+      "likes_per_100_views": 2.5,
       "top": [
         {
-          "title": "Cheap Vs Expensive Lint Remover #shorts",
-          "views": 6053872,
-          "url": "https://www.youtube.com/shorts/QXPvnPcnS6o",
-          "age_days": 351,
-          "likes": 146273
-        },
-        {
           "title": "Depilling Advice & Tools Recommendations",
-          "views": 5278909,
+          "views": 5280197,
           "url": "https://www.youtube.com/shorts/m0xqKXx3Ywg",
-          "age_days": 661,
-          "likes": 142908
+          "age_days": 662,
+          "likes": 142917
         },
         {
-          "title": "Clothes Lint Remover Gadget! #shorts #unboxing",
-          "views": 702136,
-          "url": "https://www.youtube.com/shorts/BHXnzpKhlhs",
-          "age_days": 417
+          "title": "Revamp Your Clothes: Fabric Shaver Hack! #fabricshaver #lintremover",
+          "views": 265328,
+          "url": "https://www.youtube.com/shorts/INmi6I7-WMQ",
+          "age_days": 512,
+          "likes": 1609
         },
         {
-          "title": "This Affordable Lint Remover Keeps Your Winter Clothes Neat 🧶 Nova Lint Remover 🧥 #shorts",
-          "views": 640058,
-          "url": "https://www.youtube.com/shorts/9S-v4AdUEDs",
-          "age_days": 11,
-          "likes": 4504
+          "title": "Lint remover for woolen clothes",
+          "views": 83634,
+          "url": "https://www.youtube.com/shorts/GuTxOCPC6iE",
+          "age_days": 42,
+          "likes": 155
         },
         {
-          "title": "This viral lint remover makes old clothes look new 😍 #viralproducts #productreview #amazonproducts",
-          "views": 592504,
-          "url": "https://www.youtube.com/shorts/lLwN00JLxt4",
-          "age_days": 431,
-          "likes": 10730
+          "title": "How to Use a Rechargeable Fabric Shaver👕 #Shorts #LintRemover #AmazonFinds #CleaningHack #GadgetDemo",
+          "views": 57567,
+          "url": "https://www.youtube.com/shorts/3nhqBT-ky0o",
+          "age_days": 1214,
+          "likes": 163
+        },
+        {
+          "title": "No More Lint! ✨ #shorts #youtubeshorts #lintremover",
+          "views": 54738,
+          "url": "https://www.youtube.com/shorts/gG19FjftvIs",
+          "age_days": 10,
+          "likes": 496
         }
       ],
       "status": "LIVE",
       "via": "pagina+api",
       "comparable": true,
-      "_measured_ts": 1797821427.826398,
-      "_measured_at": "2026-12-21 02:50 UTC",
-      "_cached": true
+      "_measured_ts": 1797897152.1265519,
+      "_measured_at": "2026-12-21 23:52 UTC"
     },
     "amazon": {
       "keyword": "fabric shaver lint remover",
@@ -1587,7 +1594,8 @@
       ],
       "status": "LIVE",
       "_measured_ts": 1797860368.8216884,
-      "_measured_at": "2026-12-21 13:39 UTC"
+      "_measured_at": "2026-12-21 13:39 UTC",
+      "_cached": true
     },
     "shopping": {
       "keyword": "fabric shaver lint remover",
@@ -1602,9 +1610,8 @@
         "singer compact fabric shaver and lint remover"
       ],
       "status": "LIVE",
-      "_measured_ts": 1797821428.3509617,
-      "_measured_at": "2026-12-21 02:50 UTC",
-      "_cached": true
+      "_measured_ts": 1797897152.6578765,
+      "_measured_at": "2026-12-21 23:52 UTC"
     },
     "reddit": null,
     "meta_ads": null
@@ -1640,10 +1647,10 @@
       ]
     },
     "data_status": {
-      "trends": "LIVE",
-      "youtube": "CACHED",
-      "amazon": "LIVE",
-      "shopping": "CACHED",
+      "trends": "CACHED",
+      "youtube": "LIVE",
+      "amazon": "CACHED",
+      "shopping": "LIVE",
       "reddit": "UNAVAILABLE",
       "meta": "UNAVAILABLE",
       "tiktok": "UNAVAILABLE",
@@ -1774,61 +1781,62 @@
       "peak_ratio": 0.45,
       "mean_recent": 44.5,
       "mean_prior": 42.1,
-      "resolution": "WEEK"
+      "resolution": "WEEK",
+      "measured_at": "2026-12-21 13:39 UTC",
+      "cache": "reciente"
     },
     "youtube": {
       "keyword": "solar garden lights",
-      "shorts_found": 38,
-      "median_views_top10": 1949303,
-      "max_views": 30315334,
-      "over_100k": 21,
-      "over_1m": 10,
-      "recent_90d": 20,
-      "recent_over_10k": 13,
-      "likes_per_100_views": 0.98,
+      "shorts_found": 36,
+      "median_views_top10": 281469,
+      "max_views": 1117923,
+      "over_100k": 8,
+      "over_1m": 1,
+      "recent_90d": 16,
+      "recent_over_10k": 5,
+      "likes_per_100_views": 1.07,
       "top": [
         {
-          "title": "Concrete Base Construction Process for 4-Meter Solar Lamp Post #solarlight #lamppostbase #lamppole",
-          "views": 30315334,
-          "url": "https://www.youtube.com/shorts/HKX4GUKTmwQ",
-          "age_days": 210,
-          "likes": 327961
+          "title": "Product Link in Bio ( 414 ) ▶️ Solar-Powered Floating Jellyfish Garden Lights⁠",
+          "views": 1117923,
+          "url": "https://www.youtube.com/shorts/HcWUfkm2BBM",
+          "age_days": 1182,
+          "likes": 17594
         },
         {
-          "title": "Outdoor Solar Light #gadgets #products #youtubeshorts #shorts",
-          "views": 8071716,
-          "url": "https://www.youtube.com/shorts/Ik5zGy5NBMM",
-          "age_days": 1159,
-          "likes": 57455
+          "title": "☀️🌌💡 Solar Interaction Wall Lamp Unboxing | xf-8818 | bk-888 | Outdoor Solar Light #shorts",
+          "views": 692143,
+          "url": "https://www.youtube.com/shorts/01PrJvPg0bQ",
+          "age_days": 1030,
+          "likes": 6326
         },
         {
-          "title": "Best solar lights for balcony and terrace garden 🪴 #sustainability #solarenergy",
-          "views": 2449649,
-          "url": "https://www.youtube.com/shorts/3z1jL4xTRDc",
-          "age_days": 173,
-          "likes": 24561
+          "title": "Best Outdoor Solar String Lights for Your Backyard #shorts",
+          "views": 362760,
+          "url": "https://www.youtube.com/shorts/BIwqKXGyJ88",
+          "age_days": 2164,
+          "likes": 1838
         },
         {
-          "title": "🔥 100W Solar Flood Light | Super Bright Lighting ☀️💡 No Electricity Bill #shorts  #shortsfeed",
-          "views": 2321378,
-          "url": "https://www.youtube.com/shorts/Mehf1jhIbLc",
-          "age_days": 107,
-          "likes": 15686
+          "title": "Unbelievable! See What These Solar Ground Lights Can Do!",
+          "views": 353569,
+          "url": "https://www.youtube.com/shorts/Bff61Is_TPA",
+          "age_days": 1343,
+          "likes": 3354
         },
         {
-          "title": "Waterproof LED Solar light,Wall Garden,Pathway, Backyard #solarlight #outdoorlighting #light #decor",
-          "views": 2168518,
-          "url": "https://www.youtube.com/shorts/nqGMMa9l92I",
-          "age_days": 541,
-          "likes": 14463
+          "title": "Amazon Solar Lights for Your Backyard Deck Patio Garden! #amazonstyle",
+          "views": 324396,
+          "url": "https://www.youtube.com/shorts/yy6Czrz9sTk",
+          "age_days": 1276,
+          "likes": 3057
         }
       ],
       "status": "LIVE",
       "via": "pagina+api",
       "comparable": true,
-      "_measured_ts": 1797821432.355026,
-      "_measured_at": "2026-12-21 02:50 UTC",
-      "_cached": true
+      "_measured_ts": 1797897156.1562014,
+      "_measured_at": "2026-12-21 23:52 UTC"
     },
     "amazon": {
       "keyword": "solar garden lights",
@@ -1863,7 +1871,8 @@
       ],
       "status": "LIVE",
       "_measured_ts": 1797860375.9775984,
-      "_measured_at": "2026-12-21 13:39 UTC"
+      "_measured_at": "2026-12-21 13:39 UTC",
+      "_cached": true
     },
     "shopping": {
       "keyword": "solar garden lights",
@@ -1879,9 +1888,8 @@
         "solar garden lights home depot"
       ],
       "status": "LIVE",
-      "_measured_ts": 1797821432.870129,
-      "_measured_at": "2026-12-21 02:50 UTC",
-      "_cached": true
+      "_measured_ts": 1797897156.682631,
+      "_measured_at": "2026-12-21 23:52 UTC"
     },
     "reddit": null,
     "meta_ads": null
@@ -1917,10 +1925,10 @@
       ]
     },
     "data_status": {
-      "trends": "LIVE",
-      "youtube": "CACHED",
-      "amazon": "LIVE",
-      "shopping": "CACHED",
+      "trends": "CACHED",
+      "youtube": "LIVE",
+      "amazon": "CACHED",
+      "shopping": "LIVE",
       "reddit": "UNAVAILABLE",
       "meta": "UNAVAILABLE",
       "tiktok": "UNAVAILABLE",
@@ -2051,61 +2059,62 @@
       "peak_ratio": 0.23,
       "mean_recent": 22.8,
       "mean_prior": 28.3,
-      "resolution": "WEEK"
+      "resolution": "WEEK",
+      "measured_at": "2026-12-21 13:39 UTC",
+      "cache": "reciente"
     },
     "youtube": {
       "keyword": "magnetic window cleaner",
-      "shorts_found": 32,
-      "median_views_top10": 13652779,
-      "max_views": 149552147,
-      "over_100k": 9,
+      "shorts_found": 39,
+      "median_views_top10": 13951731,
+      "max_views": 149552219,
+      "over_100k": 8,
       "over_1m": 7,
-      "recent_90d": 15,
-      "recent_over_10k": 9,
-      "likes_per_100_views": 1.47,
+      "recent_90d": 17,
+      "recent_over_10k": 11,
+      "likes_per_100_views": 1.13,
       "top": [
         {
           "title": "Magnetic Window Cleaner Brush for Double-Sided Glass Cleaning⬇️ @MaviGadgets",
-          "views": 149552147,
+          "views": 149552219,
           "url": "https://www.youtube.com/shorts/csaYZ223GSs",
-          "age_days": 1560,
-          "likes": 2985996
+          "age_days": 1561,
+          "likes": 2985982
+        },
+        {
+          "title": "Clean both sides easily Double Side Magnetic Window Cleaner Brush Tool ( #2121 ) 1️⃣",
+          "views": 94146473,
+          "url": "https://www.youtube.com/shorts/NdZk6SIIEnk",
+          "age_days": 366,
+          "likes": 245781
         },
         {
           "title": "1️⃣ Clean both sides easily Double Side Magnetic Window Cleaner Brush Tool ( # 2121 )",
-          "views": 50172000,
+          "views": 51137455,
           "url": "https://www.youtube.com/shorts/TK9xrNzhCqM",
-          "age_days": 25,
-          "likes": 344782
+          "age_days": 26,
+          "likes": 350862
         },
         {
           "title": "▶️ Clean both sides easily Double Side Magnetic Window Cleaner Brush Tool ( # 2121 )",
-          "views": 27419248,
+          "views": 27462165,
           "url": "https://www.youtube.com/shorts/KpW-e3zhSbg",
-          "age_days": 230,
-          "likes": 91323
-        },
-        {
-          "title": "Glass cleaning robot for Diwali #shorts",
-          "views": 17569269,
-          "url": "https://www.youtube.com/shorts/TRTir0mV0Po",
-          "age_days": 43,
-          "likes": 216422
+          "age_days": 231,
+          "likes": 91411
         },
         {
           "title": "Does this magnetic window cleaner really work?",
-          "views": 15172961,
+          "views": 15173258,
           "url": "https://www.youtube.com/shorts/-CW9PIm3XJI",
-          "age_days": 1523,
-          "likes": 189907
+          "age_days": 1524,
+          "likes": 189908
         }
       ],
       "status": "LIVE",
       "via": "pagina+api",
       "comparable": true,
-      "_measured_ts": 1797821436.803444,
-      "_measured_at": "2026-12-21 02:50 UTC",
-      "_cached": true
+      "_measured_ts": 1797897160.372709,
+      "_measured_at": "2026-12-21 23:52 UTC"
     },
     "amazon": {
       "keyword": "magnetic window cleaner",
@@ -2140,7 +2149,8 @@
       ],
       "status": "LIVE",
       "_measured_ts": 1797860382.3200643,
-      "_measured_at": "2026-12-21 13:39 UTC"
+      "_measured_at": "2026-12-21 13:39 UTC",
+      "_cached": true
     },
     "shopping": {
       "keyword": "magnetic window cleaner",
@@ -2156,9 +2166,8 @@
         "magnetic window cleaner bunnings"
       ],
       "status": "LIVE",
-      "_measured_ts": 1797821437.3177042,
-      "_measured_at": "2026-12-21 02:50 UTC",
-      "_cached": true
+      "_measured_ts": 1797897160.8950288,
+      "_measured_at": "2026-12-21 23:52 UTC"
     },
     "reddit": null,
     "meta_ads": null
@@ -2194,10 +2203,10 @@
       ]
     },
     "data_status": {
-      "trends": "LIVE",
-      "youtube": "CACHED",
-      "amazon": "LIVE",
-      "shopping": "CACHED",
+      "trends": "CACHED",
+      "youtube": "LIVE",
+      "amazon": "CACHED",
+      "shopping": "LIVE",
       "reddit": "UNAVAILABLE",
       "meta": "UNAVAILABLE",
       "tiktok": "UNAVAILABLE",
@@ -2328,61 +2337,62 @@
       "peak_ratio": 0.46,
       "mean_recent": 46.0,
       "mean_prior": 28.5,
-      "resolution": "WEEK"
+      "resolution": "WEEK",
+      "measured_at": "2026-12-21 13:39 UTC",
+      "cache": "reciente"
     },
     "youtube": {
       "keyword": "vegetable chopper",
       "shorts_found": 29,
-      "median_views_top10": 860157,
-      "max_views": 16894266,
-      "over_100k": 12,
-      "over_1m": 4,
-      "recent_90d": 18,
-      "recent_over_10k": 2,
-      "likes_per_100_views": 0.76,
+      "median_views_top10": 912006,
+      "max_views": 7209087,
+      "over_100k": 9,
+      "over_1m": 5,
+      "recent_90d": 21,
+      "recent_over_10k": 3,
+      "likes_per_100_views": 0.46,
       "top": [
         {
-          "title": "Vegetable Cutter Peeler #shorts #gadgets #vegetablecutter #products",
-          "views": 16894266,
-          "url": "https://www.youtube.com/shorts/Kx7kRNKrr8Y",
-          "age_days": 221,
-          "likes": 159137
+          "title": "Electric Mini Vegetables Chopper Grinder #shorts #products #gadgets",
+          "views": 7209087,
+          "url": "https://www.youtube.com/shorts/9fLRRaQuc8Y",
+          "age_days": 825,
+          "likes": 32352
         },
         {
           "title": "Handpress Vegetable Chopper || Viral chopper Review #shortsfeed #shorts #viral",
-          "views": 3008844,
+          "views": 3014636,
           "url": "https://www.youtube.com/shorts/DCMlBk3hUps",
-          "age_days": 926,
-          "likes": 8960
+          "age_days": 927,
+          "likes": 8972
+        },
+        {
+          "title": "Premium Manual Pull Food Chopper | Multi-Function Kitchen Chopper #shorts",
+          "views": 2409174,
+          "url": "https://www.youtube.com/shorts/DFJ_lX16p5w",
+          "age_days": 108,
+          "likes": 13684
         },
         {
           "title": "This veggie chopper is a game changer for your kitchen.",
-          "views": 1546207,
+          "views": 1547166,
           "url": "https://www.youtube.com/shorts/8yZju_vk_CY",
-          "age_days": 1503,
-          "likes": 7661
+          "age_days": 1504,
+          "likes": 7665
         },
         {
           "title": "Multipurpose Vegetable Chopper 🤩 #vegetables #chopper #vegetable #cutter #shorts",
-          "views": 1161095,
+          "views": 1164248,
           "url": "https://www.youtube.com/shorts/QqgiTDk9jfQ",
           "age_days": 35,
-          "likes": 8293
-        },
-        {
-          "title": "Vegetable Chopper |Kitchen Slicer Buy link in bio #shorts #chopper #chopping #vegetableslicer #dmart",
-          "views": 973198,
-          "url": "https://www.youtube.com/shorts/PBGUyuEMa5M",
-          "age_days": 487,
-          "likes": 3780
+          "likes": 8303
         }
       ],
       "status": "LIVE",
       "via": "pagina+api",
       "comparable": true,
-      "_measured_ts": 1797821440.584094,
-      "_measured_at": "2026-12-21 02:50 UTC",
-      "_cached": true
+      "_measured_ts": 1797897164.7134092,
+      "_measured_at": "2026-12-21 23:52 UTC"
     },
     "amazon": {
       "keyword": "vegetable chopper",
@@ -2417,7 +2427,8 @@
       ],
       "status": "LIVE",
       "_measured_ts": 1797860388.2094288,
-      "_measured_at": "2026-12-21 13:39 UTC"
+      "_measured_at": "2026-12-21 13:39 UTC",
+      "_cached": true
     },
     "shopping": {
       "keyword": "vegetable chopper",
@@ -2433,9 +2444,8 @@
         "vegetable chopper costco"
       ],
       "status": "LIVE",
-      "_measured_ts": 1797821441.0991986,
-      "_measured_at": "2026-12-21 02:50 UTC",
-      "_cached": true
+      "_measured_ts": 1797897165.2368724,
+      "_measured_at": "2026-12-21 23:52 UTC"
     },
     "reddit": null,
     "meta_ads": null

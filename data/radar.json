@@ -1,59 +1,59 @@
 {
- "updated_at": "2026-12-21 13:40:36 UTC",
+ "updated_at": "2026-12-21 23:53:17 UTC",
  "ideas": {
   "cat-water-fountain": {
    "youtube": {
     "keyword": "cat water fountain",
-    "shorts_found": 41,
-    "median_views_top10": 983930,
-    "max_views": 14413853,
-    "over_100k": 9,
-    "over_1m": 4,
-    "recent_90d": 31,
+    "shorts_found": 29,
+    "median_views_top10": 63406,
+    "max_views": 11986764,
+    "over_100k": 4,
+    "over_1m": 3,
+    "recent_90d": 22,
     "recent_over_10k": 4,
-    "likes_per_100_views": 3.29,
+    "likes_per_100_views": 2.96,
     "top": [
      {
-      "title": "We bought Pancake a second water fountain because he flipped the first 😂💦 He saw another challenge",
-      "views": 14413853,
-      "url": "https://www.youtube.com/shorts/ZAIyLMDzr7A",
-      "age_days": 64,
-      "likes": 596559
-     },
-     {
       "title": "Anti-Gravity Water Fountain For Cats #goodtoknow #vet #medicine #educational #funfacts #lifehacks",
-      "views": 11897969,
+      "views": 11986764,
       "url": "https://www.youtube.com/shorts/dKXyh-A32Kk",
-      "age_days": 85,
-      "likes": 249394
+      "age_days": 86,
+      "likes": 250699
      },
      {
       "title": "Cat ka Pehla Water Fountain | SUBSCRIBE #shorts #viral #viralshorts #cat #pets #cute #funny",
-      "views": 8178522,
+      "views": 8178740,
       "url": "https://www.youtube.com/shorts/lMIZn0b_3gc",
-      "age_days": 903,
-      "likes": 352023
+      "age_days": 904,
+      "likes": 352015
      },
      {
       "title": "I Bought a Water Fountain for My Cats… Now They Won’t Stop Drinking Water! 😂🐱 #catfountain",
-      "views": 1115791,
+      "views": 1123392,
       "url": "https://www.youtube.com/shorts/LHKOi1z72RA",
-      "age_days": 36,
-      "likes": 32880
+      "age_days": 37,
+      "likes": 33028
      },
      {
-      "title": "Catit pixi fountain ♥️ Review & Unboxing #shorts #catit #review",
-      "views": 984978,
-      "url": "https://www.youtube.com/shorts/uh_smT50z9Y",
-      "age_days": 420,
-      "likes": 14672
+      "title": "Cat water fountain upgrade🐱 linked in bio on Amazon! #catwaterbowl #catwaterfountain #amazongadgets",
+      "views": 286015,
+      "url": "https://www.youtube.com/shorts/NI9oZLyLSL0",
+      "age_days": 562,
+      "likes": 1445
+     },
+     {
+      "title": "Vet Reveals: The Best Cat Fountain On The Market",
+      "views": 85902,
+      "url": "https://www.youtube.com/shorts/y_sGInJ_UNM",
+      "age_days": 715,
+      "likes": 1324
      }
     ],
     "status": "LIVE",
     "via": "pagina+api",
     "comparable": true,
-    "_measured_ts": 1797765427.0070024,
-    "_measured_at": "2026-12-20 11:17 UTC"
+    "_measured_ts": 1797897193.2262418,
+    "_measured_at": "2026-12-21 23:53 UTC"
    },
    "youtube_status": "LIVE",
    "trends": {
@@ -119,23 +119,23 @@
    ],
    "rising_at": "2026-12-09 02:58:01 UTC",
    "market": {
-    "score": 72,
-    "video_score": 100,
+    "score": 70,
+    "video_score": 75,
     "trend_score": 65,
     "buy_score": 91,
-    "crowding": "alta",
+    "crowding": "media",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 984K vistas (el mayor, 14.4M)",
-     "Competencia alta: 4 Shorts pasan el millón de vistas",
-     "Últimos 90 días: 31 Shorts nuevos, 4 ya pasan las 10K vistas",
+     "Shorts: los 10 más vistos tienen una mediana de 63K vistas (el mayor, 12M)",
+     "Competencia media: 3 Shorts pasan el millón de vistas",
+     "Últimos 90 días: 22 Shorts nuevos, 4 ya pasan las 10K vistas",
      "Google (EE. UU.): estable +2% en las últimas 4 semanas vs las 12 anteriores",
-     "Amazon (EE. UU.): los 10 que más venden suman al menos 111K compras al mes"
+     "Amazon (EE. UU.): los 10 que más venden suman al menos 111K compras al mes · medido el 2026-12-20 11:17 UTC"
     ]
    },
-   "measured_at": "2026-12-20 11:17:11 UTC",
+   "measured_at": "2026-12-21 23:53:13 UTC",
    "trends_at": "2026-12-19 01:21 UTC",
-   "youtube_at": "2026-12-20 11:17 UTC",
+   "youtube_at": "2026-12-21 23:53 UTC",
    "demand": {
     "amazon": {
      "keyword": "cat water fountain",
@@ -170,7 +170,8 @@
      ],
      "status": "LIVE",
      "_measured_ts": 1797765430.5074396,
-     "_measured_at": "2026-12-20 11:17 UTC"
+     "_measured_at": "2026-12-20 11:17 UTC",
+     "_cached": true
     },
     "shopping": {
      "keyword": "cat water fountain",
@@ -186,63 +187,63 @@
       "cat water fountain ceramic"
      ],
      "status": "LIVE",
-     "_measured_ts": 1797765431.0435274,
-     "_measured_at": "2026-12-20 11:17 UTC"
+     "_measured_ts": 1797897193.7502284,
+     "_measured_at": "2026-12-21 23:53 UTC"
     }
    }
   },
   "dog-paw-cleaner": {
    "youtube": {
     "keyword": "dog paw cleaner cup",
-    "shorts_found": 29,
-    "median_views_top10": 45383,
-    "max_views": 708735,
-    "over_100k": 2,
-    "over_1m": 0,
-    "recent_90d": 21,
-    "recent_over_10k": 7,
-    "likes_per_100_views": 0.64,
+    "shorts_found": 27,
+    "median_views_top10": 300788,
+    "max_views": 43946185,
+    "over_100k": 5,
+    "over_1m": 3,
+    "recent_90d": 19,
+    "recent_over_10k": 5,
+    "likes_per_100_views": 0.91,
     "top": [
      {
+      "title": "Dog paw Cleaner 🐾",
+      "views": 43946185,
+      "url": "https://www.youtube.com/shorts/OsTk6ZC1qyI",
+      "age_days": 310,
+      "likes": 410747
+     },
+     {
+      "title": "My wife bought a paw cleaner",
+      "views": 15059279,
+      "url": "https://www.youtube.com/shorts/AkULCph5kpk",
+      "age_days": 1274
+     },
+     {
+      "title": "Automatic dog paw washer cup",
+      "views": 2671425,
+      "url": "https://www.youtube.com/shorts/Tv8VbPnTCd8",
+      "age_days": 47,
+      "likes": 19435
+     },
+     {
       "title": "An automatic paw cleaner 🙌🐾 #dog #dogs #paw #paws #clean",
-      "views": 708735,
+      "views": 710396,
       "url": "https://www.youtube.com/shorts/j_aMdxdU0IA",
-      "age_days": 707,
-      "likes": 4879
+      "age_days": 709,
+      "likes": 4889
      },
      {
       "title": "Muddy Paws Gone in 10 Seconds 🐾✨ Paw Cleaner Cup",
-      "views": 551309,
+      "views": 551828,
       "url": "https://www.youtube.com/shorts/uuMY522MI4w",
-      "age_days": 32,
-      "likes": 2742
-     },
-     {
-      "title": "This paw cleaner is a lifesaver 🐶🐾 #dogs #pawcleaner #australianshepherd #pets #dogmom",
-      "views": 64260,
-      "url": "https://www.youtube.com/shorts/3v_ilC0e-No",
-      "age_days": 31
-     },
-     {
-      "title": "The world’s first reusable paw cleaner #shorts",
-      "views": 63847,
-      "url": "https://www.youtube.com/shorts/hpRUL-3XTZE",
-      "age_days": 1626,
-      "likes": 635
-     },
-     {
-      "title": "Muddy paws? 🐾 This paw cleaner cup for dogs #shorts",
-      "views": 49645,
-      "url": "https://www.youtube.com/shorts/w_7DDnZijRA",
-      "age_days": 71,
-      "likes": 420
+      "age_days": 34,
+      "likes": 2747
      }
     ],
     "status": "LIVE",
     "via": "pagina+api",
     "comparable": true,
-    "_measured_ts": 1797765433.978086,
-    "_measured_at": "2026-12-20 11:17 UTC"
+    "_measured_ts": 1797897196.5562484,
+    "_measured_at": "2026-12-21 23:53 UTC"
    },
    "youtube_status": "LIVE",
    "trends": {
@@ -296,23 +297,23 @@
    ],
    "rising_at": "2026-12-06 14:46:48 UTC",
    "market": {
-    "score": 73,
-    "video_score": 71,
+    "score": 79,
+    "video_score": 92,
     "trend_score": 100,
     "buy_score": 37,
-    "crowding": "baja",
+    "crowding": "media",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 45K vistas (el mayor, 709K)",
-     "Competencia baja: casi nadie pasa el millón de vistas todavía",
-     "Últimos 90 días: 21 Shorts nuevos, 7 ya pasan las 10K vistas",
+     "Shorts: los 10 más vistos tienen una mediana de 301K vistas (el mayor, 43.9M)",
+     "Competencia media: 3 Shorts pasan el millón de vistas",
+     "Últimos 90 días: 19 Shorts nuevos, 5 ya pasan las 10K vistas",
      "Google (EE. UU.): sube +27% en las últimas 4 semanas vs las 12 anteriores",
-     "Amazon (EE. UU.): los 10 que más venden suman al menos 750 compras al mes"
+     "Amazon (EE. UU.): los 10 que más venden suman al menos 750 compras al mes · medido el 2026-12-20 11:17 UTC"
     ]
    },
-   "measured_at": "2026-12-20 11:17:17 UTC",
+   "measured_at": "2026-12-21 23:53:17 UTC",
    "trends_at": "2026-12-19 01:21 UTC",
-   "youtube_at": "2026-12-20 11:17 UTC",
+   "youtube_at": "2026-12-21 23:53 UTC",
    "demand": {
     "amazon": {
      "keyword": "dog paw cleaner cup",
@@ -347,7 +348,8 @@
      ],
      "status": "LIVE",
      "_measured_ts": 1797765436.590286,
-     "_measured_at": "2026-12-20 11:17 UTC"
+     "_measured_at": "2026-12-20 11:17 UTC",
+     "_cached": true
     },
     "shopping": {
      "keyword": "dog paw cleaner cup",
@@ -356,8 +358,8 @@
       "dog paw cleaner cup"
      ],
      "status": "LIVE",
-     "_measured_ts": 1797765437.1314692,
-     "_measured_at": "2026-12-20 11:17 UTC"
+     "_measured_ts": 1797897197.090709,
+     "_measured_at": "2026-12-21 23:53 UTC"
     }
    }
   },
@@ -3722,113 +3724,122 @@
   "car-gap-filler": {
    "youtube": {
     "keyword": "car seat gap filler",
-    "shorts_found": 35,
-    "median_views_top10": 55429,
-    "max_views": 9798301,
-    "over_100k": 3,
-    "over_1m": 3,
-    "recent_90d": 24,
+    "shorts_found": 31,
+    "median_views_top10": 31623,
+    "max_views": 3022120,
+    "over_100k": 2,
+    "over_1m": 2,
+    "recent_90d": 19,
     "recent_over_10k": 2,
-    "likes_per_100_views": 0.8,
+    "likes_per_100_views": 0.22,
     "top": [
-     {
-      "title": "Product Link in Bio ( 258 ) ▶️Auto Seat Gap Organizer with Wireless Charger",
-      "views": 9798301,
-      "url": "https://www.youtube.com/shorts/1lTLQjdKeQk",
-      "age_days": 1204,
-      "likes": 109357
-     },
      {
       "title": "Seat Gap Filler: Stop Losing Things Between Your Seats in 2024! #shorts",
       "views": 3022120,
       "url": "https://www.youtube.com/shorts/zYs0I63sw1w",
-      "age_days": 750,
+      "age_days": 752,
       "likes": 588
      },
      {
       "title": "Things keep falling into car seat gap？#CarHacks #SeatGapFiller #shorts",
-      "views": 1251527,
+      "views": 1263937,
       "url": "https://www.youtube.com/shorts/yTRkWJaoajw",
-      "age_days": 24,
-      "likes": 4315
-     },
-     {
-      "title": "Seatseal car seat gap filler, super convenient and cheap!",
-      "views": 86534,
-      "url": "https://www.youtube.com/shorts/L8bdjHkhIUE",
-      "age_days": 494,
-      "likes": 206
+      "age_days": 26,
+      "likes": 4348
      },
      {
       "title": "Car Seat Gap Filler Link in bio Trendly.pk! #shorts #viral",
-      "views": 78060,
+      "views": 78356,
       "url": "https://www.youtube.com/shorts/bcd1gZDuNa0",
-      "age_days": 14,
-      "likes": 225
+      "age_days": 16,
+      "likes": 227
+     },
+     {
+      "title": "How to DIY car seat gap filler #shorts #car #hacks",
+      "views": 75256,
+      "url": "https://www.youtube.com/shorts/AX1wbOPyWgQ",
+      "age_days": 1789,
+      "likes": 4236
+     },
+     {
+      "title": "Car Seat Gap Filler Strip | Universal Car Seat Side Crevice Storage Filler Pad | Prevents Items",
+      "views": 32857,
+      "url": "https://www.youtube.com/shorts/4KBBLeJoaJ4",
+      "age_days": 133,
+      "likes": 208
      }
     ],
     "status": "LIVE",
     "via": "pagina+api",
     "comparable": true,
-    "_measured_ts": 1797733966.3120337,
-    "_measured_at": "2026-12-20 02:32 UTC"
+    "_measured_ts": 1797897168.9268534,
+    "_measured_at": "2026-12-21 23:52 UTC"
    },
    "youtube_status": "LIVE",
    "trends_status": "LIVE",
    "market": {
-    "score": 80,
-    "video_score": 74,
+    "score": 77,
+    "video_score": 68,
     "trend_score": 100,
     "buy_score": 88,
     "crowding": "media",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 55K vistas (el mayor, 9.8M)",
-     "Competencia media: 3 Shorts pasan el millón de vistas",
-     "Últimos 90 días: 24 Shorts nuevos, 2 ya pasan las 10K vistas",
-     "Google (EE. UU.): sube +45% en las últimas 4 semanas vs las 12 anteriores",
-     "Amazon (EE. UU.): los 10 que más venden suman al menos 81K compras al mes · precio típico $13.74"
+     "Shorts: los 10 más vistos tienen una mediana de 32K vistas (el mayor, 3M)",
+     "Competencia media: 2 Shorts pasan el millón de vistas",
+     "Últimos 90 días: 19 Shorts nuevos, 2 ya pasan las 10K vistas",
+     "Google (EE. UU.): sube +59% en las últimas 4 semanas vs las 12 anteriores",
+     "Amazon (EE. UU.): los 10 que más venden suman al menos 81K compras al mes · precio típico $13.74 · medido el 2026-12-20 02:32 UTC"
     ]
    },
-   "measured_at": "2026-12-20 02:32:50 UTC",
+   "measured_at": "2026-12-21 23:52:55 UTC",
    "trends": {
-    "momentum_pct": 44.6,
+    "momentum_pct": 59.3,
     "low_volume": false,
-    "peak_ratio": 0.1,
-    "mean_recent": 10.0
+    "peak_ratio": 0.11,
+    "mean_recent": 10.8
    },
    "trends_series": [
     29,
-    27,
     13,
     17,
-    14,
+    15,
+    10,
+    9,
+    10,
+    10,
+    8,
+    11,
+    9,
+    5,
+    0,
+    0,
+    7,
+    10,
+    9,
+    7,
+    8,
+    10,
+    8,
+    8,
+    9,
     13,
     10,
-    12,
-    8,
-    0,
-    11,
-    10,
-    0,
-    0,
-    11,
-    7,
-    12,
-    9,
-    8,
-    0,
-    6,
-    9,
-    8,
-    9,
-    11,
-    12
+    11
    ],
-   "trends_at": "2026-12-18 02:53 UTC",
-   "rising": [],
-   "rising_at": "2026-11-30 04:41:51 UTC",
-   "youtube_at": "2026-12-20 02:32 UTC",
+   "trends_at": "2026-12-21 23:52:51 UTC",
+   "rising": [
+    {
+     "query": "car seat gap filler organizer",
+     "growth": "+200%"
+    },
+    {
+     "query": "seat gap filler for car",
+     "growth": "+100%"
+    }
+   ],
+   "rising_at": "2026-12-21 23:52:52 UTC",
+   "youtube_at": "2026-12-21 23:52 UTC",
    "demand": {
     "amazon": {
      "keyword": "car seat gap filler",
@@ -3863,7 +3874,8 @@
      ],
      "status": "LIVE",
      "_measured_ts": 1797733970.2374876,
-     "_measured_at": "2026-12-20 02:32 UTC"
+     "_measured_at": "2026-12-20 02:32 UTC",
+     "_cached": true
     },
     "shopping": {
      "keyword": "car seat gap filler",
@@ -3879,64 +3891,64 @@
       "car seat gap filler mercedes"
      ],
      "status": "LIVE",
-     "_measured_ts": 1797733970.759905,
-     "_measured_at": "2026-12-20 02:32 UTC"
+     "_measured_ts": 1797897175.1957464,
+     "_measured_at": "2026-12-21 23:52 UTC"
     }
    }
   },
   "cordless-car-vacuum": {
    "youtube": {
     "keyword": "cordless car vacuum",
-    "shorts_found": 34,
-    "median_views_top10": 2141311,
-    "max_views": 13104336,
-    "over_100k": 13,
+    "shorts_found": 40,
+    "median_views_top10": 1506777,
+    "max_views": 13106229,
+    "over_100k": 11,
     "over_1m": 6,
-    "recent_90d": 18,
-    "recent_over_10k": 4,
-    "likes_per_100_views": 0.83,
+    "recent_90d": 27,
+    "recent_over_10k": 5,
+    "likes_per_100_views": 0.42,
     "top": [
      {
       "title": "Mini Car Vacuum, Clean Fine Car Dust In One Click #creative #viral #shorts #amazing",
-      "views": 13104336,
+      "views": 13106229,
       "url": "https://www.youtube.com/shorts/IJ6-PMq_sRk",
-      "age_days": 121,
-      "likes": 52211
-     },
-     {
-      "title": "Product Link in Bio ( # 2333 ) ▶️  Hyper Clean Wireless Portable Vacuum Cleaner",
-      "views": 7972763,
-      "url": "https://www.youtube.com/shorts/YMCH2IdMJ0g",
-      "age_days": 498,
-      "likes": 25183
-     },
-     {
-      "title": "I tested Cheap Vs Expensive Vacuum! #car #viral #shorts",
-      "views": 3605003,
-      "url": "https://www.youtube.com/shorts/e0KQ31K5S-A",
-      "age_days": 1390,
-      "likes": 171882
+      "age_days": 123,
+      "likes": 52198
      },
      {
       "title": "Portable TEXUM TVC Vacuum Cleaner Unboxing🔥",
-      "views": 2860469,
+      "views": 2867387,
       "url": "https://www.youtube.com/shorts/Z-OTg4-VbEM",
-      "age_days": 452,
-      "likes": 10439
+      "age_days": 454,
+      "likes": 10453
      },
      {
       "title": "Rechargeable Turbo Blower VS 2in1 Vacuum Cleaner Machine Unboxing",
-      "views": 2322260,
+      "views": 2351071,
       "url": "https://www.youtube.com/shorts/NRGieFg9kS8",
-      "age_days": 321,
-      "likes": 9118
+      "age_days": 323,
+      "likes": 9252
+     },
+     {
+      "title": "Product Link in Bio ( # 2333 ) ✅ Cordless High Power Handheld Vacuum Cleaner",
+      "views": 2021843,
+      "url": "https://www.youtube.com/shorts/x8pLzIw3_9g",
+      "age_days": 38,
+      "likes": 8765
+     },
+     {
+      "title": "Portable Wireless Car Vacuum Cleaner: Powerful Suction & Dual-Purpose",
+      "views": 1743449,
+      "url": "https://www.youtube.com/shorts/0thQ7EHn7zQ",
+      "age_days": 832,
+      "likes": 6146
      }
     ],
     "status": "LIVE",
     "via": "pagina+api",
     "comparable": true,
-    "_measured_ts": 1797733974.4850833,
-    "_measured_at": "2026-12-20 02:32 UTC"
+    "_measured_ts": 1797897178.9120088,
+    "_measured_at": "2026-12-21 23:52 UTC"
    },
    "youtube_status": "LIVE",
    "trends_status": "LIVE",
@@ -3948,14 +3960,14 @@
     "crowding": "alta",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 2.1M vistas (el mayor, 13.1M)",
+     "Shorts: los 10 más vistos tienen una mediana de 1.5M vistas (el mayor, 13.1M)",
      "Competencia alta: 6 Shorts pasan el millón de vistas",
-     "Últimos 90 días: 18 Shorts nuevos, 4 ya pasan las 10K vistas",
+     "Últimos 90 días: 27 Shorts nuevos, 5 ya pasan las 10K vistas",
      "Google (EE. UU.): estable +2% en las últimas 4 semanas vs las 12 anteriores",
-     "Amazon (EE. UU.): los 10 que más venden suman al menos 132K compras al mes · precio típico $49.99"
+     "Amazon (EE. UU.): los 10 que más venden suman al menos 132K compras al mes · precio típico $49.99 · medido el 2026-12-20 02:32 UTC"
     ]
    },
-   "measured_at": "2026-12-20 02:32:57 UTC",
+   "measured_at": "2026-12-21 23:53:01 UTC",
    "trends": {
     "momentum_pct": 2.2,
     "low_volume": false,
@@ -4018,7 +4030,7 @@
     }
    ],
    "rising_at": "2026-12-19 01:21:04 UTC",
-   "youtube_at": "2026-12-20 02:32 UTC",
+   "youtube_at": "2026-12-21 23:52 UTC",
    "demand": {
     "amazon": {
      "keyword": "cordless car vacuum",
@@ -4053,7 +4065,8 @@
      ],
      "status": "LIVE",
      "_measured_ts": 1797733977.2072444,
-     "_measured_at": "2026-12-20 02:32 UTC"
+     "_measured_at": "2026-12-20 02:32 UTC",
+     "_cached": true
     },
     "shopping": {
      "keyword": "cordless car vacuum",
@@ -4069,83 +4082,83 @@
       "cordless car vacuum pet hair"
      ],
      "status": "LIVE",
-     "_measured_ts": 1797733977.72925,
-     "_measured_at": "2026-12-20 02:32 UTC"
+     "_measured_ts": 1797897181.63575,
+     "_measured_at": "2026-12-21 23:53 UTC"
     }
    }
   },
   "magsafe-car-mount": {
    "youtube": {
     "keyword": "magnetic phone car mount",
-    "shorts_found": 41,
-    "median_views_top10": 422492,
-    "max_views": 7313698,
-    "over_100k": 13,
+    "shorts_found": 42,
+    "median_views_top10": 390703,
+    "max_views": 7315594,
+    "over_100k": 12,
     "over_1m": 3,
     "recent_90d": 18,
-    "recent_over_10k": 1,
-    "likes_per_100_views": 0.49,
+    "recent_over_10k": 0,
+    "likes_per_100_views": 0.47,
     "top": [
      {
       "title": "Magnetic phone car mount magnet cell phone holder for dashboard| By Amazon ProBox",
-      "views": 7313698,
+      "views": 7315594,
       "url": "https://www.youtube.com/shorts/02-PNHwELa4",
-      "age_days": 1280,
-      "likes": 35995
+      "age_days": 1282,
+      "likes": 35998
      },
      {
       "title": "Portronics Hold X Magnetic Vacuum Suction Mobile Holder",
-      "views": 1291634,
+      "views": 1300795,
       "url": "https://www.youtube.com/shorts/_xdih3hEhj4",
-      "age_days": 435,
-      "likes": 4822
+      "age_days": 436,
+      "likes": 4840
      },
      {
       "title": "Vacuum Magnetic Phone Holder, 360° 📱 #shorts #youtubeshorts #fyp",
-      "views": 1011495,
+      "views": 1014992,
       "url": "https://www.youtube.com/shorts/Qv7yQ8GBP-Y",
-      "age_days": 485,
-      "likes": 4097
+      "age_days": 486,
+      "likes": 4109
      },
      {
       "title": "How to Mount a Phone in Car | Magnetic Phone Holder #magnet #phoneholdercar",
-      "views": 519646,
+      "views": 521034,
       "url": "https://www.youtube.com/shorts/sMwd-SMZ9ME",
-      "age_days": 1029,
-      "likes": 2368
+      "age_days": 1030,
+      "likes": 2370
      },
      {
       "title": "Hold a Phone With Super Magnetic Vacuum Suction Phone Holder #phoneholder #magnetic",
-      "views": 440180,
+      "views": 440890,
       "url": "https://www.youtube.com/shorts/xOlA4Vyxcbk",
-      "age_days": 581,
+      "age_days": 582,
       "likes": 2864
      }
     ],
     "status": "LIVE",
     "via": "pagina+api",
     "comparable": true,
-    "_measured_ts": 1797765412.7170837,
-    "_measured_at": "2026-12-20 11:16 UTC"
+    "_measured_ts": 1797897185.1035118,
+    "_measured_at": "2026-12-21 23:53 UTC"
    },
    "youtube_status": "LIVE",
    "trends_status": "LIVE",
    "market": {
     "score": 79,
-    "video_score": 96,
+    "video_score": 95,
     "trend_score": 65,
     "buy_score": 87,
     "crowding": "media",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 422K vistas (el mayor, 7.3M)",
+     "Shorts: los 10 más vistos tienen una mediana de 391K vistas (el mayor, 7.3M)",
      "Competencia media: 3 Shorts pasan el millón de vistas",
-     "Últimos 90 días: 18 Shorts nuevos, 1 ya pasan las 10K vistas",
+     "Últimos 90 días: 18 Shorts nuevos, 0 ya pasan las 10K vistas",
      "Google (EE. UU.): estable -6% en las últimas 4 semanas vs las 12 anteriores",
-     "Amazon (EE. UU.): los 10 que más venden suman al menos 74K compras al mes"
+     "Amazon (EE. UU.): los 10 que más venden suman al menos 74K compras al mes · medido el 2026-12-20 11:16 UTC"
     ]
    },
-   "measured_at": "2026-12-20 11:16:55 UTC",
+   "measured_at": "2026-12-21 23:53:05 UTC",
    "trends": {
     "momentum_pct": -6.5,
     "low_volume": false,
@@ -4196,7 +4209,7 @@
     }
    ],
    "rising_at": "2026-12-19 01:21:15 UTC",
-   "youtube_at": "2026-12-20 11:16 UTC",
+   "youtube_at": "2026-12-21 23:53 UTC",
    "demand": {
     "amazon": {
      "keyword": "magnetic phone car mount",
@@ -4231,7 +4244,8 @@
      ],
      "status": "LIVE",
      "_measured_ts": 1797765415.3161695,
-     "_measured_at": "2026-12-20 11:16 UTC"
+     "_measured_at": "2026-12-20 11:16 UTC",
+     "_cached": true
     },
     "shopping": {
      "keyword": "magnetic phone car mount",
@@ -4242,8 +4256,8 @@
       "coolpow magnetic phone car mount"
      ],
      "status": "LIVE",
-     "_measured_ts": 1797765415.924892,
-     "_measured_at": "2026-12-20 11:16 UTC"
+     "_measured_ts": 1797897185.630022,
+     "_measured_at": "2026-12-21 23:53 UTC"
     }
    }
   },
@@ -5297,56 +5311,56 @@
   "camping-lantern": {
    "youtube": {
     "keyword": "rechargeable camping lantern",
-    "shorts_found": 40,
-    "median_views_top10": 70753,
-    "max_views": 1541763,
+    "shorts_found": 37,
+    "median_views_top10": 70888,
+    "max_views": 1554683,
     "over_100k": 3,
     "over_1m": 2,
-    "recent_90d": 21,
-    "recent_over_10k": 2,
-    "likes_per_100_views": 0.61,
+    "recent_90d": 20,
+    "recent_over_10k": 1,
+    "likes_per_100_views": 0.6,
     "top": [
      {
       "title": "Best Portable Solar LED Camping Light & Waterproof Emergency Hanging Bulb! ☀️💡 #shorts #light",
-      "views": 1541763,
+      "views": 1554683,
       "url": "https://www.youtube.com/shorts/PppOaW4rI8Y",
-      "age_days": 113,
-      "likes": 8429
+      "age_days": 114,
+      "likes": 8516
      },
      {
       "title": "Rechargeable Portable Lantern | Long Battery + Dimming #PortableLantern #UsefulGadgets #shorts",
-      "views": 1014688,
+      "views": 1053172,
       "url": "https://www.youtube.com/shorts/B1yWBsFIIm0",
-      "age_days": 30,
-      "likes": 3932
+      "age_days": 32,
+      "likes": 4049
      },
      {
       "title": "Yardwe Led Camping Lantern Solar Panel Hand-Powered Tent 🌐 #solarlight #lamp #campinglife #shorts",
-      "views": 377425,
+      "views": 377898,
       "url": "https://www.youtube.com/shorts/cqSZRf1oIdU",
-      "age_days": 579,
-      "likes": 1905
+      "age_days": 580,
+      "likes": 1906
      },
      {
       "title": "Solar Rechargeable Led Camping Lantern Light | Camping Lantern #shorts",
-      "views": 90581,
+      "views": 91014,
       "url": "https://www.youtube.com/shorts/Al7xj5KgraU",
-      "age_days": 873,
-      "likes": 654
+      "age_days": 875,
+      "likes": 655
      },
      {
       "title": "Refillable Gas Camping Light | Outdoor Lantern #shorts #lantern #gaslight",
-      "views": 71419,
+      "views": 71563,
       "url": "https://www.youtube.com/shorts/TYYkdOo9w24",
-      "age_days": 1101,
+      "age_days": 1103,
       "likes": 666
      }
     ],
     "status": "LIVE",
     "via": "pagina+api",
     "comparable": true,
-    "_measured_ts": 1797765419.73526,
-    "_measured_at": "2026-12-20 11:16 UTC"
+    "_measured_ts": 1797897189.6402953,
+    "_measured_at": "2026-12-21 23:53 UTC"
    },
    "youtube_status": "LIVE",
    "trends": {
@@ -5420,15 +5434,15 @@
     "crowding": "media",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 71K vistas (el mayor, 1.5M)",
+     "Shorts: los 10 más vistos tienen una mediana de 71K vistas (el mayor, 1.6M)",
      "Competencia media: 2 Shorts pasan el millón de vistas",
-     "Últimos 90 días: 21 Shorts nuevos, 2 ya pasan las 10K vistas",
+     "Últimos 90 días: 20 Shorts nuevos, 1 ya pasan las 10K vistas",
      "Google (EE. UU.): sube +16% en las últimas 4 semanas vs las 12 anteriores",
-     "Amazon (EE. UU.): los 10 que más venden suman al menos 31K compras al mes"
+     "Amazon (EE. UU.): los 10 que más venden suman al menos 31K compras al mes · medido el 2026-12-20 11:17 UTC"
     ]
    },
-   "measured_at": "2026-12-20 11:17:03 UTC",
-   "youtube_at": "2026-12-20 11:16 UTC",
+   "measured_at": "2026-12-21 23:53:10 UTC",
+   "youtube_at": "2026-12-21 23:53 UTC",
    "demand": {
     "amazon": {
      "keyword": "rechargeable camping lantern",
@@ -5463,7 +5477,8 @@
      ],
      "status": "LIVE",
      "_measured_ts": 1797765422.452969,
-     "_measured_at": "2026-12-20 11:17 UTC"
+     "_measured_at": "2026-12-20 11:17 UTC",
+     "_cached": true
     },
     "shopping": {
      "keyword": "rechargeable camping lantern",
@@ -5474,8 +5489,8 @@
       "brightest rechargeable camping lantern"
      ],
      "status": "LIVE",
-     "_measured_ts": 1797765423.0284035,
-     "_measured_at": "2026-12-20 11:17 UTC"
+     "_measured_ts": 1797897190.1709166,
+     "_measured_at": "2026-12-21 23:53 UTC"
     }
    }
   },
