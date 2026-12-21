@@ -1,9 +1,9 @@
 {
   "live_sources": {
-    "responding": 4,
-    "live_now": 4,
+    "responding": 3,
+    "live_now": 3,
     "cached": 0,
-    "fallback": 0,
+    "fallback": 1,
     "down": 0,
     "off": 4,
     "total": 8,
@@ -12,8 +12,8 @@
         "id": "trends",
         "label": "Google Trends",
         "state": "viva",
-        "live": 2,
-        "cached": 13,
+        "live": 4,
+        "cached": 11,
         "fallback": 0,
         "failed": 0,
         "reason": null
@@ -22,8 +22,8 @@
         "id": "youtube",
         "label": "YouTube Shorts",
         "state": "viva",
-        "live": 6,
-        "cached": 9,
+        "live": 14,
+        "cached": 1,
         "fallback": 0,
         "failed": 0,
         "reason": null
@@ -31,19 +31,19 @@
       {
         "id": "amazon",
         "label": "Amazon EE. UU. (compras)",
-        "state": "viva",
-        "live": 6,
-        "cached": 9,
-        "fallback": 0,
-        "failed": 0,
-        "reason": null
+        "state": "respaldo",
+        "live": 0,
+        "cached": 0,
+        "fallback": 14,
+        "failed": 2,
+        "reason": "Amazon pidió verificación a esta máquina (o cambió su página); se reintenta en la próxima corrida"
       },
       {
         "id": "shopping",
         "label": "Google Shopping",
         "state": "viva",
-        "live": 6,
-        "cached": 9,
+        "live": 14,
+        "cached": 1,
         "fallback": 0,
         "failed": 0,
         "reason": null
@@ -89,7 +89,7 @@
     ]
   },
   "mode": "LIVE",
-  "generated_at": "2026-12-20 20:50:53 UTC",
+  "generated_at": "2026-12-21 02:51:38 UTC",
   "sources": {
     "trends": {
       "LIVE": 0,
@@ -100,8 +100,8 @@
       "UNAVAILABLE": 0
     },
     "youtube": {
-      "LIVE": 0,
-      "CACHED": 9,
+      "LIVE": 9,
+      "CACHED": 0,
       "NO_LIVE_DATA": 0,
       "MANUAL": 0,
       "MOCK": 0,
@@ -116,8 +116,8 @@
       "UNAVAILABLE": 0
     },
     "shopping": {
-      "LIVE": 0,
-      "CACHED": 9,
+      "LIVE": 9,
+      "CACHED": 0,
       "NO_LIVE_DATA": 0,
       "MANUAL": 0,
       "MOCK": 0,
