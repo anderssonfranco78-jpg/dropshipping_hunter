@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21 23:53:17 UTC",
+ "updated_at": "2026-12-22 04:31:54 UTC",
  "ideas": {
   "cat-water-fountain": {
    "youtube": {
@@ -1101,111 +1101,111 @@
   "magnetic-window-cleaner": {
    "youtube": {
     "keyword": "magnetic window cleaner",
-    "shorts_found": 36,
-    "median_views_top10": 21259840,
-    "max_views": 149552051,
-    "over_100k": 13,
-    "over_1m": 8,
-    "recent_90d": 19,
+    "shorts_found": 39,
+    "median_views_top10": 13951731,
+    "max_views": 149552219,
+    "over_100k": 8,
+    "over_1m": 7,
+    "recent_90d": 17,
     "recent_over_10k": 11,
-    "likes_per_100_views": 0.97,
+    "likes_per_100_views": 1.13,
     "top": [
      {
       "title": "Magnetic Window Cleaner Brush for Double-Sided Glass Cleaning⬇️ @MaviGadgets",
-      "views": 149552051,
+      "views": 149552219,
       "url": "https://www.youtube.com/shorts/csaYZ223GSs",
-      "age_days": 1559,
-      "likes": 2986118
+      "age_days": 1561,
+      "likes": 2985982
      },
      {
       "title": "Clean both sides easily Double Side Magnetic Window Cleaner Brush Tool ( #2121 ) 1️⃣",
-      "views": 94117759,
+      "views": 94146473,
       "url": "https://www.youtube.com/shorts/NdZk6SIIEnk",
-      "age_days": 364,
-      "likes": 245775
-     },
-     {
-      "title": "▶️ Clean both sides easily Double Side Magnetic Window Cleaner Brush Tool ( # 2121 )",
-      "views": 89234265,
-      "url": "https://www.youtube.com/shorts/d0d-PeCaGTY",
-      "age_days": 213,
-      "likes": 237589
+      "age_days": 366,
+      "likes": 245781
      },
      {
       "title": "1️⃣ Clean both sides easily Double Side Magnetic Window Cleaner Brush Tool ( # 2121 )",
-      "views": 48886351,
+      "views": 51137455,
       "url": "https://www.youtube.com/shorts/TK9xrNzhCqM",
-      "age_days": 24,
-      "likes": 335933
+      "age_days": 26,
+      "likes": 350862
      },
      {
       "title": "▶️ Clean both sides easily Double Side Magnetic Window Cleaner Brush Tool ( # 2121 )",
-      "views": 27347102,
+      "views": 27462165,
       "url": "https://www.youtube.com/shorts/KpW-e3zhSbg",
-      "age_days": 229,
-      "likes": 91181
+      "age_days": 231,
+      "likes": 91411
+     },
+     {
+      "title": "Does this magnetic window cleaner really work?",
+      "views": 15173258,
+      "url": "https://www.youtube.com/shorts/-CW9PIm3XJI",
+      "age_days": 1524,
+      "likes": 189908
      }
     ],
     "status": "LIVE",
     "via": "pagina+api",
     "comparable": true,
-    "_measured_ts": 1797733925.5567741,
-    "_measured_at": "2026-12-20 02:32 UTC",
+    "_measured_ts": 1797897160.372709,
+    "_measured_at": "2026-12-21 23:52 UTC",
     "_cached": true
    },
    "youtube_status": "LIVE",
    "trends_status": "LIVE",
    "market": {
-    "score": 59,
+    "score": 56,
     "video_score": 100,
     "trend_score": 40,
-    "buy_score": 67,
+    "buy_score": 49,
     "crowding": "alta",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 21.3M vistas (el mayor, 149.6M)",
-     "Competencia alta: 8 Shorts pasan el millón de vistas",
-     "Últimos 90 días: 19 Shorts nuevos, 11 ya pasan las 10K vistas",
-     "Google (EE. UU.): baja -16% en las últimas 4 semanas vs las 12 anteriores",
-     "Amazon (EE. UU.): los 10 que más venden suman al menos 12K compras al mes · precio típico $26.32 · medido el 2026-12-20 02:32 UTC"
+     "Shorts: los 10 más vistos tienen una mediana de 14M vistas (el mayor, 149.6M)",
+     "Competencia alta: 7 Shorts pasan el millón de vistas",
+     "Últimos 90 días: 17 Shorts nuevos, 11 ya pasan las 10K vistas",
+     "Google (EE. UU.): baja -20% en las últimas 4 semanas vs las 12 anteriores",
+     "Amazon (EE. UU.): los 10 que más venden suman al menos 2K compras al mes · precio típico $29.07 · medido el 2026-12-21 13:39 UTC"
     ]
    },
-   "measured_at": "2026-12-20 11:17:17 UTC",
+   "measured_at": "2026-12-22 04:31:21 UTC",
    "trends": {
-    "momentum_pct": -15.8,
+    "momentum_pct": -19.7,
     "low_volume": false,
-    "peak_ratio": 0.25,
-    "mean_recent": 25.2
+    "peak_ratio": 0.23,
+    "mean_recent": 22.8
    },
    "trends_series": [
-    72,
-    72,
-    41,
-    35,
-    30,
+    68,
+    39,
+    33,
     29,
-    35,
+    28,
     32,
-    28,
-    25,
-    29,
     31,
-    31,
-    28,
+    26,
+    24,
+    27,
     29,
-    28,
-    34,
     30,
-    33,
-    33,
     26,
     28,
     27,
+    32,
+    28,
+    31,
+    32,
+    25,
+    26,
+    26,
+    22,
     23,
-    24,
-    27
+    25,
+    21
    ],
-   "trends_at": "2026-12-19 16:07 UTC",
+   "trends_at": "2026-12-21 13:39 UTC",
    "rising": [
     {
      "query": "easy off oven cleaner on car window",
@@ -1233,24 +1233,17 @@
     }
    ],
    "rising_at": "2026-11-10 22:37:01 UTC",
-   "youtube_at": "2026-12-20 02:32 UTC",
+   "youtube_at": "2026-12-21 23:52 UTC",
    "demand": {
     "amazon": {
      "keyword": "magnetic window cleaner",
      "listings": 48,
      "matched": 34,
      "low_sample": false,
-     "units_month_top10": 12200,
-     "sellers_1k": 1,
-     "median_price": 26.32,
+     "units_month_top10": 2300,
+     "sellers_1k": 0,
+     "median_price": 29.07,
      "top": [
-      {
-       "asin": "B07YW8SCZ9",
-       "title": "Double-Sided Window Cleaner Glass Wiper Magnetic Cleaning Tools, 5-Gears Adjustable Magnetic Glider Washing Brush Tools, for High-Rise Doubl",
-       "units": 10000,
-       "price": 13.98,
-       "url": "https://www.amazon.com/dp/B07YW8SCZ9"
-      },
       {
        "asin": "B0HMH7VQ4P",
        "title": "Magnetic Windshield Cleaner,Windshield Cleaner Tool for Car",
@@ -1264,11 +1257,18 @@
        "units": 400,
        "price": 58.99,
        "url": "https://www.amazon.com/dp/B0HKMMC24K"
+      },
+      {
+       "asin": "B0HMHRQJ9J",
+       "title": "Magnetic Windshield Cleaner, Dual Magnetic Car Windshield Cleaner, Extendable Handle with Reusable Microfiber Pads for Hard-to-Reach Auto Gl",
+       "units": 300,
+       "price": 16.99,
+       "url": "https://www.amazon.com/dp/B0HMHRQJ9J"
       }
      ],
      "status": "LIVE",
-     "_measured_ts": 1797733928.4807656,
-     "_measured_at": "2026-12-20 02:32 UTC",
+     "_measured_ts": 1797860382.3200643,
+     "_measured_at": "2026-12-21 13:39 UTC",
      "_cached": true
     },
     "shopping": {
@@ -1285,8 +1285,8 @@
       "magnetic window cleaner bunnings"
      ],
      "status": "LIVE",
-     "_measured_ts": 1797733929.0055656,
-     "_measured_at": "2026-12-20 02:32 UTC",
+     "_measured_ts": 1797897160.8950288,
+     "_measured_at": "2026-12-21 23:52 UTC",
      "_cached": true
     }
    }
@@ -1295,108 +1295,108 @@
    "youtube": {
     "keyword": "shower head filter",
     "shorts_found": 30,
-    "median_views_top10": 87225,
-    "max_views": 1870019,
-    "over_100k": 5,
-    "over_1m": 2,
-    "recent_90d": 14,
+    "median_views_top10": 122441,
+    "max_views": 5304936,
+    "over_100k": 6,
+    "over_1m": 3,
+    "recent_90d": 17,
     "recent_over_10k": 0,
-    "likes_per_100_views": 3.39,
+    "likes_per_100_views": 2.15,
     "top": [
      {
+      "title": "I got the best shower head 🚿",
+      "views": 5304936,
+      "url": "https://www.youtube.com/shorts/W-967YXyx-A",
+      "age_days": 1527,
+      "likes": 64821
+     },
+     {
       "title": "Come replace my shower head filter that I used for a year 🚿 #acne #bacne #shorts",
-      "views": 1870019,
+      "views": 1870023,
       "url": "https://www.youtube.com/shorts/J8W5ItzbGBc",
-      "age_days": 1107,
-      "likes": 88197
+      "age_days": 1109,
+      "likes": 88196
      },
      {
       "title": "Replacing my showerhead filter! #shorts #amazonfinds #asmrsounds",
       "views": 1713016,
       "url": "https://www.youtube.com/shorts/gAJo4YHWVL0",
-      "age_days": 1433,
-      "likes": 42549
+      "age_days": 1435,
+      "likes": 42547
      },
      {
       "title": "WaterScience Shower And Tap Filter For Hard Water #shorts",
-      "views": 948548,
+      "views": 950784,
       "url": "https://www.youtube.com/shorts/qwAh8mQhDL0",
-      "age_days": 792
+      "age_days": 793
      },
      {
       "title": "Do shower head filters really work? Let's find out!",
-      "views": 133816,
+      "views": 133901,
       "url": "https://www.youtube.com/shorts/Zrf_TaKhfgo",
-      "age_days": 918,
-      "likes": 640
-     },
-     {
-      "title": "A Clean Shower Starts with This Powerful Filter!",
-      "views": 110947,
-      "url": "https://www.youtube.com/shorts/POiFEjNAetY",
-      "age_days": 557,
-      "likes": 398
+      "age_days": 919,
+      "likes": 641
      }
     ],
     "status": "LIVE",
     "via": "pagina+api",
     "comparable": true,
-    "_measured_ts": 1797783889.150909,
-    "_measured_at": "2026-12-20 16:24 UTC"
+    "_measured_ts": 1797913884.4849832,
+    "_measured_at": "2026-12-22 04:31 UTC"
    },
    "youtube_status": "LIVE",
    "trends_status": "LIVE",
    "market": {
-    "score": 77,
-    "video_score": 79,
+    "score": 79,
+    "video_score": 82,
     "trend_score": 85,
-    "buy_score": 86,
+    "buy_score": 87,
     "crowding": "media",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 87K vistas (el mayor, 1.9M)",
-     "Competencia media: 2 Shorts pasan el millón de vistas",
-     "Últimos 90 días: 14 Shorts nuevos, 0 ya pasan las 10K vistas",
+     "Shorts: los 10 más vistos tienen una mediana de 122K vistas (el mayor, 5.3M)",
+     "Competencia media: 3 Shorts pasan el millón de vistas",
+     "Últimos 90 días: 17 Shorts nuevos, 0 ya pasan las 10K vistas",
      "Google (EE. UU.): sube +12% en las últimas 4 semanas vs las 12 anteriores",
-     "Amazon (EE. UU.): los 10 que más venden suman al menos 72K compras al mes · precio típico $35.98"
+     "Amazon (EE. UU.): los 10 que más venden suman al menos 74K compras al mes · precio típico $29.99"
     ]
    },
-   "measured_at": "2026-12-20 16:24:53 UTC",
+   "measured_at": "2026-12-22 04:31:33 UTC",
    "trends": {
-    "momentum_pct": 12.0,
+    "momentum_pct": 11.8,
     "low_volume": false,
-    "peak_ratio": 0.21,
-    "mean_recent": 21.0
+    "peak_ratio": 0.2,
+    "mean_recent": 19.8
    },
    "trends_series": [
-    56,
-    66,
-    38,
-    33,
+    64,
+    36,
+    32,
     23,
+    23,
+    24,
     23,
     25,
-    24,
-    26,
-    26,
-    24,
-    22,
-    18,
-    18,
-    20,
-    18,
-    19,
-    17,
-    17,
-    17,
-    17,
-    18,
-    19,
+    25,
     23,
+    21,
+    18,
+    17,
+    19,
+    18,
+    18,
+    16,
+    17,
+    16,
+    16,
+    17,
+    19,
     22,
-    20
+    21,
+    18,
+    18
    ],
-   "trends_at": "2026-12-19 01:22 UTC",
+   "trends_at": "2026-12-22 04:31:26 UTC",
    "rising": [
     {
      "query": "shower filter replacement cartridge",
@@ -1412,39 +1412,39 @@
     },
     {
      "query": "aquasana shower filter",
-     "growth": "+90%"
+     "growth": "+80%"
     },
     {
      "query": "sprite shower filter",
-     "growth": "+60%"
+     "growth": "+70%"
     },
     {
-     "query": "shower filter for hair",
+     "query": "aquabliss shower filter",
      "growth": "+60%"
     }
    ],
-   "rising_at": "2026-12-19 01:22:44 UTC",
-   "youtube_at": "2026-12-20 16:24 UTC",
+   "rising_at": "2026-12-22 04:31:29 UTC",
+   "youtube_at": "2026-12-22 04:31 UTC",
    "demand": {
     "amazon": {
      "keyword": "shower head filter",
      "listings": 48,
-     "matched": 28,
+     "matched": 31,
      "low_sample": false,
-     "units_month_top10": 72000,
-     "sellers_1k": 27,
-     "median_price": 35.98,
+     "units_month_top10": 74000,
+     "sellers_1k": 28,
+     "median_price": 29.99,
      "top": [
       {
        "asin": "B07Q4MYZNC",
        "title": "FEELSO Shower Head with Shower Filter, Filtered Shower Head for Hard Water",
        "units": 10000,
-       "price": 25.73,
+       "price": 18.78,
        "url": "https://www.amazon.com/dp/B07Q4MYZNC"
       },
       {
        "asin": "B01MUBU0YC",
-       "title": "MyHalos® Filtered Shower Head, High-Pressure Shower Filter for Hard Water | Removes Chlorine & Heavy Metals, Water Softener, Water Filter, F",
+       "title": "Aquabliss SF100 Shower Filter for Shower Head, Chrome",
        "units": 10000,
        "price": 36.99,
        "url": "https://www.amazon.com/dp/B01MUBU0YC"
@@ -1458,8 +1458,8 @@
       }
      ],
      "status": "LIVE",
-     "_measured_ts": 1797783893.275795,
-     "_measured_at": "2026-12-20 16:24 UTC"
+     "_measured_ts": 1797913893.1794436,
+     "_measured_at": "2026-12-22 04:31 UTC"
     },
     "shopping": {
      "keyword": "shower head filter",
@@ -1475,64 +1475,64 @@
       "shower head filter near me"
      ],
      "status": "LIVE",
-     "_measured_ts": 1797783893.8846834,
-     "_measured_at": "2026-12-20 16:24 UTC"
+     "_measured_ts": 1797913893.721183,
+     "_measured_at": "2026-12-22 04:31 UTC"
     }
    }
   },
   "portable-blender": {
    "youtube": {
     "keyword": "portable blender",
-    "shorts_found": 39,
-    "median_views_top10": 2616297,
-    "max_views": 587356963,
-    "over_100k": 23,
-    "over_1m": 11,
-    "recent_90d": 23,
-    "recent_over_10k": 16,
+    "shorts_found": 42,
+    "median_views_top10": 4089932,
+    "max_views": 587359474,
+    "over_100k": 31,
+    "over_1m": 13,
+    "recent_90d": 26,
+    "recent_over_10k": 22,
     "likes_per_100_views": 0.65,
     "top": [
      {
       "title": "Orange in portable Blender",
-      "views": 587356963,
+      "views": 587359474,
       "url": "https://www.youtube.com/shorts/r6R7VzXvxNo",
-      "age_days": 561,
-      "likes": 2957993
+      "age_days": 562,
+      "likes": 2957871
      },
      {
       "title": "Portable Blender Juicer ASMR !!",
-      "views": 55022697,
+      "views": 55025459,
       "url": "https://www.youtube.com/shorts/0elXyyaCEE8",
-      "age_days": 694,
-      "likes": 984107
+      "age_days": 695,
+      "likes": 984076
      },
      {
       "title": "Best Portable Bullet Blender !! #shorts #blender #telugu #viral #india #juices",
-      "views": 9269825,
+      "views": 9270176,
       "url": "https://www.youtube.com/shorts/OLxHPLjUpsc",
-      "age_days": 1261,
-      "likes": 260151
+      "age_days": 1263,
+      "likes": 260148
      },
      {
       "title": "🤯 This Tiny Portable Blender 😍 Is a Game Changer! 🥤 #Shorts",
-      "views": 5691693,
+      "views": 5807725,
       "url": "https://www.youtube.com/shorts/CUzGCCeXeuc",
-      "age_days": 71,
-      "likes": 53778
+      "age_days": 72,
+      "likes": 54556
      },
      {
-      "title": "⚡ Tiny Blender, Big Power! 🔥 400ML USB Rechargeable Portable Blender Smoothie & Juice Maker",
-      "views": 2810233,
-      "url": "https://www.youtube.com/shorts/pyquKvPNnrA",
-      "age_days": 85,
-      "likes": 28031
+      "title": "Notun USB Rechargeable Juice Blender 2Ta New Unboxing & Grapes Juice Making Testing 🍇😅",
+      "views": 5060425,
+      "url": "https://www.youtube.com/shorts/I7iw4hk5AHo",
+      "age_days": 81,
+      "likes": 22456
      }
     ],
     "status": "LIVE",
     "via": "pagina+api",
     "comparable": true,
-    "_measured_ts": 1797783897.390673,
-    "_measured_at": "2026-12-20 16:24 UTC"
+    "_measured_ts": 1797913897.554993,
+    "_measured_at": "2026-12-22 04:31 UTC"
    },
    "youtube_status": "LIVE",
    "trends_status": "LIVE",
@@ -1544,22 +1544,21 @@
     "crowding": "alta",
     "partial": true,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 2.6M vistas (el mayor, 587.4M)",
-     "Competencia alta: 11 Shorts pasan el millón de vistas",
-     "Últimos 90 días: 23 Shorts nuevos, 16 ya pasan las 10K vistas",
+     "Shorts: los 10 más vistos tienen una mediana de 4.1M vistas (el mayor, 587.4M)",
+     "Competencia alta: 13 Shorts pasan el millón de vistas",
+     "Últimos 90 días: 26 Shorts nuevos, 22 ya pasan las 10K vistas",
      "Google: casi no se busca por nombre (normal en gadgets que se descubren en video)",
-     "Amazon (EE. UU.): los 10 que más venden suman al menos 41K compras al mes · precio típico $42.99"
+     "Amazon (EE. UU.): los 10 que más venden suman al menos 38K compras al mes · precio típico $49.99"
     ]
    },
-   "measured_at": "2026-12-20 16:25:01 UTC",
+   "measured_at": "2026-12-22 04:31:45 UTC",
    "trends": {
-    "momentum_pct": 28.6,
+    "momentum_pct": 41.2,
     "low_volume": true,
     "peak_ratio": 0.04,
-    "mean_recent": 3.8
+    "mean_recent": 4.0
    },
    "trends_series": [
-    15,
     18,
     6,
     5,
@@ -1572,7 +1571,7 @@
     3,
     3,
     3,
-    3,
+    2,
     3,
     2,
     3,
@@ -1584,53 +1583,61 @@
     3,
     4,
     4,
+    4,
     4
    ],
-   "trends_at": "2026-12-19 01:22 UTC",
+   "trends_at": "2026-12-22 04:31:40 UTC",
    "rising": [
     {
      "query": "handy gourmet revmix portable blender",
-     "growth": "Breakout"
-    },
-    {
-     "query": "ninja professional plus blender with auto iq",
-     "growth": "Breakout"
-    },
-    {
-     "query": "breville fresh & furious blender",
-     "growth": "Breakout"
-    },
-    {
-     "query": "gourmia digital blender",
-     "growth": "Breakout"
+     "growth": "+2,000%"
     },
     {
      "query": "aldi ambiano portable blender",
-     "growth": "+1,950%"
+     "growth": "+1,600%"
     },
     {
-     "query": "ninja professional blender",
-     "growth": "+850%"
+     "query": "nutribullet flex portable blender",
+     "growth": "+550%"
+    },
+    {
+     "query": "nutribullet flex blender",
+     "growth": "+550%"
+    },
+    {
+     "query": "dash portable usb blender",
+     "growth": "+300%"
+    },
+    {
+     "query": "ninja blast max portable blender",
+     "growth": "+180%"
     }
    ],
-   "rising_at": "2026-12-19 01:22:56 UTC",
-   "youtube_at": "2026-12-20 16:24 UTC",
+   "rising_at": "2026-12-22 04:31:42 UTC",
+   "youtube_at": "2026-12-22 04:31 UTC",
    "demand": {
     "amazon": {
      "keyword": "portable blender",
-     "listings": 22,
-     "matched": 17,
+     "listings": 16,
+     "matched": 11,
      "low_sample": false,
-     "units_month_top10": 40600,
+     "units_month_top10": 38400,
      "sellers_1k": 8,
-     "median_price": 42.99,
+     "median_price": 49.99,
      "top": [
       {
        "asin": "B0DB6KW9SQ",
        "title": "Ninja Blast Max Portable Blender, Twist & Go, 22oz, Grey, BC251GY",
-       "units": 8000,
+       "units": 9000,
        "price": 69.99,
        "url": "https://www.amazon.com/dp/B0DB6KW9SQ"
+      },
+      {
+       "asin": "B0C2FF4JD1",
+       "title": "Ninja Blast Portable Blender, Cordless, 18oz Vessel, Black, BC151BK",
+       "units": 8000,
+       "price": 49.99,
+       "url": "https://www.amazon.com/dp/B0C2FF4JD1"
       },
       {
        "asin": "B0DB8ZN253",
@@ -1638,18 +1645,11 @@
        "units": 8000,
        "price": 69.99,
        "url": "https://www.amazon.com/dp/B0DB8ZN253"
-      },
-      {
-       "asin": "B0C2FF4JD1",
-       "title": "Ninja Blast Portable Blender, Cordless, 18oz Vessel, Black, BC151BK",
-       "units": 7000,
-       "price": 49.99,
-       "url": "https://www.amazon.com/dp/B0C2FF4JD1"
       }
      ],
      "status": "LIVE",
-     "_measured_ts": 1797783900.9857364,
-     "_measured_at": "2026-12-20 16:25 UTC"
+     "_measured_ts": 1797913905.3073545,
+     "_measured_at": "2026-12-22 04:31 UTC"
     },
     "shopping": {
      "keyword": "portable blender",
@@ -1665,64 +1665,64 @@
       "portable blender 10 oz mini personal blender cuisinart"
      ],
      "status": "LIVE",
-     "_measured_ts": 1797783901.5212703,
-     "_measured_at": "2026-12-20 16:25 UTC"
+     "_measured_ts": 1797913905.8562922,
+     "_measured_at": "2026-12-22 04:31 UTC"
     }
    }
   },
   "veggie-chopper": {
    "youtube": {
     "keyword": "vegetable chopper",
-    "shorts_found": 33,
-    "median_views_top10": 1350942,
-    "max_views": 48765460,
-    "over_100k": 16,
-    "over_1m": 6,
-    "recent_90d": 20,
-    "recent_over_10k": 6,
-    "likes_per_100_views": 1.32,
+    "shorts_found": 29,
+    "median_views_top10": 912006,
+    "max_views": 7209087,
+    "over_100k": 9,
+    "over_1m": 5,
+    "recent_90d": 21,
+    "recent_over_10k": 3,
+    "likes_per_100_views": 0.46,
     "top": [
      {
-      "title": "Viral Vegetable Slicer Test 🥕",
-      "views": 48765460,
-      "url": "https://www.youtube.com/shorts/s7W-fLzgfaA",
-      "age_days": 105,
-      "likes": 798454
-     },
-     {
-      "title": "Vegetable Cutter Peeler #shorts #gadgets #vegetablecutter #products",
-      "views": 16851872,
-      "url": "https://www.youtube.com/shorts/Kx7kRNKrr8Y",
-      "age_days": 220,
-      "likes": 158846
+      "title": "Electric Mini Vegetables Chopper Grinder #shorts #products #gadgets",
+      "views": 7209087,
+      "url": "https://www.youtube.com/shorts/9fLRRaQuc8Y",
+      "age_days": 825,
+      "likes": 32352
      },
      {
       "title": "Handpress Vegetable Chopper || Viral chopper Review #shortsfeed #shorts #viral",
-      "views": 3002132,
+      "views": 3014636,
       "url": "https://www.youtube.com/shorts/DCMlBk3hUps",
-      "age_days": 925,
-      "likes": 8941
+      "age_days": 927,
+      "likes": 8972
      },
      {
       "title": "Premium Manual Pull Food Chopper | Multi-Function Kitchen Chopper #shorts",
-      "views": 2388795,
+      "views": 2409174,
       "url": "https://www.youtube.com/shorts/DFJ_lX16p5w",
-      "age_days": 106,
-      "likes": 13623
+      "age_days": 108,
+      "likes": 13684
      },
      {
       "title": "This veggie chopper is a game changer for your kitchen.",
-      "views": 1544984,
+      "views": 1547166,
       "url": "https://www.youtube.com/shorts/8yZju_vk_CY",
-      "age_days": 1502,
-      "likes": 7660
+      "age_days": 1504,
+      "likes": 7665
+     },
+     {
+      "title": "Multipurpose Vegetable Chopper 🤩 #vegetables #chopper #vegetable #cutter #shorts",
+      "views": 1164248,
+      "url": "https://www.youtube.com/shorts/QqgiTDk9jfQ",
+      "age_days": 35,
+      "likes": 8303
      }
     ],
     "status": "LIVE",
     "via": "pagina+api",
     "comparable": true,
-    "_measured_ts": 1797733931.6132464,
-    "_measured_at": "2026-12-20 02:32 UTC",
+    "_measured_ts": 1797897164.7134092,
+    "_measured_at": "2026-12-21 23:52 UTC",
     "_cached": true
    },
    "youtube_status": "LIVE",
@@ -1731,53 +1731,53 @@
     "score": 84,
     "video_score": 100,
     "trend_score": 100,
-    "buy_score": 96,
+    "buy_score": 97,
     "crowding": "alta",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 1.4M vistas (el mayor, 48.8M)",
-     "Competencia alta: 6 Shorts pasan el millón de vistas",
-     "Últimos 90 días: 20 Shorts nuevos, 6 ya pasan las 10K vistas",
-     "Google (EE. UU.): sube +56% en las últimas 4 semanas vs las 12 anteriores",
-     "Amazon (EE. UU.): los 10 que más venden suman al menos 181K compras al mes · precio típico $27.97 · medido el 2026-12-20 02:32 UTC"
+     "Shorts: los 10 más vistos tienen una mediana de 912K vistas (el mayor, 7.2M)",
+     "Competencia alta: 5 Shorts pasan el millón de vistas",
+     "Últimos 90 días: 21 Shorts nuevos, 3 ya pasan las 10K vistas",
+     "Google (EE. UU.): sube +61% en las últimas 4 semanas vs las 12 anteriores",
+     "Amazon (EE. UU.): los 10 que más venden suman al menos 185K compras al mes · precio típico $31.99 · medido el 2026-12-21 13:39 UTC"
     ]
    },
-   "measured_at": "2026-12-20 16:25:01 UTC",
+   "measured_at": "2026-12-22 04:31:45 UTC",
    "trends": {
-    "momentum_pct": 55.8,
+    "momentum_pct": 61.4,
     "low_volume": false,
-    "peak_ratio": 0.47,
-    "mean_recent": 47.2
+    "peak_ratio": 0.46,
+    "mean_recent": 46.0
    },
    "trends_series": [
-    87,
-    36,
-    38,
-    34,
+    81,
+    37,
+    37,
     32,
-    34,
-    27,
     33,
     31,
-    28,
-    33,
+    27,
+    32,
+    32,
     29,
+    34,
     26,
-    28,
-    29,
-    41,
-    28,
     25,
-    35,
-    22,
-    33,
-    35,
-    56,
-    50,
-    39,
-    44
+    26,
+    26,
+    40,
+    26,
+    21,
+    32,
+    21,
+    31,
+    34,
+    54,
+    47,
+    37,
+    46
    ],
-   "trends_at": "2026-12-20 16:24 UTC",
+   "trends_at": "2026-12-21 13:39 UTC",
    "rising": [
     {
      "query": "oxo good grips vegetable chopper",
@@ -1805,16 +1805,16 @@
     }
    ],
    "rising_at": "2026-11-03 22:38:30 UTC",
-   "youtube_at": "2026-12-20 02:32 UTC",
+   "youtube_at": "2026-12-21 23:52 UTC",
    "demand": {
     "amazon": {
      "keyword": "vegetable chopper",
      "listings": 48,
-     "matched": 39,
+     "matched": 41,
      "low_sample": false,
-     "units_month_top10": 181000,
-     "sellers_1k": 26,
-     "median_price": 27.97,
+     "units_month_top10": 185000,
+     "sellers_1k": 30,
+     "median_price": 31.99,
      "top": [
       {
        "asin": "B0764HS4SL",
@@ -1839,8 +1839,8 @@
       }
      ],
      "status": "LIVE",
-     "_measured_ts": 1797733934.2623687,
-     "_measured_at": "2026-12-20 02:32 UTC",
+     "_measured_ts": 1797860388.2094288,
+     "_measured_at": "2026-12-21 13:39 UTC",
      "_cached": true
     },
     "shopping": {
@@ -1857,8 +1857,8 @@
       "vegetable chopper costco"
      ],
      "status": "LIVE",
-     "_measured_ts": 1797733934.7844765,
-     "_measured_at": "2026-12-20 02:32 UTC",
+     "_measured_ts": 1797897165.2368724,
+     "_measured_at": "2026-12-21 23:52 UTC",
      "_cached": true
     }
    }
@@ -2622,54 +2622,54 @@
   "ice-roller": {
    "youtube": {
     "keyword": "ice roller face",
-    "shorts_found": 37,
-    "median_views_top10": 2090833,
-    "max_views": 17255880,
-    "over_100k": 16,
-    "over_1m": 10,
-    "recent_90d": 9,
+    "shorts_found": 38,
+    "median_views_top10": 2091552,
+    "max_views": 17275031,
+    "over_100k": 13,
+    "over_1m": 7,
+    "recent_90d": 11,
     "recent_over_10k": 2,
-    "likes_per_100_views": 1.56,
+    "likes_per_100_views": 1.4,
     "top": [
      {
       "title": "Best skincare hacks for bright & glowing skin✨*Ice Rollers*#skincare #homeremedies #glowingskin#tips",
-      "views": 17255880,
+      "views": 17275031,
       "url": "https://www.youtube.com/shorts/nX6DXcLlDKY",
-      "age_days": 276,
-      "likes": 141832
+      "age_days": 277,
+      "likes": 141890
      },
      {
       "title": "Ice Roller #meesho #unboxing #unboxingvideo #iceroller #meeshounboxing",
-      "views": 14198492,
+      "views": 14199034,
       "url": "https://www.youtube.com/shorts/dlVI2DIn3cg",
-      "age_days": 614
-     },
-     {
-      "title": "How to use Ice Cubes on face? | Ice cubes skincare| #short #shorts #shortvideo",
-      "views": 4124212,
-      "url": "https://www.youtube.com/shorts/4yTFSVTlOh8",
-      "age_days": 1411,
-      "likes": 88636
+      "age_days": 615
      },
      {
       "title": "77/-rs Meesho Ice Roller 😱🤯🧊🍓 #short #shorts #viral #viralshort #makeuphacks #meesho #iceroller #ice",
-      "views": 3864899,
+      "views": 3865028,
       "url": "https://www.youtube.com/shorts/vxQ3QJJgF30",
-      "age_days": 1219,
-      "likes": 167188
+      "age_days": 1220,
+      "likes": 167179
+     },
+     {
+      "title": "Cucumber ice facials = skincare magic! Try blending 🥒 in your next Contour Cube ice facial!",
+      "views": 2699700,
+      "url": "https://www.youtube.com/shorts/4bpC3ZxJhvo",
+      "age_days": 753,
+      "likes": 39564
      },
      {
       "title": "Ice roller✨💗 #skincare #brightskin #iceroller #beauty #homeremedies #skincareroutine  #shorts",
-      "views": 2685206,
+      "views": 2685222,
       "url": "https://www.youtube.com/shorts/2bSCfEv3_F8",
-      "age_days": 194
+      "age_days": 195
      }
     ],
     "status": "LIVE",
     "via": "pagina+api",
     "comparable": true,
-    "_measured_ts": 1797783905.2680502,
-    "_measured_at": "2026-12-20 16:25 UTC"
+    "_measured_ts": 1797913909.202653,
+    "_measured_at": "2026-12-22 04:31 UTC"
    },
    "youtube_status": "LIVE",
    "trends_status": "LIVE",
@@ -2677,53 +2677,53 @@
     "score": 82,
     "video_score": 100,
     "trend_score": 100,
-    "buy_score": 85,
+    "buy_score": 86,
     "crowding": "alta",
     "partial": false,
     "reasons": [
      "Shorts: los 10 más vistos tienen una mediana de 2.1M vistas (el mayor, 17.3M)",
-     "Competencia alta: 10 Shorts pasan el millón de vistas",
-     "Últimos 90 días: 9 Shorts nuevos, 2 ya pasan las 10K vistas",
-     "Google (EE. UU.): sube +60% en las últimas 4 semanas vs las 12 anteriores",
-     "Amazon (EE. UU.): los 10 que más venden suman al menos 61K compras al mes · precio típico $9.99"
+     "Competencia alta: 7 Shorts pasan el millón de vistas",
+     "Últimos 90 días: 11 Shorts nuevos, 2 ya pasan las 10K vistas",
+     "Google (EE. UU.): sube +66% en las últimas 4 semanas vs las 12 anteriores",
+     "Amazon (EE. UU.): los 10 que más venden suman al menos 71K compras al mes · precio típico $12.48"
     ]
    },
-   "measured_at": "2026-12-20 16:25:08 UTC",
+   "measured_at": "2026-12-22 04:31:54 UTC",
    "trends": {
-    "momentum_pct": 59.6,
+    "momentum_pct": 66.5,
     "low_volume": false,
-    "peak_ratio": 0.41,
-    "mean_recent": 41.5
+    "peak_ratio": 0.46,
+    "mean_recent": 45.5
    },
    "trends_series": [
     58,
-    58,
     35,
-    27,
+    28,
     26,
-    29,
-    23,
-    23,
+    28,
+    24,
+    24,
+    26,
     25,
-    26,
-    23,
-    26,
+    24,
+    28,
     28,
     24,
     28,
     24,
-    24,
     25,
     25,
     26,
+    25,
     25,
     34,
-    35,
+    36,
     41,
     45,
-    45
+    46,
+    50
    ],
-   "trends_at": "2026-12-19 01:23 UTC",
+   "trends_at": "2026-12-22 04:31:50 UTC",
    "rising": [
     {
      "query": "triggerpoint grid foam roller",
@@ -2751,21 +2751,21 @@
     }
    ],
    "rising_at": "2026-12-12 12:37:36 UTC",
-   "youtube_at": "2026-12-20 16:25 UTC",
+   "youtube_at": "2026-12-22 04:31 UTC",
    "demand": {
     "amazon": {
      "keyword": "ice roller face",
      "listings": 48,
      "matched": 38,
      "low_sample": false,
-     "units_month_top10": 61000,
-     "sellers_1k": 17,
-     "median_price": 9.99,
+     "units_month_top10": 71000,
+     "sellers_1k": 20,
+     "median_price": 12.48,
      "top": [
       {
        "asin": "B09R1KX4C2",
        "title": "BAIMEI IcyMe Ice Roller for Face & Gua Sha Set, Depuff & Migraine Relief",
-       "units": 20000,
+       "units": 30000,
        "price": 7.19,
        "url": "https://www.amazon.com/dp/B09R1KX4C2"
       },
@@ -2785,8 +2785,8 @@
       }
      ],
      "status": "LIVE",
-     "_measured_ts": 1797783908.311143,
-     "_measured_at": "2026-12-20 16:25 UTC"
+     "_measured_ts": 1797913914.4671566,
+     "_measured_at": "2026-12-22 04:31 UTC"
     },
     "shopping": {
      "keyword": "ice roller face",
@@ -2802,8 +2802,8 @@
       "ice face roller kmart"
      ],
      "status": "LIVE",
-     "_measured_ts": 1797783908.8428843,
-     "_measured_at": "2026-12-20 16:25 UTC"
+     "_measured_ts": 1797913914.9911397,
+     "_measured_at": "2026-12-22 04:31 UTC"
     }
    }
   },
@@ -5497,94 +5497,95 @@
   "electric-lint-remover": {
    "youtube": {
     "keyword": "fabric shaver lint remover",
-    "shorts_found": 35,
-    "median_views_top10": 571150,
-    "max_views": 6023229,
-    "over_100k": 9,
-    "over_1m": 2,
-    "recent_90d": 23,
-    "recent_over_10k": 13,
-    "likes_per_100_views": 2.35,
+    "shorts_found": 43,
+    "median_views_top10": 52274,
+    "max_views": 5280197,
+    "over_100k": 2,
+    "over_1m": 1,
+    "recent_90d": 33,
+    "recent_over_10k": 5,
+    "likes_per_100_views": 2.5,
     "top": [
      {
-      "title": "Cheap Vs Expensive Lint Remover #shorts",
-      "views": 6023229,
-      "url": "https://www.youtube.com/shorts/QXPvnPcnS6o",
-      "age_days": 350,
-      "likes": 145687
-     },
-     {
       "title": "Depilling Advice & Tools Recommendations",
-      "views": 5277167,
+      "views": 5280197,
       "url": "https://www.youtube.com/shorts/m0xqKXx3Ywg",
-      "age_days": 660,
-      "likes": 142909
+      "age_days": 662,
+      "likes": 142917
      },
      {
-      "title": "Clothes Lint Remover Gadget! #shorts #unboxing",
-      "views": 694064,
-      "url": "https://www.youtube.com/shorts/BHXnzpKhlhs",
-      "age_days": 416
+      "title": "Revamp Your Clothes: Fabric Shaver Hack! #fabricshaver #lintremover",
+      "views": 265328,
+      "url": "https://www.youtube.com/shorts/INmi6I7-WMQ",
+      "age_days": 512,
+      "likes": 1609
      },
      {
-      "title": "This Affordable Lint Remover Keeps Your Winter Clothes Neat 🧶 Nova Lint Remover 🧥 #shorts",
-      "views": 612509,
-      "url": "https://www.youtube.com/shorts/9S-v4AdUEDs",
+      "title": "Lint remover for woolen clothes",
+      "views": 83634,
+      "url": "https://www.youtube.com/shorts/GuTxOCPC6iE",
+      "age_days": 42,
+      "likes": 155
+     },
+     {
+      "title": "How to Use a Rechargeable Fabric Shaver👕 #Shorts #LintRemover #AmazonFinds #CleaningHack #GadgetDemo",
+      "views": 57567,
+      "url": "https://www.youtube.com/shorts/3nhqBT-ky0o",
+      "age_days": 1214,
+      "likes": 163
+     },
+     {
+      "title": "No More Lint! ✨ #shorts #youtubeshorts #lintremover",
+      "views": 54738,
+      "url": "https://www.youtube.com/shorts/gG19FjftvIs",
       "age_days": 10,
-      "likes": 4271
-     },
-     {
-      "title": "This viral lint remover makes old clothes look new 😍 #viralproducts #productreview #amazonproducts",
-      "views": 591024,
-      "url": "https://www.youtube.com/shorts/lLwN00JLxt4",
-      "age_days": 430,
-      "likes": 10711
+      "likes": 496
      }
     ],
     "status": "LIVE",
     "via": "pagina+api",
     "comparable": true,
-    "_measured_ts": 1797733910.6824648,
-    "_measured_at": "2026-12-20 02:31 UTC",
+    "_measured_ts": 1797897152.1265519,
+    "_measured_at": "2026-12-21 23:52 UTC",
     "_cached": true
    },
    "youtube_status": "LIVE",
    "trends": {
-    "momentum_pct": 44.1,
+    "momentum_pct": 48.6,
     "low_volume": false,
-    "peak_ratio": 0.24,
-    "mean_recent": 24.5
+    "peak_ratio": 0.26,
+    "mean_recent": 26.2
    },
    "trends_series": [
-    41,
-    41,
-    24,
-    19,
-    13,
+    39,
+    23,
+    20,
     14,
-    15,
+    12,
+    13,
     12,
     14,
-    17,
+    16,
     14,
-    13,
     14,
+    15,
     13,
-    27,
-    16,
-    16,
-    16,
-    16,
-    21,
-    17,
-    21,
-    25,
-    26,
     22,
-    25
+    14,
+    16,
+    18,
+    16,
+    21,
+    16,
+    21,
+    26,
+    25,
+    25,
+    25,
+    30
    ],
    "trends_status": "LIVE",
-   "trends_at": "2026-12-19 16:07 UTC",
+   "trends_at": "2026-12-21 13:39 UTC",
    "rising": [
     {
      "query": "portable lint remover",
@@ -5613,31 +5614,31 @@
    ],
    "rising_at": "2026-11-03 13:05:36 UTC",
    "market": {
-    "score": 94,
-    "video_score": 99,
+    "score": 87,
+    "video_score": 73,
     "trend_score": 100,
     "buy_score": 98,
-    "crowding": "media",
+    "crowding": "baja",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 571K vistas (el mayor, 6M)",
-     "Competencia media: 2 Shorts pasan el millón de vistas",
-     "Últimos 90 días: 23 Shorts nuevos, 13 ya pasan las 10K vistas",
-     "Google (EE. UU.): sube +44% en las últimas 4 semanas vs las 12 anteriores",
-     "Amazon (EE. UU.): los 10 que más venden suman al menos 216K compras al mes · precio típico $16.49 · medido el 2026-12-20 02:31 UTC"
+     "Shorts: los 10 más vistos tienen una mediana de 52K vistas (el mayor, 5.3M)",
+     "Competencia baja: casi nadie pasa el millón de vistas todavía",
+     "Últimos 90 días: 33 Shorts nuevos, 5 ya pasan las 10K vistas",
+     "Google (EE. UU.): sube +49% en las últimas 4 semanas vs las 12 anteriores",
+     "Amazon (EE. UU.): los 10 que más venden suman al menos 205K compras al mes · precio típico $17.99 · medido el 2026-12-21 13:39 UTC"
     ]
    },
-   "measured_at": "2026-12-20 11:17:17 UTC",
-   "youtube_at": "2026-12-20 02:31 UTC",
+   "measured_at": "2026-12-22 04:31:21 UTC",
+   "youtube_at": "2026-12-21 23:52 UTC",
    "demand": {
     "amazon": {
      "keyword": "fabric shaver lint remover",
      "listings": 48,
-     "matched": 42,
+     "matched": 43,
      "low_sample": false,
-     "units_month_top10": 216000,
-     "sellers_1k": 29,
-     "median_price": 16.49,
+     "units_month_top10": 205000,
+     "sellers_1k": 28,
+     "median_price": 17.99,
      "top": [
       {
        "asin": "B01NAQD0KD",
@@ -5649,7 +5650,7 @@
       {
        "asin": "B0CJRM936N",
        "title": "Fabric Shaver, Lint Remover Rechargeable, Electric Portable Sweater Defuzzer with 3 Speeds, 6 Leaf Blades, Digital LED Display to Remove Pil",
-       "units": 60000,
+       "units": 50000,
        "price": 13.99,
        "url": "https://www.amazon.com/dp/B0CJRM936N"
       },
@@ -5662,8 +5663,8 @@
       }
      ],
      "status": "LIVE",
-     "_measured_ts": 1797733914.0989835,
-     "_measured_at": "2026-12-20 02:31 UTC",
+     "_measured_ts": 1797860368.8216884,
+     "_measured_at": "2026-12-21 13:39 UTC",
      "_cached": true
     },
     "shopping": {
@@ -5679,8 +5680,8 @@
       "singer compact fabric shaver and lint remover"
      ],
      "status": "LIVE",
-     "_measured_ts": 1797733914.6359239,
-     "_measured_at": "2026-12-20 02:31 UTC",
+     "_measured_ts": 1797897152.6578765,
+     "_measured_at": "2026-12-21 23:52 UTC",
      "_cached": true
     }
    }

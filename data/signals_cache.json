@@ -459,14 +459,14 @@
   "listings": 48,
   "matched": 38,
   "low_sample": false,
-  "units_month_top10": 61000,
-  "sellers_1k": 17,
-  "median_price": 9.99,
+  "units_month_top10": 71000,
+  "sellers_1k": 20,
+  "median_price": 12.48,
   "top": [
    {
     "asin": "B09R1KX4C2",
     "title": "BAIMEI IcyMe Ice Roller for Face & Gua Sha Set, Depuff & Migraine Relief",
-    "units": 20000,
+    "units": 30000,
     "price": 7.19,
     "url": "https://www.amazon.com/dp/B09R1KX4C2"
    },
@@ -486,8 +486,8 @@
    }
   ],
   "status": "LIVE",
-  "_measured_ts": 1797783908.311143,
-  "_measured_at": "2026-12-20 16:25 UTC"
+  "_measured_ts": 1797913914.4671566,
+  "_measured_at": "2026-12-22 04:31 UTC"
  },
  "amazon|lcd writing tablet kids": {
   "keyword": "lcd writing tablet kids",
@@ -792,19 +792,26 @@
  },
  "amazon|portable blender": {
   "keyword": "portable blender",
-  "listings": 22,
-  "matched": 17,
+  "listings": 16,
+  "matched": 11,
   "low_sample": false,
-  "units_month_top10": 40600,
+  "units_month_top10": 38400,
   "sellers_1k": 8,
-  "median_price": 42.99,
+  "median_price": 49.99,
   "top": [
    {
     "asin": "B0DB6KW9SQ",
     "title": "Ninja Blast Max Portable Blender, Twist & Go, 22oz, Grey, BC251GY",
-    "units": 8000,
+    "units": 9000,
     "price": 69.99,
     "url": "https://www.amazon.com/dp/B0DB6KW9SQ"
+   },
+   {
+    "asin": "B0C2FF4JD1",
+    "title": "Ninja Blast Portable Blender, Cordless, 18oz Vessel, Black, BC151BK",
+    "units": 8000,
+    "price": 49.99,
+    "url": "https://www.amazon.com/dp/B0C2FF4JD1"
    },
    {
     "asin": "B0DB8ZN253",
@@ -812,18 +819,11 @@
     "units": 8000,
     "price": 69.99,
     "url": "https://www.amazon.com/dp/B0DB8ZN253"
-   },
-   {
-    "asin": "B0C2FF4JD1",
-    "title": "Ninja Blast Portable Blender, Cordless, 18oz Vessel, Black, BC151BK",
-    "units": 7000,
-    "price": 49.99,
-    "url": "https://www.amazon.com/dp/B0C2FF4JD1"
    }
   ],
   "status": "LIVE",
-  "_measured_ts": 1797783900.9857364,
-  "_measured_at": "2026-12-20 16:25 UTC"
+  "_measured_ts": 1797913905.3073545,
+  "_measured_at": "2026-12-22 04:31 UTC"
  },
  "amazon|posture corrector": {
   "keyword": "posture corrector",
@@ -926,22 +926,22 @@
  "amazon|shower head filter": {
   "keyword": "shower head filter",
   "listings": 48,
-  "matched": 28,
+  "matched": 31,
   "low_sample": false,
-  "units_month_top10": 72000,
-  "sellers_1k": 27,
-  "median_price": 35.98,
+  "units_month_top10": 74000,
+  "sellers_1k": 28,
+  "median_price": 29.99,
   "top": [
    {
     "asin": "B07Q4MYZNC",
     "title": "FEELSO Shower Head with Shower Filter, Filtered Shower Head for Hard Water",
     "units": 10000,
-    "price": 25.73,
+    "price": 18.78,
     "url": "https://www.amazon.com/dp/B07Q4MYZNC"
    },
    {
     "asin": "B01MUBU0YC",
-    "title": "MyHalos® Filtered Shower Head, High-Pressure Shower Filter for Hard Water | Removes Chlorine & Heavy Metals, Water Softener, Water Filter, F",
+    "title": "Aquabliss SF100 Shower Filter for Shower Head, Chrome",
     "units": 10000,
     "price": 36.99,
     "url": "https://www.amazon.com/dp/B01MUBU0YC"
@@ -955,8 +955,8 @@
    }
   ],
   "status": "LIVE",
-  "_measured_ts": 1797783893.275795,
-  "_measured_at": "2026-12-20 16:24 UTC"
+  "_measured_ts": 1797913893.1794436,
+  "_measured_at": "2026-12-22 04:31 UTC"
  },
  "amazon|sleep headphones headband": {
   "keyword": "sleep headphones headband",
@@ -1410,8 +1410,8 @@
    "ice face roller kmart"
   ],
   "status": "LIVE",
-  "_measured_ts": 1797783908.8428843,
-  "_measured_at": "2026-12-20 16:25 UTC"
+  "_measured_ts": 1797913914.9911397,
+  "_measured_at": "2026-12-22 04:31 UTC"
  },
  "shopping|lcd writing tablet kids": {
   "keyword": "lcd writing tablet kids",
@@ -1560,8 +1560,8 @@
    "portable blender 10 oz mini personal blender cuisinart"
   ],
   "status": "LIVE",
-  "_measured_ts": 1797783901.5212703,
-  "_measured_at": "2026-12-20 16:25 UTC"
+  "_measured_ts": 1797913905.8562922,
+  "_measured_at": "2026-12-22 04:31 UTC"
  },
  "shopping|posture corrector": {
   "keyword": "posture corrector",
@@ -1623,8 +1623,8 @@
    "shower head filter near me"
   ],
   "status": "LIVE",
-  "_measured_ts": 1797783893.8846834,
-  "_measured_at": "2026-12-20 16:24 UTC"
+  "_measured_ts": 1797913893.721183,
+  "_measured_at": "2026-12-22 04:31 UTC"
  },
  "shopping|sleep headphones headband": {
   "keyword": "sleep headphones headband",
@@ -2474,54 +2474,54 @@
  },
  "youtube|ice roller face": {
   "keyword": "ice roller face",
-  "shorts_found": 37,
-  "median_views_top10": 2090833,
-  "max_views": 17255880,
-  "over_100k": 16,
-  "over_1m": 10,
-  "recent_90d": 9,
+  "shorts_found": 38,
+  "median_views_top10": 2091552,
+  "max_views": 17275031,
+  "over_100k": 13,
+  "over_1m": 7,
+  "recent_90d": 11,
   "recent_over_10k": 2,
-  "likes_per_100_views": 1.56,
+  "likes_per_100_views": 1.4,
   "top": [
    {
     "title": "Best skincare hacks for bright & glowing skin✨*Ice Rollers*#skincare #homeremedies #glowingskin#tips",
-    "views": 17255880,
+    "views": 17275031,
     "url": "https://www.youtube.com/shorts/nX6DXcLlDKY",
-    "age_days": 276,
-    "likes": 141832
+    "age_days": 277,
+    "likes": 141890
    },
    {
     "title": "Ice Roller #meesho #unboxing #unboxingvideo #iceroller #meeshounboxing",
-    "views": 14198492,
+    "views": 14199034,
     "url": "https://www.youtube.com/shorts/dlVI2DIn3cg",
-    "age_days": 614
-   },
-   {
-    "title": "How to use Ice Cubes on face? | Ice cubes skincare| #short #shorts #shortvideo",
-    "views": 4124212,
-    "url": "https://www.youtube.com/shorts/4yTFSVTlOh8",
-    "age_days": 1411,
-    "likes": 88636
+    "age_days": 615
    },
    {
     "title": "77/-rs Meesho Ice Roller 😱🤯🧊🍓 #short #shorts #viral #viralshort #makeuphacks #meesho #iceroller #ice",
-    "views": 3864899,
+    "views": 3865028,
     "url": "https://www.youtube.com/shorts/vxQ3QJJgF30",
-    "age_days": 1219,
-    "likes": 167188
+    "age_days": 1220,
+    "likes": 167179
+   },
+   {
+    "title": "Cucumber ice facials = skincare magic! Try blending 🥒 in your next Contour Cube ice facial!",
+    "views": 2699700,
+    "url": "https://www.youtube.com/shorts/4bpC3ZxJhvo",
+    "age_days": 753,
+    "likes": 39564
    },
    {
     "title": "Ice roller✨💗 #skincare #brightskin #iceroller #beauty #homeremedies #skincareroutine  #shorts",
-    "views": 2685206,
+    "views": 2685222,
     "url": "https://www.youtube.com/shorts/2bSCfEv3_F8",
-    "age_days": 194
+    "age_days": 195
    }
   ],
   "status": "LIVE",
   "via": "pagina+api",
   "comparable": true,
-  "_measured_ts": 1797783905.2680502,
-  "_measured_at": "2026-12-20 16:25 UTC"
+  "_measured_ts": 1797913909.202653,
+  "_measured_at": "2026-12-22 04:31 UTC"
  },
  "youtube|lcd writing tablet kids": {
   "keyword": "lcd writing tablet kids",
@@ -3002,56 +3002,56 @@
  },
  "youtube|portable blender": {
   "keyword": "portable blender",
-  "shorts_found": 39,
-  "median_views_top10": 2616297,
-  "max_views": 587356963,
-  "over_100k": 23,
-  "over_1m": 11,
-  "recent_90d": 23,
-  "recent_over_10k": 16,
+  "shorts_found": 42,
+  "median_views_top10": 4089932,
+  "max_views": 587359474,
+  "over_100k": 31,
+  "over_1m": 13,
+  "recent_90d": 26,
+  "recent_over_10k": 22,
   "likes_per_100_views": 0.65,
   "top": [
    {
     "title": "Orange in portable Blender",
-    "views": 587356963,
+    "views": 587359474,
     "url": "https://www.youtube.com/shorts/r6R7VzXvxNo",
-    "age_days": 561,
-    "likes": 2957993
+    "age_days": 562,
+    "likes": 2957871
    },
    {
     "title": "Portable Blender Juicer ASMR !!",
-    "views": 55022697,
+    "views": 55025459,
     "url": "https://www.youtube.com/shorts/0elXyyaCEE8",
-    "age_days": 694,
-    "likes": 984107
+    "age_days": 695,
+    "likes": 984076
    },
    {
     "title": "Best Portable Bullet Blender !! #shorts #blender #telugu #viral #india #juices",
-    "views": 9269825,
+    "views": 9270176,
     "url": "https://www.youtube.com/shorts/OLxHPLjUpsc",
-    "age_days": 1261,
-    "likes": 260151
+    "age_days": 1263,
+    "likes": 260148
    },
    {
     "title": "🤯 This Tiny Portable Blender 😍 Is a Game Changer! 🥤 #Shorts",
-    "views": 5691693,
+    "views": 5807725,
     "url": "https://www.youtube.com/shorts/CUzGCCeXeuc",
-    "age_days": 71,
-    "likes": 53778
+    "age_days": 72,
+    "likes": 54556
    },
    {
-    "title": "⚡ Tiny Blender, Big Power! 🔥 400ML USB Rechargeable Portable Blender Smoothie & Juice Maker",
-    "views": 2810233,
-    "url": "https://www.youtube.com/shorts/pyquKvPNnrA",
-    "age_days": 85,
-    "likes": 28031
+    "title": "Notun USB Rechargeable Juice Blender 2Ta New Unboxing & Grapes Juice Making Testing 🍇😅",
+    "views": 5060425,
+    "url": "https://www.youtube.com/shorts/I7iw4hk5AHo",
+    "age_days": 81,
+    "likes": 22456
    }
   ],
   "status": "LIVE",
   "via": "pagina+api",
   "comparable": true,
-  "_measured_ts": 1797783897.390673,
-  "_measured_at": "2026-12-20 16:24 UTC"
+  "_measured_ts": 1797913897.554993,
+  "_measured_at": "2026-12-22 04:31 UTC"
  },
  "youtube|posture corrector": {
   "keyword": "posture corrector",
@@ -3215,54 +3215,54 @@
  "youtube|shower head filter": {
   "keyword": "shower head filter",
   "shorts_found": 30,
-  "median_views_top10": 87225,
-  "max_views": 1870019,
-  "over_100k": 5,
-  "over_1m": 2,
-  "recent_90d": 14,
+  "median_views_top10": 122441,
+  "max_views": 5304936,
+  "over_100k": 6,
+  "over_1m": 3,
+  "recent_90d": 17,
   "recent_over_10k": 0,
-  "likes_per_100_views": 3.39,
+  "likes_per_100_views": 2.15,
   "top": [
    {
+    "title": "I got the best shower head 🚿",
+    "views": 5304936,
+    "url": "https://www.youtube.com/shorts/W-967YXyx-A",
+    "age_days": 1527,
+    "likes": 64821
+   },
+   {
     "title": "Come replace my shower head filter that I used for a year 🚿 #acne #bacne #shorts",
-    "views": 1870019,
+    "views": 1870023,
     "url": "https://www.youtube.com/shorts/J8W5ItzbGBc",
-    "age_days": 1107,
-    "likes": 88197
+    "age_days": 1109,
+    "likes": 88196
    },
    {
     "title": "Replacing my showerhead filter! #shorts #amazonfinds #asmrsounds",
     "views": 1713016,
     "url": "https://www.youtube.com/shorts/gAJo4YHWVL0",
-    "age_days": 1433,
-    "likes": 42549
+    "age_days": 1435,
+    "likes": 42547
    },
    {
     "title": "WaterScience Shower And Tap Filter For Hard Water #shorts",
-    "views": 948548,
+    "views": 950784,
     "url": "https://www.youtube.com/shorts/qwAh8mQhDL0",
-    "age_days": 792
+    "age_days": 793
    },
    {
     "title": "Do shower head filters really work? Let's find out!",
-    "views": 133816,
+    "views": 133901,
     "url": "https://www.youtube.com/shorts/Zrf_TaKhfgo",
-    "age_days": 918,
-    "likes": 640
-   },
-   {
-    "title": "A Clean Shower Starts with This Powerful Filter!",
-    "views": 110947,
-    "url": "https://www.youtube.com/shorts/POiFEjNAetY",
-    "age_days": 557,
-    "likes": 398
+    "age_days": 919,
+    "likes": 641
    }
   ],
   "status": "LIVE",
   "via": "pagina+api",
   "comparable": true,
-  "_measured_ts": 1797783889.150909,
-  "_measured_at": "2026-12-20 16:24 UTC"
+  "_measured_ts": 1797913884.4849832,
+  "_measured_at": "2026-12-22 04:31 UTC"
  },
  "youtube|sleep headphones headband": {
   "keyword": "sleep headphones headband",
