@@ -12,8 +12,8 @@
         "id": "trends",
         "label": "Google Trends",
         "state": "viva",
-        "live": 12,
-        "cached": 3,
+        "live": 2,
+        "cached": 13,
         "fallback": 0,
         "failed": 0,
         "reason": null
@@ -22,8 +22,8 @@
         "id": "youtube",
         "label": "YouTube Shorts",
         "state": "viva",
-        "live": 6,
-        "cached": 9,
+        "live": 13,
+        "cached": 2,
         "fallback": 0,
         "failed": 0,
         "reason": null
@@ -32,18 +32,18 @@
         "id": "amazon",
         "label": "Amazon EE. UU. (compras)",
         "state": "viva",
-        "live": 1,
-        "cached": 9,
-        "fallback": 5,
-        "failed": 2,
-        "reason": "Amazon rechazó a esta máquina (HTTP 503); se reintenta en la próxima corrida"
+        "live": 4,
+        "cached": 11,
+        "fallback": 0,
+        "failed": 0,
+        "reason": null
       },
       {
         "id": "shopping",
         "label": "Google Shopping",
         "state": "viva",
-        "live": 6,
-        "cached": 9,
+        "live": 13,
+        "cached": 2,
         "fallback": 0,
         "failed": 0,
         "reason": null
@@ -89,19 +89,19 @@
     ]
   },
   "mode": "LIVE",
-  "generated_at": "2026-12-23 12:48:07 UTC",
+  "generated_at": "2026-12-23 22:21:37 UTC",
   "sources": {
     "trends": {
-      "LIVE": 9,
-      "CACHED": 0,
+      "LIVE": 0,
+      "CACHED": 9,
       "NO_LIVE_DATA": 0,
       "MANUAL": 0,
       "MOCK": 0,
       "UNAVAILABLE": 0
     },
     "youtube": {
-      "LIVE": 0,
-      "CACHED": 9,
+      "LIVE": 9,
+      "CACHED": 0,
       "NO_LIVE_DATA": 0,
       "MANUAL": 0,
       "MOCK": 0,
@@ -116,8 +116,8 @@
       "UNAVAILABLE": 0
     },
     "shopping": {
-      "LIVE": 0,
-      "CACHED": 9,
+      "LIVE": 9,
+      "CACHED": 0,
       "NO_LIVE_DATA": 0,
       "MANUAL": 0,
       "MOCK": 0,
