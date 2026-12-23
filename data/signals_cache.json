@@ -37,37 +37,37 @@
  "amazon|baby nail trimmer electric": {
   "keyword": "baby nail trimmer electric",
   "listings": 48,
-  "matched": 37,
+  "matched": 35,
   "low_sample": false,
-  "units_month_top10": 44000,
-  "sellers_1k": 13,
-  "median_price": 15.29,
+  "units_month_top10": 36000,
+  "sellers_1k": 11,
+  "median_price": null,
   "top": [
    {
     "asin": "B0CL4G33BX",
     "title": "Momcozy Baby Nail File Electric, Gentle Night Light Baby Nail Trimmer",
     "units": 10000,
-    "price": 24.99,
+    "price": null,
     "url": "https://www.amazon.com/dp/B0CL4G33BX"
    },
    {
     "asin": "B0BV4SXTFZ",
     "title": "Frida Electric Nail Buffer, Safe Baby Nail File & Trimmer Kit, White",
     "units": 7000,
-    "price": 27.99,
+    "price": null,
     "url": "https://www.amazon.com/dp/B0BV4SXTFZ"
    },
    {
-    "asin": "B0HFLXPZBX",
-    "title": "Frida Electric Nail Buffer, Safe Baby Nail File & Trimmer Kit, White | For Newborn & Toddler Fingernails and Toenails, 4 Buffer Pads, LED Li",
-    "units": 7000,
-    "price": 13.99,
-    "url": "https://www.amazon.com/dp/B0HFLXPZBX"
+    "asin": "B07MXNVLMD",
+    "title": "Electric Nail File Drill for Baby No Sharp Claws Hurt, 6 in 1 Safety Cutter Trimmer Clipper for Toes and Fingers (Blue)",
+    "units": 4000,
+    "price": null,
+    "url": "https://www.amazon.com/dp/B07MXNVLMD"
    }
   ],
   "status": "LIVE",
-  "_measured_ts": 1797860362.7092233,
-  "_measured_at": "2026-12-21 13:39 UTC"
+  "_measured_ts": 1797997562.8184206,
+  "_measured_at": "2026-12-23 03:46 UTC"
  },
  "amazon|car seat gap filler": {
   "keyword": "car seat gap filler",
@@ -282,37 +282,37 @@
  "amazon|electric scalp massager": {
   "keyword": "electric scalp massager",
   "listings": 48,
-  "matched": 33,
+  "matched": 34,
   "low_sample": false,
-  "units_month_top10": 13600,
+  "units_month_top10": 14500,
   "sellers_1k": 5,
-  "median_price": 32.0,
+  "median_price": null,
   "top": [
    {
     "asin": "B0C781HTS4",
     "title": "arboleaf Electric Scalp Massager Head Massager Scalp Stress Relax",
-    "units": 5000,
-    "price": 34.19,
+    "units": 6000,
+    "price": null,
     "url": "https://www.amazon.com/dp/B0C781HTS4"
    },
    {
     "asin": "B07Z8Y47HF",
-    "title": "COMFIER Scalp Massager for Hair Growth, Electric Head Massager, Tangle-Free",
+    "title": "Head and Eye Massager with Heat, 2200mAh Rechargeable Electric Scalp and Forehead Massage Tool, 6-Zone Kneading, Adjustable Pressure, Remote",
     "units": 3000,
-    "price": 33.14,
+    "price": null,
     "url": "https://www.amazon.com/dp/B07Z8Y47HF"
    },
    {
-    "asin": "B0H68D3PN5",
-    "title": "arboleaf Scalp Massager Electric, Tangle-Free Kneading Head Massager | Soft Silicone 128 Massage nodes, 8 Removable Claws, 4 Modes, Cordless",
+    "asin": "B0D47C6X5H",
+    "title": "COMFIER Cordless Scalp Massager with Red Light, Waterproof Electric Head Massager for Deep Scalp Cleansing, Hair Care & Daily Relaxation, Re",
     "units": 1000,
-    "price": 85.99,
-    "url": "https://www.amazon.com/dp/B0H68D3PN5"
+    "price": null,
+    "url": "https://www.amazon.com/dp/B0D47C6X5H"
    }
   ],
   "status": "LIVE",
-  "_measured_ts": 1797645091.374631,
-  "_measured_at": "2026-12-19 01:51 UTC"
+  "_measured_ts": 1797997590.5013807,
+  "_measured_at": "2026-12-23 03:46 UTC"
  },
  "amazon|electric spin scrubber": {
   "keyword": "electric spin scrubber",
@@ -352,72 +352,72 @@
  "amazon|fabric shaver lint remover": {
   "keyword": "fabric shaver lint remover",
   "listings": 48,
-  "matched": 43,
+  "matched": 44,
   "low_sample": false,
-  "units_month_top10": 205000,
-  "sellers_1k": 28,
-  "median_price": 17.99,
+  "units_month_top10": 214000,
+  "sellers_1k": 26,
+  "median_price": null,
   "top": [
    {
     "asin": "B01NAQD0KD",
     "title": "BEAUTURAL Fabric Shaver and Lint Remover, Portable Sweater Defuzzer",
     "units": 80000,
-    "price": 9.48,
+    "price": null,
     "url": "https://www.amazon.com/dp/B01NAQD0KD"
    },
    {
     "asin": "B0CJRM936N",
     "title": "Fabric Shaver, Lint Remover Rechargeable, Electric Portable Sweater Defuzzer with 3 Speeds, 6 Leaf Blades, Digital LED Display to Remove Pil",
-    "units": 50000,
-    "price": 13.99,
+    "units": 60000,
+    "price": null,
     "url": "https://www.amazon.com/dp/B0CJRM936N"
    },
    {
     "asin": "B008I25368",
     "title": "Conair Fabric Shaver and Lint Remover, Battery-Operated Portable Clothes Shaver with 3 Settings, Fuzz Remover for Sweaters, Clothing and Fur",
     "units": 20000,
-    "price": 8.59,
+    "price": null,
     "url": "https://www.amazon.com/dp/B008I25368"
    }
   ],
   "status": "LIVE",
-  "_measured_ts": 1797860368.8216884,
-  "_measured_at": "2026-12-21 13:39 UTC"
+  "_measured_ts": 1797997566.5502536,
+  "_measured_at": "2026-12-23 03:46 UTC"
  },
  "amazon|foot massager machine": {
   "keyword": "foot massager machine",
   "listings": 48,
-  "matched": 4,
+  "matched": 5,
   "low_sample": false,
-  "units_month_top10": 30900,
-  "sellers_1k": 3,
-  "median_price": 76.09,
+  "units_month_top10": 3300,
+  "sellers_1k": 2,
+  "median_price": null,
   "top": [
    {
-    "asin": "B0H6LJ7KMF",
-    "title": "Medcursor Foot Massager Machine with Heat, 2026 Deep Kneading & Rolling, Shiatsu Foot Massager for Pain Relief, Tired Feet & Plantar Fasciit",
-    "units": 20000,
-    "price": 62.98,
-    "url": "https://www.amazon.com/dp/B0H6LJ7KMF"
-   },
-   {
-    "asin": "B08D6691Q1",
-    "title": "Medcursor Foot Massager with Heat - Shiatsu Feet Massage Machine Delivers Relief for Tired Muscles & Plantar, Deep Kneading Therapy, Multi-L",
-    "units": 9000,
-    "price": 79.99,
-    "url": "https://www.amazon.com/dp/B08D6691Q1"
+    "asin": "B0HF4ZBGWQ",
+    "title": "Foot Massager Machine with Heat, Upgrade 6 Pads 29 Nodes Deep Rolling",
+    "units": 1000,
+    "price": null,
+    "url": "https://www.amazon.com/dp/B0HF4ZBGWQ"
    },
    {
     "asin": "B0DM265BQ4",
     "title": "Shiatsu Foot Massager Machine with Heat & Remote, 2026 Upgraded Deep Kneading, for Plantar Fasciitis, Neuropathy, FSA Eligible, Birthday Gif",
     "units": 1000,
-    "price": 99.99,
+    "price": null,
     "url": "https://www.amazon.com/dp/B0DM265BQ4"
+   },
+   {
+    "asin": "B0H255N7JL",
+    "title": "COMFIER 2 in 1 FSA Foot Massager Machine,HSA Shiatsu Foot and Calf Massager with Heat,Kneading,Vibration,Compression Massagers for Feet Heal",
+    "units": 600,
+    "price": null,
+    "url": "https://www.amazon.com/dp/B0H255N7JL"
    }
   ],
   "status": "LIVE",
-  "_measured_ts": 1797860418.1423788,
-  "_measured_at": "2026-12-21 13:40 UTC"
+  "_measured_ts": 1797997624.3242612,
+  "_measured_at": "2026-12-23 03:47 UTC"
  },
  "amazon|heated eye massager": {
   "keyword": "heated eye massager",
@@ -492,58 +492,58 @@
  "amazon|lcd writing tablet kids": {
   "keyword": "lcd writing tablet kids",
   "listings": 48,
-  "matched": 38,
+  "matched": 40,
   "low_sample": false,
-  "units_month_top10": 131000,
-  "sellers_1k": 23,
-  "median_price": 19.99,
+  "units_month_top10": 132000,
+  "sellers_1k": 27,
+  "median_price": null,
   "top": [
    {
     "asin": "B0CGV5K97C",
     "title": "LCD Writing Tablet for Kids, Colorful Toddlers Toys Drawing Board, Educational Kid Toys, Doodle Pad Dinosaur Toy for 3 4 5 6 7 8 Year Old Bo",
     "units": 30000,
-    "price": 6.99,
+    "price": null,
     "url": "https://www.amazon.com/dp/B0CGV5K97C"
    },
    {
     "asin": "B0C5DD53RG",
     "title": "TECJOE 4 Pack LCD Writing Tablet for Kids, 8.5 Inch Colorful Doodle Board",
     "units": 20000,
-    "price": 9.99,
+    "price": null,
     "url": "https://www.amazon.com/dp/B0C5DD53RG"
    },
    {
     "asin": "B0D2D1VLSB",
     "title": "LCD Writing Tablet for Kids 10 Inch Spider Hero for Toddler 3+",
     "units": 20000,
-    "price": 19.99,
+    "price": null,
     "url": "https://www.amazon.com/dp/B0D2D1VLSB"
    }
   ],
   "status": "LIVE",
-  "_measured_ts": 1797860398.1727273,
-  "_measured_at": "2026-12-21 13:39 UTC"
+  "_measured_ts": 1797997605.457981,
+  "_measured_at": "2026-12-23 03:46 UTC"
  },
  "amazon|lumbar traction belt": {
   "keyword": "lumbar traction belt",
-  "listings": 48,
-  "matched": 9,
+  "listings": 53,
+  "matched": 10,
   "low_sample": false,
   "units_month_top10": 100,
   "sellers_1k": 0,
-  "median_price": 39.99,
+  "median_price": null,
   "top": [
    {
     "asin": "B08595HN2G",
     "title": "Back Stretcher Belt for Spinal Decompression, Lumbar Traction Harness",
     "units": 100,
-    "price": 35.99,
+    "price": null,
     "url": "https://www.amazon.com/dp/B08595HN2G"
    }
   ],
   "status": "LIVE",
-  "_measured_ts": 1797860349.9045842,
-  "_measured_at": "2026-12-21 13:39 UTC"
+  "_measured_ts": 1797997556.8307972,
+  "_measured_at": "2026-12-23 03:45 UTC"
  },
  "amazon|magnetic phone car mount": {
   "keyword": "magnetic phone car mount",
@@ -618,37 +618,37 @@
  "amazon|magnetic window cleaner": {
   "keyword": "magnetic window cleaner",
   "listings": 48,
-  "matched": 34,
+  "matched": 30,
   "low_sample": false,
-  "units_month_top10": 2300,
+  "units_month_top10": 1850,
   "sellers_1k": 0,
-  "median_price": 29.07,
+  "median_price": null,
   "top": [
    {
     "asin": "B0HMH7VQ4P",
     "title": "Magnetic Windshield Cleaner,Windshield Cleaner Tool for Car",
     "units": 500,
-    "price": 18.99,
+    "price": null,
     "url": "https://www.amazon.com/dp/B0HMH7VQ4P"
    },
    {
-    "asin": "B0HKMMC24K",
-    "title": "Dual Magnetic Car Windshield Cleaner, Streak-Free Cleaning, Auto Glass Cleaner, Double Sided Design, Magnetic Technology (2 PCS)",
-    "units": 400,
-    "price": 58.99,
-    "url": "https://www.amazon.com/dp/B0HKMMC24K"
+    "asin": "B0HLVNKP2G",
+    "title": "Dual Magnetic Car Windshield Cleaner, Double Sided Window Cleaner for Car Windshields and Side Windows, Auto Glass Cleaning Tool for Interio",
+    "units": 300,
+    "price": null,
+    "url": "https://www.amazon.com/dp/B0HLVNKP2G"
    },
    {
     "asin": "B0HMHRQJ9J",
     "title": "Magnetic Windshield Cleaner, Dual Magnetic Car Windshield Cleaner, Extendable Handle with Reusable Microfiber Pads for Hard-to-Reach Auto Gl",
     "units": 300,
-    "price": 16.99,
+    "price": null,
     "url": "https://www.amazon.com/dp/B0HMHRQJ9J"
    }
   ],
   "status": "LIVE",
-  "_measured_ts": 1797860382.3200643,
-  "_measured_at": "2026-12-21 13:39 UTC"
+  "_measured_ts": 1797997573.5638409,
+  "_measured_at": "2026-12-23 03:46 UTC"
  },
  "amazon|mini massage gun": {
   "keyword": "mini massage gun",
@@ -687,38 +687,38 @@
  },
  "amazon|neck stretcher cervical traction": {
   "keyword": "neck stretcher cervical traction",
-  "listings": 48,
-  "matched": 29,
+  "listings": 53,
+  "matched": 34,
   "low_sample": false,
-  "units_month_top10": 10800,
+  "units_month_top10": 11100,
   "sellers_1k": 7,
-  "median_price": 29.99,
+  "median_price": null,
   "top": [
    {
     "asin": "B07PHBBTC3",
     "title": "S Cervical Neck Traction Device for Instant Neck Pain Relief - Inflatable & Adjustable Neck Stretcher Neck Support Brace, Neck Traction Pill",
     "units": 3000,
-    "price": 22.98,
+    "price": null,
     "url": "https://www.amazon.com/dp/B07PHBBTC3"
    },
    {
     "asin": "B08V1LTYLY",
     "title": "Cervical Neck Traction Device Over Door for Home Use, Portable Neck Stretcher Hammock for Neck Pain Relief, Physical Therapy AIDS for Neck D",
     "units": 1000,
-    "price": 29.99,
+    "price": null,
     "url": "https://www.amazon.com/dp/B08V1LTYLY"
    },
    {
-    "asin": "B095KQ9F41",
-    "title": "Cervical Neck Traction Device for Home Use, Portable Neck Stretcher Hammock Over Door for Neck Pain Relief, Neck Sling for Spine Decompressi",
+    "asin": "B07FX5CXKC",
+    "title": "The Original Neck Hammock Neck Stretcher - Cervical Traction Device for Neck Decompression - Portable Device for Neck Tension Relief",
     "units": 1000,
-    "price": 29.99,
-    "url": "https://www.amazon.com/dp/B095KQ9F41"
+    "price": null,
+    "url": "https://www.amazon.com/dp/B07FX5CXKC"
    }
   ],
   "status": "LIVE",
-  "_measured_ts": 1797860406.2025836,
-  "_measured_at": "2026-12-21 13:40 UTC"
+  "_measured_ts": 1797997616.6676936,
+  "_measured_at": "2026-12-23 03:46 UTC"
  },
  "amazon|oil sprayer for cooking": {
   "keyword": "oil sprayer for cooking",
@@ -961,107 +961,107 @@
  "amazon|sleep headphones headband": {
   "keyword": "sleep headphones headband",
   "listings": 16,
-  "matched": 12,
+  "matched": 11,
   "low_sample": false,
-  "units_month_top10": 30550,
-  "sellers_1k": 8,
-  "median_price": 20.99,
+  "units_month_top10": 26450,
+  "sellers_1k": 7,
+  "median_price": null,
   "top": [
    {
     "asin": "B09K4WZGVD",
     "title": "MUSICOZY Sleep Headphones Bluetooth Headband Headphones for Side Sleepers",
     "units": 10000,
-    "price": 19.99,
+    "price": null,
     "url": "https://www.amazon.com/dp/B09K4WZGVD"
-   },
-   {
-    "asin": "B0HP5MN1BX",
-    "title": "MUSICOZY Bluetooth 5.4 Sleep Headphones Headband Sports Wireless Audio | Earbuds 2 in 1 Design with Breathable Stretch Fabric, HD Stereo Sou",
-    "units": 5000,
-    "price": 39.99,
-    "url": "https://www.amazon.com/dp/B0HP5MN1BX"
    },
    {
     "asin": "B087MDNJ6S",
     "title": "MUSICOZY Bluetooth 5.4 Sleep Headphones Headband Sports Wireless Audio",
-    "units": 5000,
-    "price": 19.99,
+    "units": 6000,
+    "price": null,
     "url": "https://www.amazon.com/dp/B087MDNJ6S"
+   },
+   {
+    "asin": "B07SHBQY7Z",
+    "title": "Perytong Sleep Headphones Wireless, Bluetooth Sports Headband Headphones with Ultra-Thin HD Stereo Speakers Perfect for Sleeping,Workout,Jog",
+    "units": 4000,
+    "price": null,
+    "url": "https://www.amazon.com/dp/B07SHBQY7Z"
    }
   ],
   "status": "LIVE",
-  "_measured_ts": 1797644075.5333712,
-  "_measured_at": "2026-12-19 01:34 UTC"
+  "_measured_ts": 1797997597.8886228,
+  "_measured_at": "2026-12-23 03:46 UTC"
  },
  "amazon|solar garden lights": {
   "keyword": "solar garden lights",
   "listings": 48,
-  "matched": 30,
+  "matched": 33,
   "low_sample": false,
-  "units_month_top10": 63000,
+  "units_month_top10": 61000,
   "sellers_1k": 24,
-  "median_price": 24.34,
+  "median_price": null,
   "top": [
    {
     "asin": "B0CPHZL35M",
     "title": "GIGALUMI 2 Pack Solar Firework Lights Outdoor, Christmas Garden Decorations",
     "units": 10000,
-    "price": 14.99,
+    "price": null,
     "url": "https://www.amazon.com/dp/B0CPHZL35M"
    },
    {
     "asin": "B0DT95J4QC",
     "title": "HMCITY 120 LED Outdoor Solar Lights with Motion Sensor and 3 Lighting Modes, IP65 Waterproof Wide Solar Wall Lights Ideal for Garden Patio Y",
     "units": 10000,
-    "price": 19.98,
+    "price": null,
     "url": "https://www.amazon.com/dp/B0DT95J4QC"
    },
    {
-    "asin": "B091ZFL4X5",
-    "title": "Solar Turtle Garden Statue - Succulent & 7 LED Lights, Outdoor Decor",
+    "asin": "B0B6B8TDRW",
+    "title": "Miniature Frog Garden Statue Gifts Fall Christmas Decorations Fairy Garden Accessories Outdoor Lights Solar Garden Frog Decor Art Housewarmi",
     "units": 10000,
-    "price": 22.4,
-    "url": "https://www.amazon.com/dp/B091ZFL4X5"
+    "price": null,
+    "url": "https://www.amazon.com/dp/B0B6B8TDRW"
    }
   ],
   "status": "LIVE",
-  "_measured_ts": 1797860375.9775984,
-  "_measured_at": "2026-12-21 13:39 UTC"
+  "_measured_ts": 1797997570.4747632,
+  "_measured_at": "2026-12-23 03:46 UTC"
  },
  "amazon|steamy cat brush": {
   "keyword": "steamy cat brush",
   "listings": 48,
-  "matched": 44,
+  "matched": 40,
   "low_sample": false,
-  "units_month_top10": 9900,
+  "units_month_top10": 8000,
   "sellers_1k": 3,
-  "median_price": 10.94,
+  "median_price": null,
   "top": [
    {
     "asin": "B0FGPLYLXM",
     "title": "Cat Brush for Shedding,Pet Steam Brush for Cat-1 Waterless Shampoo",
     "units": 3000,
-    "price": 17.99,
+    "price": null,
     "url": "https://www.amazon.com/dp/B0FGPLYLXM"
    },
    {
-    "asin": "B0D4J7RDN9",
-    "title": "Cat Brush for Shedding,Pet Steam Brush for Cat-1 Waterless Shampoo | Deshedding Brush for Dogs & Cats, Self-Cleaning Spray Comb with Mist, C",
-    "units": 3000,
-    "price": 12.99,
-    "url": "https://www.amazon.com/dp/B0D4J7RDN9"
+    "asin": "B0F43RJZRL",
+    "title": "Pecute Self-Cleaning Steam Dog Cat Brush for Heavy Shedding/Long Coats",
+    "units": 1000,
+    "price": null,
+    "url": "https://www.amazon.com/dp/B0F43RJZRL"
    },
    {
     "asin": "B0GLFG2JFS",
     "title": "Self Cleaning Shedding Steam Cat Brush, Silicone Scraper Included",
     "units": 1000,
-    "price": 9.99,
+    "price": null,
     "url": "https://www.amazon.com/dp/B0GLFG2JFS"
    }
   ],
   "status": "LIVE",
-  "_measured_ts": 1797860338.6533992,
-  "_measured_at": "2026-12-21 13:38 UTC"
+  "_measured_ts": 1797997549.6779468,
+  "_measured_at": "2026-12-23 03:45 UTC"
  },
  "amazon|sunset lamp": {
   "keyword": "sunset lamp",
@@ -1100,86 +1100,94 @@
  },
  "amazon|turbo jet fan": {
   "keyword": "turbo jet fan",
-  "listings": 20,
-  "matched": 2,
+  "listings": 16,
+  "matched": 1,
   "low_sample": true,
-  "units_month_top10": 0,
-  "sellers_1k": 0,
-  "median_price": 54.41,
-  "top": [],
+  "units_month_top10": 1000,
+  "sellers_1k": 1,
+  "median_price": null,
+  "top": [
+   {
+    "asin": "B0D97T6TJ4",
+    "title": "Compressed Air Duster -Turbo Fan,150000RPM Cordless Electric air Duster for Keyboard PC Cleaning,No Canned,Jet Dry Blower Air Blower for Hom",
+    "units": 1000,
+    "price": null,
+    "url": "https://www.amazon.com/dp/B0D97T6TJ4"
+   }
+  ],
   "status": "LIVE",
-  "_measured_ts": 1797860355.7984757,
-  "_measured_at": "2026-12-21 13:39 UTC"
+  "_measured_ts": 1797997559.5805442,
+  "_measured_at": "2026-12-23 03:45 UTC"
  },
  "amazon|ultrasonic tooth cleaner": {
   "keyword": "ultrasonic tooth cleaner",
   "listings": 48,
-  "matched": 5,
+  "matched": 8,
   "low_sample": false,
-  "units_month_top10": 8600,
-  "sellers_1k": 2,
-  "median_price": 33.99,
+  "units_month_top10": 9200,
+  "sellers_1k": 3,
+  "median_price": null,
   "top": [
    {
     "asin": "B0FFG49HC7",
     "title": "Ultrasonic Retainer Cleaner Machine 48kHz Denture and Aligner Cleaning Pod for Mouth Guards Night Guards Dental Trays Braces Toothbrushes Je",
     "units": 7000,
-    "price": 35.99,
+    "price": null,
     "url": "https://www.amazon.com/dp/B0FFG49HC7"
+   },
+   {
+    "asin": "B0CXDSFDJ5",
+    "title": "Sonic Pro Dental Cleaning Pod, 43kHz Ultrasonic Retainer Cleaner Machine for Dentures, Mouth Guards, Braces, Toothbrush Heads, Jewelry & All",
+    "units": 1000,
+    "price": null,
+    "url": "https://www.amazon.com/dp/B0CXDSFDJ5"
    },
    {
     "asin": "B0F18Q1VHQ",
     "title": "Upgraded Ultrasonic Retainer Cleaner Machine, 45kHz Ultrasonic Dentures Cleaner for Night Guards, Braces, Aligner, Toothbrush, Jewelry and M",
     "units": 1000,
-    "price": 33.99,
+    "price": null,
     "url": "https://www.amazon.com/dp/B0F18Q1VHQ"
-   },
-   {
-    "asin": "B07BBK5QSN",
-    "title": "Ultrasonic Retainer Cleaner Machine, 52kHz Ultrasonic Denture Cleaner for Night Guards, Braces, Aligner, Toothbrush, Jewelry, Scaler Tips, D",
-    "units": 500,
-    "price": 59.95,
-    "url": "https://www.amazon.com/dp/B07BBK5QSN"
    }
   ],
   "status": "LIVE",
-  "_measured_ts": 1797860345.0787761,
-  "_measured_at": "2026-12-21 13:39 UTC"
+  "_measured_ts": 1797997553.0595295,
+  "_measured_at": "2026-12-23 03:45 UTC"
  },
  "amazon|vegetable chopper": {
   "keyword": "vegetable chopper",
   "listings": 48,
-  "matched": 41,
+  "matched": 40,
   "low_sample": false,
-  "units_month_top10": 185000,
-  "sellers_1k": 30,
-  "median_price": 31.99,
+  "units_month_top10": 203000,
+  "sellers_1k": 26,
+  "median_price": null,
   "top": [
    {
     "asin": "B0764HS4SL",
     "title": "Fullstar Pro Original Vegetable Chopper & Spiralizer, All-in-1 Kitchen Tool",
-    "units": 80000,
-    "price": 24.99,
+    "units": 90000,
+    "price": null,
     "url": "https://www.amazon.com/dp/B0764HS4SL"
    },
    {
     "asin": "B0DCKCK326",
     "title": "Mueller Vegetable Chopper Mandoline Slicer, Food, Cook's Tool, Veggie Chopper Onion Vegetable Cutter with Container, Dicer, Kitchen Gadgets ",
-    "units": 20000,
-    "price": 21.98,
+    "units": 30000,
+    "price": null,
     "url": "https://www.amazon.com/dp/B0DCKCK326"
    },
    {
     "asin": "B06Y2GZWCJ",
     "title": "Hamilton Beach 3 Cup Electric Vegetable Chopper & Mini Food Processor",
     "units": 20000,
-    "price": 24.95,
+    "price": null,
     "url": "https://www.amazon.com/dp/B06Y2GZWCJ"
    }
   ],
   "status": "LIVE",
-  "_measured_ts": 1797860388.2094288,
-  "_measured_at": "2026-12-21 13:39 UTC"
+  "_measured_ts": 1797997577.16801,
+  "_measured_at": "2026-12-23 03:46 UTC"
  },
  "shopping|automatic laser cat toy": {
   "keyword": "automatic laser cat toy",
@@ -1315,8 +1323,8 @@
    "electric scalp massager brush"
   ],
   "status": "LIVE",
-  "_measured_ts": 1797821469.7419984,
-  "_measured_at": "2026-12-21 02:51 UTC"
+  "_measured_ts": 1797997591.1474884,
+  "_measured_at": "2026-12-23 03:46 UTC"
  },
  "shopping|electric spin scrubber": {
   "keyword": "electric spin scrubber",
@@ -1365,8 +1373,8 @@
    "foot massager machine near me"
   ],
   "status": "LIVE",
-  "_measured_ts": 1797860418.6649663,
-  "_measured_at": "2026-12-21 13:40 UTC"
+  "_measured_ts": 1797997624.871371,
+  "_measured_at": "2026-12-23 03:47 UTC"
  },
  "shopping|galaxy projector": {
   "keyword": "galaxy projector",
@@ -1426,8 +1434,8 @@
    "kids' lcd writing & drawing tablet"
   ],
   "status": "LIVE",
-  "_measured_ts": 1797860398.752501,
-  "_measured_at": "2026-12-21 13:39 UTC"
+  "_measured_ts": 1797997606.017684,
+  "_measured_at": "2026-12-23 03:46 UTC"
  },
  "shopping|lumbar traction belt": {
   "keyword": "lumbar traction belt",
@@ -1512,8 +1520,8 @@
    "neck stretcher red light therapy cervical traction"
   ],
   "status": "LIVE",
-  "_measured_ts": 1797860406.7449903,
-  "_measured_at": "2026-12-21 13:40 UTC"
+  "_measured_ts": 1797997617.2255936,
+  "_measured_at": "2026-12-23 03:46 UTC"
  },
  "shopping|oil sprayer for cooking": {
   "keyword": "oil sprayer for cooking",
@@ -1636,8 +1644,8 @@
    "perytong wireless bluetooth sleep headphones headband"
   ],
   "status": "LIVE",
-  "_measured_ts": 1797821476.0035942,
-  "_measured_at": "2026-12-21 02:51 UTC"
+  "_measured_ts": 1797997598.471407,
+  "_measured_at": "2026-12-23 03:46 UTC"
  },
  "shopping|solar garden lights": {
   "keyword": "solar garden lights",
@@ -2159,56 +2167,56 @@
  },
  "youtube|electric scalp massager": {
   "keyword": "electric scalp massager",
-  "shorts_found": 33,
-  "median_views_top10": 5881260,
-  "max_views": 78689703,
-  "over_100k": 19,
-  "over_1m": 12,
-  "recent_90d": 13,
-  "recent_over_10k": 8,
-  "likes_per_100_views": 0.57,
+  "shorts_found": 34,
+  "median_views_top10": 4837104,
+  "max_views": 79100814,
+  "over_100k": 20,
+  "over_1m": 13,
+  "recent_90d": 15,
+  "recent_over_10k": 13,
+  "likes_per_100_views": 0.61,
   "top": [
    {
     "title": "Best Gift for Dad♥️",
-    "views": 78689703,
+    "views": 79100814,
     "url": "https://www.youtube.com/shorts/F5iKlb7BbZc",
-    "age_days": 146,
-    "likes": 485657
-   },
-   {
-    "title": "📦Order yours from the link in our Bio #shorts",
-    "views": 52114972,
-    "url": "https://www.youtube.com/shorts/sgTH-M5sgpI",
-    "age_days": 194,
-    "likes": 242112
+    "age_days": 148,
+    "likes": 487918
    },
    {
     "title": "This Hair Massager Is Surprisingly Satisfying 😍✨ #Shorts",
-    "views": 29083625,
+    "views": 29125788,
     "url": "https://www.youtube.com/shorts/itEvK4cKG9s",
-    "age_days": 112,
-    "likes": 69154
+    "age_days": 114,
+    "likes": 69254
    },
    {
     "title": "😍 Hair Growth Secret Gadget! 2-in-1 Scalp Massager & Hair Oil Applicator #meeshofinds #shortsfeed",
-    "views": 26940797,
+    "views": 26974298,
     "url": "https://www.youtube.com/shorts/Jt50j_4ux8A",
-    "age_days": 183,
-    "likes": 160559
+    "age_days": 185,
+    "likes": 160658
    },
    {
     "title": "Hair Scalp massager.                             #diyprojects #science #experiment #diy #electronic",
-    "views": 6356097,
+    "views": 6357004,
     "url": "https://www.youtube.com/shorts/mKSWVebA_xc",
-    "age_days": 690,
-    "likes": 147005
+    "age_days": 692,
+    "likes": 147009
+   },
+   {
+    "title": "Head Massager 🧠✨ This Scalp Massage Is So Satisfying! #shorts",
+    "views": 5411869,
+    "url": "https://www.youtube.com/shorts/E1u2JtxYfUA",
+    "age_days": 79,
+    "likes": 13599
    }
   ],
   "status": "LIVE",
   "via": "pagina+api",
   "comparable": true,
-  "_measured_ts": 1797821469.2276242,
-  "_measured_at": "2026-12-21 02:51 UTC"
+  "_measured_ts": 1797997581.8612945,
+  "_measured_at": "2026-12-23 03:46 UTC"
  },
  "youtube|electric spin scrubber": {
   "keyword": "electric spin scrubber",
@@ -2317,56 +2325,56 @@
  },
  "youtube|foot massager machine": {
   "keyword": "foot massager machine",
-  "shorts_found": 37,
-  "median_views_top10": 5534315,
-  "max_views": 145061140,
-  "over_100k": 14,
-  "over_1m": 8,
-  "recent_90d": 11,
-  "recent_over_10k": 1,
-  "likes_per_100_views": 0.51,
+  "shorts_found": 32,
+  "median_views_top10": 3400881,
+  "max_views": 145515652,
+  "over_100k": 18,
+  "over_1m": 10,
+  "recent_90d": 10,
+  "recent_over_10k": 5,
+  "likes_per_100_views": 0.49,
   "top": [
    {
     "title": "Larger Shower Foot Scrubber Mat Non-Slip Suction Cup Exfoliating Massage Cleaner! 🦶🛀",
-    "views": 145061140,
+    "views": 145515652,
     "url": "https://www.youtube.com/shorts/MZmDSftP_SM",
-    "age_days": 97,
-    "likes": 511679
-   },
-   {
-    "title": "Foot Massage Cushion #satisfying #shot",
-    "views": 131335269,
-    "url": "https://www.youtube.com/shorts/vcEh30GmBEk",
-    "age_days": 1101,
-    "likes": 890522
-   },
-   {
-    "title": "I Tried This Viral Foot Massage Mat… WTF Was That?",
-    "views": 75798830,
-    "url": "https://www.youtube.com/shorts/ClGTbPOyZgA",
-    "age_days": 367,
-    "likes": 457518
+    "age_days": 98,
+    "likes": 512975
    },
    {
     "title": "This Hair Massager Is Surprisingly Satisfying 😍✨ #Shorts",
-    "views": 29093946,
+    "views": 29125788,
     "url": "https://www.youtube.com/shorts/itEvK4cKG9s",
-    "age_days": 112,
-    "likes": 69172
+    "age_days": 114,
+    "likes": 69254
+   },
+   {
+    "title": "No Parlour, No Problem – Bring the Foot Spa Home! 🫧⋆｡",
+    "views": 24722487,
+    "url": "https://www.youtube.com/shorts/fNexsE9qYGI",
+    "age_days": 613,
+    "likes": 340613
    },
    {
     "title": "🫪Snake inside leg massager🤔 #shorts #meeshofinds #amazonfinds #homefinds",
-    "views": 9042941,
+    "views": 9203687,
     "url": "https://www.youtube.com/shorts/ZvoIBEQOXRM",
-    "age_days": 58,
-    "likes": 50209
+    "age_days": 59,
+    "likes": 51045
+   },
+   {
+    "title": "No Parlour, No Problem – Bring the Foot Spa Home! 🫧⋆｡",
+    "views": 3426535,
+    "url": "https://www.youtube.com/shorts/eDp6_l9Dgrw",
+    "age_days": 549,
+    "likes": 44757
    }
   ],
   "status": "LIVE",
   "via": "pagina+api",
   "comparable": true,
-  "_measured_ts": 1797860410.5688071,
-  "_measured_at": "2026-12-21 13:40 UTC"
+  "_measured_ts": 1797997621.7225072,
+  "_measured_at": "2026-12-23 03:47 UTC"
  },
  "youtube|galaxy projector": {
   "keyword": "galaxy projector",
@@ -2527,56 +2535,56 @@
  },
  "youtube|lcd writing tablet kids": {
   "keyword": "lcd writing tablet kids",
-  "shorts_found": 10,
-  "median_views_top10": 118893,
-  "max_views": 1547802,
+  "shorts_found": 8,
+  "median_views_top10": 167542,
+  "max_views": 1553387,
   "over_100k": 6,
   "over_1m": 1,
-  "recent_90d": 3,
+  "recent_90d": 1,
   "recent_over_10k": 1,
   "likes_per_100_views": 0.71,
   "top": [
    {
     "title": "LCD Panel Writing 🖍️Tablet Unboxing Testing 🔥",
-    "views": 1547802,
+    "views": 1553387,
     "url": "https://www.youtube.com/shorts/P2AG63NeqAA",
-    "age_days": 510,
-    "likes": 5945
+    "age_days": 511,
+    "likes": 5960
    },
    {
     "title": "Amazing LCD Writing Tablet📳🤩✨ #funny #sprunki",
-    "views": 768072,
+    "views": 768489,
     "url": "https://www.youtube.com/shorts/ozY7DJzogYQ",
-    "age_days": 482,
-    "likes": 11153
+    "age_days": 484,
+    "likes": 11156
    },
    {
     "title": "Unboxing LCD Writing Tablet 🤪",
-    "views": 383535,
+    "views": 384530,
     "url": "https://www.youtube.com/shorts/lHyJrk6kgF8",
-    "age_days": 494,
-    "likes": 1709
+    "age_days": 496,
+    "likes": 1711
    },
    {
     "title": "portronics ruffpad 15 | ruffpad 16 lite",
-    "views": 200617,
+    "views": 202468,
     "url": "https://www.youtube.com/shorts/knLpXMUWVXc",
-    "age_days": 525,
-    "likes": 745
+    "age_days": 526,
+    "likes": 750
    },
    {
     "title": "Kids LCD Writing Tablet 🐷 | Yellow Pig Drawing Pad with Stylus Pen",
-    "views": 128398,
+    "views": 132617,
     "url": "https://www.youtube.com/shorts/X8BbipwaMs4",
-    "age_days": 53,
-    "likes": 460
+    "age_days": 55,
+    "likes": 474
    }
   ],
   "status": "LIVE",
   "via": "pagina+api",
   "comparable": true,
-  "_measured_ts": 1797860392.1084425,
-  "_measured_at": "2026-12-21 13:39 UTC"
+  "_measured_ts": 1797997602.012214,
+  "_measured_at": "2026-12-23 03:46 UTC"
  },
  "youtube|lumbar traction belt": {
   "keyword": "lumbar traction belt",
@@ -2845,56 +2853,56 @@
  },
  "youtube|neck stretcher cervical traction": {
   "keyword": "neck stretcher cervical traction",
-  "shorts_found": 29,
-  "median_views_top10": 208172,
-  "max_views": 5958283,
-  "over_100k": 9,
-  "over_1m": 1,
-  "recent_90d": 11,
+  "shorts_found": 27,
+  "median_views_top10": 164351,
+  "max_views": 11671694,
+  "over_100k": 8,
+  "over_1m": 2,
+  "recent_90d": 15,
   "recent_over_10k": 4,
-  "likes_per_100_views": 0.37,
+  "likes_per_100_views": 1.38,
   "top": [
    {
-    "title": "Cervical Traction in Action – Easing Neck Pressure One Click at a Time 🪑💆",
-    "views": 5958283,
-    "url": "https://www.youtube.com/shorts/5PARbwZXGOI",
-    "age_days": 167,
-    "likes": 6759
+    "title": "Stop living with neck stiffness: Try this decompression move #chiropractic #relief #shorts",
+    "views": 11671694,
+    "url": "https://www.youtube.com/shorts/bhLS0E7wY7w",
+    "age_days": 1181,
+    "likes": 239020
    },
    {
-    "title": "Ever Seen This Neck-Stretching Machine?",
-    "views": 562533,
-    "url": "https://www.youtube.com/shorts/2hrRnffV2c4",
-    "age_days": 577,
-    "likes": 4539
+    "title": "Cervical Traction in Action – Easing Neck Pressure One Click at a Time 🪑💆",
+    "views": 5959178,
+    "url": "https://www.youtube.com/shorts/5PARbwZXGOI",
+    "age_days": 168,
+    "likes": 6763
    },
    {
     "title": "Most Satisfying Neck Stretch 😱 #shorts",
-    "views": 418601,
+    "views": 418665,
     "url": "https://www.youtube.com/shorts/NZ9iampU0Fs",
-    "age_days": 1734,
-    "likes": 8438
+    "age_days": 1736,
+    "likes": 8440
    },
    {
-    "title": "Door-Mounted Cervical Traction Device – Relieve Neck Pain at Home!",
-    "views": 377036,
-    "url": "https://www.youtube.com/shorts/H6J7iTuBjjA",
-    "age_days": 642,
-    "likes": 2172
+    "title": "Would You Try Neck Traction? | Spinal Therapy  #shorts #neckpain #chiropractic #tractiontherapy",
+    "views": 182619,
+    "url": "https://www.youtube.com/shorts/WrwRGREJfMo",
+    "age_days": 42,
+    "likes": 1631
    },
    {
-    "title": "Wait for the Last One… Neck Traction Reactions 😮 #shorts",
-    "views": 234407,
-    "url": "https://www.youtube.com/shorts/gApgi2MvgbQ",
-    "age_days": 14,
-    "likes": 3166
+    "title": "Cervical Traction Therapy: Inside the Clinic  #shorts #neckpain #chiropractic #tractiontherapy #dr",
+    "views": 168548,
+    "url": "https://www.youtube.com/shorts/XkTkkBDbBbE",
+    "age_days": 41,
+    "likes": 1524
    }
   ],
   "status": "LIVE",
   "via": "pagina+api",
   "comparable": true,
-  "_measured_ts": 1797860403.0624087,
-  "_measured_at": "2026-12-21 13:40 UTC"
+  "_measured_ts": 1797997609.443987,
+  "_measured_at": "2026-12-23 03:46 UTC"
  },
  "youtube|oil sprayer for cooking": {
   "keyword": "oil sprayer for cooking",
@@ -3267,56 +3275,56 @@
  },
  "youtube|sleep headphones headband": {
   "keyword": "sleep headphones headband",
-  "shorts_found": 31,
-  "median_views_top10": 25232,
-  "max_views": 3530551,
-  "over_100k": 3,
-  "over_1m": 1,
-  "recent_90d": 18,
-  "recent_over_10k": 0,
-  "likes_per_100_views": 1.39,
+  "shorts_found": 32,
+  "median_views_top10": 35684,
+  "max_views": 823121,
+  "over_100k": 2,
+  "over_1m": 0,
+  "recent_90d": 19,
+  "recent_over_10k": 2,
+  "likes_per_100_views": 5.5,
   "top": [
    {
-    "title": "SnoozeBand Original Sleep Headphones Review",
-    "views": 3530551,
-    "url": "https://www.youtube.com/shorts/zHcKVSwAZIA",
-    "age_days": 1531,
-    "likes": 1573
-   },
-   {
     "title": "Angry Pinchu ft. Sleep Mask With Headphone #shorts #gadgets",
-    "views": 822670,
+    "views": 823121,
     "url": "https://www.youtube.com/shorts/6HWPiojd3D0",
-    "age_days": 1043,
-    "likes": 60683
+    "age_days": 1045,
+    "likes": 60685
    },
    {
     "title": "MUSICOZY Sleep Headphones Review: The Ultimate Sleep Aid for Insomnia Relief #shorts #shortvideo",
-    "views": 101826,
+    "views": 102227,
     "url": "https://www.youtube.com/shorts/Q0uAcTAPQO8",
-    "age_days": 1008,
-    "likes": 793
+    "age_days": 1010,
+    "likes": 797
    },
    {
     "title": "Sleep & Train Like a Pro 🔥 2025 Bluetooth Headband Earphones Unboxed #techgadgets",
-    "views": 90063,
+    "views": 90643,
     "url": "https://www.youtube.com/shorts/qiOqRUph9oY",
-    "age_days": 579,
-    "likes": 478
+    "age_days": 581,
+    "likes": 486
    },
    {
     "title": "Headband Bluetooth Sleeping Headphones 🌐 #bluetooth #sleepmusic #shorts #headband #headphones",
-    "views": 48578,
+    "views": 48910,
     "url": "https://www.youtube.com/shorts/0OIeDrSR0oQ",
-    "age_days": 613,
-    "likes": 242
+    "age_days": 615,
+    "likes": 244
+   },
+   {
+    "title": "Why People Are Putting Vacuum Headphones On 😳",
+    "views": 42553,
+    "url": "https://www.youtube.com/shorts/WHX1Czvu8nc",
+    "age_days": 1,
+    "likes": 582
    }
   ],
   "status": "LIVE",
   "via": "pagina+api",
   "comparable": true,
-  "_measured_ts": 1797821473.7157938,
-  "_measured_at": "2026-12-21 02:51 UTC"
+  "_measured_ts": 1797997595.15982,
+  "_measured_at": "2026-12-23 03:46 UTC"
  },
  "youtube|solar garden lights": {
   "keyword": "solar garden lights",
