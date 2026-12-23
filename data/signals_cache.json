@@ -421,12 +421,12 @@
  },
  "amazon|heated eye massager": {
   "keyword": "heated eye massager",
-  "listings": 56,
-  "matched": 48,
+  "listings": 48,
+  "matched": 44,
   "low_sample": false,
-  "units_month_top10": 87000,
-  "sellers_1k": 20,
-  "median_price": 58.45,
+  "units_month_top10": 98000,
+  "sellers_1k": 22,
+  "median_price": 59.95,
   "top": [
    {
     "asin": "B07SM61FCT",
@@ -438,7 +438,7 @@
    {
     "asin": "B0C7KCQFBY",
     "title": "RENPHO Eyeris 3 Eye Massager with Heat and Cooling, Massaging Eye Mask",
-    "units": 10000,
+    "units": 20000,
     "price": 59.99,
     "url": "https://www.amazon.com/dp/B0C7KCQFBY"
    },
@@ -446,13 +446,13 @@
     "asin": "B0DD1K3HD6",
     "title": "Therabody SmartGoggles 2nd Gen | Heated Eye & Temple Massager",
     "units": 6000,
-    "price": 179.99,
+    "price": 159.99,
     "url": "https://www.amazon.com/dp/B0DD1K3HD6"
    }
   ],
   "status": "LIVE",
-  "_measured_ts": 1797860427.0649908,
-  "_measured_at": "2026-12-21 13:40 UTC"
+  "_measured_ts": 1798030050.6610303,
+  "_measured_at": "2026-12-23 12:47 UTC"
  },
  "amazon|ice roller face": {
   "keyword": "ice roller face",
@@ -1228,8 +1228,8 @@
    "car seat gap filler mercedes"
   ],
   "status": "LIVE",
-  "_measured_ts": 1797897175.1957464,
-  "_measured_at": "2026-12-21 23:52 UTC"
+  "_measured_ts": 1798030064.1120167,
+  "_measured_at": "2026-12-23 12:47 UTC"
  },
  "shopping|cat water fountain": {
   "keyword": "cat water fountain",
@@ -1262,8 +1262,8 @@
    "cordless car vacuum pet hair"
   ],
   "status": "LIVE",
-  "_measured_ts": 1797897181.63575,
-  "_measured_at": "2026-12-21 23:53 UTC"
+  "_measured_ts": 1798030073.7579207,
+  "_measured_at": "2026-12-23 12:47 UTC"
  },
  "shopping|dog lick mat": {
   "keyword": "dog lick mat",
@@ -1401,8 +1401,8 @@
    "heated massage eye mask"
   ],
   "status": "LIVE",
-  "_measured_ts": 1797860427.5934353,
-  "_measured_at": "2026-12-21 13:40 UTC"
+  "_measured_ts": 1798030051.2334151,
+  "_measured_at": "2026-12-23 12:47 UTC"
  },
  "shopping|ice roller face": {
   "keyword": "ice roller face",
@@ -1457,8 +1457,8 @@
    "coolpow magnetic phone car mount"
   ],
   "status": "LIVE",
-  "_measured_ts": 1797897185.630022,
-  "_measured_at": "2026-12-21 23:53 UTC"
+  "_measured_ts": 1798030082.0472364,
+  "_measured_at": "2026-12-23 12:48 UTC"
  },
  "shopping|magnetic power bank": {
   "keyword": "magnetic power bank",
@@ -1508,8 +1508,8 @@
    "mini massage gun price"
   ],
   "status": "LIVE",
-  "_measured_ts": 1797860436.8552964,
-  "_measured_at": "2026-12-21 13:40 UTC"
+  "_measured_ts": 1798030056.9421928,
+  "_measured_at": "2026-12-23 12:47 UTC"
  },
  "shopping|neck stretcher cervical traction": {
   "keyword": "neck stretcher cervical traction",
@@ -1597,8 +1597,8 @@
    "brightest rechargeable camping lantern"
   ],
   "status": "LIVE",
-  "_measured_ts": 1797897190.1709166,
-  "_measured_at": "2026-12-21 23:53 UTC"
+  "_measured_ts": 1798030087.2101896,
+  "_measured_at": "2026-12-23 12:48 UTC"
  },
  "shopping|red light therapy wand": {
   "keyword": "red light therapy wand",
@@ -1850,56 +1850,56 @@
  },
  "youtube|car seat gap filler": {
   "keyword": "car seat gap filler",
-  "shorts_found": 31,
-  "median_views_top10": 31623,
-  "max_views": 3022120,
-  "over_100k": 2,
-  "over_1m": 2,
-  "recent_90d": 19,
+  "shorts_found": 36,
+  "median_views_top10": 3348,
+  "max_views": 1273225,
+  "over_100k": 1,
+  "over_1m": 1,
+  "recent_90d": 20,
   "recent_over_10k": 2,
-  "likes_per_100_views": 0.22,
+  "likes_per_100_views": 0.35,
   "top": [
    {
-    "title": "Seat Gap Filler: Stop Losing Things Between Your Seats in 2024! #shorts",
-    "views": 3022120,
-    "url": "https://www.youtube.com/shorts/zYs0I63sw1w",
-    "age_days": 752,
-    "likes": 588
-   },
-   {
     "title": "Things keep falling into car seat gap？#CarHacks #SeatGapFiller #shorts",
-    "views": 1263937,
+    "views": 1273225,
     "url": "https://www.youtube.com/shorts/yTRkWJaoajw",
-    "age_days": 26,
-    "likes": 4348
+    "age_days": 28,
+    "likes": 4377
    },
    {
     "title": "Car Seat Gap Filler Link in bio Trendly.pk! #shorts #viral",
-    "views": 78356,
+    "views": 78410,
     "url": "https://www.youtube.com/shorts/bcd1gZDuNa0",
-    "age_days": 16,
+    "age_days": 18,
     "likes": 227
    },
    {
-    "title": "How to DIY car seat gap filler #shorts #car #hacks",
-    "views": 75256,
-    "url": "https://www.youtube.com/shorts/AX1wbOPyWgQ",
-    "age_days": 1789,
-    "likes": 4236
+    "title": "Car Seat Gap Filler Strip | Universal Car Seat Side Crevice Storage Filler Pad | Prevents Items",
+    "views": 32907,
+    "url": "https://www.youtube.com/shorts/4KBBLeJoaJ4",
+    "age_days": 135,
+    "likes": 208
    },
    {
-    "title": "Car Seat Gap Filler Strip | Universal Car Seat Side Crevice Storage Filler Pad | Prevents Items",
-    "views": 32857,
-    "url": "https://www.youtube.com/shorts/4KBBLeJoaJ4",
-    "age_days": 133,
-    "likes": 208
+    "title": "Car seat gap filler built for any car #viral #gadgets #car #shorts",
+    "views": 4304,
+    "url": "https://www.youtube.com/shorts/hAo3wz45zog",
+    "age_days": 1158,
+    "likes": 43
+   },
+   {
+    "title": "Car Seat Gap Filler Strips — Your Phone Never Reaches the Floor Again",
+    "views": 3442,
+    "url": "https://www.youtube.com/shorts/5MkXrehhA2g",
+    "age_days": 0,
+    "likes": 5
    }
   ],
   "status": "LIVE",
   "via": "pagina+api",
   "comparable": true,
-  "_measured_ts": 1797897168.9268534,
-  "_measured_at": "2026-12-21 23:52 UTC"
+  "_measured_ts": 1798030061.1180615,
+  "_measured_at": "2026-12-23 12:47 UTC"
  },
  "youtube|cat water fountain": {
   "keyword": "cat water fountain",
@@ -1956,56 +1956,56 @@
  },
  "youtube|cordless car vacuum": {
   "keyword": "cordless car vacuum",
-  "shorts_found": 40,
-  "median_views_top10": 1506777,
-  "max_views": 13106229,
+  "shorts_found": 35,
+  "median_views_top10": 1496335,
+  "max_views": 13107907,
   "over_100k": 11,
-  "over_1m": 6,
-  "recent_90d": 27,
+  "over_1m": 5,
+  "recent_90d": 22,
   "recent_over_10k": 5,
-  "likes_per_100_views": 0.42,
+  "likes_per_100_views": 0.86,
   "top": [
    {
     "title": "Mini Car Vacuum, Clean Fine Car Dust In One Click #creative #viral #shorts #amazing",
-    "views": 13106229,
+    "views": 13107907,
     "url": "https://www.youtube.com/shorts/IJ6-PMq_sRk",
-    "age_days": 123,
-    "likes": 52198
+    "age_days": 125,
+    "likes": 52200
+   },
+   {
+    "title": "Product Link in Bio ( # 2333 ) ▶️  Hyper Clean Wireless Portable Vacuum Cleaner",
+    "views": 7975442,
+    "url": "https://www.youtube.com/shorts/YMCH2IdMJ0g",
+    "age_days": 502,
+    "likes": 25183
+   },
+   {
+    "title": "I tested Cheap Vs Expensive Vacuum! #car #viral #shorts",
+    "views": 3605392,
+    "url": "https://www.youtube.com/shorts/e0KQ31K5S-A",
+    "age_days": 1393,
+    "likes": 171882
    },
    {
     "title": "Portable TEXUM TVC Vacuum Cleaner Unboxing🔥",
-    "views": 2867387,
+    "views": 2873362,
     "url": "https://www.youtube.com/shorts/Z-OTg4-VbEM",
-    "age_days": 454,
-    "likes": 10453
-   },
-   {
-    "title": "Rechargeable Turbo Blower VS 2in1 Vacuum Cleaner Machine Unboxing",
-    "views": 2351071,
-    "url": "https://www.youtube.com/shorts/NRGieFg9kS8",
-    "age_days": 323,
-    "likes": 9252
+    "age_days": 456,
+    "likes": 10465
    },
    {
     "title": "Product Link in Bio ( # 2333 ) ✅ Cordless High Power Handheld Vacuum Cleaner",
-    "views": 2021843,
+    "views": 2074553,
     "url": "https://www.youtube.com/shorts/x8pLzIw3_9g",
-    "age_days": 38,
-    "likes": 8765
-   },
-   {
-    "title": "Portable Wireless Car Vacuum Cleaner: Powerful Suction & Dual-Purpose",
-    "views": 1743449,
-    "url": "https://www.youtube.com/shorts/0thQ7EHn7zQ",
-    "age_days": 832,
-    "likes": 6146
+    "age_days": 40,
+    "likes": 9046
    }
   ],
   "status": "LIVE",
   "via": "pagina+api",
   "comparable": true,
-  "_measured_ts": 1797897178.9120088,
-  "_measured_at": "2026-12-21 23:52 UTC"
+  "_measured_ts": 1798030068.5111387,
+  "_measured_at": "2026-12-23 12:47 UTC"
  },
  "youtube|dog lick mat": {
   "keyword": "dog lick mat",
@@ -2431,56 +2431,56 @@
  },
  "youtube|heated eye massager": {
   "keyword": "heated eye massager",
-  "shorts_found": 31,
-  "median_views_top10": 5107,
-  "max_views": 206166,
-  "over_100k": 1,
+  "shorts_found": 34,
+  "median_views_top10": 7706,
+  "max_views": 46699,
+  "over_100k": 0,
   "over_1m": 0,
-  "recent_90d": 22,
-  "recent_over_10k": 0,
-  "likes_per_100_views": 0.61,
+  "recent_90d": 17,
+  "recent_over_10k": 1,
+  "likes_per_100_views": 1.0,
   "top": [
    {
-    "title": "The Best Eye Massager Ever 😍",
-    "views": 206166,
-    "url": "https://www.youtube.com/shorts/thdjBqLyFNc",
-    "age_days": 1280,
-    "likes": 685
+    "title": "This Eye Massager does wonders for your self-care routine!",
+    "views": 46699,
+    "url": "https://www.youtube.com/shorts/oz0hXuyg1dc",
+    "age_days": 742,
+    "likes": 193
    },
    {
     "title": "BAGS BE GONE WITH THE STYLPRO HEATED EYE MASSAGER🤍 #shorts",
-    "views": 30499,
+    "views": 30582,
     "url": "https://www.youtube.com/shorts/glNxtxq6TJE",
-    "age_days": 915,
+    "age_days": 917,
     "likes": 145
    },
    {
     "title": "Testing out the VIRAL EYE MASSAGE technique 👀 #shorts",
-    "views": 25871,
+    "views": 25902,
     "url": "https://www.youtube.com/shorts/otht78Ss-cQ",
-    "age_days": 841,
+    "age_days": 842,
     "likes": 491
    },
    {
-    "title": "This Eye Massager is the ultimate spa tool #shorts",
-    "views": 21437,
-    "url": "https://www.youtube.com/shorts/YltMGZhBV-4",
-    "age_days": 1339,
-    "likes": 211
+    "title": "A Heated Eye Massager With Music | Headache and Migraine Relief Massager | Product Finds",
+    "views": 10674,
+    "url": "https://www.youtube.com/shorts/h0ugeAatz3s",
+    "age_days": 60,
+    "likes": 82
    },
    {
-    "title": "LENA Heating/Cooling/Vibration Eye Massager | Remove Puffiness and Wrinkles! #shorts",
-    "views": 6095,
-    "url": "https://www.youtube.com/shorts/Qu_xfr15ctM",
-    "age_days": 1482,
-    "likes": 102
+    "title": "RENPHO Eyeris Masc vs Eyeris 3 - Two Best Eye Massagers  #migrainerelief",
+    "views": 8953,
+    "url": "https://www.youtube.com/shorts/VyKF7hWbwlw",
+    "age_days": 122,
+    "likes": 30
    }
   ],
   "status": "LIVE",
   "via": "pagina+api",
   "comparable": true,
-  "_measured_ts": 1797860422.1145551,
-  "_measured_at": "2026-12-21 13:40 UTC"
+  "_measured_ts": 1798030047.3848188,
+  "_measured_at": "2026-12-23 12:47 UTC"
  },
  "youtube|ice roller face": {
   "keyword": "ice roller face",
@@ -2641,56 +2641,56 @@
  },
  "youtube|magnetic phone car mount": {
   "keyword": "magnetic phone car mount",
-  "shorts_found": 42,
-  "median_views_top10": 390703,
-  "max_views": 7315594,
-  "over_100k": 12,
+  "shorts_found": 34,
+  "median_views_top10": 542851,
+  "max_views": 7317167,
+  "over_100k": 10,
   "over_1m": 3,
-  "recent_90d": 18,
-  "recent_over_10k": 0,
-  "likes_per_100_views": 0.47,
+  "recent_90d": 17,
+  "recent_over_10k": 2,
+  "likes_per_100_views": 0.62,
   "top": [
    {
     "title": "Magnetic phone car mount magnet cell phone holder for dashboard| By Amazon ProBox",
-    "views": 7315594,
+    "views": 7317167,
     "url": "https://www.youtube.com/shorts/02-PNHwELa4",
-    "age_days": 1282,
+    "age_days": 1283,
     "likes": 35998
    },
    {
+    "title": "iPhone Duo Weak Magnet Magsafe",
+    "views": 1755807,
+    "url": "https://www.youtube.com/shorts/9Y8PHkLq2mM",
+    "age_days": 36,
+    "likes": 17679
+   },
+   {
     "title": "Portronics Hold X Magnetic Vacuum Suction Mobile Holder",
-    "views": 1300795,
+    "views": 1309111,
     "url": "https://www.youtube.com/shorts/_xdih3hEhj4",
-    "age_days": 436,
-    "likes": 4840
+    "age_days": 438,
+    "likes": 4862
    },
    {
-    "title": "Vacuum Magnetic Phone Holder, 360° 📱 #shorts #youtubeshorts #fyp",
-    "views": 1014992,
-    "url": "https://www.youtube.com/shorts/Qv7yQ8GBP-Y",
-    "age_days": 486,
-    "likes": 4109
+    "title": "Car Magsafe Mobile Holder",
+    "views": 910201,
+    "url": "https://www.youtube.com/shorts/SfXPLrJZow0",
+    "age_days": 674,
+    "likes": 10601
    },
    {
-    "title": "How to Mount a Phone in Car | Magnetic Phone Holder #magnet #phoneholdercar",
-    "views": 521034,
-    "url": "https://www.youtube.com/shorts/sMwd-SMZ9ME",
-    "age_days": 1030,
-    "likes": 2370
-   },
-   {
-    "title": "Hold a Phone With Super Magnetic Vacuum Suction Phone Holder #phoneholder #magnetic",
-    "views": 440890,
-    "url": "https://www.youtube.com/shorts/xOlA4Vyxcbk",
-    "age_days": 582,
-    "likes": 2864
+    "title": "📱 Fun Review on Magnetic Phone Holder with Suction for Car and Home #productreview #pakupakiss",
+    "views": 644227,
+    "url": "https://www.youtube.com/shorts/ehnoYhWKa-w",
+    "age_days": 633,
+    "likes": 4832
    }
   ],
   "status": "LIVE",
   "via": "pagina+api",
   "comparable": true,
-  "_measured_ts": 1797897185.1035118,
-  "_measured_at": "2026-12-21 23:53 UTC"
+  "_measured_ts": 1798030077.3381422,
+  "_measured_at": "2026-12-23 12:47 UTC"
  },
  "youtube|magnetic power bank": {
   "keyword": "magnetic power bank",
@@ -2800,56 +2800,56 @@
  },
  "youtube|mini massage gun": {
   "keyword": "mini massage gun",
-  "shorts_found": 31,
-  "median_views_top10": 812920,
-  "max_views": 1709905,
-  "over_100k": 7,
-  "over_1m": 4,
-  "recent_90d": 19,
-  "recent_over_10k": 2,
-  "likes_per_100_views": 0.52,
+  "shorts_found": 39,
+  "median_views_top10": 1861631,
+  "max_views": 4905591,
+  "over_100k": 14,
+  "over_1m": 9,
+  "recent_90d": 17,
+  "recent_over_10k": 0,
+  "likes_per_100_views": 0.99,
   "top": [
    {
-    "title": "What you need to know about massage guns! #shorts",
-    "views": 1709905,
-    "url": "https://www.youtube.com/shorts/4DqNTpV2lcc",
-    "age_days": 1522,
-    "likes": 18293
+    "title": "UltraGun - A Powerful Massage Gun | UltraCare PRO",
+    "views": 4905591,
+    "url": "https://www.youtube.com/shorts/-iTaF26yQ_Q",
+    "age_days": 1152,
+    "likes": 28586
    },
    {
-    "title": "Using a Mini Massage Gun for Foot and Ankle Rehab",
-    "views": 1696060,
-    "url": "https://www.youtube.com/shorts/WLWkx2V__kU",
-    "age_days": 1439,
-    "likes": 5414
+    "title": "How To Use Massage Gun for Rounded Shoulders Posture Shoulder Pain Hypervolt Theragun",
+    "views": 4166797,
+    "url": "https://www.youtube.com/shorts/P9H4BVpnqjI",
+    "age_days": 1620,
+    "likes": 51282
    },
    {
-    "title": "DO NOT Use A Massage Gun on Your Neck! #massagegun #shorts",
-    "views": 1355311,
-    "url": "https://www.youtube.com/shorts/LZFlZ_bKfgI",
-    "age_days": 930,
-    "likes": 3057
+    "title": "cheapest massage gun, full body massage gun, face massage machine, best massager #massager",
+    "views": 4022766,
+    "url": "https://www.youtube.com/shorts/9mBTlNNy6KU",
+    "age_days": 708,
+    "likes": 14015
    },
    {
-    "title": "⭐ Product Link in Comments ⭐Mini Electric Body Neck Relief Massager",
-    "views": 1048867,
-    "url": "https://www.youtube.com/shorts/7g1YOuh2aW4",
-    "age_days": 1343,
-    "likes": 6002
+    "title": "The Vibration of this will blow your mind 🤯Massage gun | Honest product reviews episode 13 #shorts",
+    "views": 3584942,
+    "url": "https://www.youtube.com/shorts/8sXb_onx338",
+    "age_days": 588,
+    "likes": 105232
    },
    {
-    "title": "Mini Massage Gun | Say Goodbye to Back Pain: How a Massage Gun Can Help",
-    "views": 995234,
-    "url": "https://www.youtube.com/shorts/1lxcxe8DzyM",
-    "age_days": 500,
-    "likes": 3347
+    "title": "Heated Head Massage Gun by Best Chiropractor in Beverly Hills for Neck Pain Headaches",
+    "views": 2011895,
+    "url": "https://www.youtube.com/shorts/XVOGyyrYirs",
+    "age_days": 1112,
+    "likes": 17679
    }
   ],
   "status": "LIVE",
   "via": "pagina+api",
   "comparable": true,
-  "_measured_ts": 1797860430.8092606,
-  "_measured_at": "2026-12-21 13:40 UTC"
+  "_measured_ts": 1798030054.6275685,
+  "_measured_at": "2026-12-23 12:47 UTC"
  },
  "youtube|neck stretcher cervical traction": {
   "keyword": "neck stretcher cervical traction",
@@ -3117,56 +3117,56 @@
  },
  "youtube|rechargeable camping lantern": {
   "keyword": "rechargeable camping lantern",
-  "shorts_found": 37,
-  "median_views_top10": 70888,
-  "max_views": 1554683,
-  "over_100k": 3,
+  "shorts_found": 38,
+  "median_views_top10": 80851,
+  "max_views": 1583780,
+  "over_100k": 4,
   "over_1m": 2,
-  "recent_90d": 20,
-  "recent_over_10k": 1,
-  "likes_per_100_views": 0.6,
+  "recent_90d": 22,
+  "recent_over_10k": 2,
+  "likes_per_100_views": 0.61,
   "top": [
    {
     "title": "Best Portable Solar LED Camping Light & Waterproof Emergency Hanging Bulb! ☀️💡 #shorts #light",
-    "views": 1554683,
+    "views": 1583780,
     "url": "https://www.youtube.com/shorts/PppOaW4rI8Y",
-    "age_days": 114,
-    "likes": 8516
+    "age_days": 116,
+    "likes": 8658
    },
    {
     "title": "Rechargeable Portable Lantern | Long Battery + Dimming #PortableLantern #UsefulGadgets #shorts",
-    "views": 1053172,
+    "views": 1085937,
     "url": "https://www.youtube.com/shorts/B1yWBsFIIm0",
-    "age_days": 32,
-    "likes": 4049
+    "age_days": 33,
+    "likes": 4227
    },
    {
-    "title": "Yardwe Led Camping Lantern Solar Panel Hand-Powered Tent 🌐 #solarlight #lamp #campinglife #shorts",
-    "views": 377898,
-    "url": "https://www.youtube.com/shorts/cqSZRf1oIdU",
-    "age_days": 580,
-    "likes": 1906
+    "title": "Solar Powered Rechargeable Emergency LED Light Bulb, Portable Waterproof Hanging Camping Lantern",
+    "views": 265040,
+    "url": "https://www.youtube.com/shorts/fM-LVRJ6fz8",
+    "age_days": 559,
+    "likes": 1763
+   },
+   {
+    "title": "Backpacking Fuel BONUS Use : The BRS Outdoor DREAMLIKE LANTERN",
+    "views": 251379,
+    "url": "https://www.youtube.com/shorts/sBtHt7mwy9M",
+    "age_days": 12,
+    "likes": 1794
    },
    {
     "title": "Solar Rechargeable Led Camping Lantern Light | Camping Lantern #shorts",
-    "views": 91014,
+    "views": 91363,
     "url": "https://www.youtube.com/shorts/Al7xj5KgraU",
-    "age_days": 875,
-    "likes": 655
-   },
-   {
-    "title": "Refillable Gas Camping Light | Outdoor Lantern #shorts #lantern #gaslight",
-    "views": 71563,
-    "url": "https://www.youtube.com/shorts/TYYkdOo9w24",
-    "age_days": 1103,
-    "likes": 666
+    "age_days": 877,
+    "likes": 656
    }
   ],
   "status": "LIVE",
   "via": "pagina+api",
   "comparable": true,
-  "_measured_ts": 1797897189.6402953,
-  "_measured_at": "2026-12-21 23:53 UTC"
+  "_measured_ts": 1798030085.0766282,
+  "_measured_at": "2026-12-23 12:48 UTC"
  },
  "youtube|red light therapy wand": {
   "keyword": "red light therapy wand",
