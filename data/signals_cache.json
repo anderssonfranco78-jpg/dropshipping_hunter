@@ -2,11 +2,11 @@
  "amazon|automatic laser cat toy": {
   "keyword": "automatic laser cat toy",
   "listings": 48,
-  "matched": 21,
+  "matched": 22,
   "low_sample": false,
-  "units_month_top10": 45300,
+  "units_month_top10": 44400,
   "sellers_1k": 6,
-  "median_price": 28.99,
+  "median_price": 23.99,
   "top": [
    {
     "asin": "B0C7GMX4FT",
@@ -18,7 +18,7 @@
    {
     "asin": "B0C7GKY7GN",
     "title": "YVE LIFE Interactive Cat Toys Laser for Indoor Cats,Automatic Kitten Toys",
-    "units": 6000,
+    "units": 5000,
     "price": 25.0,
     "url": "https://www.amazon.com/dp/B0C7GKY7GN"
    },
@@ -31,43 +31,43 @@
    }
   ],
   "status": "LIVE",
-  "_measured_ts": 1797799824.038383,
-  "_measured_at": "2026-12-20 20:50 UTC"
+  "_measured_ts": 1798116795.8155842,
+  "_measured_at": "2026-12-24 12:53 UTC"
  },
  "amazon|baby nail trimmer electric": {
   "keyword": "baby nail trimmer electric",
   "listings": 48,
-  "matched": 35,
+  "matched": 36,
   "low_sample": false,
-  "units_month_top10": 36000,
-  "sellers_1k": 11,
-  "median_price": null,
+  "units_month_top10": 37000,
+  "sellers_1k": 12,
+  "median_price": 15.74,
   "top": [
    {
     "asin": "B0CL4G33BX",
     "title": "Momcozy Baby Nail File Electric, Gentle Night Light Baby Nail Trimmer",
     "units": 10000,
-    "price": null,
+    "price": 24.99,
     "url": "https://www.amazon.com/dp/B0CL4G33BX"
    },
    {
     "asin": "B0BV4SXTFZ",
     "title": "Frida Electric Nail Buffer, Safe Baby Nail File & Trimmer Kit, White",
-    "units": 7000,
-    "price": null,
+    "units": 6000,
+    "price": 27.99,
     "url": "https://www.amazon.com/dp/B0BV4SXTFZ"
    },
    {
     "asin": "B07MXNVLMD",
-    "title": "Electric Nail File Drill for Baby No Sharp Claws Hurt, 6 in 1 Safety Cutter Trimmer Clipper for Toes and Fingers (Blue)",
+    "title": "Baby Nail Trimmer Electric,Baby Nail Clippers, 6 in 1 Baby Nail File,Nail File Baby Grooming Kit Manicure Set for Toddler or Adults",
     "units": 4000,
-    "price": null,
+    "price": 8.97,
     "url": "https://www.amazon.com/dp/B07MXNVLMD"
    }
   ],
   "status": "LIVE",
-  "_measured_ts": 1797997562.8184206,
-  "_measured_at": "2026-12-23 03:46 UTC"
+  "_measured_ts": 1798116758.116065,
+  "_measured_at": "2026-12-24 12:52 UTC"
  },
  "amazon|car seat gap filler": {
   "keyword": "car seat gap filler",
@@ -351,38 +351,38 @@
  },
  "amazon|fabric shaver lint remover": {
   "keyword": "fabric shaver lint remover",
-  "listings": 48,
-  "matched": 44,
+  "listings": 56,
+  "matched": 49,
   "low_sample": false,
-  "units_month_top10": 214000,
-  "sellers_1k": 26,
-  "median_price": null,
+  "units_month_top10": 215000,
+  "sellers_1k": 29,
+  "median_price": 19.97,
   "top": [
    {
     "asin": "B01NAQD0KD",
     "title": "BEAUTURAL Fabric Shaver and Lint Remover, Portable Sweater Defuzzer",
     "units": 80000,
-    "price": null,
+    "price": 11.97,
     "url": "https://www.amazon.com/dp/B01NAQD0KD"
    },
    {
     "asin": "B0CJRM936N",
     "title": "Fabric Shaver, Lint Remover Rechargeable, Electric Portable Sweater Defuzzer with 3 Speeds, 6 Leaf Blades, Digital LED Display to Remove Pil",
     "units": 60000,
-    "price": null,
+    "price": 13.99,
     "url": "https://www.amazon.com/dp/B0CJRM936N"
    },
    {
     "asin": "B008I25368",
     "title": "Conair Fabric Shaver and Lint Remover, Battery-Operated Portable Clothes Shaver with 3 Settings, Fuzz Remover for Sweaters, Clothing and Fur",
     "units": 20000,
-    "price": null,
+    "price": 8.59,
     "url": "https://www.amazon.com/dp/B008I25368"
    }
   ],
   "status": "LIVE",
-  "_measured_ts": 1797997566.5502536,
-  "_measured_at": "2026-12-23 03:46 UTC"
+  "_measured_ts": 1798116765.4552586,
+  "_measured_at": "2026-12-24 12:52 UTC"
  },
  "amazon|foot massager machine": {
   "keyword": "foot massager machine",
@@ -418,6 +418,41 @@
   "status": "LIVE",
   "_measured_ts": 1797997624.3242612,
   "_measured_at": "2026-12-23 03:47 UTC"
+ },
+ "amazon|galaxy projector": {
+  "keyword": "galaxy projector",
+  "listings": 48,
+  "matched": 44,
+  "low_sample": false,
+  "units_month_top10": 119000,
+  "sellers_1k": 28,
+  "median_price": 35.49,
+  "top": [
+   {
+    "asin": "B09FL6YR9L",
+    "title": "Star Projector Galaxy Night Light - Astronaut Space Projector, Starry Nebula Ceiling LED Lamp with Timer and Remote, Kids Room Decor Aesthet",
+    "units": 30000,
+    "price": 34.99,
+    "url": "https://www.amazon.com/dp/B09FL6YR9L"
+   },
+   {
+    "asin": "B0CQSJRPXF",
+    "title": "Galaxy Projector,Star Projector with Timer and Remote Control for Adults Bedroom Decoration, Party,Star Night Light",
+    "units": 10000,
+    "price": 20.87,
+    "url": "https://www.amazon.com/dp/B0CQSJRPXF"
+   },
+   {
+    "asin": "B0D6W3K8C9",
+    "title": "Galaxy Projector Night Light, 13-in-1 Star Projector for Bedroom, White",
+    "units": 10000,
+    "price": 33.99,
+    "url": "https://www.amazon.com/dp/B0D6W3K8C9"
+   }
+  ],
+  "status": "LIVE",
+  "_measured_ts": 1798116830.5044365,
+  "_measured_at": "2026-12-24 12:53 UTC"
  },
  "amazon|heated eye massager": {
   "keyword": "heated eye massager",
@@ -526,24 +561,24 @@
  },
  "amazon|lumbar traction belt": {
   "keyword": "lumbar traction belt",
-  "listings": 53,
+  "listings": 48,
   "matched": 10,
   "low_sample": false,
   "units_month_top10": 100,
   "sellers_1k": 0,
-  "median_price": null,
+  "median_price": 38.44,
   "top": [
    {
     "asin": "B08595HN2G",
     "title": "Back Stretcher Belt for Spinal Decompression, Lumbar Traction Harness",
     "units": 100,
-    "price": null,
+    "price": 35.99,
     "url": "https://www.amazon.com/dp/B08595HN2G"
    }
   ],
   "status": "LIVE",
-  "_measured_ts": 1797997556.8307972,
-  "_measured_at": "2026-12-23 03:45 UTC"
+  "_measured_ts": 1798116748.5382698,
+  "_measured_at": "2026-12-24 12:52 UTC"
  },
  "amazon|magnetic phone car mount": {
   "keyword": "magnetic phone car mount",
@@ -583,24 +618,24 @@
  "amazon|magnetic power bank": {
   "keyword": "magnetic power bank",
   "listings": 16,
-  "matched": 13,
+  "matched": 14,
   "low_sample": false,
-  "units_month_top10": 84000,
-  "sellers_1k": 12,
+  "units_month_top10": 89000,
+  "sellers_1k": 14,
   "median_price": 49.99,
   "top": [
    {
     "asin": "B0HMKPPM6V",
     "title": "for Magsafe Portable Charger,5000mAh Slim Magnetic Power Bank for iPhone 18",
     "units": 10000,
-    "price": 35.47,
+    "price": 21.99,
     "url": "https://www.amazon.com/dp/B0HMKPPM6V"
    },
    {
     "asin": "B0DRVSB42V",
-    "title": "podoru for MagSafe Power Bank 10000 mAh, Foldable Magnetic Portable Charger | 22.5W PD Fast Charging, with USB-C Cable LED Display, Wireless",
+    "title": "Miady Magnetic Portable Charger Power Bank for iPhone 5000mAh",
     "units": 10000,
-    "price": 15.99,
+    "price": 13.99,
     "url": "https://www.amazon.com/dp/B0DRVSB42V"
    },
    {
@@ -612,43 +647,43 @@
    }
   ],
   "status": "LIVE",
-  "_measured_ts": 1797799844.7604983,
-  "_measured_at": "2026-12-20 20:50 UTC"
+  "_measured_ts": 1798116814.605293,
+  "_measured_at": "2026-12-24 12:53 UTC"
  },
  "amazon|magnetic window cleaner": {
   "keyword": "magnetic window cleaner",
   "listings": 48,
-  "matched": 30,
+  "matched": 32,
   "low_sample": false,
-  "units_month_top10": 1850,
+  "units_month_top10": 1600,
   "sellers_1k": 0,
-  "median_price": null,
+  "median_price": 29.07,
   "top": [
    {
-    "asin": "B0HMH7VQ4P",
-    "title": "Magnetic Windshield Cleaner,Windshield Cleaner Tool for Car",
-    "units": 500,
-    "price": null,
-    "url": "https://www.amazon.com/dp/B0HMH7VQ4P"
+    "asin": "B0HMHRQJ9J",
+    "title": "Magnetic Windshield Cleaner, Dual Magnetic Car Windshield Cleaner, Extendable Handle with Reusable Microfiber Pads for Hard-to-Reach Auto Gl",
+    "units": 300,
+    "price": 16.99,
+    "url": "https://www.amazon.com/dp/B0HMHRQJ9J"
    },
    {
     "asin": "B0HLVNKP2G",
     "title": "Dual Magnetic Car Windshield Cleaner, Double Sided Window Cleaner for Car Windshields and Side Windows, Auto Glass Cleaning Tool for Interio",
     "units": 300,
-    "price": null,
+    "price": 14.33,
     "url": "https://www.amazon.com/dp/B0HLVNKP2G"
    },
    {
-    "asin": "B0HMHRQJ9J",
-    "title": "Magnetic Windshield Cleaner, Dual Magnetic Car Windshield Cleaner, Extendable Handle with Reusable Microfiber Pads for Hard-to-Reach Auto Gl",
-    "units": 300,
-    "price": null,
-    "url": "https://www.amazon.com/dp/B0HMHRQJ9J"
+    "asin": "B0HP1VY7Z9",
+    "title": "Windshield Cleaner Tool, Magnetic Double-Sided Glass Cleaner",
+    "units": 200,
+    "price": 32.99,
+    "url": "https://www.amazon.com/dp/B0HP1VY7Z9"
    }
   ],
   "status": "LIVE",
-  "_measured_ts": 1797997573.5638409,
-  "_measured_at": "2026-12-23 03:46 UTC"
+  "_measured_ts": 1798116776.5607557,
+  "_measured_at": "2026-12-24 12:52 UTC"
  },
  "amazon|mini massage gun": {
   "keyword": "mini massage gun",
@@ -723,11 +758,11 @@
  "amazon|oil sprayer for cooking": {
   "keyword": "oil sprayer for cooking",
   "listings": 48,
-  "matched": 39,
+  "matched": 42,
   "low_sample": false,
   "units_month_top10": 131000,
-  "sellers_1k": 18,
-  "median_price": 13.99,
+  "sellers_1k": 21,
+  "median_price": 14.49,
   "top": [
    {
     "asin": "B0CJF94M8J",
@@ -747,13 +782,13 @@
     "asin": "B0D5H6GFVJ",
     "title": "FLAIROSOL OLIVIA SIGNATURE Oil Sprayer for Cooking, 200ml Glass, Green/Gold",
     "units": 10000,
-    "price": 29.99,
+    "price": 25.49,
     "url": "https://www.amazon.com/dp/B0D5H6GFVJ"
    }
   ],
   "status": "LIVE",
-  "_measured_ts": 1797799831.6339433,
-  "_measured_at": "2026-12-20 20:50 UTC"
+  "_measured_ts": 1798116802.6020696,
+  "_measured_at": "2026-12-24 12:53 UTC"
  },
  "amazon|pet hair remover roller": {
   "keyword": "pet hair remover roller",
@@ -996,95 +1031,95 @@
  "amazon|solar garden lights": {
   "keyword": "solar garden lights",
   "listings": 48,
-  "matched": 33,
+  "matched": 31,
   "low_sample": false,
-  "units_month_top10": 61000,
-  "sellers_1k": 24,
-  "median_price": null,
+  "units_month_top10": 59000,
+  "sellers_1k": 21,
+  "median_price": 26.99,
   "top": [
    {
     "asin": "B0CPHZL35M",
     "title": "GIGALUMI 2 Pack Solar Firework Lights Outdoor, Christmas Garden Decorations",
     "units": 10000,
-    "price": null,
+    "price": 14.99,
     "url": "https://www.amazon.com/dp/B0CPHZL35M"
    },
    {
     "asin": "B0DT95J4QC",
     "title": "HMCITY 120 LED Outdoor Solar Lights with Motion Sensor and 3 Lighting Modes, IP65 Waterproof Wide Solar Wall Lights Ideal for Garden Patio Y",
     "units": 10000,
-    "price": null,
+    "price": 19.98,
     "url": "https://www.amazon.com/dp/B0DT95J4QC"
    },
    {
-    "asin": "B0B6B8TDRW",
-    "title": "Miniature Frog Garden Statue Gifts Fall Christmas Decorations Fairy Garden Accessories Outdoor Lights Solar Garden Frog Decor Art Housewarmi",
+    "asin": "B091ZFL4X5",
+    "title": "Solar Turtle Garden Statue - Succulent & 7 LED Lights, Outdoor Decor",
     "units": 10000,
-    "price": null,
-    "url": "https://www.amazon.com/dp/B0B6B8TDRW"
+    "price": 22.4,
+    "url": "https://www.amazon.com/dp/B091ZFL4X5"
    }
   ],
   "status": "LIVE",
-  "_measured_ts": 1797997570.4747632,
-  "_measured_at": "2026-12-23 03:46 UTC"
+  "_measured_ts": 1798116770.826622,
+  "_measured_at": "2026-12-24 12:52 UTC"
  },
  "amazon|steamy cat brush": {
   "keyword": "steamy cat brush",
   "listings": 48,
-  "matched": 40,
+  "matched": 41,
   "low_sample": false,
-  "units_month_top10": 8000,
-  "sellers_1k": 3,
-  "median_price": null,
+  "units_month_top10": 6800,
+  "sellers_1k": 2,
+  "median_price": 9.99,
   "top": [
    {
     "asin": "B0FGPLYLXM",
     "title": "Cat Brush for Shedding,Pet Steam Brush for Cat-1 Waterless Shampoo",
     "units": 3000,
-    "price": null,
+    "price": 18.99,
     "url": "https://www.amazon.com/dp/B0FGPLYLXM"
-   },
-   {
-    "asin": "B0F43RJZRL",
-    "title": "Pecute Self-Cleaning Steam Dog Cat Brush for Heavy Shedding/Long Coats",
-    "units": 1000,
-    "price": null,
-    "url": "https://www.amazon.com/dp/B0F43RJZRL"
    },
    {
     "asin": "B0GLFG2JFS",
     "title": "Self Cleaning Shedding Steam Cat Brush, Silicone Scraper Included",
     "units": 1000,
-    "price": null,
+    "price": 9.99,
     "url": "https://www.amazon.com/dp/B0GLFG2JFS"
+   },
+   {
+    "asin": "B0DR8MPPFW",
+    "title": "Cat Steam Brush, Brushes for Indoor Cats with Release Button, Undercoat Removal Grooming Supplies, Dual Spray USB Rechargeable, Cat Brush fo",
+    "units": 800,
+    "price": 11.99,
+    "url": "https://www.amazon.com/dp/B0DR8MPPFW"
    }
   ],
   "status": "LIVE",
-  "_measured_ts": 1797997549.6779468,
-  "_measured_at": "2026-12-23 03:45 UTC"
+  "_measured_ts": 1798116737.696609,
+  "_measured_at": "2026-12-24 12:52 UTC"
  },
  "amazon|sunset lamp": {
   "keyword": "sunset lamp",
   "listings": 48,
-  "matched": 40,
+  "matched": 35,
   "low_sample": false,
-  "units_month_top10": 45000,
-  "sellers_1k": 19,
+  "units_month_top10": 41000,
+  "sellers_1k": 17,
   "median_price": 16.99,
   "top": [
    {
     "asin": "B0D2K99LL6",
     "title": "Sunset Lamp Projection, Sunset Night Light Rainbow Projector 180° 16 Color Changing 4 Modes, Vlog, Photography, Decorative, Party Decor, Gif",
-    "units": 9000,
+    "units": 10000,
     "price": 14.99,
     "url": "https://www.amazon.com/dp/B0D2K99LL6"
    },
    {
-    "asin": "B0BDRSG2BT",
-    "title": "Tsrarey Sunset Lamp Projection, Not Only 21 Colors Sunset Lights, 180 Degree Rotation Led Light, Push Button Switch & APP Control Projector ",
+    "asin": "B0FNWFRQMQ",
+    "title": "LED Sunset Lamp Projector,Multicolor Changing with USB Port,Sunset Light 180°Rotation for Room Decor,Sunset Lamp for Bedroom,Photography Par",
     "units": 7000,
-    "price": 17.98,
-    "url": "https://www.amazon.com/dp/B0BDRSG2BT"
+    "price": 16.99,
+    "url": "https://www.amazon.com/dp/B0FNWFRQMQ"
    },
    {
     "asin": "B0BRN3SF9V",
@@ -1095,99 +1130,113 @@
    }
   ],
   "status": "LIVE",
-  "_measured_ts": 1797799852.897937,
-  "_measured_at": "2026-12-20 20:50 UTC"
+  "_measured_ts": 1798116821.1978948,
+  "_measured_at": "2026-12-24 12:53 UTC"
  },
  "amazon|turbo jet fan": {
   "keyword": "turbo jet fan",
   "listings": 16,
-  "matched": 1,
-  "low_sample": true,
-  "units_month_top10": 1000,
-  "sellers_1k": 1,
-  "median_price": null,
+  "matched": 3,
+  "low_sample": false,
+  "units_month_top10": 2500,
+  "sellers_1k": 2,
+  "median_price": 19.79,
   "top": [
+   {
+    "asin": "B0F1BF5NBB",
+    "title": "X3 Cordless Air Duster 130,000RPM High-Speed Mini Blower, 4-Gear Adjustable Power Turbo Jet Fan, Portable Dust Blower for Cleaning Electroni",
+    "units": 1000,
+    "price": 16.19,
+    "url": "https://www.amazon.com/dp/B0F1BF5NBB"
+   },
    {
     "asin": "B0D97T6TJ4",
     "title": "Compressed Air Duster -Turbo Fan,150000RPM Cordless Electric air Duster for Keyboard PC Cleaning,No Canned,Jet Dry Blower Air Blower for Hom",
     "units": 1000,
-    "price": null,
+    "price": 19.79,
     "url": "https://www.amazon.com/dp/B0D97T6TJ4"
+   },
+   {
+    "asin": "B077BMBR5B",
+    "title": "NIKOLATOY Jet Engine Fan Model Desk Gadget with Wireless Charger, Turbofan Engine Model Display with Rotating LED Blades, Creative Desktop J",
+    "units": 500,
+    "price": 84.49,
+    "url": "https://www.amazon.com/dp/B077BMBR5B"
    }
   ],
   "status": "LIVE",
-  "_measured_ts": 1797997559.5805442,
-  "_measured_at": "2026-12-23 03:45 UTC"
+  "_measured_ts": 1798116753.2739873,
+  "_measured_at": "2026-12-24 12:52 UTC"
  },
  "amazon|ultrasonic tooth cleaner": {
   "keyword": "ultrasonic tooth cleaner",
   "listings": 48,
-  "matched": 8,
+  "matched": 6,
   "low_sample": false,
-  "units_month_top10": 9200,
+  "units_month_top10": 9800,
   "sellers_1k": 3,
-  "median_price": null,
+  "median_price": 34.99,
   "top": [
    {
     "asin": "B0FFG49HC7",
     "title": "Ultrasonic Retainer Cleaner Machine 48kHz Denture and Aligner Cleaning Pod for Mouth Guards Night Guards Dental Trays Braces Toothbrushes Je",
     "units": 7000,
-    "price": null,
+    "price": 35.99,
     "url": "https://www.amazon.com/dp/B0FFG49HC7"
    },
    {
     "asin": "B0CXDSFDJ5",
     "title": "Sonic Pro Dental Cleaning Pod, 43kHz Ultrasonic Retainer Cleaner Machine for Dentures, Mouth Guards, Braces, Toothbrush Heads, Jewelry & All",
     "units": 1000,
-    "price": null,
+    "price": 71.95,
     "url": "https://www.amazon.com/dp/B0CXDSFDJ5"
    },
    {
     "asin": "B0F18Q1VHQ",
     "title": "Upgraded Ultrasonic Retainer Cleaner Machine, 45kHz Ultrasonic Dentures Cleaner for Night Guards, Braces, Aligner, Toothbrush, Jewelry and M",
     "units": 1000,
-    "price": null,
+    "price": 33.99,
     "url": "https://www.amazon.com/dp/B0F18Q1VHQ"
    }
   ],
   "status": "LIVE",
-  "_measured_ts": 1797997553.0595295,
-  "_measured_at": "2026-12-23 03:45 UTC"
+  "_measured_ts": 1798116742.0713732,
+  "_measured_at": "2026-12-24 12:52 UTC"
  },
  "amazon|vegetable chopper": {
   "keyword": "vegetable chopper",
-  "listings": 48,
-  "matched": 40,
+  "listings": 55,
+  "matched": 44,
   "low_sample": false,
-  "units_month_top10": 203000,
-  "sellers_1k": 26,
-  "median_price": null,
+  "units_month_top10": 197000,
+  "sellers_1k": 30,
+  "median_price": 29.99,
   "top": [
    {
     "asin": "B0764HS4SL",
     "title": "Fullstar Pro Original Vegetable Chopper & Spiralizer, All-in-1 Kitchen Tool",
     "units": 90000,
-    "price": null,
+    "price": 29.99,
     "url": "https://www.amazon.com/dp/B0764HS4SL"
    },
    {
     "asin": "B0DCKCK326",
     "title": "Mueller Vegetable Chopper Mandoline Slicer, Food, Cook's Tool, Veggie Chopper Onion Vegetable Cutter with Container, Dicer, Kitchen Gadgets ",
     "units": 30000,
-    "price": null,
+    "price": 21.98,
     "url": "https://www.amazon.com/dp/B0DCKCK326"
    },
    {
     "asin": "B06Y2GZWCJ",
     "title": "Hamilton Beach 3 Cup Electric Vegetable Chopper & Mini Food Processor",
     "units": 20000,
-    "price": null,
+    "price": 24.95,
     "url": "https://www.amazon.com/dp/B06Y2GZWCJ"
    }
   ],
   "status": "LIVE",
-  "_measured_ts": 1797997577.16801,
-  "_measured_at": "2026-12-23 03:46 UTC"
+  "_measured_ts": 1798116782.9532685,
+  "_measured_at": "2026-12-24 12:53 UTC"
  },
  "shopping|automatic laser cat toy": {
   "keyword": "automatic laser cat toy",
@@ -1198,8 +1247,8 @@
    "auto laser cat toy"
   ],
   "status": "LIVE",
-  "_measured_ts": 1797944595.1541147,
-  "_measured_at": "2026-12-22 13:03 UTC"
+  "_measured_ts": 1798116796.4138644,
+  "_measured_at": "2026-12-24 12:53 UTC"
  },
  "shopping|baby nail trimmer electric": {
   "keyword": "baby nail trimmer electric",
@@ -1390,8 +1439,8 @@
    "galaxy projector for bedroom"
   ],
   "status": "LIVE",
-  "_measured_ts": 1797978880.7860959,
-  "_measured_at": "2026-12-22 22:34 UTC"
+  "_measured_ts": 1798116831.0295844,
+  "_measured_at": "2026-12-24 12:53 UTC"
  },
  "shopping|heated eye massager": {
   "keyword": "heated eye massager",
@@ -1474,8 +1523,8 @@
    "magnetic power bank for samsung"
   ],
   "status": "LIVE",
-  "_measured_ts": 1797978869.022374,
-  "_measured_at": "2026-12-22 22:34 UTC"
+  "_measured_ts": 1798116815.1286063,
+  "_measured_at": "2026-12-24 12:53 UTC"
  },
  "shopping|magnetic window cleaner": {
   "keyword": "magnetic window cleaner",
@@ -1537,8 +1586,8 @@
    "avocado oil spray for cooking"
   ],
   "status": "LIVE",
-  "_measured_ts": 1797944600.940117,
-  "_measured_at": "2026-12-22 13:03 UTC"
+  "_measured_ts": 1798116803.1581316,
+  "_measured_at": "2026-12-24 12:53 UTC"
  },
  "shopping|pet hair remover roller": {
   "keyword": "pet hair remover roller",
@@ -1688,8 +1737,8 @@
    "sunset lamp five below"
   ],
   "status": "LIVE",
-  "_measured_ts": 1797978877.0205781,
-  "_measured_at": "2026-12-22 22:34 UTC"
+  "_measured_ts": 1798116821.7221055,
+  "_measured_at": "2026-12-24 12:53 UTC"
  },
  "shopping|turbo jet fan": {
   "keyword": "turbo jet fan",
@@ -1744,56 +1793,56 @@
  },
  "youtube|automatic laser cat toy": {
   "keyword": "automatic laser cat toy",
-  "shorts_found": 29,
-  "median_views_top10": 156074,
-  "max_views": 24796691,
+  "shorts_found": 30,
+  "median_views_top10": 160332,
+  "max_views": 26648338,
   "over_100k": 5,
-  "over_1m": 3,
+  "over_1m": 2,
   "recent_90d": 24,
-  "recent_over_10k": 9,
+  "recent_over_10k": 8,
   "likes_per_100_views": 0.39,
   "top": [
    {
     "title": "The best cat toy | interactive cat laser toy 😹🐭",
-    "views": 24796691,
+    "views": 26648338,
     "url": "https://www.youtube.com/shorts/HDtMFiuLKmY",
-    "age_days": 28,
-    "likes": 96495
+    "age_days": 30,
+    "likes": 100863
    },
    {
-    "title": "The best cat toy | interactive cat laser toy 😹🐭",
-    "views": 10190288,
-    "url": "https://www.youtube.com/shorts/0_EF_HP5HTU",
-    "age_days": 26,
-    "likes": 29071
-   },
-   {
-    "title": "Comment \"CAT\" for more info 🐱👇#cattoy #catmom #indoorcat #catorange #usa",
-    "views": 1016656,
-    "url": "https://www.youtube.com/shorts/3daYakI01CI",
-    "age_days": 32,
-    "likes": 13343
+    "title": "Link in bio 😹🐭 interactive cat toy, cat projector, cat laser toy, indoor cat toys, toys for bor",
+    "views": 1320793,
+    "url": "https://www.youtube.com/shorts/1MWkdsCOq2U",
+    "age_days": 9,
+    "likes": 4941
    },
    {
     "title": "Comment \"ADD\" for the ultimate indoor cat laser toy! #Shorts #Cats #Pets #Gadgets",
-    "views": 900056,
+    "views": 902573,
     "url": "https://www.youtube.com/shorts/j4p9Icsn18Y",
-    "age_days": 27,
-    "likes": 4366
+    "age_days": 29,
+    "likes": 4380
+   },
+   {
+    "title": "I Think I Found THE Christmas Gift for My CATS 😂🐁 Mouse Chase Collar #shorts",
+    "views": 405853,
+    "url": "https://www.youtube.com/shorts/3hD6hzfSyWg",
+    "age_days": 2,
+    "likes": 1915
    },
    {
     "title": "The best cat toy | interactive cat laser toy 😹🐭",
-    "views": 242717,
+    "views": 246953,
     "url": "https://www.youtube.com/shorts/JYYnj8VQJLQ",
-    "age_days": 28,
-    "likes": 1168
+    "age_days": 30,
+    "likes": 1186
    }
   ],
   "status": "LIVE",
   "via": "pagina+api",
   "comparable": true,
-  "_measured_ts": 1797944594.6311169,
-  "_measured_at": "2026-12-22 13:03 UTC"
+  "_measured_ts": 1798116786.4428852,
+  "_measured_at": "2026-12-24 12:53 UTC"
  },
  "youtube|baby nail trimmer electric": {
   "keyword": "baby nail trimmer electric",
@@ -2379,56 +2428,55 @@
  },
  "youtube|galaxy projector": {
   "keyword": "galaxy projector",
-  "shorts_found": 41,
-  "median_views_top10": 1037298,
-  "max_views": 12805154,
-  "over_100k": 10,
-  "over_1m": 5,
-  "recent_90d": 28,
+  "shorts_found": 39,
+  "median_views_top10": 1593848,
+  "max_views": 12805882,
+  "over_100k": 14,
+  "over_1m": 6,
+  "recent_90d": 25,
   "recent_over_10k": 4,
-  "likes_per_100_views": 1.6,
+  "likes_per_100_views": 1.78,
   "top": [
    {
     "title": "Every ADHD girl need this 🥹✨🌌 #starprojector #relaxing #galaxy #cozyroom #night",
-    "views": 12805154,
+    "views": 12805882,
     "url": "https://www.youtube.com/shorts/lviS-hwlQMc",
-    "age_days": 140,
-    "likes": 94081
+    "age_days": 141,
+    "likes": 94076
    },
    {
     "title": "Galaxy Projector 🌌✨",
-    "views": 10693515,
+    "views": 10729375,
     "url": "https://www.youtube.com/shorts/gYBHT0DxwFQ",
-    "age_days": 73,
-    "likes": 184956
+    "age_days": 74,
+    "likes": 185562
    },
    {
-    "title": "⭐ Product Link in Comments ⭐360 Galaxy Night Light Projector⁠ #gift #shorts #viral",
-    "views": 3380343,
-    "url": "https://www.youtube.com/shorts/H8vxFGcPVfI",
-    "age_days": 1421,
-    "likes": 89011
+    "title": "🚀 Transform Your Room Into a Galaxy 🌌 | Galaxy Projector Unboxing 🌙 #outoffocus  #shorts",
+    "views": 9694327,
+    "url": "https://www.youtube.com/shorts/sKU8hnxonAE",
+    "age_days": 457,
+    "likes": 259215
+   },
+   {
+    "title": "Mini Projector 🎥✨ | Tiny Gadget, Big Screen Experience! #shorts #short #shortvideo #viral #trending",
+    "views": 2883575,
+    "url": "https://www.youtube.com/shorts/HOyFnLH5o-E",
+    "age_days": 161
    },
    {
     "title": "The COOLEST Galaxy Projector EVER!",
-    "views": 1621332,
+    "views": 1624269,
     "url": "https://www.youtube.com/shorts/9CUIPY054HY",
-    "age_days": 744,
-    "likes": 91423
-   },
-   {
-    "title": "The Truth About the Viral Star Projector 😱",
-    "views": 1558375,
-    "url": "https://www.youtube.com/shorts/OLsXhQRxQyE",
-    "age_days": 92,
-    "likes": 30190
+    "age_days": 746,
+    "likes": 91445
    }
   ],
   "status": "LIVE",
   "via": "pagina+api",
   "comparable": true,
-  "_measured_ts": 1797978880.2662601,
-  "_measured_at": "2026-12-22 22:34 UTC"
+  "_measured_ts": 1798116825.0428162,
+  "_measured_at": "2026-12-24 12:53 UTC"
  },
  "youtube|heated eye massager": {
   "keyword": "heated eye massager",
@@ -2694,56 +2742,55 @@
  },
  "youtube|magnetic power bank": {
   "keyword": "magnetic power bank",
-  "shorts_found": 30,
-  "median_views_top10": 93626,
-  "max_views": 1552432,
-  "over_100k": 5,
-  "over_1m": 1,
-  "recent_90d": 17,
+  "shorts_found": 31,
+  "median_views_top10": 7365,
+  "max_views": 731653,
+  "over_100k": 2,
+  "over_1m": 0,
+  "recent_90d": 24,
   "recent_over_10k": 2,
-  "likes_per_100_views": 0.71,
+  "likes_per_100_views": 0.58,
   "top": [
    {
-    "title": "Ugreen Magnetic PowerBank #bidzph #bidzphunbox #Ugreen #ugreenph #powerbank",
-    "views": 1552432,
-    "url": "https://www.youtube.com/shorts/mFlcu2-gk9E",
-    "age_days": 873,
-    "likes": 8810
-   },
-   {
     "title": "This magnetic power bank changed how I charge forever#magneticpowerbank #magsafecharger #wireless",
-    "views": 728493,
+    "views": 731653,
     "url": "https://www.youtube.com/shorts/18OYm7Qf2Js",
-    "age_days": 420,
-    "likes": 3363
-   },
-   {
-    "title": "Ultra-thin wireless magnetic Power Bank Unboxing! #shorts",
-    "views": 186275,
-    "url": "https://www.youtube.com/shorts/y_1XoEK_XKQ",
-    "age_days": 1569,
-    "likes": 5140
-   },
-   {
-    "title": "The Best All-in-One Charger? Xiaomi 33W Magnetic Power Bank 10000mAh #xiaomi #shorts  #powerbank",
-    "views": 179720,
-    "url": "https://www.youtube.com/shorts/s4UKPCiEutw",
-    "age_days": 497,
-    "likes": 749
+    "age_days": 422,
+    "likes": 3378
    },
    {
     "title": "Iphone 11pro max magnetic power bank #shorts #gadgets",
-    "views": 133385,
+    "views": 133524,
     "url": "https://www.youtube.com/shorts/jrDAAfMZmrQ",
-    "age_days": 1857,
+    "age_days": 1859,
     "likes": 1536
+   },
+   {
+    "title": "UGREEN PB561 Magnetic Power Bank 10000mAh | MagSafe Wireless Charging #powerbank #magsafe",
+    "views": 23179,
+    "url": "https://www.youtube.com/shorts/VBTxeGvNiFs",
+    "age_days": 84
+   },
+   {
+    "title": "🔋2 phones dead in outdoor? 20000mAh battery: 15W magnetic charging + a 27.5-inch cable.#shorts",
+    "views": 15272,
+    "url": "https://www.youtube.com/shorts/jmlRJKpqf5w",
+    "age_days": 0,
+    "likes": 129
+   },
+   {
+    "title": "UGREEN MAGNETIC WIRELESS POWER BANK | 10000mAh #fyp #tech #ugreen #powerbank #youtube #shorts #watch",
+    "views": 12046,
+    "url": "https://www.youtube.com/shorts/bxDdra2RtjI",
+    "age_days": 737,
+    "likes": 87
    }
   ],
   "status": "LIVE",
   "via": "pagina+api",
   "comparable": true,
-  "_measured_ts": 1797978868.5011203,
-  "_measured_at": "2026-12-22 22:34 UTC"
+  "_measured_ts": 1798116806.2629225,
+  "_measured_at": "2026-12-24 12:53 UTC"
  },
  "youtube|magnetic window cleaner": {
   "keyword": "magnetic window cleaner",
@@ -2906,55 +2953,56 @@
  },
  "youtube|oil sprayer for cooking": {
   "keyword": "oil sprayer for cooking",
-  "shorts_found": 35,
-  "median_views_top10": 294696,
-  "max_views": 2058426,
-  "over_100k": 7,
-  "over_1m": 3,
-  "recent_90d": 22,
-  "recent_over_10k": 5,
-  "likes_per_100_views": 2.66,
+  "shorts_found": 36,
+  "median_views_top10": 1144867,
+  "max_views": 2883241,
+  "over_100k": 15,
+  "over_1m": 5,
+  "recent_90d": 19,
+  "recent_over_10k": 8,
+  "likes_per_100_views": 2.13,
   "top": [
    {
+    "title": "Stop Wasting Cooking Oil! 😱 2-in-1 Oil Sprayer Bottle Everyone Needs 🍳#KitchenGadgets #CookingHacks",
+    "views": 2883241,
+    "url": "https://www.youtube.com/shorts/ZDJavBw4PIU",
+    "age_days": 198,
+    "likes": 17994
+   },
+   {
     "title": "Testing a 2 in 1 Oil Dispenser and Sprayer from Amazon!",
-    "views": 2058426,
+    "views": 2058563,
     "url": "https://www.youtube.com/shorts/d6SRz7v1KCg",
-    "age_days": 961,
-    "likes": 158586
+    "age_days": 963,
+    "likes": 158584
    },
    {
     "title": "2-in-1 Oil Sprayer….#kitchen #reelitfeelit #reelkrofeeelkro #reelkrofeel #explore #viral #home",
-    "views": 2021122,
+    "views": 2033533,
     "url": "https://www.youtube.com/shorts/3-uzfOhrffg",
-    "age_days": 17,
-    "likes": 10770
+    "age_days": 19,
+    "likes": 10834
    },
    {
     "title": "olive oil spray & dispenser online shopping finds 🛍️🛒 #oildispenser #oliveoil #utilityproducts",
-    "views": 1762315,
+    "views": 1763243,
     "url": "https://www.youtube.com/shorts/UgXlrSlRKNY",
-    "age_days": 551,
-    "likes": 7665
+    "age_days": 553,
+    "likes": 7669
    },
    {
-    "title": "Oil Dispenser For Cooking #shorts",
-    "views": 505334,
-    "url": "https://www.youtube.com/shorts/V3WsN0FO6Rs",
-    "age_days": 181,
-    "likes": 2600
-   },
-   {
-    "title": "Viral Oil Dispenser And Sprayer In One #shorts",
-    "views": 390296,
-    "url": "https://www.youtube.com/shorts/F0MuOfuyvGk",
-    "age_days": 911
+    "title": "2-in-1 Oil Sprayer से तेल डालना हुआ आसान | Kitchen Gadget",
+    "views": 1601803,
+    "url": "https://www.youtube.com/shorts/mszxstuCoAI",
+    "age_days": 83,
+    "likes": 8002
    }
   ],
   "status": "LIVE",
   "via": "pagina+api",
   "comparable": true,
-  "_measured_ts": 1797944599.02941,
-  "_measured_at": "2026-12-22 13:03 UTC"
+  "_measured_ts": 1798116799.6805484,
+  "_measured_at": "2026-12-24 12:53 UTC"
  },
  "youtube|pet hair remover roller": {
   "keyword": "pet hair remover roller",
@@ -3434,56 +3482,56 @@
  },
  "youtube|sunset lamp": {
   "keyword": "sunset lamp",
-  "shorts_found": 34,
-  "median_views_top10": 197326,
-  "max_views": 556913,
-  "over_100k": 8,
+  "shorts_found": 30,
+  "median_views_top10": 39633,
+  "max_views": 557794,
+  "over_100k": 4,
   "over_1m": 0,
-  "recent_90d": 21,
-  "recent_over_10k": 1,
-  "likes_per_100_views": 1.68,
+  "recent_90d": 24,
+  "recent_over_10k": 0,
+  "likes_per_100_views": 1.69,
   "top": [
    {
     "title": "Viral Sunset Lamp | Amazon Finds | Unboxing #amazon #amazonfinds #sunsetlamp #shorts",
-    "views": 556913,
+    "views": 557794,
     "url": "https://www.youtube.com/shorts/2UeqENAoNQw",
-    "age_days": 1397,
+    "age_days": 1399,
     "likes": 11315
    },
    {
     "title": "Sunset Lamp!☀️ | Meesho Finds | #sunsetlamp #meesho #aesthetic #sunset #viralvideo #shorts #foryou",
-    "views": 505234,
+    "views": 505847,
     "url": "https://www.youtube.com/shorts/KrKBaNSRGEU",
-    "age_days": 814,
-    "likes": 8847
-   },
-   {
-    "title": "Simple Light Setup with a sunset lamp #shorts #photography #filmmaking",
-    "views": 326034,
-    "url": "https://www.youtube.com/shorts/5pGmsB6Lm2A",
-    "age_days": 699,
-    "likes": 3400
-   },
-   {
-    "title": "OMG I love my Sunset Lamp!",
-    "views": 244589,
-    "url": "https://www.youtube.com/shorts/Gdp7i9Zbl_Y",
-    "age_days": 1569,
-    "likes": 5158
+    "age_days": 815,
+    "likes": 8853
    },
    {
     "title": "love this sunset lamp from amazon #apartment #apartmentdecor #sunsetlamp",
-    "views": 222046,
+    "views": 222332,
     "url": "https://www.youtube.com/shorts/V0sv1PprjR4",
-    "age_days": 704,
+    "age_days": 706,
     "likes": 2607
+   },
+   {
+    "title": "Meesho ₹150 Mini Sunset Lamp🌅 #sunsetlamp #affordable #meeso #viral #explore #youtubeshorts #shorts",
+    "views": 186377,
+    "url": "https://www.youtube.com/shorts/oJ2Ym16RF1k",
+    "age_days": 306,
+    "likes": 2082
+   },
+   {
+    "title": "Are sunset lamps worth the hype? #sunsetlamp #lamp #lighting #tech #setup #shorts",
+    "views": 72096,
+    "url": "https://www.youtube.com/shorts/Lbs8Z5VcPGo",
+    "age_days": 689,
+    "likes": 1252
    }
   ],
   "status": "LIVE",
   "via": "pagina+api",
   "comparable": true,
-  "_measured_ts": 1797978872.6662436,
-  "_measured_at": "2026-12-22 22:34 UTC"
+  "_measured_ts": 1798116818.188703,
+  "_measured_at": "2026-12-24 12:53 UTC"
  },
  "youtube|turbo jet fan": {
   "keyword": "turbo jet fan",
