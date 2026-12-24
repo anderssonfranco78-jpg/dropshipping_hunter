@@ -247,72 +247,72 @@
  "amazon|electric milk frother": {
   "keyword": "electric milk frother",
   "listings": 16,
-  "matched": 10,
+  "matched": 12,
   "low_sample": false,
-  "units_month_top10": 17300,
+  "units_month_top10": 40700,
   "sellers_1k": 7,
-  "median_price": 39.99,
+  "median_price": 37.47,
   "top": [
    {
-    "asin": "B0HMHCXG46",
-    "title": "350ml Electric Milk Frother: 4-in-1 Hot & Cold Foam Maker, 120s Fast Frothing Milk Steamer with Stainless Steel - Auto Shut-Off Warmer for L",
-    "units": 5000,
-    "price": 61.99,
-    "url": "https://www.amazon.com/dp/B0HMHCXG46"
+    "asin": "B0F1WB2PVS",
+    "title": "Zulay Kitchen Rechargeable Milk Frother Handheld, Electric Whisk, Black",
+    "units": 20000,
+    "price": 16.99,
+    "url": "https://www.amazon.com/dp/B0F1WB2PVS"
    },
    {
-    "asin": "B0HR12ZGHM",
-    "title": "Automatic Electric Milk Frother and Steamer with Hot and Cold Foam",
-    "units": 3000,
-    "price": 56.99,
-    "url": "https://www.amazon.com/dp/B0HR12ZGHM"
+    "asin": "B0FVXHV6GP",
+    "title": "SIMPLETASTE Milk Frother, 4-in-1 Electric Automatic Milk Steamer, Dark Blue",
+    "units": 7000,
+    "price": 46.97,
+    "url": "https://www.amazon.com/dp/B0FVXHV6GP"
    },
    {
-    "asin": "B0HN75V17X",
-    "title": "Milk Frother and Steamer, 4-in-1 Electric Milk Frother for Hot & Cold Foam, Quiet Coffee Frother and Milk Warmer for Latte,Cappuccino and Ma",
-    "units": 3000,
-    "price": 39.99,
-    "url": "https://www.amazon.com/dp/B0HN75V17X"
+    "asin": "B0D9PVX9L6",
+    "title": "SIMPLETASTE Milk Frother, 4-in-1 Electric Automatic Milk Steamer",
+    "units": 6000,
+    "price": 38.97,
+    "url": "https://www.amazon.com/dp/B0D9PVX9L6"
    }
   ],
   "status": "LIVE",
-  "_measured_ts": 1797642679.4848778,
-  "_measured_at": "2026-12-19 01:11 UTC"
+  "_measured_ts": 1798150597.203961,
+  "_measured_at": "2026-12-24 22:16 UTC"
  },
  "amazon|electric scalp massager": {
   "keyword": "electric scalp massager",
   "listings": 48,
   "matched": 34,
   "low_sample": false,
-  "units_month_top10": 14500,
+  "units_month_top10": 14700,
   "sellers_1k": 5,
-  "median_price": null,
+  "median_price": 34.44,
   "top": [
    {
     "asin": "B0C781HTS4",
-    "title": "arboleaf Electric Scalp Massager Head Massager Scalp Stress Relax",
+    "title": "Electric Scalp Massager, IPX7 Waterproof Head Massager, Silver | 2 Interchangeable Claw Sets, 360° Kneading, Anti-Tangle Design, USB-C Recha",
     "units": 6000,
-    "price": null,
+    "price": 34.99,
     "url": "https://www.amazon.com/dp/B0C781HTS4"
    },
    {
     "asin": "B07Z8Y47HF",
-    "title": "Head and Eye Massager with Heat, 2200mAh Rechargeable Electric Scalp and Forehead Massage Tool, 6-Zone Kneading, Adjustable Pressure, Remote",
+    "title": "COMFIER Scalp Massager for Hair Growth, Electric Head Massager, Tangle-Free",
     "units": 3000,
-    "price": null,
+    "price": 34.99,
     "url": "https://www.amazon.com/dp/B07Z8Y47HF"
    },
    {
     "asin": "B0D47C6X5H",
     "title": "COMFIER Cordless Scalp Massager with Red Light, Waterproof Electric Head Massager for Deep Scalp Cleansing, Hair Care & Daily Relaxation, Re",
     "units": 1000,
-    "price": null,
+    "price": 34.99,
     "url": "https://www.amazon.com/dp/B0D47C6X5H"
    }
   ],
   "status": "LIVE",
-  "_measured_ts": 1797997590.5013807,
-  "_measured_at": "2026-12-23 03:46 UTC"
+  "_measured_ts": 1798150615.4747849,
+  "_measured_at": "2026-12-24 22:16 UTC"
  },
  "amazon|electric spin scrubber": {
   "keyword": "electric spin scrubber",
@@ -527,37 +527,37 @@
  "amazon|lcd writing tablet kids": {
   "keyword": "lcd writing tablet kids",
   "listings": 48,
-  "matched": 40,
+  "matched": 42,
   "low_sample": false,
-  "units_month_top10": 132000,
-  "sellers_1k": 27,
-  "median_price": null,
+  "units_month_top10": 140000,
+  "sellers_1k": 24,
+  "median_price": 20.49,
   "top": [
    {
     "asin": "B0CGV5K97C",
     "title": "LCD Writing Tablet for Kids, Colorful Toddlers Toys Drawing Board, Educational Kid Toys, Doodle Pad Dinosaur Toy for 3 4 5 6 7 8 Year Old Bo",
     "units": 30000,
-    "price": null,
+    "price": 6.99,
     "url": "https://www.amazon.com/dp/B0CGV5K97C"
+   },
+   {
+    "asin": "B083BCTLP5",
+    "title": "Unicorn Toys LCD Writing Tablet for Girls Kids, Colorful Toddler Toys Drawing Board, Educational Kid Toy Doodle Pad Toys for 3 4 5 6-12 Year",
+    "units": 20000,
+    "price": 14.98,
+    "url": "https://www.amazon.com/dp/B083BCTLP5"
    },
    {
     "asin": "B0C5DD53RG",
     "title": "TECJOE 4 Pack LCD Writing Tablet for Kids, 8.5 Inch Colorful Doodle Board",
     "units": 20000,
-    "price": null,
+    "price": 9.99,
     "url": "https://www.amazon.com/dp/B0C5DD53RG"
-   },
-   {
-    "asin": "B0D2D1VLSB",
-    "title": "LCD Writing Tablet for Kids 10 Inch Spider Hero for Toddler 3+",
-    "units": 20000,
-    "price": null,
-    "url": "https://www.amazon.com/dp/B0D2D1VLSB"
    }
   ],
   "status": "LIVE",
-  "_measured_ts": 1797997605.457981,
-  "_measured_at": "2026-12-23 03:46 UTC"
+  "_measured_ts": 1798150633.948401,
+  "_measured_at": "2026-12-24 22:17 UTC"
  },
  "amazon|lumbar traction belt": {
   "keyword": "lumbar traction belt",
@@ -933,30 +933,37 @@
  "amazon|red light therapy wand": {
   "keyword": "red light therapy wand",
   "listings": 48,
-  "matched": 4,
+  "matched": 18,
   "low_sample": false,
-  "units_month_top10": 500,
-  "sellers_1k": 0,
-  "median_price": 24.99,
+  "units_month_top10": 4500,
+  "sellers_1k": 1,
+  "median_price": 89.99,
   "top": [
    {
-    "asin": "B0DTN6VMRL",
-    "title": "Solawave LightBoost Red Light Therapy Wand Activating Serum, 1.7oz",
-    "units": 400,
-    "price": 38.0,
-    "url": "https://www.amazon.com/dp/B0DTN6VMRL"
+    "asin": "B0BZ1488WR",
+    "title": "Solawave 4-in-1 Red Light Therapy Wand for Face & Neck (Rose Gold)",
+    "units": 2000,
+    "price": 149.88,
+    "url": "https://www.amazon.com/dp/B0BZ1488WR"
    },
    {
-    "asin": "B0GXF664GZ",
-    "title": "PDRN Red Light Therapy Activation Serum – Works with Microcurrent Face Wand and Galvanic Current Devices, Reduce Wrinkles & Soothe Sensitive",
-    "units": 100,
+    "asin": "B0D22Y4MWH",
+    "title": "4-in-1 Light-Therapy-Wand,Red Light Therapy for Face and Neck - Microcurrent Facial Device for Anti-Aging - Face & Eye Massager Skincare (2 ",
+    "units": 900,
     "price": 24.99,
-    "url": "https://www.amazon.com/dp/B0GXF664GZ"
+    "url": "https://www.amazon.com/dp/B0D22Y4MWH"
+   },
+   {
+    "asin": "B0CY2BC366",
+    "title": "Red Light Therapy for Face, 6 in 1 LED Light Therapy Eye Equipment for Skin,Face Wand with Facial Massager, Skincare Facial Wand,Vibration, ",
+    "units": 500,
+    "price": 23.98,
+    "url": "https://www.amazon.com/dp/B0CY2BC366"
    }
   ],
   "status": "LIVE",
-  "_measured_ts": 1797642687.5019917,
-  "_measured_at": "2026-12-19 01:11 UTC"
+  "_measured_ts": 1798150608.4451935,
+  "_measured_at": "2026-12-24 22:16 UTC"
  },
  "amazon|shower head filter": {
   "keyword": "shower head filter",
@@ -998,35 +1005,35 @@
   "listings": 16,
   "matched": 11,
   "low_sample": false,
-  "units_month_top10": 26450,
-  "sellers_1k": 7,
-  "median_price": null,
+  "units_month_top10": 28800,
+  "sellers_1k": 8,
+  "median_price": 19.99,
   "top": [
    {
     "asin": "B09K4WZGVD",
     "title": "MUSICOZY Sleep Headphones Bluetooth Headband Headphones for Side Sleepers",
     "units": 10000,
-    "price": null,
+    "price": 19.99,
     "url": "https://www.amazon.com/dp/B09K4WZGVD"
    },
    {
     "asin": "B087MDNJ6S",
     "title": "MUSICOZY Bluetooth 5.4 Sleep Headphones Headband Sports Wireless Audio",
     "units": 6000,
-    "price": null,
+    "price": 19.99,
     "url": "https://www.amazon.com/dp/B087MDNJ6S"
    },
    {
     "asin": "B07SHBQY7Z",
     "title": "Perytong Sleep Headphones Wireless, Bluetooth Sports Headband Headphones with Ultra-Thin HD Stereo Speakers Perfect for Sleeping,Workout,Jog",
     "units": 4000,
-    "price": null,
+    "price": 15.99,
     "url": "https://www.amazon.com/dp/B07SHBQY7Z"
    }
   ],
   "status": "LIVE",
-  "_measured_ts": 1797997597.8886228,
-  "_measured_at": "2026-12-23 03:46 UTC"
+  "_measured_ts": 1798150625.0561957,
+  "_measured_at": "2026-12-24 22:17 UTC"
  },
  "amazon|solar garden lights": {
   "keyword": "solar garden lights",
@@ -1260,8 +1267,8 @@
    "olababy rechargeable electric baby nail trimmer"
   ],
   "status": "LIVE",
-  "_measured_ts": 1798064444.828977,
-  "_measured_at": "2026-12-23 22:20 UTC"
+  "_measured_ts": 1798150567.475079,
+  "_measured_at": "2026-12-24 22:16 UTC"
  },
  "shopping|car seat gap filler": {
   "keyword": "car seat gap filler",
@@ -1355,8 +1362,8 @@
    "electric milk frother 5-in-1 milk steamer"
   ],
   "status": "LIVE",
-  "_measured_ts": 1797978884.7546275,
-  "_measured_at": "2026-12-22 22:34 UTC"
+  "_measured_ts": 1798150597.7353067,
+  "_measured_at": "2026-12-24 22:16 UTC"
  },
  "shopping|electric scalp massager": {
   "keyword": "electric scalp massager",
@@ -1372,8 +1379,8 @@
    "electric scalp massager brush"
   ],
   "status": "LIVE",
-  "_measured_ts": 1797997591.1474884,
-  "_measured_at": "2026-12-23 03:46 UTC"
+  "_measured_ts": 1798150616.0164366,
+  "_measured_at": "2026-12-24 22:16 UTC"
  },
  "shopping|electric spin scrubber": {
   "keyword": "electric spin scrubber",
@@ -1405,8 +1412,8 @@
    "singer compact fabric shaver and lint remover"
   ],
   "status": "LIVE",
-  "_measured_ts": 1798064448.9678109,
-  "_measured_at": "2026-12-23 22:20 UTC"
+  "_measured_ts": 1798150571.9867995,
+  "_measured_at": "2026-12-24 22:16 UTC"
  },
  "shopping|foot massager machine": {
   "keyword": "foot massager machine",
@@ -1483,8 +1490,8 @@
    "kids' lcd writing & drawing tablet"
   ],
   "status": "LIVE",
-  "_measured_ts": 1797997606.017684,
-  "_measured_at": "2026-12-23 03:46 UTC"
+  "_measured_ts": 1798150634.487103,
+  "_measured_at": "2026-12-24 22:17 UTC"
  },
  "shopping|lumbar traction belt": {
   "keyword": "lumbar traction belt",
@@ -1494,8 +1501,8 @@
    "lumbar traction belt price"
   ],
   "status": "LIVE",
-  "_measured_ts": 1798064437.3491657,
-  "_measured_at": "2026-12-23 22:20 UTC"
+  "_measured_ts": 1798150558.1188378,
+  "_measured_at": "2026-12-24 22:15 UTC"
  },
  "shopping|magnetic phone car mount": {
   "keyword": "magnetic phone car mount",
@@ -1540,8 +1547,8 @@
    "magnetic window cleaner bunnings"
   ],
   "status": "LIVE",
-  "_measured_ts": 1798064457.1881754,
-  "_measured_at": "2026-12-23 22:20 UTC"
+  "_measured_ts": 1798150581.135049,
+  "_measured_at": "2026-12-24 22:16 UTC"
  },
  "shopping|mini massage gun": {
   "keyword": "mini massage gun",
@@ -1663,8 +1670,8 @@
    "red light therapy wands for face and neck"
   ],
   "status": "LIVE",
-  "_measured_ts": 1797978889.0415134,
-  "_measured_at": "2026-12-22 22:34 UTC"
+  "_measured_ts": 1798150608.9752295,
+  "_measured_at": "2026-12-24 22:16 UTC"
  },
  "shopping|shower head filter": {
   "keyword": "shower head filter",
@@ -1693,8 +1700,8 @@
    "perytong wireless bluetooth sleep headphones headband"
   ],
   "status": "LIVE",
-  "_measured_ts": 1797997598.471407,
-  "_measured_at": "2026-12-23 03:46 UTC"
+  "_measured_ts": 1798150625.5955076,
+  "_measured_at": "2026-12-24 22:17 UTC"
  },
  "shopping|solar garden lights": {
   "keyword": "solar garden lights",
@@ -1710,8 +1717,8 @@
    "solar garden lights home depot"
   ],
   "status": "LIVE",
-  "_measured_ts": 1798064453.389917,
-  "_measured_at": "2026-12-23 22:20 UTC"
+  "_measured_ts": 1798150576.4585595,
+  "_measured_at": "2026-12-24 22:16 UTC"
  },
  "shopping|steamy cat brush": {
   "keyword": "steamy cat brush",
@@ -1720,8 +1727,8 @@
    "generic+steamy+cat+grooming+brush"
   ],
   "status": "LIVE",
-  "_measured_ts": 1798064430.0416055,
-  "_measured_at": "2026-12-23 22:20 UTC"
+  "_measured_ts": 1798150548.9018922,
+  "_measured_at": "2026-12-24 22:15 UTC"
  },
  "shopping|sunset lamp": {
   "keyword": "sunset lamp",
@@ -1754,8 +1761,8 @@
    "mini turbo jet fan motor"
   ],
   "status": "LIVE",
-  "_measured_ts": 1798064441.274795,
-  "_measured_at": "2026-12-23 22:20 UTC"
+  "_measured_ts": 1798150562.9237049,
+  "_measured_at": "2026-12-24 22:16 UTC"
  },
  "shopping|ultrasonic tooth cleaner": {
   "keyword": "ultrasonic tooth cleaner",
@@ -1771,8 +1778,8 @@
    "ultrasonic tooth cleaner uk"
   ],
   "status": "LIVE",
-  "_measured_ts": 1798064433.2644536,
-  "_measured_at": "2026-12-23 22:20 UTC"
+  "_measured_ts": 1798150553.2912948,
+  "_measured_at": "2026-12-24 22:15 UTC"
  },
  "shopping|vegetable chopper": {
   "keyword": "vegetable chopper",
@@ -1788,8 +1795,8 @@
    "vegetable chopper costco"
   ],
   "status": "LIVE",
-  "_measured_ts": 1798064461.3818195,
-  "_measured_at": "2026-12-23 22:21 UTC"
+  "_measured_ts": 1798150585.4593103,
+  "_measured_at": "2026-12-24 22:16 UTC"
  },
  "youtube|automatic laser cat toy": {
   "keyword": "automatic laser cat toy",
@@ -1847,55 +1854,55 @@
  "youtube|baby nail trimmer electric": {
   "keyword": "baby nail trimmer electric",
   "shorts_found": 30,
-  "median_views_top10": 1177563,
-  "max_views": 7091559,
-  "over_100k": 11,
+  "median_views_top10": 1178698,
+  "max_views": 3155589,
+  "over_100k": 13,
   "over_1m": 6,
   "recent_90d": 14,
-  "recent_over_10k": 5,
-  "likes_per_100_views": 1.94,
+  "recent_over_10k": 6,
+  "likes_per_100_views": 0.86,
   "top": [
    {
-    "title": "The best tool to trim baby's nails #shorts #baby",
-    "views": 7091559,
-    "url": "https://www.youtube.com/shorts/LYZp2gFloWw",
-    "age_days": 1828,
-    "likes": 223096
+    "title": "Baby Nail Trimmer That Made Life Easier 👶✨",
+    "views": 3155589,
+    "url": "https://www.youtube.com/shorts/tMd94sgbRzU",
+    "age_days": 182,
+    "likes": 61629
    },
    {
-    "title": "Baby Nail Trimmer That Made Life Easier 👶✨",
-    "views": 3151215,
-    "url": "https://www.youtube.com/shorts/tMd94sgbRzU",
-    "age_days": 181,
-    "likes": 61559
+    "title": "Baby Nail Trimmer Kit: Gentle Care Designed for Delicate Newborn Nails #Baby",
+    "views": 1990997,
+    "url": "https://www.youtube.com/shorts/ds9mrTv-JQk",
+    "age_days": 160,
+    "likes": 6013
    },
    {
     "title": "How to Safely Trim Your Baby's Nails? Baby Electric Nail Trimmer Unveiled!  #cutebaby",
-    "views": 1465574,
+    "views": 1467352,
     "url": "https://www.youtube.com/shorts/N3bTTBu7v90",
-    "age_days": 1216,
-    "likes": 3687
+    "age_days": 1217,
+    "likes": 3689
    },
    {
     "title": "How Can I Safely Cut My Baby’s Nails? Try the Baby Nail Scissors Set!#Shorts",
-    "views": 1236201,
+    "views": 1239063,
     "url": "https://www.youtube.com/shorts/OWV5EPwbC4s",
-    "age_days": 658,
-    "likes": 3737
+    "age_days": 659,
+    "likes": 3751
    },
    {
     "title": "baby electric nail cutter",
-    "views": 1233812,
+    "views": 1235724,
     "url": "https://www.youtube.com/shorts/IQtfORq-4r0",
-    "age_days": 570,
-    "likes": 3873
+    "age_days": 571,
+    "likes": 3877
    }
   ],
   "status": "LIVE",
   "via": "pagina+api",
   "comparable": true,
-  "_measured_ts": 1798064444.2963846,
-  "_measured_at": "2026-12-23 22:20 UTC"
+  "_measured_ts": 1798150566.9363806,
+  "_measured_at": "2026-12-24 22:16 UTC"
  },
  "youtube|car seat gap filler": {
   "keyword": "car seat gap filler",
@@ -2164,109 +2171,109 @@
  },
  "youtube|electric milk frother": {
   "keyword": "electric milk frother",
-  "shorts_found": 30,
-  "median_views_top10": 61026,
-  "max_views": 504650,
-  "over_100k": 3,
-  "over_1m": 0,
-  "recent_90d": 25,
-  "recent_over_10k": 3,
-  "likes_per_100_views": 0.47,
+  "shorts_found": 35,
+  "median_views_top10": 1285534,
+  "max_views": 7198344,
+  "over_100k": 11,
+  "over_1m": 6,
+  "recent_90d": 20,
+  "recent_over_10k": 4,
+  "likes_per_100_views": 2.14,
   "top": [
    {
-    "title": "Zulay FrothMate Milk Frother-Café-Style Foam at Home in Seconds! #coffee #linkinbio  #latte",
-    "views": 504650,
-    "url": "https://www.youtube.com/shorts/qpERPoVyYfQ",
-    "age_days": 842,
-    "likes": 1646
+    "title": "Best Useful Home Product - Milk Frother !! ✨✨#viral #gadgets  #telugu  #india  #shorts #instacuppa",
+    "views": 7198344,
+    "url": "https://www.youtube.com/shorts/iUm2Ms9woD0",
+    "age_days": 1050,
+    "likes": 187097
    },
    {
-    "title": "Best Handheld Milk Frothers for Coffee Lovers – Buyer’s Guide",
-    "views": 489647,
-    "url": "https://www.youtube.com/shorts/RXTOnRtgcoM",
-    "age_days": 566,
-    "likes": 1710
+    "title": "Philips LatteGo 5400 - Latte Macchiatto Short",
+    "views": 1605802,
+    "url": "https://www.youtube.com/shorts/DhUTHKn4Tas",
+    "age_days": 1270,
+    "likes": 12678
    },
    {
-    "title": "The secret to the best hot cocoa / milk frother hack",
-    "views": 334722,
-    "url": "https://www.youtube.com/shorts/6hn6dTRNiNM",
-    "age_days": 1474,
-    "likes": 2698
+    "title": "How to Use a Milk Frother Correctly ☕✨ #ashortaday",
+    "views": 1562778,
+    "url": "https://www.youtube.com/shorts/9JuDQLjwP1c",
+    "age_days": 165,
+    "likes": 40039
    },
    {
-    "title": "He Thought It Was MAGIC… Until He Saw This Coffee Frother! 🤯☕ #Shorts",
-    "views": 77494,
-    "url": "https://www.youtube.com/shorts/b_-lgQJvqFI",
-    "age_days": 36,
-    "likes": 365
+    "title": "Make your coffee cream or cold milk foam using a handheld milk frother",
+    "views": 1342875,
+    "url": "https://www.youtube.com/shorts/c2k2k92cjHg",
+    "age_days": 888,
+    "likes": 9430
    },
    {
-    "title": "Using Agaro Coffee Frother for Cafe-Style Foam at Home ☕🔥 #shorts #coffeelover #milkfrother #agaro",
-    "views": 68370,
-    "url": "https://www.youtube.com/shorts/lgJwy0YaDXE",
-    "age_days": 2,
-    "likes": 589
+    "title": "$10 vs $38 Frother",
+    "views": 1317493,
+    "url": "https://www.youtube.com/shorts/BcIK82_nfkg",
+    "age_days": 125,
+    "likes": 70832
    }
   ],
   "status": "LIVE",
   "via": "pagina+api",
   "comparable": true,
-  "_measured_ts": 1797978884.235872,
-  "_measured_at": "2026-12-22 22:34 UTC"
+  "_measured_ts": 1798150589.9653387,
+  "_measured_at": "2026-12-24 22:16 UTC"
  },
  "youtube|electric scalp massager": {
   "keyword": "electric scalp massager",
   "shorts_found": 34,
-  "median_views_top10": 4837104,
-  "max_views": 79100814,
-  "over_100k": 20,
-  "over_1m": 13,
+  "median_views_top10": 4841399,
+  "max_views": 79408886,
+  "over_100k": 17,
+  "over_1m": 11,
   "recent_90d": 15,
-  "recent_over_10k": 13,
+  "recent_over_10k": 9,
   "likes_per_100_views": 0.61,
   "top": [
    {
     "title": "Best Gift for Dad♥️",
-    "views": 79100814,
+    "views": 79408886,
     "url": "https://www.youtube.com/shorts/F5iKlb7BbZc",
-    "age_days": 148,
-    "likes": 487918
+    "age_days": 150,
+    "likes": 489139
    },
    {
     "title": "This Hair Massager Is Surprisingly Satisfying 😍✨ #Shorts",
-    "views": 29125788,
+    "views": 29168257,
     "url": "https://www.youtube.com/shorts/itEvK4cKG9s",
-    "age_days": 114,
-    "likes": 69254
+    "age_days": 115,
+    "likes": 69344
    },
    {
     "title": "😍 Hair Growth Secret Gadget! 2-in-1 Scalp Massager & Hair Oil Applicator #meeshofinds #shortsfeed",
-    "views": 26974298,
+    "views": 26988773,
     "url": "https://www.youtube.com/shorts/Jt50j_4ux8A",
-    "age_days": 185,
-    "likes": 160658
+    "age_days": 187,
+    "likes": 160704
    },
    {
     "title": "Hair Scalp massager.                             #diyprojects #science #experiment #diy #electronic",
-    "views": 6357004,
+    "views": 6358143,
     "url": "https://www.youtube.com/shorts/mKSWVebA_xc",
-    "age_days": 692,
-    "likes": 147009
+    "age_days": 694,
+    "likes": 147015
    },
    {
     "title": "Head Massager 🧠✨ This Scalp Massage Is So Satisfying! #shorts",
-    "views": 5411869,
+    "views": 5415801,
     "url": "https://www.youtube.com/shorts/E1u2JtxYfUA",
-    "age_days": 79,
-    "likes": 13599
+    "age_days": 80,
+    "likes": 13602
    }
   ],
   "status": "LIVE",
   "via": "pagina+api",
   "comparable": true,
-  "_measured_ts": 1797997581.8612945,
-  "_measured_at": "2026-12-23 03:46 UTC"
+  "_measured_ts": 1798150612.9540143,
+  "_measured_at": "2026-12-24 22:16 UTC"
  },
  "youtube|electric spin scrubber": {
   "keyword": "electric spin scrubber",
@@ -2323,55 +2330,55 @@
  },
  "youtube|fabric shaver lint remover": {
   "keyword": "fabric shaver lint remover",
-  "shorts_found": 39,
-  "median_views_top10": 571041,
-  "max_views": 6297951,
-  "over_100k": 10,
+  "shorts_found": 42,
+  "median_views_top10": 573138,
+  "max_views": 6427468,
+  "over_100k": 12,
   "over_1m": 2,
-  "recent_90d": 24,
-  "recent_over_10k": 9,
-  "likes_per_100_views": 2.32,
+  "recent_90d": 29,
+  "recent_over_10k": 10,
+  "likes_per_100_views": 2.28,
   "top": [
    {
     "title": "Cheap Vs Expensive Lint Remover #shorts",
-    "views": 6297951,
+    "views": 6427468,
     "url": "https://www.youtube.com/shorts/QXPvnPcnS6o",
-    "age_days": 354,
-    "likes": 150005
+    "age_days": 355,
+    "likes": 151905
    },
    {
     "title": "Depilling Advice & Tools Recommendations",
-    "views": 5282154,
+    "views": 5283332,
     "url": "https://www.youtube.com/shorts/m0xqKXx3Ywg",
-    "age_days": 664,
-    "likes": 142925
+    "age_days": 665,
+    "likes": 142930
    },
    {
     "title": "Clothes Lint Remover Gadget! #shorts #unboxing",
-    "views": 720315,
+    "views": 725618,
     "url": "https://www.youtube.com/shorts/BHXnzpKhlhs",
-    "age_days": 420
+    "age_days": 421
    },
    {
     "title": "This Affordable Lint Remover Keeps Your Winter Clothes Neat 🧶 Nova Lint Remover 🧥 #shorts",
-    "views": 701265,
+    "views": 719250,
     "url": "https://www.youtube.com/shorts/9S-v4AdUEDs",
-    "age_days": 14,
-    "likes": 5026
+    "age_days": 15,
+    "likes": 5131
    },
    {
     "title": "This viral lint remover makes old clothes look new 😍 #viralproducts #productreview #amazonproducts",
-    "views": 596392,
+    "views": 597417,
     "url": "https://www.youtube.com/shorts/lLwN00JLxt4",
-    "age_days": 434,
-    "likes": 10771
+    "age_days": 435,
+    "likes": 10777
    }
   ],
   "status": "LIVE",
   "via": "pagina+api",
   "comparable": true,
-  "_measured_ts": 1798064448.4367425,
-  "_measured_at": "2026-12-23 22:20 UTC"
+  "_measured_ts": 1798150571.4475477,
+  "_measured_at": "2026-12-24 22:16 UTC"
  },
  "youtube|foot massager machine": {
   "keyword": "foot massager machine",
@@ -2583,109 +2590,108 @@
  },
  "youtube|lcd writing tablet kids": {
   "keyword": "lcd writing tablet kids",
-  "shorts_found": 8,
-  "median_views_top10": 167542,
-  "max_views": 1553387,
+  "shorts_found": 9,
+  "median_views_top10": 138465,
+  "max_views": 1561485,
   "over_100k": 6,
   "over_1m": 1,
-  "recent_90d": 1,
-  "recent_over_10k": 1,
-  "likes_per_100_views": 0.71,
+  "recent_90d": 2,
+  "recent_over_10k": 2,
+  "likes_per_100_views": 0.73,
   "top": [
    {
     "title": "LCD Panel Writing 🖍️Tablet Unboxing Testing 🔥",
-    "views": 1553387,
+    "views": 1561485,
     "url": "https://www.youtube.com/shorts/P2AG63NeqAA",
-    "age_days": 511,
-    "likes": 5960
+    "age_days": 513,
+    "likes": 5982
    },
    {
     "title": "Amazing LCD Writing Tablet📳🤩✨ #funny #sprunki",
-    "views": 768489,
+    "views": 768969,
     "url": "https://www.youtube.com/shorts/ozY7DJzogYQ",
-    "age_days": 484,
-    "likes": 11156
+    "age_days": 485,
+    "likes": 11160
+   },
+   {
+    "title": "Amazing Mini Keychain Drawing Board 🤩🎨✨ #shorts #stationery",
+    "views": 498998,
+    "url": "https://www.youtube.com/shorts/Yf5pjV3xbdc",
+    "age_days": 5
    },
    {
     "title": "Unboxing LCD Writing Tablet 🤪",
-    "views": 384530,
+    "views": 385916,
     "url": "https://www.youtube.com/shorts/lHyJrk6kgF8",
-    "age_days": 496,
-    "likes": 1711
-   },
-   {
-    "title": "portronics ruffpad 15 | ruffpad 16 lite",
-    "views": 202468,
-    "url": "https://www.youtube.com/shorts/knLpXMUWVXc",
-    "age_days": 526,
-    "likes": 750
+    "age_days": 497,
+    "likes": 1715
    },
    {
     "title": "Kids LCD Writing Tablet 🐷 | Yellow Pig Drawing Pad with Stylus Pen",
-    "views": 132617,
+    "views": 138465,
     "url": "https://www.youtube.com/shorts/X8BbipwaMs4",
-    "age_days": 55,
-    "likes": 474
+    "age_days": 56,
+    "likes": 493
    }
   ],
   "status": "LIVE",
   "via": "pagina+api",
   "comparable": true,
-  "_measured_ts": 1797997602.012214,
-  "_measured_at": "2026-12-23 03:46 UTC"
+  "_measured_ts": 1798150628.7176075,
+  "_measured_at": "2026-12-24 22:17 UTC"
  },
  "youtube|lumbar traction belt": {
   "keyword": "lumbar traction belt",
-  "shorts_found": 30,
-  "median_views_top10": 30350,
-  "max_views": 79095967,
+  "shorts_found": 29,
+  "median_views_top10": 43908,
+  "max_views": 79096708,
   "over_100k": 4,
   "over_1m": 2,
   "recent_90d": 13,
-  "recent_over_10k": 0,
-  "likes_per_100_views": 0.77,
+  "recent_over_10k": 2,
+  "likes_per_100_views": 0.76,
   "top": [
    {
     "title": "Back and Spine Pain Relief With Lumber Traction at #yogapeae",
-    "views": 79095967,
+    "views": 79096708,
     "url": "https://www.youtube.com/shorts/VsfXV5vUhUk",
-    "age_days": 1312,
-    "likes": 456076
+    "age_days": 1313,
+    "likes": 456074
    },
    {
     "title": "Stop living with neck stiffness: Try this decompression move #chiropractic #relief #shorts",
-    "views": 11672232,
+    "views": 11673068,
     "url": "https://www.youtube.com/shorts/bhLS0E7wY7w",
-    "age_days": 1181,
-    "likes": 239023
-   },
-   {
-    "title": "Spine and back traction using Lamber Belt at #yogapeacesansthan",
-    "views": 133840,
-    "url": "https://www.youtube.com/shorts/bdHrn9_9vj4",
-    "age_days": 1285,
-    "likes": 575
+    "age_days": 1182,
+    "likes": 239029
    },
    {
     "title": "Cervical Traction Therapy | Quick Relief for Neck Pain & Cervical Spondylosis #shorts",
-    "views": 133786,
+    "views": 134191,
     "url": "https://www.youtube.com/shorts/7HQDLEzhXMg",
-    "age_days": 469,
-    "likes": 726
+    "age_days": 470,
+    "likes": 727
    },
    {
-    "title": "Manual lumbar traction for lower back pain with Mulligan belt #shortsyoutube #backpain #jaipur",
-    "views": 42202,
-    "url": "https://www.youtube.com/shorts/aXKJ9QbdTMg",
-    "age_days": 820,
-    "likes": 257
+    "title": "Spine and back traction using Lamber Belt at #yogapeacesansthan",
+    "views": 134095,
+    "url": "https://www.youtube.com/shorts/bdHrn9_9vj4",
+    "age_days": 1286,
+    "likes": 575
+   },
+   {
+    "title": "Multiple air columns line the belt.Once filled,they stand firm and wrap the lower back",
+    "views": 45471,
+    "url": "https://www.youtube.com/shorts/R4ewV4CDH8c",
+    "age_days": 1,
+    "likes": 221
    }
   ],
   "status": "LIVE",
   "via": "pagina+api",
   "comparable": true,
-  "_measured_ts": 1798064436.8203654,
-  "_measured_at": "2026-12-23 22:20 UTC"
+  "_measured_ts": 1798150557.581177,
+  "_measured_at": "2026-12-24 22:15 UTC"
  },
  "youtube|magnetic phone car mount": {
   "keyword": "magnetic phone car mount",
@@ -2794,56 +2800,56 @@
  },
  "youtube|magnetic window cleaner": {
   "keyword": "magnetic window cleaner",
-  "shorts_found": 32,
-  "median_views_top10": 8169933,
-  "max_views": 149552344,
+  "shorts_found": 33,
+  "median_views_top10": 8170099,
+  "max_views": 149552420,
   "over_100k": 9,
   "over_1m": 6,
   "recent_90d": 18,
   "recent_over_10k": 10,
-  "likes_per_100_views": 1.46,
+  "likes_per_100_views": 1.45,
   "top": [
    {
     "title": "Magnetic Window Cleaner Brush for Double-Sided Glass Cleaning⬇️ @MaviGadgets",
-    "views": 149552344,
+    "views": 149552420,
     "url": "https://www.youtube.com/shorts/csaYZ223GSs",
-    "age_days": 1563,
-    "likes": 2985965
+    "age_days": 1564,
+    "likes": 2985959
    },
    {
     "title": "1️⃣ Clean both sides easily Double Side Magnetic Window Cleaner Brush Tool ( # 2121 )",
-    "views": 52343200,
+    "views": 52858852,
     "url": "https://www.youtube.com/shorts/TK9xrNzhCqM",
-    "age_days": 28,
-    "likes": 358681
+    "age_days": 29,
+    "likes": 362752
    },
    {
     "title": "▶️ Clean both sides easily Double Side Magnetic Window Cleaner Brush Tool ( # 2121 )",
-    "views": 27666647,
+    "views": 27746273,
     "url": "https://www.youtube.com/shorts/KpW-e3zhSbg",
-    "age_days": 233,
-    "likes": 91840
+    "age_days": 234,
+    "likes": 91994
    },
    {
     "title": "Glass cleaning robot for Diwali #shorts",
-    "views": 17892113,
+    "views": 17976486,
     "url": "https://www.youtube.com/shorts/TRTir0mV0Po",
-    "age_days": 46,
-    "likes": 219757
+    "age_days": 47,
+    "likes": 220715
    },
    {
     "title": "Does this magnetic window cleaner really work?",
-    "views": 15173785,
+    "views": 15174062,
     "url": "https://www.youtube.com/shorts/-CW9PIm3XJI",
-    "age_days": 1526,
+    "age_days": 1527,
     "likes": 189906
    }
   ],
   "status": "LIVE",
   "via": "pagina+api",
   "comparable": true,
-  "_measured_ts": 1798064456.6663043,
-  "_measured_at": "2026-12-23 22:20 UTC"
+  "_measured_ts": 1798150580.6051283,
+  "_measured_at": "2026-12-24 22:16 UTC"
  },
  "youtube|mini massage gun": {
   "keyword": "mini massage gun",
@@ -3219,55 +3225,55 @@
  "youtube|red light therapy wand": {
   "keyword": "red light therapy wand",
   "shorts_found": 31,
-  "median_views_top10": 16205,
-  "max_views": 205786,
-  "over_100k": 1,
+  "median_views_top10": 30811,
+  "max_views": 634357,
+  "over_100k": 3,
   "over_1m": 0,
-  "recent_90d": 12,
+  "recent_90d": 10,
   "recent_over_10k": 0,
-  "likes_per_100_views": 1.11,
+  "likes_per_100_views": 1.09,
   "top": [
    {
-    "title": "Red Light Therapy At-Home #shorts",
-    "views": 205786,
-    "url": "https://www.youtube.com/shorts/z_H2t6cJBLk",
-    "age_days": 1287,
-    "likes": 2503
+    "title": "The Science Behind Red Light Therapy: How It Improves Skin and Boosts Cell Function",
+    "views": 634357,
+    "url": "https://www.youtube.com/shorts/7kwDxs-dYJs",
+    "age_days": 874,
+    "likes": 7651
+   },
+   {
+    "title": "Led hair comb to boost hair growth naturally! 😍 Red Light therapy for scalp #hairgrowthtips",
+    "views": 229218,
+    "url": "https://www.youtube.com/shorts/6_emHikljwg",
+    "age_days": 665,
+    "likes": 1730
+   },
+   {
+    "title": "This FDA Approved Red Light Therapy Changed My LIFE!",
+    "views": 152779,
+    "url": "https://www.youtube.com/shorts/R5POhcY24AQ",
+    "age_days": 624,
+    "likes": 1747
    },
    {
     "title": "Better than retinol? Solawave test & review 2 week results",
-    "views": 82363,
+    "views": 82394,
     "url": "https://www.youtube.com/shorts/kRtbiDYc0-M",
-    "age_days": 1599,
+    "age_days": 1601,
     "likes": 1069
    },
    {
     "title": "DOES IT WORK? ? Dr Shelby Review Usuie Red Light Therapy Wand",
-    "views": 31350,
+    "views": 31355,
     "url": "https://www.youtube.com/shorts/f8wPCD_cPRg",
-    "age_days": 1522,
+    "age_days": 1524,
     "likes": 249
-   },
-   {
-    "title": "Using  the Sola Wave Wand Red Light Therapy & the Activating Serum #solawavewand #shorts",
-    "views": 30253,
-    "url": "https://www.youtube.com/shorts/T-6rB7NqWs0",
-    "age_days": 1528,
-    "likes": 260
-   },
-   {
-    "title": "Which red light therapy wand benefits are you most excited about? ✨ #solawavewand #solawave",
-    "views": 25328,
-    "url": "https://www.youtube.com/shorts/g0E7ZIQa5Qk",
-    "age_days": 862,
-    "likes": 88
    }
   ],
   "status": "LIVE",
   "via": "pagina+api",
   "comparable": true,
-  "_measured_ts": 1797978888.5236523,
-  "_measured_at": "2026-12-22 22:34 UTC"
+  "_measured_ts": 1798150601.715669,
+  "_measured_at": "2026-12-24 22:16 UTC"
  },
  "youtube|shower head filter": {
   "keyword": "shower head filter",
@@ -3323,162 +3329,162 @@
  },
  "youtube|sleep headphones headband": {
   "keyword": "sleep headphones headband",
-  "shorts_found": 32,
-  "median_views_top10": 35684,
-  "max_views": 823121,
-  "over_100k": 2,
+  "shorts_found": 29,
+  "median_views_top10": 1400,
+  "max_views": 823513,
+  "over_100k": 1,
   "over_1m": 0,
-  "recent_90d": 19,
-  "recent_over_10k": 2,
-  "likes_per_100_views": 5.5,
+  "recent_90d": 18,
+  "recent_over_10k": 0,
+  "likes_per_100_views": 6.87,
   "top": [
    {
     "title": "Angry Pinchu ft. Sleep Mask With Headphone #shorts #gadgets",
-    "views": 823121,
+    "views": 823513,
     "url": "https://www.youtube.com/shorts/6HWPiojd3D0",
-    "age_days": 1045,
-    "likes": 60685
-   },
-   {
-    "title": "MUSICOZY Sleep Headphones Review: The Ultimate Sleep Aid for Insomnia Relief #shorts #shortvideo",
-    "views": 102227,
-    "url": "https://www.youtube.com/shorts/Q0uAcTAPQO8",
-    "age_days": 1010,
-    "likes": 797
-   },
-   {
-    "title": "Sleep & Train Like a Pro 🔥 2025 Bluetooth Headband Earphones Unboxed #techgadgets",
-    "views": 90643,
-    "url": "https://www.youtube.com/shorts/qiOqRUph9oY",
-    "age_days": 581,
-    "likes": 486
+    "age_days": 1047,
+    "likes": 60688
    },
    {
     "title": "Headband Bluetooth Sleeping Headphones 🌐 #bluetooth #sleepmusic #shorts #headband #headphones",
-    "views": 48910,
+    "views": 49183,
     "url": "https://www.youtube.com/shorts/0OIeDrSR0oQ",
-    "age_days": 615,
-    "likes": 244
+    "age_days": 616,
+    "likes": 246
    },
    {
-    "title": "Why People Are Putting Vacuum Headphones On 😳",
-    "views": 42553,
-    "url": "https://www.youtube.com/shorts/WHX1Czvu8nc",
-    "age_days": 1,
-    "likes": 582
+    "title": "He \"doesn't snore\" 😴 Bluetooth sleep mask #Shorts",
+    "views": 7341,
+    "url": "https://www.youtube.com/shorts/TxEYIz9CrEc",
+    "age_days": 0,
+    "likes": 68
+   },
+   {
+    "title": "Can’t Sleep? 😴 This Bluetooth Sleep Headband Is Amazing! 🎧✨ #Shorts",
+    "views": 1906,
+    "url": "https://www.youtube.com/shorts/sRwSfXcUrkM",
+    "age_days": 117,
+    "likes": 15
+   },
+   {
+    "title": "😴 Sleep Better Without Bulky Earbuds! 🎧 | Bluetooth Sleep Headphones Headband",
+    "views": 1571,
+    "url": "https://www.youtube.com/shorts/9wIhebqBAkU",
+    "age_days": 72,
+    "likes": 10
    }
   ],
   "status": "LIVE",
   "via": "pagina+api",
   "comparable": true,
-  "_measured_ts": 1797997595.15982,
-  "_measured_at": "2026-12-23 03:46 UTC"
+  "_measured_ts": 1798150620.271524,
+  "_measured_at": "2026-12-24 22:17 UTC"
  },
  "youtube|solar garden lights": {
   "keyword": "solar garden lights",
-  "shorts_found": 36,
-  "median_views_top10": 2343110,
-  "max_views": 8071940,
-  "over_100k": 22,
+  "shorts_found": 33,
+  "median_views_top10": 2253951,
+  "max_views": 8072010,
+  "over_100k": 21,
   "over_1m": 10,
-  "recent_90d": 16,
-  "recent_over_10k": 15,
-  "likes_per_100_views": 0.92,
+  "recent_90d": 14,
+  "recent_over_10k": 11,
+  "likes_per_100_views": 0.98,
   "top": [
    {
     "title": "Outdoor Solar Light #gadgets #products #youtubeshorts #shorts",
-    "views": 8071940,
+    "views": 8072010,
     "url": "https://www.youtube.com/shorts/Ik5zGy5NBMM",
-    "age_days": 1162,
+    "age_days": 1163,
     "likes": 57455
    },
    {
-    "title": "No Electricity Bill! 😱 | Outdoor Solar Light",
-    "views": 7216485,
-    "url": "https://www.youtube.com/shorts/AwMC7LAEDfY",
-    "age_days": 143,
-    "likes": 44536
-   },
-   {
     "title": "This ₹200 Solar Light Made My Night Garden Time So Much Better! 🌙🌿✨",
-    "views": 3816156,
+    "views": 3854541,
     "url": "https://www.youtube.com/shorts/G16a4jB8ktA",
-    "age_days": 98,
-    "likes": 72737
+    "age_days": 99,
+    "likes": 73319
    },
    {
     "title": "Best solar lights for balcony and terrace garden 🪴 #sustainability #solarenergy",
-    "views": 2479925,
+    "views": 2513175,
     "url": "https://www.youtube.com/shorts/3z1jL4xTRDc",
-    "age_days": 176,
-    "likes": 24823
+    "age_days": 177,
+    "likes": 25089
    },
    {
     "title": "🔥 100W Solar Flood Light | Super Bright Lighting ☀️💡 No Electricity Bill #shorts  #shortsfeed",
-    "views": 2356058,
+    "views": 2364761,
     "url": "https://www.youtube.com/shorts/Mehf1jhIbLc",
-    "age_days": 110,
-    "likes": 15936
+    "age_days": 111,
+    "likes": 16017
+   },
+   {
+    "title": "Solar Outdoor Light ☀️#SolarOutdoorLight #SolarLight #Gadgets #VIRALREELS",
+    "views": 2333518,
+    "url": "https://www.youtube.com/shorts/XGYDZOjXmWs",
+    "age_days": 62,
+    "likes": 17553
    }
   ],
   "status": "LIVE",
   "via": "pagina+api",
   "comparable": true,
-  "_measured_ts": 1798064452.8658972,
-  "_measured_at": "2026-12-23 22:20 UTC"
+  "_measured_ts": 1798150575.926654,
+  "_measured_at": "2026-12-24 22:16 UTC"
  },
  "youtube|steamy cat brush": {
   "keyword": "steamy cat brush",
   "shorts_found": 31,
-  "median_views_top10": 102252,
-  "max_views": 3809887,
-  "over_100k": 5,
+  "median_views_top10": 158717,
+  "max_views": 20782160,
+  "over_100k": 6,
   "over_1m": 2,
-  "recent_90d": 17,
+  "recent_90d": 14,
   "recent_over_10k": 1,
-  "likes_per_100_views": 2.35,
+  "likes_per_100_views": 0.44,
   "top": [
    {
-    "title": "🐶 Why Is Everyone Switching to This Steam Pet Brush?! 👀🔥",
-    "views": 3809887,
-    "url": "https://www.youtube.com/shorts/n-GflRw0sXI",
-    "age_days": 595,
-    "likes": 19184
+    "title": "Ditch Dry, Damaged-Looking Hair! 💨 Electric Steam Brush #shorts",
+    "views": 20782160,
+    "url": "https://www.youtube.com/shorts/63tkpVZVO0M",
+    "age_days": 107,
+    "likes": 78099
    },
    {
-    "title": "I Tried a Steam Brush on my Feisty Cat 😳",
-    "views": 2843304,
-    "url": "https://www.youtube.com/shorts/0kU6kGTG0Q8",
-    "age_days": 844,
-    "likes": 149260
+    "title": "🐶 Why Is Everyone Switching to This Steam Pet Brush?! 👀🔥",
+    "views": 3809922,
+    "url": "https://www.youtube.com/shorts/n-GflRw0sXI",
+    "age_days": 596,
+    "likes": 19185
    },
    {
     "title": "Steam Grooming Brush: For Cats and Dogs",
-    "views": 823454,
+    "views": 823702,
     "url": "https://www.youtube.com/shorts/-OKLMmMRIhY",
-    "age_days": 912,
-    "likes": 4882
+    "age_days": 913,
+    "likes": 4883
+   },
+   {
+    "title": "Cat Steam Brush",
+    "views": 220337,
+    "url": "https://www.youtube.com/shorts/YlfjnUmavs8",
+    "age_days": 1051,
+    "likes": 1379
    },
    {
     "title": "My Cat Tries The Viral Steam Cat Brush | The Dodo",
-    "views": 187426,
+    "views": 187515,
     "url": "https://www.youtube.com/shorts/bFgsR8xpyOw",
-    "age_days": 718,
-    "likes": 9279
-   },
-   {
-    "title": "Steamy Cat Brush! 💨#catbrush #steamycatbrush #hairbrush #petsupplies #catgrooming #petcare",
-    "views": 129914,
-    "url": "https://www.youtube.com/shorts/Ee7UiQ4U7do",
-    "age_days": 115,
-    "likes": 783
+    "age_days": 719,
+    "likes": 9280
    }
   ],
   "status": "LIVE",
   "via": "pagina+api",
   "comparable": true,
-  "_measured_ts": 1798064429.4754639,
-  "_measured_at": "2026-12-23 22:20 UTC"
+  "_measured_ts": 1798150548.2842927,
+  "_measured_at": "2026-12-24 22:15 UTC"
  },
  "youtube|sunset lamp": {
   "keyword": "sunset lamp",
@@ -3535,161 +3541,161 @@
  },
  "youtube|turbo jet fan": {
   "keyword": "turbo jet fan",
-  "shorts_found": 33,
-  "median_views_top10": 967001,
-  "max_views": 80603140,
-  "over_100k": 9,
-  "over_1m": 5,
-  "recent_90d": 10,
-  "recent_over_10k": 4,
-  "likes_per_100_views": 0.53,
+  "shorts_found": 29,
+  "median_views_top10": 685527,
+  "max_views": 4033866,
+  "over_100k": 10,
+  "over_1m": 4,
+  "recent_90d": 7,
+  "recent_over_10k": 3,
+  "likes_per_100_views": 1.19,
   "top": [
    {
-    "title": "Metal Jet Fan from Electric Turbochargers | The H Lab #shorts",
-    "views": 80603140,
-    "url": "https://www.youtube.com/shorts/XnfuuZndsSA",
-    "age_days": 743,
-    "likes": 341223
-   },
-   {
     "title": "Viral Jet Blower 😍⚡️ #gadgets #shorts",
-    "views": 4030839,
+    "views": 4033866,
     "url": "https://www.youtube.com/shorts/9ksItmxawD0",
-    "age_days": 159,
-    "likes": 45643
+    "age_days": 160,
+    "likes": 45657
    },
    {
     "title": "This Turbo Jet Fan From Amazon is🔥",
-    "views": 2959124,
+    "views": 2960105,
     "url": "https://www.youtube.com/shorts/mlWwPS1daBM",
-    "age_days": 721,
-    "likes": 66558
+    "age_days": 722,
+    "likes": 66562
    },
    {
     "title": "Crazy Powerful Turbo Jet Fan! 🔥",
-    "views": 2407217,
+    "views": 2409456,
     "url": "https://www.youtube.com/shorts/D6LcDtfEMfI",
-    "age_days": 904,
-    "likes": 20420
+    "age_days": 905,
+    "likes": 20424
    },
    {
     "title": "Mini Turbo Jet Fan Powerful Blower | Air Blower #shorts #airblower",
-    "views": 1070870,
+    "views": 1071113,
     "url": "https://www.youtube.com/shorts/LEDdRGg_HU4",
-    "age_days": 1162,
+    "age_days": 1163,
     "likes": 8937
+   },
+   {
+    "title": "Mini Turbo Jet Fan Air Blower 110000RPM Turbo Violent Fan #jetfan #airblower #coolgadgets",
+    "views": 863433,
+    "url": "https://www.youtube.com/shorts/guqeVY5p8OE",
+    "age_days": 977,
+    "likes": 4643
    }
   ],
   "status": "LIVE",
   "via": "pagina+api",
   "comparable": true,
-  "_measured_ts": 1798064440.7438822,
-  "_measured_at": "2026-12-23 22:20 UTC"
+  "_measured_ts": 1798150562.3859336,
+  "_measured_at": "2026-12-24 22:16 UTC"
  },
  "youtube|ultrasonic tooth cleaner": {
   "keyword": "ultrasonic tooth cleaner",
-  "shorts_found": 32,
-  "median_views_top10": 102836,
-  "max_views": 1962826,
-  "over_100k": 5,
-  "over_1m": 2,
-  "recent_90d": 17,
+  "shorts_found": 33,
+  "median_views_top10": 1612236,
+  "max_views": 162118475,
+  "over_100k": 12,
+  "over_1m": 6,
+  "recent_90d": 11,
   "recent_over_10k": 2,
-  "likes_per_100_views": 0.52,
+  "likes_per_100_views": 3.91,
   "top": [
    {
+    "title": "Toothbrush from France 🇫🇷  #shorts",
+    "views": 162118475,
+    "url": "https://www.youtube.com/shorts/L_8uNmiLW70",
+    "age_days": 2120,
+    "likes": 6440562
+   },
+   {
+    "title": "Deep Cleaning Teeth Wipe! #shorts",
+    "views": 25709272,
+    "url": "https://www.youtube.com/shorts/VGoIoW8Nq68",
+    "age_days": 1855,
+    "likes": 1323529
+   },
+   {
+    "title": "Scaling tartar and calculus #dental #dentist #dentistry",
+    "views": 5576923,
+    "url": "https://www.youtube.com/shorts/sbLkVniGnhE",
+    "age_days": 861,
+    "likes": 26491
+   },
+   {
     "title": "Water Flossing at home like the dentist. ✨ #oralhygienetips #waterflosser #asmr #amazonfinds",
-    "views": 1962826,
+    "views": 1966334,
     "url": "https://www.youtube.com/shorts/c1rqK9gjYv0",
-    "age_days": 1010,
-    "likes": 7311
+    "age_days": 1011,
+    "likes": 7322
    },
    {
-    "title": "Scaling teeth to remove tartar and calculus #shorts",
-    "views": 1484107,
-    "url": "https://www.youtube.com/shorts/1RWeozzKyos",
-    "age_days": 720,
-    "likes": 9986
-   },
-   {
-    "title": "Tartar and plaque removal tool. I especially like the light on this thing.",
-    "views": 431367,
-    "url": "https://www.youtube.com/shorts/5KHvWi9pgZE",
-    "age_days": 688,
-    "likes": 3262
-   },
-   {
-    "title": "scaling teeth with ultrasonic water #shorts #dentist",
-    "views": 218370,
-    "url": "https://www.youtube.com/shorts/cZcg6Y48NjY",
-    "age_days": 908,
-    "likes": 1504
-   },
-   {
-    "title": "Smile Therapy-ultrasonic tooth cleaner",
-    "views": 108885,
-    "url": "https://www.youtube.com/shorts/_REYcLFDfIo",
-    "age_days": 672,
-    "likes": 264
+    "title": "Teeth cleaning at a dental office #shorts #teethcleaning",
+    "views": 1739941,
+    "url": "https://www.youtube.com/shorts/h49huCMJ2RY",
+    "age_days": 1672,
+    "likes": 7130
    }
   ],
   "status": "LIVE",
   "via": "pagina+api",
   "comparable": true,
-  "_measured_ts": 1798064432.7078078,
-  "_measured_at": "2026-12-23 22:20 UTC"
+  "_measured_ts": 1798150552.7272747,
+  "_measured_at": "2026-12-24 22:15 UTC"
  },
  "youtube|vegetable chopper": {
   "keyword": "vegetable chopper",
-  "shorts_found": 30,
-  "median_views_top10": 700695,
-  "max_views": 3026064,
-  "over_100k": 9,
-  "over_1m": 3,
+  "shorts_found": 35,
+  "median_views_top10": 1363324,
+  "max_views": 48892540,
+  "over_100k": 16,
+  "over_1m": 6,
   "recent_90d": 23,
-  "recent_over_10k": 6,
-  "likes_per_100_views": 0.43,
+  "recent_over_10k": 9,
+  "likes_per_100_views": 1.37,
   "top": [
    {
+    "title": "Viral Vegetable Slicer Test 🥕",
+    "views": 48892540,
+    "url": "https://www.youtube.com/shorts/s7W-fLzgfaA",
+    "age_days": 110,
+    "likes": 799834
+   },
+   {
+    "title": "12 in 1 Nicer Dicer Multi Use Vegetable and Fruit Kitchen Gadget Unboxing testing 🔥😍 #shorts",
+    "views": 3468469,
+    "url": "https://www.youtube.com/shorts/b33YSRWN0FI",
+    "age_days": 72,
+    "likes": 20605
+   },
+   {
     "title": "Handpress Vegetable Chopper || Viral chopper Review #shortsfeed #shorts #viral",
-    "views": 3026064,
+    "views": 3031792,
     "url": "https://www.youtube.com/shorts/DCMlBk3hUps",
-    "age_days": 929,
-    "likes": 8997
+    "age_days": 930,
+    "likes": 9008
+   },
+   {
+    "title": "Premium Manual Pull Food Chopper | Multi-Function Kitchen Chopper #shorts",
+    "views": 2439360,
+    "url": "https://www.youtube.com/shorts/DFJ_lX16p5w",
+    "age_days": 111,
+    "likes": 13793
    },
    {
     "title": "This veggie chopper is a game changer for your kitchen.",
-    "views": 1549502,
+    "views": 1551059,
     "url": "https://www.youtube.com/shorts/8yZju_vk_CY",
-    "age_days": 1506,
-    "likes": 7671
-   },
-   {
-    "title": "Multipurpose Vegetable Chopper 🤩 #vegetables #chopper #vegetable #cutter #shorts",
-    "views": 1171661,
-    "url": "https://www.youtube.com/shorts/QqgiTDk9jfQ",
-    "age_days": 37,
-    "likes": 8317
-   },
-   {
-    "title": "Professional Vegetable Chopper | Chop Vegetables in Seconds 🥕 #Shorts",
-    "views": 747121,
-    "url": "https://www.youtube.com/shorts/BV6DUkPtpFo",
-    "age_days": 147,
-    "likes": 2302
-   },
-   {
-    "title": "Premium Manual Push Vegetable Chopper | Multi Purpose Mini Food Chopper #shorts",
-    "views": 739487,
-    "url": "https://www.youtube.com/shorts/c20mMENsPUQ",
-    "age_days": 127,
-    "likes": 3966
+    "age_days": 1507,
+    "likes": 7677
    }
   ],
   "status": "LIVE",
   "via": "pagina+api",
   "comparable": true,
-  "_measured_ts": 1798064460.8572342,
-  "_measured_at": "2026-12-23 22:21 UTC"
+  "_measured_ts": 1798150584.9273186,
+  "_measured_at": "2026-12-24 22:16 UTC"
  }
 }
