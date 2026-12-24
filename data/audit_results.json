@@ -45,9 +45,9 @@
       },
       "data_status": {
         "trends": "CACHED",
-        "youtube": "LIVE",
+        "youtube": "CACHED",
         "amazon": "CACHED",
-        "shopping": "LIVE",
+        "shopping": "CACHED",
         "reddit": "UNAVAILABLE",
         "meta": "UNAVAILABLE",
         "tiktok": "UNAVAILABLE",
@@ -233,7 +233,8 @@
         "via": "pagina+api",
         "comparable": true,
         "_measured_ts": 1798064429.4754639,
-        "_measured_at": "2026-12-23 22:20 UTC"
+        "_measured_at": "2026-12-23 22:20 UTC",
+        "_cached": true
       },
       "amazon": {
         "keyword": "steamy cat brush",
@@ -279,7 +280,8 @@
         ],
         "status": "LIVE",
         "_measured_ts": 1798064430.0416055,
-        "_measured_at": "2026-12-23 22:20 UTC"
+        "_measured_at": "2026-12-23 22:20 UTC",
+        "_cached": true
       },
       "reddit": null,
       "meta_ads": null
@@ -402,9 +404,9 @@
       },
       "data_status": {
         "trends": "CACHED",
-        "youtube": "LIVE",
+        "youtube": "CACHED",
         "amazon": "CACHED",
-        "shopping": "LIVE",
+        "shopping": "CACHED",
         "reddit": "UNAVAILABLE",
         "meta": "UNAVAILABLE",
         "tiktok": "UNAVAILABLE",
@@ -590,7 +592,8 @@
         "via": "pagina+api",
         "comparable": true,
         "_measured_ts": 1798064432.7078078,
-        "_measured_at": "2026-12-23 22:20 UTC"
+        "_measured_at": "2026-12-23 22:20 UTC",
+        "_cached": true
       },
       "amazon": {
         "keyword": "ultrasonic tooth cleaner",
@@ -643,7 +646,8 @@
         ],
         "status": "LIVE",
         "_measured_ts": 1798064433.2644536,
-        "_measured_at": "2026-12-23 22:20 UTC"
+        "_measured_at": "2026-12-23 22:20 UTC",
+        "_cached": true
       },
       "reddit": null,
       "meta_ads": null
@@ -766,9 +770,9 @@
       },
       "data_status": {
         "trends": "CACHED",
-        "youtube": "LIVE",
+        "youtube": "CACHED",
         "amazon": "CACHED",
-        "shopping": "LIVE",
+        "shopping": "CACHED",
         "reddit": "UNAVAILABLE",
         "meta": "UNAVAILABLE",
         "tiktok": "UNAVAILABLE",
@@ -954,7 +958,8 @@
         "via": "pagina+api",
         "comparable": true,
         "_measured_ts": 1798064440.7438822,
-        "_measured_at": "2026-12-23 22:20 UTC"
+        "_measured_at": "2026-12-23 22:20 UTC",
+        "_cached": true
       },
       "amazon": {
         "keyword": "turbo jet fan",
@@ -993,7 +998,8 @@
         ],
         "status": "LIVE",
         "_measured_ts": 1798064441.274795,
-        "_measured_at": "2026-12-23 22:20 UTC"
+        "_measured_at": "2026-12-23 22:20 UTC",
+        "_cached": true
       },
       "reddit": null,
       "meta_ads": null
@@ -1116,9 +1122,9 @@
       },
       "data_status": {
         "trends": "CACHED",
-        "youtube": "LIVE",
+        "youtube": "CACHED",
         "amazon": "CACHED",
-        "shopping": "LIVE",
+        "shopping": "CACHED",
         "reddit": "UNAVAILABLE",
         "meta": "UNAVAILABLE",
         "tiktok": "UNAVAILABLE",
@@ -1303,7 +1309,8 @@
         "via": "pagina+api",
         "comparable": true,
         "_measured_ts": 1798064448.4367425,
-        "_measured_at": "2026-12-23 22:20 UTC"
+        "_measured_at": "2026-12-23 22:20 UTC",
+        "_cached": true
       },
       "amazon": {
         "keyword": "fabric shaver lint remover",
@@ -1355,7 +1362,8 @@
         ],
         "status": "LIVE",
         "_measured_ts": 1798064448.9678109,
-        "_measured_at": "2026-12-23 22:20 UTC"
+        "_measured_at": "2026-12-23 22:20 UTC",
+        "_cached": true
       },
       "reddit": null,
       "meta_ads": null
@@ -1478,9 +1486,9 @@
       },
       "data_status": {
         "trends": "CACHED",
-        "youtube": "LIVE",
+        "youtube": "CACHED",
         "amazon": "CACHED",
-        "shopping": "LIVE",
+        "shopping": "CACHED",
         "reddit": "UNAVAILABLE",
         "meta": "UNAVAILABLE",
         "tiktok": "UNAVAILABLE",
@@ -1666,7 +1674,8 @@
         "via": "pagina+api",
         "comparable": true,
         "_measured_ts": 1798064452.8658972,
-        "_measured_at": "2026-12-23 22:20 UTC"
+        "_measured_at": "2026-12-23 22:20 UTC",
+        "_cached": true
       },
       "amazon": {
         "keyword": "solar garden lights",
@@ -1719,7 +1728,8 @@
         ],
         "status": "LIVE",
         "_measured_ts": 1798064453.389917,
-        "_measured_at": "2026-12-23 22:20 UTC"
+        "_measured_at": "2026-12-23 22:20 UTC",
+        "_cached": true
       },
       "reddit": null,
       "meta_ads": null
@@ -1842,9 +1852,9 @@
       },
       "data_status": {
         "trends": "CACHED",
-        "youtube": "LIVE",
+        "youtube": "CACHED",
         "amazon": "CACHED",
-        "shopping": "LIVE",
+        "shopping": "CACHED",
         "reddit": "UNAVAILABLE",
         "meta": "UNAVAILABLE",
         "tiktok": "UNAVAILABLE",
@@ -2030,7 +2040,8 @@
         "via": "pagina+api",
         "comparable": true,
         "_measured_ts": 1798064444.2963846,
-        "_measured_at": "2026-12-23 22:20 UTC"
+        "_measured_at": "2026-12-23 22:20 UTC",
+        "_cached": true
       },
       "amazon": {
         "keyword": "baby nail trimmer electric",
@@ -2079,7 +2090,8 @@
         ],
         "status": "LIVE",
         "_measured_ts": 1798064444.828977,
-        "_measured_at": "2026-12-23 22:20 UTC"
+        "_measured_at": "2026-12-23 22:20 UTC",
+        "_cached": true
       },
       "reddit": null,
       "meta_ads": null
@@ -2206,9 +2218,9 @@
       },
       "data_status": {
         "trends": "CACHED",
-        "youtube": "LIVE",
+        "youtube": "CACHED",
         "amazon": "CACHED",
-        "shopping": "LIVE",
+        "shopping": "CACHED",
         "reddit": "UNAVAILABLE",
         "meta": "UNAVAILABLE",
         "tiktok": "UNAVAILABLE",
@@ -2394,7 +2406,8 @@
         "via": "pagina+api",
         "comparable": true,
         "_measured_ts": 1798064436.8203654,
-        "_measured_at": "2026-12-23 22:20 UTC"
+        "_measured_at": "2026-12-23 22:20 UTC",
+        "_cached": true
       },
       "amazon": {
         "keyword": "lumbar traction belt",
@@ -2427,7 +2440,8 @@
         ],
         "status": "LIVE",
         "_measured_ts": 1798064437.3491657,
-        "_measured_at": "2026-12-23 22:20 UTC"
+        "_measured_at": "2026-12-23 22:20 UTC",
+        "_cached": true
       },
       "reddit": null,
       "meta_ads": null
@@ -2552,9 +2566,9 @@
       },
       "data_status": {
         "trends": "CACHED",
-        "youtube": "LIVE",
+        "youtube": "CACHED",
         "amazon": "CACHED",
-        "shopping": "LIVE",
+        "shopping": "CACHED",
         "reddit": "UNAVAILABLE",
         "meta": "UNAVAILABLE",
         "tiktok": "UNAVAILABLE",
@@ -2740,7 +2754,8 @@
         "via": "pagina+api",
         "comparable": true,
         "_measured_ts": 1798064456.6663043,
-        "_measured_at": "2026-12-23 22:20 UTC"
+        "_measured_at": "2026-12-23 22:20 UTC",
+        "_cached": true
       },
       "amazon": {
         "keyword": "magnetic window cleaner",
@@ -2793,7 +2808,8 @@
         ],
         "status": "LIVE",
         "_measured_ts": 1798064457.1881754,
-        "_measured_at": "2026-12-23 22:20 UTC"
+        "_measured_at": "2026-12-23 22:20 UTC",
+        "_cached": true
       },
       "reddit": null,
       "meta_ads": null
@@ -2918,9 +2934,9 @@
       },
       "data_status": {
         "trends": "CACHED",
-        "youtube": "LIVE",
+        "youtube": "CACHED",
         "amazon": "CACHED",
-        "shopping": "LIVE",
+        "shopping": "CACHED",
         "reddit": "UNAVAILABLE",
         "meta": "UNAVAILABLE",
         "tiktok": "UNAVAILABLE",
@@ -3106,7 +3122,8 @@
         "via": "pagina+api",
         "comparable": true,
         "_measured_ts": 1798064460.8572342,
-        "_measured_at": "2026-12-23 22:21 UTC"
+        "_measured_at": "2026-12-23 22:21 UTC",
+        "_cached": true
       },
       "amazon": {
         "keyword": "vegetable chopper",
@@ -3159,7 +3176,8 @@
         ],
         "status": "LIVE",
         "_measured_ts": 1798064461.3818195,
-        "_measured_at": "2026-12-23 22:21 UTC"
+        "_measured_at": "2026-12-23 22:21 UTC",
+        "_cached": true
       },
       "reddit": null,
       "meta_ads": null

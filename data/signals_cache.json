@@ -1279,8 +1279,8 @@
    "small dog lick mat"
   ],
   "status": "LIVE",
-  "_measured_ts": 1797944571.9989839,
-  "_measured_at": "2026-12-22 13:02 UTC"
+  "_measured_ts": 1798084197.1833935,
+  "_measured_at": "2026-12-24 03:49 UTC"
  },
  "shopping|dog paw cleaner cup": {
   "keyword": "dog paw cleaner cup",
@@ -1340,8 +1340,8 @@
    "electric spin scrubber brush"
   ],
   "status": "LIVE",
-  "_measured_ts": 1797944585.9974272,
-  "_measured_at": "2026-12-22 13:03 UTC"
+  "_measured_ts": 1798084205.3737907,
+  "_measured_at": "2026-12-24 03:50 UTC"
  },
  "shopping|fabric shaver lint remover": {
   "keyword": "fabric shaver lint remover",
@@ -1418,8 +1418,8 @@
    "ice face roller kmart"
   ],
   "status": "LIVE",
-  "_measured_ts": 1797913914.9911397,
-  "_measured_at": "2026-12-22 04:31 UTC"
+  "_measured_ts": 1798084188.682632,
+  "_measured_at": "2026-12-24 03:49 UTC"
  },
  "shopping|lcd writing tablet kids": {
   "keyword": "lcd writing tablet kids",
@@ -1551,8 +1551,8 @@
    "lint roller pet hair remover"
   ],
   "status": "LIVE",
-  "_measured_ts": 1797944579.5908926,
-  "_measured_at": "2026-12-22 13:02 UTC"
+  "_measured_ts": 1798084201.5481815,
+  "_measured_at": "2026-12-24 03:50 UTC"
  },
  "shopping|portable blender": {
   "keyword": "portable blender",
@@ -1585,8 +1585,8 @@
    "posture corrector brace"
   ],
   "status": "LIVE",
-  "_measured_ts": 1797944592.0047371,
-  "_measured_at": "2026-12-22 13:03 UTC"
+  "_measured_ts": 1798084209.562923,
+  "_measured_at": "2026-12-24 03:50 UTC"
  },
  "shopping|rechargeable camping lantern": {
   "keyword": "rechargeable camping lantern",
@@ -2009,56 +2009,56 @@
  },
  "youtube|dog lick mat": {
   "keyword": "dog lick mat",
-  "shorts_found": 30,
-  "median_views_top10": 6024,
-  "max_views": 447249,
-  "over_100k": 1,
-  "over_1m": 0,
-  "recent_90d": 19,
+  "shorts_found": 31,
+  "median_views_top10": 7366,
+  "max_views": 31736509,
+  "over_100k": 3,
+  "over_1m": 2,
+  "recent_90d": 23,
   "recent_over_10k": 0,
-  "likes_per_100_views": 2.5,
+  "likes_per_100_views": 2.14,
   "top": [
    {
-    "title": "*ASMR* PUPPY LICK MAT! #asmr #restock #dog #petproducts #amazonstorefront",
-    "views": 447249,
-    "url": "https://www.youtube.com/shorts/MYuszDwVx7A",
-    "age_days": 853,
-    "likes": 11338
+    "title": "Silicone Feeder Mat Meal Prep for Two Cats 🐾",
+    "views": 31736509,
+    "url": "https://www.youtube.com/shorts/xGndroKj1JA",
+    "age_days": 148,
+    "likes": 657739
    },
    {
-    "title": "Lick mat for my puppy 🤎🐶 #puppy #dogtreats #dogparents #lickmat",
-    "views": 21704,
-    "url": "https://www.youtube.com/shorts/xjBhfVQ1Km0",
-    "age_days": 778,
-    "likes": 276
+    "title": "Cat Lickmat Enrichment #catasmr #catenrichment",
+    "views": 1318326,
+    "url": "https://www.youtube.com/shorts/gjOMcoYGlkc",
+    "age_days": 693,
+    "likes": 48267
+   },
+   {
+    "title": "*ASMR* PUPPY LICK MAT! #asmr #restock #dog #petproducts #amazonstorefront",
+    "views": 447609,
+    "url": "https://www.youtube.com/shorts/MYuszDwVx7A",
+    "age_days": 855,
+    "likes": 11349
    },
    {
     "title": "Perfect lick mat for any dog! #shorts #dachshund #lickmat #enrichment #dogenrichment #dogs",
-    "views": 19586,
+    "views": 19588,
     "url": "https://www.youtube.com/shorts/MBO-h6SpZtM",
-    "age_days": 1239,
+    "age_days": 1241,
     "likes": 913
    },
    {
-    "title": "Enrichment lick mat for dogs #shorts",
-    "views": 14707,
-    "url": "https://www.youtube.com/shorts/dpSc2MAdaFk",
-    "age_days": 1338,
-    "likes": 374
-   },
-   {
-    "title": "Dog Lick Mat 🐶 | Easy Treat-Time Enrichment #Shorts",
-    "views": 6920,
-    "url": "https://www.youtube.com/shorts/vq_eIefBi7o",
-    "age_days": 87,
-    "likes": 46
+    "title": "Benefits Of Lick Mats For Dogs #shorts",
+    "views": 11203,
+    "url": "https://www.youtube.com/shorts/gOpe_vJBv7o",
+    "age_days": 867,
+    "likes": 467
    }
   ],
   "status": "LIVE",
   "via": "pagina+api",
   "comparable": true,
-  "_measured_ts": 1797944571.4489586,
-  "_measured_at": "2026-12-22 13:02 UTC"
+  "_measured_ts": 1798084192.6170096,
+  "_measured_at": "2026-12-24 03:49 UTC"
  },
  "youtube|dog paw cleaner cup": {
   "keyword": "dog paw cleaner cup",
@@ -2221,56 +2221,56 @@
  },
  "youtube|electric spin scrubber": {
   "keyword": "electric spin scrubber",
-  "shorts_found": 32,
-  "median_views_top10": 513759,
-  "max_views": 2195834,
+  "shorts_found": 39,
+  "median_views_top10": 310976,
+  "max_views": 2196657,
   "over_100k": 6,
   "over_1m": 3,
-  "recent_90d": 23,
-  "recent_over_10k": 1,
-  "likes_per_100_views": 0.57,
+  "recent_90d": 29,
+  "recent_over_10k": 4,
+  "likes_per_100_views": 0.59,
   "top": [
    {
     "title": "Multi-Functional 5-in-1 Electric Spin Scrubber | Magic Power Cleaning Tool for Home 🧼✨",
-    "views": 2195834,
+    "views": 2196657,
     "url": "https://www.youtube.com/shorts/1gudMQbGsv0",
-    "age_days": 513,
-    "likes": 7591
+    "age_days": 514,
+    "likes": 7593
    },
    {
     "title": "New RYOBI USB Power Scrubber 🫧",
-    "views": 2136428,
+    "views": 2137349,
     "url": "https://www.youtube.com/shorts/es5ssAzZbnY",
-    "age_days": 1277,
-    "likes": 15842
+    "age_days": 1279,
+    "likes": 15843
    },
    {
-    "title": "Electric Spin Scrubber for Cleaning, Electric Mop for Floor Cleaning with 7 in 1 Replaceable Brush",
-    "views": 1891262,
-    "url": "https://www.youtube.com/shorts/TdtKrbGxVeM",
-    "age_days": 754,
-    "likes": 12858
+    "title": "700 vs 5000 Electric Scrubber #ElectricScrubber #ScrubberMachine #SpinScrubber #Cleaning",
+    "views": 1604247,
+    "url": "https://www.youtube.com/shorts/9QCpdXe1Rmg",
+    "age_days": 107,
+    "likes": 10572
    },
    {
-    "title": "This viral amazon scrubber is INCREDIBLE",
-    "views": 674247,
-    "url": "https://www.youtube.com/shorts/vpcUs3fqPdQ",
-    "age_days": 1612,
-    "likes": 4030
+    "title": "Home Cleaning Hacks | Easy Home Cleaning Tools | Agaro Spin Scrubber 🥳 #homefinds #finds #flipkart",
+    "views": 938866,
+    "url": "https://www.youtube.com/shorts/_tBx4F-4DBg",
+    "age_days": 604,
+    "likes": 5885
    },
    {
-    "title": "AGARO Royal Electric Spin Scrubber,Cleaning Brush Scrubber for Home, 350RPM Mins 8 Replaceable Brush",
-    "views": 606384,
-    "url": "https://www.youtube.com/shorts/NI4Sm6_dFzE",
-    "age_days": 578,
-    "likes": 1512
+    "title": "Electric Spin Scrubber AMAZON FINDS",
+    "views": 421918,
+    "url": "https://www.youtube.com/shorts/1wNm9y-8-7A",
+    "age_days": 1443,
+    "likes": 3439
    }
   ],
   "status": "LIVE",
   "via": "pagina+api",
   "comparable": true,
-  "_measured_ts": 1797944582.5988102,
-  "_measured_at": "2026-12-22 13:03 UTC"
+  "_measured_ts": 1798084204.8466184,
+  "_measured_at": "2026-12-24 03:50 UTC"
  },
  "youtube|fabric shaver lint remover": {
   "keyword": "fabric shaver lint remover",
@@ -2485,54 +2485,53 @@
  },
  "youtube|ice roller face": {
   "keyword": "ice roller face",
-  "shorts_found": 38,
-  "median_views_top10": 2091552,
-  "max_views": 17275031,
-  "over_100k": 13,
+  "shorts_found": 37,
+  "median_views_top10": 1361802,
+  "max_views": 17288289,
+  "over_100k": 11,
   "over_1m": 7,
-  "recent_90d": 11,
-  "recent_over_10k": 2,
-  "likes_per_100_views": 1.4,
+  "recent_90d": 13,
+  "recent_over_10k": 3,
+  "likes_per_100_views": 1.48,
   "top": [
    {
     "title": "Best skincare hacks for bright & glowing skin✨*Ice Rollers*#skincare #homeremedies #glowingskin#tips",
-    "views": 17275031,
+    "views": 17288289,
     "url": "https://www.youtube.com/shorts/nX6DXcLlDKY",
-    "age_days": 277,
-    "likes": 141890
+    "age_days": 279,
+    "likes": 141974
    },
    {
     "title": "Ice Roller #meesho #unboxing #unboxingvideo #iceroller #meeshounboxing",
-    "views": 14199034,
+    "views": 14199749,
     "url": "https://www.youtube.com/shorts/dlVI2DIn3cg",
-    "age_days": 615
+    "age_days": 617
    },
    {
     "title": "77/-rs Meesho Ice Roller 😱🤯🧊🍓 #short #shorts #viral #viralshort #makeuphacks #meesho #iceroller #ice",
-    "views": 3865028,
+    "views": 3865213,
     "url": "https://www.youtube.com/shorts/vxQ3QJJgF30",
-    "age_days": 1220,
+    "age_days": 1222,
     "likes": 167179
    },
    {
-    "title": "Cucumber ice facials = skincare magic! Try blending 🥒 in your next Contour Cube ice facial!",
-    "views": 2699700,
-    "url": "https://www.youtube.com/shorts/4bpC3ZxJhvo",
-    "age_days": 753,
-    "likes": 39564
+    "title": "Ice roller✨💗 #skincare #brightskin #iceroller #beauty #homeremedies #skincareroutine  #shorts",
+    "views": 2685236,
+    "url": "https://www.youtube.com/shorts/2bSCfEv3_F8",
+    "age_days": 197
    },
    {
-    "title": "Ice roller✨💗 #skincare #brightskin #iceroller #beauty #homeremedies #skincareroutine  #shorts",
-    "views": 2685222,
-    "url": "https://www.youtube.com/shorts/2bSCfEv3_F8",
-    "age_days": 195
+    "title": "DIY Ice Roller | Madhuri Dixit’s Skincare Tips #youtubeshorts #ashortaday #beautytips#trendingshorts",
+    "views": 1386981,
+    "url": "https://www.youtube.com/shorts/PqwhagzXoiU",
+    "age_days": 926
    }
   ],
   "status": "LIVE",
   "via": "pagina+api",
   "comparable": true,
-  "_measured_ts": 1797913909.202653,
-  "_measured_at": "2026-12-22 04:31 UTC"
+  "_measured_ts": 1798084188.1039994,
+  "_measured_at": "2026-12-24 03:49 UTC"
  },
  "youtube|lcd writing tablet kids": {
   "keyword": "lcd writing tablet kids",
@@ -2959,56 +2958,56 @@
  },
  "youtube|pet hair remover roller": {
   "keyword": "pet hair remover roller",
-  "shorts_found": 35,
-  "median_views_top10": 30486,
-  "max_views": 389912767,
-  "over_100k": 4,
+  "shorts_found": 27,
+  "median_views_top10": 315732,
+  "max_views": 389914731,
+  "over_100k": 9,
   "over_1m": 1,
-  "recent_90d": 26,
-  "recent_over_10k": 1,
+  "recent_90d": 18,
+  "recent_over_10k": 2,
   "likes_per_100_views": 1.17,
   "top": [
    {
     "title": "This is the best and fastest way to remove pet hair! I use this everywhere #cleaning #petbrush #cat",
-    "views": 389912767,
+    "views": 389914731,
     "url": "https://www.youtube.com/shorts/sdNKcmKzcko",
-    "age_days": 532,
-    "likes": 4541202
+    "age_days": 533,
+    "likes": 4541145
+   },
+   {
+    "title": "Pet Hair Remover for Clothes🐈shasha hair dress la iruntha ithulathan remove pannuven #cat #shorts",
+    "views": 752990,
+    "url": "https://www.youtube.com/shorts/6Yvbksv0fa8",
+    "age_days": 437,
+    "likes": 9848
+   },
+   {
+    "title": "ShaSha unnalathan itha vangiruken!Pet hair remover lint roller for clothes furniture sofa #shorts",
+    "views": 368524,
+    "url": "https://www.youtube.com/shorts/fXNOkCJU4uI",
+    "age_days": 128,
+    "likes": 5188
+   },
+   {
+    "title": "Use This Roller Instead of Lint Roller!",
+    "views": 340607,
+    "url": "https://www.youtube.com/shorts/nE3JrIYTwpc",
+    "age_days": 1353,
+    "likes": 9348
    },
    {
     "title": "IKEA Lint Roller #ikea #cleanreview",
-    "views": 338889,
+    "views": 340519,
     "url": "https://www.youtube.com/shorts/LvVW2dKQ1XQ",
-    "age_days": 868,
-    "likes": 2469
-   },
-   {
-    "title": "Testing The Best Pet Pet Hair Remover! Does It Work?",
-    "views": 290723,
-    "url": "https://www.youtube.com/shorts/d_nn2-z_6ls",
-    "age_days": 1392,
-    "likes": 4836
-   },
-   {
-    "title": "Testing the world’s most popular fur removing product! #bestpetsupplies #amazonfinds",
-    "views": 191260,
-    "url": "https://www.youtube.com/shorts/7nCh3gGMlcg",
-    "age_days": 1315,
-    "likes": 7379
-   },
-   {
-    "title": "Nootie Pet Hair Lint Roller #unboxing #lintroller #blinkit #shorts",
-    "views": 47581,
-    "url": "https://www.youtube.com/shorts/Rk_Z9JBi494",
-    "age_days": 509,
-    "likes": 148
+    "age_days": 869,
+    "likes": 2475
    }
   ],
   "status": "LIVE",
   "via": "pagina+api",
   "comparable": true,
-  "_measured_ts": 1797944575.8270912,
-  "_measured_at": "2026-12-22 13:02 UTC"
+  "_measured_ts": 1798084201.0063782,
+  "_measured_at": "2026-12-24 03:50 UTC"
  },
  "youtube|portable blender": {
   "keyword": "portable blender",
@@ -3065,56 +3064,56 @@
  },
  "youtube|posture corrector": {
   "keyword": "posture corrector",
-  "shorts_found": 31,
-  "median_views_top10": 1798251,
-  "max_views": 90058545,
+  "shorts_found": 30,
+  "median_views_top10": 3422180,
+  "max_views": 74349073,
   "over_100k": 11,
   "over_1m": 6,
-  "recent_90d": 17,
-  "recent_over_10k": 3,
-  "likes_per_100_views": 2.31,
+  "recent_90d": 18,
+  "recent_over_10k": 6,
+  "likes_per_100_views": 2.01,
   "top": [
    {
-    "title": "Posture corrector",
-    "views": 90058545,
-    "url": "https://www.youtube.com/shorts/U4__0IRP31s",
-    "age_days": 1090,
-    "likes": 3734607
+    "title": "Cross Back Adjustable Supportive Bra Posture Corrector ( # 2565  ) 1️⃣",
+    "views": 74349073,
+    "url": "https://www.youtube.com/shorts/XLZooRAuxIQ",
+    "age_days": 482,
+    "likes": 299935
    },
    {
-    "title": "Cross Back Adjustable Supportive Bra Posture Corrector ( # 2565  ) 1️⃣",
-    "views": 74344563,
-    "url": "https://www.youtube.com/shorts/XLZooRAuxIQ",
-    "age_days": 480,
-    "likes": 299920
+    "title": "Posture Hack #shorts",
+    "views": 36228440,
+    "url": "https://www.youtube.com/shorts/1rVdbHYz3C0",
+    "age_days": 1520,
+    "likes": 2028486
+   },
+   {
+    "title": "Scoliosis Back Brace 💪🦴 #shorts",
+    "views": 7300337,
+    "url": "https://www.youtube.com/shorts/hsYOi_SZAWc",
+    "age_days": 422,
+    "likes": 98989
    },
    {
     "title": "Posture correcting chair from Amazon | amazon finds | shorts #amazonfinds #shorts",
-    "views": 7067649,
+    "views": 7068693,
     "url": "https://www.youtube.com/shorts/DgkfwCUCyz0",
-    "age_days": 715,
-    "likes": 48403
+    "age_days": 716,
+    "likes": 48405
    },
    {
-    "title": "Adjustable Back Posture Corrector Slouching Relieve Pain Belt for Women Men #correctposture",
-    "views": 3759744,
-    "url": "https://www.youtube.com/shorts/coS-Tr_vilM",
-    "age_days": 827,
-    "likes": 13285
-   },
-   {
-    "title": "You need a Posture Corrector!",
-    "views": 2191333,
-    "url": "https://www.youtube.com/shorts/WafjXjYEyn4",
-    "age_days": 895,
-    "likes": 13843
+    "title": "To keep my back straight, We made this...",
+    "views": 5447693,
+    "url": "https://www.youtube.com/shorts/jzx-yRPjSUU",
+    "age_days": 124,
+    "likes": 192763
    }
   ],
   "status": "LIVE",
   "via": "pagina+api",
   "comparable": true,
-  "_measured_ts": 1797944589.702036,
-  "_measured_at": "2026-12-22 13:03 UTC"
+  "_measured_ts": 1798084209.033977,
+  "_measured_at": "2026-12-24 03:50 UTC"
  },
  "youtube|rechargeable camping lantern": {
   "keyword": "rechargeable camping lantern",
