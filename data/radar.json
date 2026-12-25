@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25 12:44:33 UTC",
+ "updated_at": "2026-12-25 22:16:13 UTC",
  "ideas": {
   "cat-water-fountain": {
    "youtube": {
@@ -363,56 +363,56 @@
   "lick-mat": {
    "youtube": {
     "keyword": "dog lick mat",
-    "shorts_found": 31,
-    "median_views_top10": 7366,
-    "max_views": 31736509,
+    "shorts_found": 28,
+    "median_views_top10": 13264,
+    "max_views": 32104644,
     "over_100k": 3,
     "over_1m": 2,
     "recent_90d": 23,
-    "recent_over_10k": 0,
+    "recent_over_10k": 1,
     "likes_per_100_views": 2.14,
     "top": [
      {
       "title": "Silicone Feeder Mat Meal Prep for Two Cats 🐾",
-      "views": 31736509,
+      "views": 32104644,
       "url": "https://www.youtube.com/shorts/xGndroKj1JA",
-      "age_days": 148,
-      "likes": 657739
+      "age_days": 149,
+      "likes": 666010
      },
      {
       "title": "Cat Lickmat Enrichment #catasmr #catenrichment",
-      "views": 1318326,
+      "views": 1319286,
       "url": "https://www.youtube.com/shorts/gjOMcoYGlkc",
-      "age_days": 693,
-      "likes": 48267
+      "age_days": 694,
+      "likes": 48266
      },
      {
       "title": "*ASMR* PUPPY LICK MAT! #asmr #restock #dog #petproducts #amazonstorefront",
-      "views": 447609,
+      "views": 447948,
       "url": "https://www.youtube.com/shorts/MYuszDwVx7A",
-      "age_days": 855,
-      "likes": 11349
+      "age_days": 856,
+      "likes": 11355
+     },
+     {
+      "title": "Anxious dog? Bribery works 😬 #Shorts",
+      "views": 48575,
+      "url": "https://www.youtube.com/shorts/vOXKgceLyc8",
+      "age_days": 1,
+      "likes": 355
      },
      {
       "title": "Perfect lick mat for any dog! #shorts #dachshund #lickmat #enrichment #dogenrichment #dogs",
       "views": 19588,
       "url": "https://www.youtube.com/shorts/MBO-h6SpZtM",
-      "age_days": 1241,
+      "age_days": 1243,
       "likes": 913
-     },
-     {
-      "title": "Benefits Of Lick Mats For Dogs #shorts",
-      "views": 11203,
-      "url": "https://www.youtube.com/shorts/gOpe_vJBv7o",
-      "age_days": 867,
-      "likes": 467
      }
     ],
     "status": "LIVE",
     "via": "pagina+api",
     "comparable": true,
-    "_measured_ts": 1798084192.6170096,
-    "_measured_at": "2026-12-24 03:49 UTC"
+    "_measured_ts": 1798236966.2943468,
+    "_measured_at": "2026-12-25 22:16 UTC"
    },
    "youtube_status": "LIVE",
    "trends": {
@@ -451,22 +451,22 @@
    ],
    "trends_status": "LIVE",
    "market": {
-    "score": 56,
-    "video_score": 52,
+    "score": 59,
+    "video_score": 58,
     "trend_score": 65,
     "buy_score": 75,
     "crowding": "media",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 7K vistas (el mayor, 31.7M)",
+     "Shorts: los 10 más vistos tienen una mediana de 13K vistas (el mayor, 32.1M)",
      "Competencia media: 2 Shorts pasan el millón de vistas",
-     "Últimos 90 días: 23 Shorts nuevos, 0 ya pasan las 10K vistas",
+     "Últimos 90 días: 23 Shorts nuevos, 1 ya pasan las 10K vistas",
      "Google (EE. UU.): estable +0% en las últimas 4 semanas vs las 12 anteriores",
      "Amazon (EE. UU.): los 10 que más venden suman al menos 26K compras al mes · precio típico $9.99 · medido el 2026-12-20 16:25 UTC"
     ]
    },
-   "measured_at": "2026-12-24 03:49:57 UTC",
-   "trends_at": "2026-12-24 03:49:55 UTC",
+   "measured_at": "2026-12-25 22:16:06 UTC",
+   "trends_at": "2026-12-24 03:49 UTC",
    "rising": [
     {
      "query": "stainless steel lick mat",
@@ -478,7 +478,7 @@
     }
    ],
    "rising_at": "2026-12-24 03:49:56 UTC",
-   "youtube_at": "2026-12-24 03:49 UTC",
+   "youtube_at": "2026-12-25 22:16 UTC",
    "demand": {
     "amazon": {
      "keyword": "dog lick mat",
@@ -530,8 +530,8 @@
       "small dog lick mat"
      ],
      "status": "LIVE",
-     "_measured_ts": 1798084197.1833935,
-     "_measured_at": "2026-12-24 03:49 UTC"
+     "_measured_ts": 1798236966.8344622,
+     "_measured_at": "2026-12-25 22:16 UTC"
     }
    }
   },
@@ -723,56 +723,56 @@
   "pet-hair-roller": {
    "youtube": {
     "keyword": "pet hair remover roller",
-    "shorts_found": 27,
-    "median_views_top10": 315732,
-    "max_views": 389914731,
-    "over_100k": 9,
-    "over_1m": 1,
-    "recent_90d": 18,
-    "recent_over_10k": 2,
-    "likes_per_100_views": 1.17,
+    "shorts_found": 29,
+    "median_views_top10": 41173,
+    "max_views": 368624,
+    "over_100k": 4,
+    "over_1m": 0,
+    "recent_90d": 23,
+    "recent_over_10k": 1,
+    "likes_per_100_views": 1.68,
     "top": [
      {
-      "title": "This is the best and fastest way to remove pet hair! I use this everywhere #cleaning #petbrush #cat",
-      "views": 389914731,
-      "url": "https://www.youtube.com/shorts/sdNKcmKzcko",
-      "age_days": 533,
-      "likes": 4541145
-     },
-     {
-      "title": "Pet Hair Remover for Clothes🐈shasha hair dress la iruntha ithulathan remove pannuven #cat #shorts",
-      "views": 752990,
-      "url": "https://www.youtube.com/shorts/6Yvbksv0fa8",
-      "age_days": 437,
-      "likes": 9848
-     },
-     {
       "title": "ShaSha unnalathan itha vangiruken!Pet hair remover lint roller for clothes furniture sofa #shorts",
-      "views": 368524,
+      "views": 368624,
       "url": "https://www.youtube.com/shorts/fXNOkCJU4uI",
-      "age_days": 128,
-      "likes": 5188
+      "age_days": 130,
+      "likes": 5189
      },
      {
       "title": "Use This Roller Instead of Lint Roller!",
-      "views": 340607,
+      "views": 340875,
       "url": "https://www.youtube.com/shorts/nE3JrIYTwpc",
-      "age_days": 1353,
-      "likes": 9348
+      "age_days": 1354,
+      "likes": 9347
      },
      {
-      "title": "IKEA Lint Roller #ikea #cleanreview",
-      "views": 340519,
-      "url": "https://www.youtube.com/shorts/LvVW2dKQ1XQ",
-      "age_days": 869,
-      "likes": 2475
+      "title": "Testing The Best Pet Pet Hair Remover! Does It Work?",
+      "views": 291230,
+      "url": "https://www.youtube.com/shorts/d_nn2-z_6ls",
+      "age_days": 1396,
+      "likes": 4838
+     },
+     {
+      "title": "The holy grail laundry hack for removing pet hair from indigopetco #laundry #pethairremoval",
+      "views": 264090,
+      "url": "https://www.youtube.com/shorts/51Clw6n2Cd0",
+      "age_days": 1332,
+      "likes": 2702
+     },
+     {
+      "title": "Nootie Pet Hair Lint Roller #unboxing #lintroller #blinkit #shorts",
+      "views": 48924,
+      "url": "https://www.youtube.com/shorts/Rk_Z9JBi494",
+      "age_days": 512,
+      "likes": 152
      }
     ],
     "status": "LIVE",
     "via": "pagina+api",
     "comparable": true,
-    "_measured_ts": 1798084201.0063782,
-    "_measured_at": "2026-12-24 03:50 UTC"
+    "_measured_ts": 1798236970.5396912,
+    "_measured_at": "2026-12-25 22:16 UTC"
    },
    "youtube_status": "LIVE",
    "trends": {
@@ -786,47 +786,47 @@
     25,
     20,
     15,
-    17,
+    16,
     13,
     13,
     15,
     14,
     11,
     16,
+    15,
+    13,
+    15,
+    13,
+    13,
+    14,
+    13,
     13,
     12,
     14,
-    13,
-    14,
-    14,
-    13,
-    14,
-    13,
     14,
     15,
-    14,
-    16,
+    15,
     12,
     14
    ],
    "trends_status": "LIVE",
    "market": {
-    "score": 84,
-    "video_score": 92,
+    "score": 73,
+    "video_score": 70,
     "trend_score": 65,
     "buy_score": 93,
     "crowding": "baja",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 316K vistas (el mayor, 389.9M)",
+     "Shorts: los 10 más vistos tienen una mediana de 41K vistas (el mayor, 369K)",
      "Competencia baja: casi nadie pasa el millón de vistas todavía",
-     "Últimos 90 días: 18 Shorts nuevos, 2 ya pasan las 10K vistas",
+     "Últimos 90 días: 23 Shorts nuevos, 1 ya pasan las 10K vistas",
      "Google (EE. UU.): estable +2% en las últimas 4 semanas vs las 12 anteriores",
      "Amazon (EE. UU.): los 10 que más venden suman al menos 136K compras al mes · precio típico $15.22 · medido el 2026-12-20 16:25 UTC"
     ]
    },
-   "measured_at": "2026-12-24 03:50:01 UTC",
-   "trends_at": "2026-12-22 13:02 UTC",
+   "measured_at": "2026-12-25 22:16:13 UTC",
+   "trends_at": "2026-12-25 22:16:12 UTC",
    "rising": [
     {
      "query": "pure path pet hair remover reviews",
@@ -854,7 +854,7 @@
     }
    ],
    "rising_at": "2026-12-22 13:02:59 UTC",
-   "youtube_at": "2026-12-24 03:50 UTC",
+   "youtube_at": "2026-12-25 22:16 UTC",
    "demand": {
     "amazon": {
      "keyword": "pet hair remover roller",
@@ -903,8 +903,8 @@
       "lint roller pet hair remover"
      ],
      "status": "LIVE",
-     "_measured_ts": 1798084201.5481815,
-     "_measured_at": "2026-12-24 03:50 UTC"
+     "_measured_ts": 1798236973.0597825,
+     "_measured_at": "2026-12-25 22:16 UTC"
     }
    }
   },
@@ -1295,97 +1295,97 @@
   "shower-filter": {
    "youtube": {
     "keyword": "shower head filter",
-    "shorts_found": 30,
-    "median_views_top10": 176170,
-    "max_views": 1870029,
-    "over_100k": 6,
-    "over_1m": 2,
-    "recent_90d": 16,
-    "recent_over_10k": 0,
-    "likes_per_100_views": 3.37,
+    "shorts_found": 33,
+    "median_views_top10": 76294,
+    "max_views": 1870032,
+    "over_100k": 5,
+    "over_1m": 1,
+    "recent_90d": 19,
+    "recent_over_10k": 2,
+    "likes_per_100_views": 3.96,
     "top": [
      {
       "title": "Come replace my shower head filter that I used for a year 🚿 #acne #bacne #shorts",
-      "views": 1870029,
+      "views": 1870032,
       "url": "https://www.youtube.com/shorts/J8W5ItzbGBc",
-      "age_days": 1110,
-      "likes": 88192
-     },
-     {
-      "title": "Replacing my showerhead filter! #shorts #amazonfinds #asmrsounds",
-      "views": 1713016,
-      "url": "https://www.youtube.com/shorts/gAJo4YHWVL0",
-      "age_days": 1436,
-      "likes": 42547
+      "age_days": 1112,
+      "likes": 88190
      },
      {
       "title": "WaterScience Shower And Tap Filter For Hard Water #shorts",
-      "views": 953848,
+      "views": 957382,
       "url": "https://www.youtube.com/shorts/qwAh8mQhDL0",
-      "age_days": 795
+      "age_days": 797
      },
      {
       "title": "3 months of using my Jolie filtered shower head and I definitely see the difference in my hair",
-      "views": 248379,
+      "views": 248642,
       "url": "https://www.youtube.com/shorts/yu9DGlba1Xw",
-      "age_days": 1545,
+      "age_days": 1547,
       "likes": 1144
      },
      {
       "title": "Should your shower have a water filter too?",
-      "views": 218367,
+      "views": 218688,
       "url": "https://www.youtube.com/shorts/bPkMK6Gr6sw",
-      "age_days": 123,
-      "likes": 9050
+      "age_days": 125,
+      "likes": 9051
+     },
+     {
+      "title": "A Clean Shower Starts with This Powerful Filter!",
+      "views": 111028,
+      "url": "https://www.youtube.com/shorts/POiFEjNAetY",
+      "age_days": 562,
+      "likes": 398
      }
     ],
     "status": "LIVE",
     "via": "pagina+api",
     "comparable": true,
-    "_measured_ts": 1798064486.670323,
-    "_measured_at": "2026-12-23 22:21 UTC"
+    "_measured_ts": 1798236942.4625437,
+    "_measured_at": "2026-12-25 22:15 UTC"
    },
    "youtube_status": "LIVE",
    "trends_status": "LIVE",
    "market": {
-    "score": 81,
-    "video_score": 86,
+    "score": 82,
+    "video_score": 77,
     "trend_score": 85,
     "buy_score": 87,
-    "crowding": "media",
+    "crowding": "baja",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 176K vistas (el mayor, 1.9M)",
-     "Competencia media: 2 Shorts pasan el millón de vistas",
-     "Últimos 90 días: 16 Shorts nuevos, 0 ya pasan las 10K vistas",
-     "Google (EE. UU.): sube +12% en las últimas 4 semanas vs las 12 anteriores",
-     "Amazon (EE. UU.): los 10 que más venden suman al menos 74K compras al mes · precio típico $35.99"
+     "Shorts: los 10 más vistos tienen una mediana de 76K vistas (el mayor, 1.9M)",
+     "Competencia baja: casi nadie pasa el millón de vistas todavía",
+     "Últimos 90 días: 19 Shorts nuevos, 2 ya pasan las 10K vistas",
+     "Google (EE. UU.): sube +13% en las últimas 4 semanas vs las 12 anteriores",
+     "Amazon (EE. UU.): los 10 que más venden suman al menos 74K compras al mes · precio típico $35.99 · medido el 2026-12-23 22:21 UTC"
     ]
    },
-   "measured_at": "2026-12-23 22:21:30 UTC",
+   "measured_at": "2026-12-25 22:15:47 UTC",
    "trends": {
-    "momentum_pct": 11.8,
+    "momentum_pct": 12.7,
     "low_volume": false,
     "peak_ratio": 0.2,
-    "mean_recent": 19.8
+    "mean_recent": 20.0
    },
    "trends_series": [
-    64,
-    36,
-    32,
+    67,
+    37,
+    33,
     23,
     23,
     24,
     23,
+    26,
     25,
-    25,
-    23,
+    24,
     21,
     18,
     17,
     19,
     18,
-    18,
+    19,
     16,
     17,
     16,
@@ -1395,9 +1395,9 @@
     22,
     21,
     18,
-    18
+    19
    ],
-   "trends_at": "2026-12-22 04:31 UTC",
+   "trends_at": "2026-12-25 22:15:44 UTC",
    "rising": [
     {
      "query": "shower filter replacement cartridge",
@@ -1405,27 +1405,27 @@
     },
     {
      "query": "filter baby shower filter",
-     "growth": "+300%"
-    },
-    {
-     "query": "filter baby",
-     "growth": "+300%"
+     "growth": "+250%"
     },
     {
      "query": "aquasana shower filter",
-     "growth": "+80%"
+     "growth": "+90%"
     },
     {
      "query": "sprite shower filter",
      "growth": "+70%"
     },
     {
+     "query": "shower filter for hair",
+     "growth": "+50%"
+    },
+    {
      "query": "aquabliss shower filter",
-     "growth": "+60%"
+     "growth": "+50%"
     }
    ],
-   "rising_at": "2026-12-22 04:31:29 UTC",
-   "youtube_at": "2026-12-23 22:21 UTC",
+   "rising_at": "2026-12-25 22:15:47 UTC",
+   "youtube_at": "2026-12-25 22:15 UTC",
    "demand": {
     "amazon": {
      "keyword": "shower head filter",
@@ -1460,7 +1460,8 @@
      ],
      "status": "LIVE",
      "_measured_ts": 1798064490.2835748,
-     "_measured_at": "2026-12-23 22:21 UTC"
+     "_measured_at": "2026-12-23 22:21 UTC",
+     "_cached": true
     },
     "shopping": {
      "keyword": "shower head filter",
@@ -1476,64 +1477,64 @@
       "shower head filter near me"
      ],
      "status": "LIVE",
-     "_measured_ts": 1798064490.806887,
-     "_measured_at": "2026-12-23 22:21 UTC"
+     "_measured_ts": 1798236947.9517102,
+     "_measured_at": "2026-12-25 22:15 UTC"
     }
    }
   },
   "portable-blender": {
    "youtube": {
     "keyword": "portable blender",
-    "shorts_found": 37,
-    "median_views_top10": 2510714,
-    "max_views": 587362555,
-    "over_100k": 26,
-    "over_1m": 9,
-    "recent_90d": 24,
-    "recent_over_10k": 20,
-    "likes_per_100_views": 0.63,
+    "shorts_found": 36,
+    "median_views_top10": 2963816,
+    "max_views": 587365941,
+    "over_100k": 24,
+    "over_1m": 12,
+    "recent_90d": 25,
+    "recent_over_10k": 21,
+    "likes_per_100_views": 0.62,
     "top": [
      {
       "title": "Orange in portable Blender",
-      "views": 587362555,
+      "views": 587365941,
       "url": "https://www.youtube.com/shorts/r6R7VzXvxNo",
-      "age_days": 564,
-      "likes": 2957841
+      "age_days": 566,
+      "likes": 2957411
      },
      {
       "title": "Portable Blender Juicer ASMR !!",
-      "views": 55029820,
+      "views": 55034570,
       "url": "https://www.youtube.com/shorts/0elXyyaCEE8",
-      "age_days": 697,
-      "likes": 984076
+      "age_days": 699,
+      "likes": 983958
      },
      {
-      "title": "2-in-1 Blender Bottle You Need! 😍",
-      "views": 31630836,
-      "url": "https://www.youtube.com/shorts/VK-Mchpl7AY",
-      "age_days": 273,
-      "likes": 334787
+      "title": "🤯 This Tiny Portable Blender 😍 Is a Game Changer! 🥤 #Shorts",
+      "views": 6008584,
+      "url": "https://www.youtube.com/shorts/CUzGCCeXeuc",
+      "age_days": 76,
+      "likes": 56252
      },
      {
-      "title": "⚡ Tiny Blender, Big Power! 🔥 400ML USB Rechargeable Portable Blender Smoothie & Juice Maker",
-      "views": 2833349,
-      "url": "https://www.youtube.com/shorts/pyquKvPNnrA",
-      "age_days": 88,
-      "likes": 28179
+      "title": "Notun USB Rechargeable Juice Blender 2Ta New Unboxing & Grapes Juice Making Testing 🍇😅",
+      "views": 5217333,
+      "url": "https://www.youtube.com/shorts/I7iw4hk5AHo",
+      "age_days": 85,
+      "likes": 23106
      },
      {
-      "title": "Mix Fruit 🍇 🍎🫐Juice in Portable Blender #shorts #trendingshorts",
-      "views": 2598438,
-      "url": "https://www.youtube.com/shorts/cbrYPI4MPkk",
-      "age_days": 9,
-      "likes": 15534
+      "title": "Soap 🧼 Grated In Portable Blender #shorts #trendingshorts",
+      "views": 3078799,
+      "url": "https://www.youtube.com/shorts/-kqevZYDnd0",
+      "age_days": 2,
+      "likes": 15303
      }
     ],
     "status": "LIVE",
     "via": "pagina+api",
     "comparable": true,
-    "_measured_ts": 1798064494.5325527,
-    "_measured_at": "2026-12-23 22:21 UTC"
+    "_measured_ts": 1798236951.8832905,
+    "_measured_at": "2026-12-25 22:15 UTC"
    },
    "youtube_status": "LIVE",
    "trends_status": "LIVE",
@@ -1545,16 +1546,16 @@
     "crowding": "alta",
     "partial": true,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 2.5M vistas (el mayor, 587.4M)",
-     "Competencia alta: 9 Shorts pasan el millón de vistas",
-     "Últimos 90 días: 24 Shorts nuevos, 20 ya pasan las 10K vistas",
+     "Shorts: los 10 más vistos tienen una mediana de 3M vistas (el mayor, 587.4M)",
+     "Competencia alta: 12 Shorts pasan el millón de vistas",
+     "Últimos 90 días: 25 Shorts nuevos, 21 ya pasan las 10K vistas",
      "Google: casi no se busca por nombre (normal en gadgets que se descubren en video)",
-     "Amazon (EE. UU.): los 10 que más venden suman al menos 39K compras al mes · precio típico $49.99"
+     "Amazon (EE. UU.): los 10 que más venden suman al menos 39K compras al mes · precio típico $49.99 · medido el 2026-12-23 22:21 UTC"
     ]
    },
-   "measured_at": "2026-12-23 22:21:37 UTC",
+   "measured_at": "2026-12-25 22:15:57 UTC",
    "trends": {
-    "momentum_pct": 41.2,
+    "momentum_pct": 45.5,
     "low_volume": true,
     "peak_ratio": 0.04,
     "mean_recent": 4.0
@@ -1577,7 +1578,7 @@
     2,
     3,
     3,
-    3,
+    2,
     3,
     3,
     3,
@@ -1587,35 +1588,35 @@
     4,
     4
    ],
-   "trends_at": "2026-12-22 04:31 UTC",
+   "trends_at": "2026-12-25 22:15:53 UTC",
    "rising": [
     {
+     "query": "ninja professional plus blender with auto iq",
+     "growth": "Breakout"
+    },
+    {
+     "query": "breville fresh & furious blender",
+     "growth": "Breakout"
+    },
+    {
      "query": "handy gourmet revmix portable blender",
-     "growth": "+2,000%"
+     "growth": "+2,350%"
     },
     {
      "query": "aldi ambiano portable blender",
-     "growth": "+1,600%"
+     "growth": "+1,400%"
+    },
+    {
+     "query": "ninja professional blender",
+     "growth": "+900%"
     },
     {
      "query": "nutribullet flex portable blender",
-     "growth": "+550%"
-    },
-    {
-     "query": "nutribullet flex blender",
-     "growth": "+550%"
-    },
-    {
-     "query": "dash portable usb blender",
      "growth": "+300%"
-    },
-    {
-     "query": "ninja blast max portable blender",
-     "growth": "+180%"
     }
    ],
-   "rising_at": "2026-12-22 04:31:42 UTC",
-   "youtube_at": "2026-12-23 22:21 UTC",
+   "rising_at": "2026-12-25 22:15:56 UTC",
+   "youtube_at": "2026-12-25 22:15 UTC",
    "demand": {
     "amazon": {
      "keyword": "portable blender",
@@ -1650,7 +1651,8 @@
      ],
      "status": "LIVE",
      "_measured_ts": 1798064497.093377,
-     "_measured_at": "2026-12-23 22:21 UTC"
+     "_measured_at": "2026-12-23 22:21 UTC",
+     "_cached": true
     },
     "shopping": {
      "keyword": "portable blender",
@@ -1666,119 +1668,119 @@
       "portable blender 10 oz mini personal blender cuisinart"
      ],
      "status": "LIVE",
-     "_measured_ts": 1798064497.6200845,
-     "_measured_at": "2026-12-23 22:21 UTC"
+     "_measured_ts": 1798236957.3467171,
+     "_measured_at": "2026-12-25 22:15 UTC"
     }
    }
   },
   "veggie-chopper": {
    "youtube": {
     "keyword": "vegetable chopper",
-    "shorts_found": 30,
-    "median_views_top10": 700695,
-    "max_views": 3026064,
-    "over_100k": 9,
-    "over_1m": 3,
-    "recent_90d": 23,
-    "recent_over_10k": 6,
-    "likes_per_100_views": 0.43,
+    "shorts_found": 36,
+    "median_views_top10": 999474,
+    "max_views": 49123736,
+    "over_100k": 12,
+    "over_1m": 5,
+    "recent_90d": 27,
+    "recent_over_10k": 8,
+    "likes_per_100_views": 1.42,
     "top": [
      {
+      "title": "Viral Vegetable Slicer Test 🥕",
+      "views": 49123736,
+      "url": "https://www.youtube.com/shorts/s7W-fLzgfaA",
+      "age_days": 111,
+      "likes": 801575
+     },
+     {
       "title": "Handpress Vegetable Chopper || Viral chopper Review #shortsfeed #shorts #viral",
-      "views": 3026064,
+      "views": 3038043,
       "url": "https://www.youtube.com/shorts/DCMlBk3hUps",
-      "age_days": 929,
-      "likes": 8997
+      "age_days": 931,
+      "likes": 9014
+     },
+     {
+      "title": "Premium Manual Pull Food Chopper | Multi-Function Kitchen Chopper #shorts",
+      "views": 2450156,
+      "url": "https://www.youtube.com/shorts/DFJ_lX16p5w",
+      "age_days": 112,
+      "likes": 13832
      },
      {
       "title": "This veggie chopper is a game changer for your kitchen.",
-      "views": 1549502,
+      "views": 1552957,
       "url": "https://www.youtube.com/shorts/8yZju_vk_CY",
-      "age_days": 1506,
-      "likes": 7671
+      "age_days": 1508,
+      "likes": 7680
      },
      {
       "title": "Multipurpose Vegetable Chopper 🤩 #vegetables #chopper #vegetable #cutter #shorts",
-      "views": 1171661,
+      "views": 1179736,
       "url": "https://www.youtube.com/shorts/QqgiTDk9jfQ",
-      "age_days": 37,
-      "likes": 8317
-     },
-     {
-      "title": "Professional Vegetable Chopper | Chop Vegetables in Seconds 🥕 #Shorts",
-      "views": 747121,
-      "url": "https://www.youtube.com/shorts/BV6DUkPtpFo",
-      "age_days": 147,
-      "likes": 2302
-     },
-     {
-      "title": "Premium Manual Push Vegetable Chopper | Multi Purpose Mini Food Chopper #shorts",
-      "views": 739487,
-      "url": "https://www.youtube.com/shorts/c20mMENsPUQ",
-      "age_days": 127,
-      "likes": 3966
+      "age_days": 39,
+      "likes": 8333
      }
     ],
     "status": "LIVE",
     "via": "pagina+api",
     "comparable": true,
-    "_measured_ts": 1798064460.8572342,
-    "_measured_at": "2026-12-23 22:21 UTC",
+    "_measured_ts": 1798236937.5794597,
+    "_measured_at": "2026-12-25 22:15 UTC",
     "_cached": true
    },
    "youtube_status": "LIVE",
    "trends_status": "LIVE",
    "market": {
-    "score": 95,
+    "score": 84,
     "video_score": 100,
     "trend_score": 100,
-    "buy_score": 98,
-    "crowding": "media",
+    "buy_score": 97,
+    "crowding": "alta",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 701K vistas (el mayor, 3M)",
-     "Competencia media: 3 Shorts pasan el millón de vistas",
-     "Últimos 90 días: 23 Shorts nuevos, 6 ya pasan las 10K vistas",
+     "Shorts: los 10 más vistos tienen una mediana de 999K vistas (el mayor, 49.1M)",
+     "Competencia alta: 5 Shorts pasan el millón de vistas",
+     "Últimos 90 días: 27 Shorts nuevos, 8 ya pasan las 10K vistas",
      "Google (EE. UU.): sube +59% en las últimas 4 semanas vs las 12 anteriores",
-     "Amazon (EE. UU.): los 10 que más venden suman al menos 203K compras al mes · medido el 2026-12-23 03:46 UTC"
+     "Amazon (EE. UU.): los 10 que más venden suman al menos 197K compras al mes · precio típico $29.99 · medido el 2026-12-24 12:53 UTC"
     ]
    },
-   "measured_at": "2026-12-24 03:49:45 UTC",
+   "measured_at": "2026-12-25 22:15:57 UTC",
    "trends": {
-    "momentum_pct": 58.7,
+    "momentum_pct": 59.4,
     "low_volume": false,
-    "peak_ratio": 0.46,
-    "mean_recent": 45.8
+    "peak_ratio": 0.47,
+    "mean_recent": 46.5
    },
    "trends_series": [
-    83,
-    38,
+    86,
+    37,
     37,
     34,
-    35,
-    31,
-    27,
     34,
-    32,
+    33,
+    25,
+    33,
     30,
-    32,
-    26,
+    30,
+    33,
     25,
     26,
-    26,
+    27,
+    27,
     39,
     27,
-    25,
-    33,
-    22,
-    32,
-    33,
-    56,
-    48,
+    24,
+    34,
+    21,
+    31,
     36,
-    43
+    54,
+    47,
+    39,
+    46
    ],
-   "trends_at": "2026-12-23 12:47 UTC",
+   "trends_at": "2026-12-25 12:44 UTC",
    "rising": [
     {
      "query": "oxo good grips vegetable chopper",
@@ -1806,42 +1808,42 @@
     }
    ],
    "rising_at": "2026-11-03 22:38:30 UTC",
-   "youtube_at": "2026-12-23 22:21 UTC",
+   "youtube_at": "2026-12-25 22:15 UTC",
    "demand": {
     "amazon": {
      "keyword": "vegetable chopper",
-     "listings": 48,
-     "matched": 40,
+     "listings": 55,
+     "matched": 44,
      "low_sample": false,
-     "units_month_top10": 203000,
-     "sellers_1k": 26,
-     "median_price": null,
+     "units_month_top10": 197000,
+     "sellers_1k": 30,
+     "median_price": 29.99,
      "top": [
       {
        "asin": "B0764HS4SL",
        "title": "Fullstar Pro Original Vegetable Chopper & Spiralizer, All-in-1 Kitchen Tool",
        "units": 90000,
-       "price": null,
+       "price": 29.99,
        "url": "https://www.amazon.com/dp/B0764HS4SL"
       },
       {
        "asin": "B0DCKCK326",
        "title": "Mueller Vegetable Chopper Mandoline Slicer, Food, Cook's Tool, Veggie Chopper Onion Vegetable Cutter with Container, Dicer, Kitchen Gadgets ",
        "units": 30000,
-       "price": null,
+       "price": 21.98,
        "url": "https://www.amazon.com/dp/B0DCKCK326"
       },
       {
        "asin": "B06Y2GZWCJ",
        "title": "Hamilton Beach 3 Cup Electric Vegetable Chopper & Mini Food Processor",
        "units": 20000,
-       "price": null,
+       "price": 24.95,
        "url": "https://www.amazon.com/dp/B06Y2GZWCJ"
       }
      ],
      "status": "LIVE",
-     "_measured_ts": 1797997577.16801,
-     "_measured_at": "2026-12-23 03:46 UTC",
+     "_measured_ts": 1798116782.9532685,
+     "_measured_at": "2026-12-24 12:53 UTC",
      "_cached": true
     },
     "shopping": {
@@ -1858,8 +1860,8 @@
       "vegetable chopper costco"
      ],
      "status": "LIVE",
-     "_measured_ts": 1798064461.3818195,
-     "_measured_at": "2026-12-23 22:21 UTC",
+     "_measured_ts": 1798236938.1088862,
+     "_measured_at": "2026-12-25 22:15 UTC",
      "_cached": true
     }
    }
@@ -2627,10 +2629,10 @@
   "ice-roller": {
    "youtube": {
     "keyword": "ice roller face",
-    "shorts_found": 37,
-    "median_views_top10": 1361802,
-    "max_views": 17288289,
-    "over_100k": 11,
+    "shorts_found": 39,
+    "median_views_top10": 1362555,
+    "max_views": 17301884,
+    "over_100k": 10,
     "over_1m": 7,
     "recent_90d": 13,
     "recent_over_10k": 3,
@@ -2638,42 +2640,42 @@
     "top": [
      {
       "title": "Best skincare hacks for bright & glowing skin✨*Ice Rollers*#skincare #homeremedies #glowingskin#tips",
-      "views": 17288289,
+      "views": 17301884,
       "url": "https://www.youtube.com/shorts/nX6DXcLlDKY",
-      "age_days": 279,
-      "likes": 141974
+      "age_days": 281,
+      "likes": 141978
      },
      {
       "title": "Ice Roller #meesho #unboxing #unboxingvideo #iceroller #meeshounboxing",
-      "views": 14199749,
+      "views": 14200640,
       "url": "https://www.youtube.com/shorts/dlVI2DIn3cg",
-      "age_days": 617
+      "age_days": 619
      },
      {
       "title": "77/-rs Meesho Ice Roller 😱🤯🧊🍓 #short #shorts #viral #viralshort #makeuphacks #meesho #iceroller #ice",
-      "views": 3865213,
+      "views": 3865400,
       "url": "https://www.youtube.com/shorts/vxQ3QJJgF30",
-      "age_days": 1222,
-      "likes": 167179
+      "age_days": 1224,
+      "likes": 167157
      },
      {
       "title": "Ice roller✨💗 #skincare #brightskin #iceroller #beauty #homeremedies #skincareroutine  #shorts",
-      "views": 2685236,
+      "views": 2685253,
       "url": "https://www.youtube.com/shorts/2bSCfEv3_F8",
-      "age_days": 197
+      "age_days": 199
      },
      {
       "title": "DIY Ice Roller | Madhuri Dixit’s Skincare Tips #youtubeshorts #ashortaday #beautytips#trendingshorts",
-      "views": 1386981,
+      "views": 1387391,
       "url": "https://www.youtube.com/shorts/PqwhagzXoiU",
-      "age_days": 926
+      "age_days": 928
      }
     ],
     "status": "LIVE",
     "via": "pagina+api",
     "comparable": true,
-    "_measured_ts": 1798084188.1039994,
-    "_measured_at": "2026-12-24 03:49 UTC"
+    "_measured_ts": 1798236960.4970663,
+    "_measured_at": "2026-12-25 22:16 UTC"
    },
    "youtube_status": "LIVE",
    "trends_status": "LIVE",
@@ -2688,46 +2690,46 @@
      "Shorts: los 10 más vistos tienen una mediana de 1.4M vistas (el mayor, 17.3M)",
      "Competencia alta: 7 Shorts pasan el millón de vistas",
      "Últimos 90 días: 13 Shorts nuevos, 3 ya pasan las 10K vistas",
-     "Google (EE. UU.): sube +66% en las últimas 4 semanas vs las 12 anteriores",
+     "Google (EE. UU.): sube +68% en las últimas 4 semanas vs las 12 anteriores",
      "Amazon (EE. UU.): los 10 que más venden suman al menos 71K compras al mes · precio típico $12.48 · medido el 2026-12-22 04:31 UTC"
     ]
    },
-   "measured_at": "2026-12-24 03:49:48 UTC",
+   "measured_at": "2026-12-25 22:16:03 UTC",
    "trends": {
-    "momentum_pct": 66.5,
+    "momentum_pct": 67.7,
     "low_volume": false,
     "peak_ratio": 0.46,
-    "mean_recent": 45.5
+    "mean_recent": 46.2
    },
    "trends_series": [
     58,
     35,
     28,
     26,
-    28,
+    29,
+    23,
+    25,
+    25,
+    25,
+    23,
+    27,
+    29,
+    25,
+    27,
     24,
-    24,
+    25,
     26,
-    25,
-    24,
-    28,
-    28,
-    24,
-    28,
-    24,
-    25,
-    25,
     26,
-    25,
+    26,
     25,
     34,
-    36,
+    37,
     41,
     45,
-    46,
-    50
+    48,
+    51
    ],
-   "trends_at": "2026-12-22 04:31 UTC",
+   "trends_at": "2026-12-25 22:16:02 UTC",
    "rising": [
     {
      "query": "triggerpoint grid foam roller",
@@ -2755,7 +2757,7 @@
     }
    ],
    "rising_at": "2026-12-12 12:37:36 UTC",
-   "youtube_at": "2026-12-24 03:49 UTC",
+   "youtube_at": "2026-12-25 22:16 UTC",
    "demand": {
     "amazon": {
      "keyword": "ice roller face",
@@ -2807,8 +2809,8 @@
       "ice face roller kmart"
      ],
      "status": "LIVE",
-     "_measured_ts": 1798084188.682632,
-     "_measured_at": "2026-12-24 03:49 UTC"
+     "_measured_ts": 1798236963.0887682,
+     "_measured_at": "2026-12-25 22:16 UTC"
     }
    }
   },
