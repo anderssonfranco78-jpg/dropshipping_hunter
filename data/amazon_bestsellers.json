@@ -657,8 +657,8 @@
   }
  },
  "beauty": {
-  "ts": 1798116831.0363452,
-  "at": "2026-12-24 12:53 UTC",
+  "ts": 1798202673.919938,
+  "at": "2026-12-25 12:44 UTC",
   "items": [
    {
     "asin": "B08KT2Z93D",
@@ -673,22 +673,22 @@
     "price": 18.9
    },
    {
-    "asin": "B07L5QGF38",
-    "rank": 3,
-    "title": "Cleverfy Shower Steamers, Stocking Stuffers for Women and Men, 6 Pack | Aromatherapy, Christmas & Birthday Gifts | for Teens,",
-    "price": 9.98
-   },
-   {
     "asin": "B074PVTPBW",
-    "rank": 4,
+    "rank": 3,
     "title": "Hero Cosmetics Mighty Patch Original Nighttime Acne Pimple Patches, 36 Ct | #1 Hydrocolloid Acne Patches, Shrinking Zits & Wh",
     "price": 11.97
    },
    {
     "asin": "B0B2RM68G2",
-    "rank": 5,
+    "rank": 4,
     "title": "BIODANCE Bio-Collagen Real Deep Mask for Hydrating & Plumping (4ea) | Overnight Hydrogel Hydrating Face Masks, Glass Skin, Gi",
     "price": 19.0
+   },
+   {
+    "asin": "B07L5QGF38",
+    "rank": 5,
+    "title": "Cleverfy Shower Steamers, Stocking Stuffers for Women and Men, 6 Pack | Aromatherapy, Christmas & Birthday Gifts | for Teens,",
+    "price": 9.98
    },
    {
     "asin": "B08BC88KG1",
@@ -697,182 +697,182 @@
     "price": 24.99
    },
    {
-    "asin": "B0054LHI5A",
+    "asin": "B0GD6R7CFJ",
     "rank": 7,
+    "title": "BIODANCE Hydrogel Eye Patches for Under Eye, Collagen Peptide (60 Count) | Under Eye Patches for Wrinkles, Smile Line Patches",
+    "price": 23.0
+   },
+   {
+    "asin": "B0054LHI5A",
+    "rank": 8,
     "title": "Burt's Bees 100% Natural Moisturizing Lip Balm (Original Beeswax) | Moisturizing Lip Balm with Peppermint Oil, Tint-Free, Mat",
     "price": 9.99
    },
    {
     "asin": "B0DGTMR754",
-    "rank": 8,
+    "rank": 9,
     "title": "medicube Jelly Gel Mask with Salmon DNA PDRN Pink Collagen, Plump & Hydrate | Overnight Face Mask for Glass Glow Skin - Hydra",
     "price": 19.0
    },
    {
-    "asin": "B0GD6R7CFJ",
-    "rank": 9,
-    "title": "BIODANCE Hydrogel Eye Patches for Under Eye, Collagen Peptide (60 Count) | Under Eye Patches for Wrinkles, Smile Line Patches",
-    "price": 23.0
-   },
-   {
-    "asin": "B0BX2TZZWG",
-    "rank": 10,
-    "title": "Tree Hut Vanilla Body Scrub, Exfoliating Sugar Scrub, Vegan, 18 Oz | Exfoliating & Nourishing with Shea Butter & Essential Oi",
-    "price": 7.99
-   },
-   {
     "asin": "B07PBXXNCY",
-    "rank": 11,
+    "rank": 10,
     "title": "Clean Skin Club Clean Towels XL®, 100% USDA Biobased Face Towel, Disposable Face Towelette, Eczema Association Accepted, Make",
     "price": 17.95
    },
    {
-    "asin": "B09QP658PT",
+    "asin": "B0BX2TZZWG",
+    "rank": 11,
+    "title": "Tree Hut Vanilla Body Scrub, Exfoliating Sugar Scrub, Vegan, 18 Oz | Exfoliating & Nourishing with Shea Butter & Essential Oi",
+    "price": 8.94
+   },
+   {
+    "asin": "B00U2VQZDS",
     "rank": 12,
+    "title": "Neutrogena Makeup Remover Wipes, 2 Pack of 25 Ct | Daily Ultra-Soft Face Cleansing Towelettes, Gently Remove Oil & Waterproof",
+    "price": 9.97
+   },
+   {
+    "asin": "B09QP658PT",
+    "rank": 13,
     "title": "eos Shea Better Hand Cream - Vanilla Cashmere, Instant Hydration, 2.5 oz | Blend of Nourishing Butters & Oils, 100% Vegan & C",
     "price": 3.97
    },
    {
     "asin": "B014E2D6BY",
-    "rank": 13,
+    "rank": 14,
     "title": "grace & stella Award Winning Eye Patches for Women (24 Pairs, Gold) - Vegan | Gold Under Eye Mask for Dark Circles, Puffy Eye",
     "price": 23.95
    },
    {
-    "asin": "B00U2VQZDS",
-    "rank": 14,
-    "title": "Neutrogena Makeup Remover Wipes, 2 Pack of 25 Ct | Daily Ultra-Soft Face Cleansing Towelettes, Gently Remove Oil & Waterproof",
-    "price": 9.97
+    "asin": "B0G1VBDXYF",
+    "rank": 15,
+    "title": "Luxe Color Changing Foundation for Mature Skin, Color Matching, Medium | Color Matching, Adapts to Your Skin Tone, Lightweigh",
+    "price": 29.99
    },
    {
     "asin": "B0DFRL3GHB",
-    "rank": 15,
+    "rank": 16,
     "title": "EADEM Tinted Lip Balm, Moisturizing Lip Gloss Tube for Women, Butter Mochi | Le Chouchou, Lip Softening Balm with Cooling Met",
     "price": 24.0
-   },
-   {
-    "asin": "B0G1VBDXYF",
-    "rank": 16,
-    "title": "Luxe Color Changing Foundation for Mature Skin, Color Matching, Medium | Color Matching, Adapts to Your Skin Tone, Lightweigh",
-    "price": 29.99
    },
    {
     "asin": "B08H3JPH74",
     "rank": 17,
     "title": "Maybelline Lash Sensational Sky High Mascara, Volumizing, Blackest Black | Lengthening, Defining, Curling, Multiplying, Build",
-    "price": 9.99
-   },
-   {
-    "asin": "B0BJS1NVKM",
-    "rank": 18,
-    "title": "Kitsch Satin Scrunchies for Women - Softer Than Silk, No-Damage Ponytail Holders for Hair | Eucalyptus, 6pcs",
-    "price": 9.99
+    "price": 10.82
    },
    {
     "asin": "B0DPHQRLJC",
-    "rank": 19,
+    "rank": 18,
     "title": "eos Cashmere Body Wash- Vanilla Cashmere, Creamy Gel with Shea Butter, 16 fl oz",
     "price": 9.98
    },
    {
     "asin": "B09541P9WH",
-    "rank": 20,
+    "rank": 19,
     "title": "Amazon Essentials Cotton Swabs, 500 Count (Previously Amazon Basics)",
     "price": 2.57
    },
    {
-    "asin": "B0C42HJRBF",
-    "rank": 21,
-    "title": "Summer Fridays Lip Butter Balm - Moisturizing Lip Gloss for Instant Shine + Sheer Color - With Nourishing Shea Butter - Every",
-    "price": 24.0
-   },
-   {
-    "asin": "B0GHMZXX8Y",
-    "rank": 22,
-    "title": "medicube Multi Balm Stick PDRN Collagen Volume, Firming Face & Body Blam | Volufiline, NAD Stick Balm for the Look of Fine Li",
-    "price": 19.9
-   },
-   {
-    "asin": "B01N9SPQHQ",
-    "rank": 23,
-    "title": "La Roche-Posay Toleriane Double Repair Face Moisturizer | Daily face cream with glycerin, niacinamide and ceramide for all sk",
-    "price": 24.99
-   },
-   {
     "asin": "B00NU9MJYS",
-    "rank": 24,
+    "rank": 20,
     "title": "MRS. MEYER'S CLEAN DAY Liquid Hand Soap, Lemon Verbena, 12.5 fl oz, 3 Pack | Moisturizing Liquid Hand Soap, Softens and Clean",
     "price": 8.16
    },
    {
-    "asin": "B0CM2PPNMW",
+    "asin": "B09542G9ZN",
+    "rank": 21,
+    "title": "Amazon Essentials 100% Cotton Rounds, 100 Count (Previously Amazon Basics)",
+    "price": 3.23
+   },
+   {
+    "asin": "B01N9SPQHQ",
+    "rank": 22,
+    "title": "La Roche-Posay Toleriane Double Repair Face Moisturizer | Daily face cream with glycerin, niacinamide and ceramide for all sk",
+    "price": 24.99
+   },
+   {
+    "asin": "B0BJS1NVKM",
+    "rank": 23,
+    "title": "Kitsch Satin Scrunchies for Women - Softer Than Silk, No-Damage Ponytail Holders for Hair | Eucalyptus, 6pcs",
+    "price": 9.99
+   },
+   {
+    "asin": "B0GHMZXX8Y",
+    "rank": 24,
+    "title": "medicube Multi Balm Stick PDRN Collagen Volume, Firming Face & Body Blam | Volufiline, NAD Stick Balm for the Look of Fine Li",
+    "price": 19.9
+   },
+   {
+    "asin": "B0C42HJRBF",
     "rank": 25,
+    "title": "Summer Fridays Lip Butter Balm - Moisturizing Lip Gloss for Instant Shine + Sheer Color - With Nourishing Shea Butter - Every",
+    "price": 24.0
+   },
+   {
+    "asin": "B0FKGJYFC8",
+    "rank": 26,
+    "title": "Dr.Althea 345 Relief Cream, 1.69 Fl Oz (Ver.2 - Pack of 1) | Instant Hydration, Blemish & Post-Acne Vegan Face Moisturizer fo",
+    "price": 18.88
+   },
+   {
+    "asin": "B0CM2PPNMW",
+    "rank": 27,
     "title": "medicube Collagen Jelly Cream, Moisturizing Cream for Plump Skin, 3.71fl.oz | Freeze-Dried Hydrolyzed Collagen & Niacinamide",
     "price": 19.98
    },
    {
     "asin": "B0DYTQ5GYQ",
-    "rank": 26,
+    "rank": 28,
     "title": "medicube Facial Cleanser Zero Pore Capsule Foam Cleanser | Daily Gentle Face Wash for Pore, Skin Texture Care, AHA BHA PHA fo",
     "price": 14.9
    },
    {
-    "asin": "B09542G9ZN",
-    "rank": 27,
-    "title": "Amazon Essentials 100% Cotton Rounds, 100 Count (Previously Amazon Basics)",
-    "price": 2.96
-   },
-   {
-    "asin": "B09GYRBHBP",
-    "rank": 28,
-    "title": "Kitsch Elastic Hair Ties for Women - Black No-Damage Rubber Bands | Small Thick Hair Ponytail Holders and Hair Elastics, 12pc",
-    "price": 7.99
-   },
-   {
-    "asin": "B0DBF65JYY",
-    "rank": 29,
-    "title": "medicube PDRN Pink Peptide Serum with Salmon DNA, Firmer, Even-Looking Skin | Pink Glow Serum with Peptides & Niacinamide for",
-    "price": 18.9
-   },
-   {
     "asin": "B07SRRLVQ1",
-    "rank": 30,
+    "rank": 29,
     "title": "Aquaphor Lip Repair Stick, Value Pack, 2 x 0.17 OZ | Lip Balm Moisturizers with Jojoba Oil and Shea Butter, Immediate Dry Lip",
     "price": 8.39
+   },
+   {
+    "asin": "B00T0C9XRK",
+    "rank": 30,
+    "title": "essence Lash Princess False Lash Effect Mascara, Black (Pack of 1) | Volumizing & Lengthening, Clump-Free Fiber Brush, Define",
+    "price": 4.84
    }
   ],
-  "prev_at": "2026-12-23 03:47 UTC",
+  "prev_at": "2026-12-24 12:53 UTC",
   "prev": {
-   "B09V7Z4TJG": 1,
-   "B08KT2Z93D": 2,
-   "B074PVTPBW": 3,
-   "B0B2RM68G2": 4,
-   "B0DGTMR754": 5,
-   "B07L5QGF38": 6,
-   "B01MRH7MR4": 7,
-   "B08BC88KG1": 8,
+   "B08KT2Z93D": 1,
+   "B09V7Z4TJG": 2,
+   "B07L5QGF38": 3,
+   "B074PVTPBW": 4,
+   "B0B2RM68G2": 5,
+   "B08BC88KG1": 6,
+   "B0054LHI5A": 7,
+   "B0DGTMR754": 8,
    "B0GD6R7CFJ": 9,
    "B0BX2TZZWG": 10,
    "B07PBXXNCY": 11,
-   "B014E2D6BY": 12,
-   "B0BJS1NVKM": 13,
-   "B09QP658PT": 14,
+   "B09QP658PT": 12,
+   "B014E2D6BY": 13,
+   "B00U2VQZDS": 14,
    "B0DFRL3GHB": 15,
-   "B0GHMZXX8Y": 16,
-   "B0CM2PPNMW": 17,
-   "B00U2VQZDS": 18,
-   "B0DBF65JYY": 19,
-   "B0DYTQ5GYQ": 20,
-   "B08H3JPH74": 21,
-   "B09GYRBHBP": 22,
-   "B0DPHQRLJC": 23,
-   "B0C42HJRBF": 24,
-   "B07GGR1N4Y": 25,
-   "B0BRMYHMS5": 26,
-   "B0G1VBDXYF": 27,
-   "B09541P9WH": 28,
-   "B0148PKYXU": 29,
-   "B01N9SPQHQ": 30
+   "B0G1VBDXYF": 16,
+   "B08H3JPH74": 17,
+   "B0BJS1NVKM": 18,
+   "B0DPHQRLJC": 19,
+   "B09541P9WH": 20,
+   "B0C42HJRBF": 21,
+   "B0GHMZXX8Y": 22,
+   "B01N9SPQHQ": 23,
+   "B00NU9MJYS": 24,
+   "B0CM2PPNMW": 25,
+   "B0DYTQ5GYQ": 26,
+   "B09542G9ZN": 27,
+   "B09GYRBHBP": 28,
+   "B0DBF65JYY": 29,
+   "B07SRRLVQ1": 30
   }
  },
  "automotive": {
