@@ -71,12 +71,12 @@
  },
  "amazon|car seat gap filler": {
   "keyword": "car seat gap filler",
-  "listings": 48,
-  "matched": 46,
+  "listings": 55,
+  "matched": 52,
   "low_sample": false,
-  "units_month_top10": 81000,
-  "sellers_1k": 18,
-  "median_price": 13.74,
+  "units_month_top10": 94000,
+  "sellers_1k": 17,
+  "median_price": 14.14,
   "top": [
    {
     "asin": "B00BYH6C1E",
@@ -86,23 +86,23 @@
     "url": "https://www.amazon.com/dp/B00BYH6C1E"
    },
    {
+    "asin": "B0HC191M76",
+    "title": "Car Seat Gap Filler with Storage, 4-Pack Premium Auto Console Crevice Organizer, Leak-Proof Gap Blocker Plug for SUV Truck Vehicles, Black I",
+    "units": 30000,
+    "price": 11.99,
+    "url": "https://www.amazon.com/dp/B0HC191M76"
+   },
+   {
     "asin": "B0CBJTXH64",
-    "title": "Car Seat Gap Filler Organizer 2Pack Soft Foam 3IN1 Multifunctional",
+    "title": "Car Seat Gap Filler 2 Pack, Soft Foam Multifunctional Seat Side Gap Filler with Organizer, 2 in 1 Seat Crevice Blocker Stop Things from Drop",
     "units": 10000,
     "price": 19.68,
     "url": "https://www.amazon.com/dp/B0CBJTXH64"
-   },
-   {
-    "asin": "B0HMBFHVH1",
-    "title": "Car Seat Gap Filler Organizer 2Pack Soft Foam 3IN1 Multifunctional | Seat Side Gap Filler Strip with Storage Slot & Hook Accessory Universal",
-    "units": 10000,
-    "price": 17.99,
-    "url": "https://www.amazon.com/dp/B0HMBFHVH1"
    }
   ],
   "status": "LIVE",
-  "_measured_ts": 1797733970.2374876,
-  "_measured_at": "2026-12-20 02:32 UTC"
+  "_measured_ts": 1798169678.9668732,
+  "_measured_at": "2026-12-25 03:34 UTC"
  },
  "amazon|cat water fountain": {
   "keyword": "cat water fountain",
@@ -141,12 +141,12 @@
  },
  "amazon|cordless car vacuum": {
   "keyword": "cordless car vacuum",
-  "listings": 16,
-  "matched": 9,
+  "listings": 20,
+  "matched": 14,
   "low_sample": false,
-  "units_month_top10": 132000,
-  "sellers_1k": 9,
-  "median_price": 49.99,
+  "units_month_top10": 144000,
+  "sellers_1k": 10,
+  "median_price": 54.99,
   "top": [
    {
     "asin": "B006LXOJC0",
@@ -163,16 +163,16 @@
     "url": "https://www.amazon.com/dp/B0DXVJ5Y39"
    },
    {
-    "asin": "B0HDNSNG4K",
-    "title": "Cordless Handheld Vacuum Cleaner, 2-in-1 Vacuum & Blower, 36000Pa Suction Brushless Motor, Car Vacuum with LED Light, Lightweight, Covers fo",
-    "units": 10000,
-    "price": 44.99,
-    "url": "https://www.amazon.com/dp/B0HDNSNG4K"
+    "asin": "B0CQYTNNW7",
+    "title": "Fanttik Slim V8 APEX Cordless Car Vacuum & Air Duster, 4-in-1 Portable Mini Vacuum with 19000pa Suction Power for Pet Hair, Type-C Charge, O",
+    "units": 20000,
+    "price": 59.99,
+    "url": "https://www.amazon.com/dp/B0CQYTNNW7"
    }
   ],
   "status": "LIVE",
-  "_measured_ts": 1797733977.2072444,
-  "_measured_at": "2026-12-20 02:32 UTC"
+  "_measured_ts": 1798169688.3171415,
+  "_measured_at": "2026-12-25 03:34 UTC"
  },
  "amazon|dog lick mat": {
   "keyword": "dog lick mat",
@@ -386,38 +386,38 @@
  },
  "amazon|foot massager machine": {
   "keyword": "foot massager machine",
-  "listings": 48,
-  "matched": 5,
+  "listings": 57,
+  "matched": 3,
   "low_sample": false,
-  "units_month_top10": 3300,
+  "units_month_top10": 30100,
   "sellers_1k": 2,
-  "median_price": null,
+  "median_price": 79.99,
   "top": [
    {
-    "asin": "B0HF4ZBGWQ",
-    "title": "Foot Massager Machine with Heat, Upgrade 6 Pads 29 Nodes Deep Rolling",
-    "units": 1000,
-    "price": null,
-    "url": "https://www.amazon.com/dp/B0HF4ZBGWQ"
+    "asin": "B0H6LJ7KMF",
+    "title": "Medcursor Foot Massager Machine with Heat, 2026 Deep Kneading & Rolling, Shiatsu Foot Massager for Pain Relief, Tired Feet & Plantar Fasciit",
+    "units": 20000,
+    "price": 62.98,
+    "url": "https://www.amazon.com/dp/B0H6LJ7KMF"
    },
    {
-    "asin": "B0DM265BQ4",
-    "title": "Shiatsu Foot Massager Machine with Heat & Remote, 2026 Upgraded Deep Kneading, for Plantar Fasciitis, Neuropathy, FSA Eligible, Birthday Gif",
-    "units": 1000,
-    "price": null,
-    "url": "https://www.amazon.com/dp/B0DM265BQ4"
+    "asin": "B08D6691Q1",
+    "title": "Medcursor Foot Massager with Heat - Shiatsu Feet Massage Machine Delivers Relief for Tired Muscles & Plantar, Deep Kneading Therapy, Multi-L",
+    "units": 10000,
+    "price": 79.99,
+    "url": "https://www.amazon.com/dp/B08D6691Q1"
    },
    {
-    "asin": "B0H255N7JL",
-    "title": "COMFIER 2 in 1 FSA Foot Massager Machine,HSA Shiatsu Foot and Calf Massager with Heat,Kneading,Vibration,Compression Massagers for Feet Heal",
-    "units": 600,
-    "price": null,
-    "url": "https://www.amazon.com/dp/B0H255N7JL"
+    "asin": "B0967LVRKV",
+    "title": "EMS & TENS Foot Nerve Muscle Massager, Electric Foot Stimulator Improves Circulation, Feet Legs Circulation Machine Relieves Body Pains, Neu",
+    "units": 100,
+    "price": 199.99,
+    "url": "https://www.amazon.com/dp/B0967LVRKV"
    }
   ],
   "status": "LIVE",
-  "_measured_ts": 1797997624.3242612,
-  "_measured_at": "2026-12-23 03:47 UTC"
+  "_measured_ts": 1798169648.6943393,
+  "_measured_at": "2026-12-25 03:34 UTC"
  },
  "amazon|galaxy projector": {
   "keyword": "galaxy projector",
@@ -456,12 +456,12 @@
  },
  "amazon|heated eye massager": {
   "keyword": "heated eye massager",
-  "listings": 48,
-  "matched": 44,
+  "listings": 55,
+  "matched": 50,
   "low_sample": false,
   "units_month_top10": 98000,
-  "sellers_1k": 22,
-  "median_price": 59.95,
+  "sellers_1k": 24,
+  "median_price": 59.99,
   "top": [
    {
     "asin": "B07SM61FCT",
@@ -474,7 +474,7 @@
     "asin": "B0C7KCQFBY",
     "title": "RENPHO Eyeris 3 Eye Massager with Heat and Cooling, Massaging Eye Mask",
     "units": 20000,
-    "price": 59.99,
+    "price": 69.99,
     "url": "https://www.amazon.com/dp/B0C7KCQFBY"
    },
    {
@@ -486,8 +486,8 @@
    }
   ],
   "status": "LIVE",
-  "_measured_ts": 1798030050.6610303,
-  "_measured_at": "2026-12-23 12:47 UTC"
+  "_measured_ts": 1798169659.1622295,
+  "_measured_at": "2026-12-25 03:34 UTC"
  },
  "amazon|ice roller face": {
   "keyword": "ice roller face",
@@ -687,73 +687,73 @@
  },
  "amazon|mini massage gun": {
   "keyword": "mini massage gun",
-  "listings": 48,
-  "matched": 34,
+  "listings": 54,
+  "matched": 38,
   "low_sample": false,
-  "units_month_top10": 79000,
-  "sellers_1k": 20,
-  "median_price": 44.48,
+  "units_month_top10": 78000,
+  "sellers_1k": 22,
+  "median_price": 46.64,
   "top": [
    {
     "asin": "B0D1NZGMXS",
-    "title": "Massage Gun Deep Tissue Mini Muscle Massager for Pain Relief, Blue",
+    "title": "SEIGA Mini Massage Gun, Deep Tissue Percussion Massager, 0.4 lb, Portable | Up to 4-Hour Runtime,Quiet(42 dB),Pressure-Responsive,3 Massage ",
     "units": 20000,
-    "price": 24.99,
+    "price": 19.99,
     "url": "https://www.amazon.com/dp/B0D1NZGMXS"
    },
    {
     "asin": "B0D7CLCJKW",
     "title": "RENPHO Mini Thermal Massage Gun with Heat, Christmas Gift, FSA Eligible HSA",
     "units": 10000,
-    "price": 49.97,
+    "price": 49.98,
     "url": "https://www.amazon.com/dp/B0D7CLCJKW"
    },
    {
     "asin": "B0DV7JN7ZD",
     "title": "Theragun Therabody Mini 3rd Gen Massage Gun | Travel Essential, Black",
     "units": 10000,
-    "price": 159.99,
+    "price": 151.99,
     "url": "https://www.amazon.com/dp/B0DV7JN7ZD"
    }
   ],
   "status": "LIVE",
-  "_measured_ts": 1797860436.3346066,
-  "_measured_at": "2026-12-21 13:40 UTC"
+  "_measured_ts": 1798169668.8519447,
+  "_measured_at": "2026-12-25 03:34 UTC"
  },
  "amazon|neck stretcher cervical traction": {
   "keyword": "neck stretcher cervical traction",
   "listings": 53,
   "matched": 34,
   "low_sample": false,
-  "units_month_top10": 11100,
-  "sellers_1k": 7,
-  "median_price": null,
+  "units_month_top10": 10800,
+  "sellers_1k": 6,
+  "median_price": 29.99,
   "top": [
    {
     "asin": "B07PHBBTC3",
     "title": "S Cervical Neck Traction Device for Instant Neck Pain Relief - Inflatable & Adjustable Neck Stretcher Neck Support Brace, Neck Traction Pill",
     "units": 3000,
-    "price": null,
+    "price": 22.98,
     "url": "https://www.amazon.com/dp/B07PHBBTC3"
    },
    {
     "asin": "B08V1LTYLY",
     "title": "Cervical Neck Traction Device Over Door for Home Use, Portable Neck Stretcher Hammock for Neck Pain Relief, Physical Therapy AIDS for Neck D",
     "units": 1000,
-    "price": null,
+    "price": 29.99,
     "url": "https://www.amazon.com/dp/B08V1LTYLY"
    },
    {
-    "asin": "B07FX5CXKC",
-    "title": "The Original Neck Hammock Neck Stretcher - Cervical Traction Device for Neck Decompression - Portable Device for Neck Tension Relief",
+    "asin": "B085PWZHXN",
+    "title": "Cervical Neck Traction Device for Instant Neck Pain Relief - Inflatable & Adjustable Neck Stretcher Neck Support Brace, Best Neck Traction P",
     "units": 1000,
-    "price": null,
-    "url": "https://www.amazon.com/dp/B07FX5CXKC"
+    "price": 23.8,
+    "url": "https://www.amazon.com/dp/B085PWZHXN"
    }
   ],
   "status": "LIVE",
-  "_measured_ts": 1797997616.6676936,
-  "_measured_at": "2026-12-23 03:46 UTC"
+  "_measured_ts": 1798169638.2748475,
+  "_measured_at": "2026-12-25 03:33 UTC"
  },
  "amazon|oil sprayer for cooking": {
   "keyword": "oil sprayer for cooking",
@@ -1284,8 +1284,8 @@
    "car seat gap filler mercedes"
   ],
   "status": "LIVE",
-  "_measured_ts": 1798030064.1120167,
-  "_measured_at": "2026-12-23 12:47 UTC"
+  "_measured_ts": 1798169679.484027,
+  "_measured_at": "2026-12-25 03:34 UTC"
  },
  "shopping|cat water fountain": {
   "keyword": "cat water fountain",
@@ -1318,8 +1318,8 @@
    "cordless car vacuum pet hair"
   ],
   "status": "LIVE",
-  "_measured_ts": 1798030073.7579207,
-  "_measured_at": "2026-12-23 12:47 UTC"
+  "_measured_ts": 1798169688.8335097,
+  "_measured_at": "2026-12-25 03:34 UTC"
  },
  "shopping|dog lick mat": {
   "keyword": "dog lick mat",
@@ -1429,8 +1429,8 @@
    "foot massager machine near me"
   ],
   "status": "LIVE",
-  "_measured_ts": 1797997624.871371,
-  "_measured_at": "2026-12-23 03:47 UTC"
+  "_measured_ts": 1798169649.2449625,
+  "_measured_at": "2026-12-25 03:34 UTC"
  },
  "shopping|galaxy projector": {
   "keyword": "galaxy projector",
@@ -1457,8 +1457,8 @@
    "heated massage eye mask"
   ],
   "status": "LIVE",
-  "_measured_ts": 1798030051.2334151,
-  "_measured_at": "2026-12-23 12:47 UTC"
+  "_measured_ts": 1798169659.6887062,
+  "_measured_at": "2026-12-25 03:34 UTC"
  },
  "shopping|ice roller face": {
   "keyword": "ice roller face",
@@ -1564,8 +1564,8 @@
    "mini massage gun price"
   ],
   "status": "LIVE",
-  "_measured_ts": 1798030056.9421928,
-  "_measured_at": "2026-12-23 12:47 UTC"
+  "_measured_ts": 1798169669.368579,
+  "_measured_at": "2026-12-25 03:34 UTC"
  },
  "shopping|neck stretcher cervical traction": {
   "keyword": "neck stretcher cervical traction",
@@ -1576,8 +1576,8 @@
    "neck stretcher red light therapy cervical traction"
   ],
   "status": "LIVE",
-  "_measured_ts": 1797997617.2255936,
-  "_measured_at": "2026-12-23 03:46 UTC"
+  "_measured_ts": 1798169638.8439212,
+  "_measured_at": "2026-12-25 03:33 UTC"
  },
  "shopping|oil sprayer for cooking": {
   "keyword": "oil sprayer for cooking",
@@ -1906,56 +1906,56 @@
  },
  "youtube|car seat gap filler": {
   "keyword": "car seat gap filler",
-  "shorts_found": 36,
-  "median_views_top10": 3348,
-  "max_views": 1273225,
-  "over_100k": 1,
-  "over_1m": 1,
-  "recent_90d": 20,
+  "shorts_found": 35,
+  "median_views_top10": 54150,
+  "max_views": 3022121,
+  "over_100k": 2,
+  "over_1m": 2,
+  "recent_90d": 23,
   "recent_over_10k": 2,
-  "likes_per_100_views": 0.35,
+  "likes_per_100_views": 0.22,
   "top": [
    {
+    "title": "Seat Gap Filler: Stop Losing Things Between Your Seats in 2024! #shorts",
+    "views": 3022121,
+    "url": "https://www.youtube.com/shorts/zYs0I63sw1w",
+    "age_days": 755,
+    "likes": 588
+   },
+   {
     "title": "Things keep falling into car seat gap？#CarHacks #SeatGapFiller #shorts",
-    "views": 1273225,
+    "views": 1282959,
     "url": "https://www.youtube.com/shorts/yTRkWJaoajw",
-    "age_days": 28,
-    "likes": 4377
+    "age_days": 29,
+    "likes": 4417
+   },
+   {
+    "title": "Seatseal car seat gap filler, super convenient and cheap!",
+    "views": 86958,
+    "url": "https://www.youtube.com/shorts/L8bdjHkhIUE",
+    "age_days": 499,
+    "likes": 206
    },
    {
     "title": "Car Seat Gap Filler Link in bio Trendly.pk! #shorts #viral",
-    "views": 78410,
+    "views": 78440,
     "url": "https://www.youtube.com/shorts/bcd1gZDuNa0",
-    "age_days": 18,
+    "age_days": 19,
     "likes": 227
    },
    {
-    "title": "Car Seat Gap Filler Strip | Universal Car Seat Side Crevice Storage Filler Pad | Prevents Items",
-    "views": 32907,
-    "url": "https://www.youtube.com/shorts/4KBBLeJoaJ4",
-    "age_days": 135,
-    "likes": 208
-   },
-   {
-    "title": "Car seat gap filler built for any car #viral #gadgets #car #shorts",
-    "views": 4304,
-    "url": "https://www.youtube.com/shorts/hAo3wz45zog",
-    "age_days": 1158,
-    "likes": 43
-   },
-   {
-    "title": "Car Seat Gap Filler Strips — Your Phone Never Reaches the Floor Again",
-    "views": 3442,
-    "url": "https://www.youtube.com/shorts/5MkXrehhA2g",
-    "age_days": 0,
-    "likes": 5
+    "title": "How to DIY car seat gap filler #shorts #car #hacks",
+    "views": 75345,
+    "url": "https://www.youtube.com/shorts/AX1wbOPyWgQ",
+    "age_days": 1792,
+    "likes": 4237
    }
   ],
   "status": "LIVE",
   "via": "pagina+api",
   "comparable": true,
-  "_measured_ts": 1798030061.1180615,
-  "_measured_at": "2026-12-23 12:47 UTC"
+  "_measured_ts": 1798169673.2999053,
+  "_measured_at": "2026-12-25 03:34 UTC"
  },
  "youtube|cat water fountain": {
   "keyword": "cat water fountain",
@@ -2012,56 +2012,56 @@
  },
  "youtube|cordless car vacuum": {
   "keyword": "cordless car vacuum",
-  "shorts_found": 35,
-  "median_views_top10": 1496335,
-  "max_views": 13107907,
+  "shorts_found": 32,
+  "median_views_top10": 918768,
+  "max_views": 13110620,
   "over_100k": 11,
-  "over_1m": 5,
-  "recent_90d": 22,
-  "recent_over_10k": 5,
-  "likes_per_100_views": 0.86,
+  "over_1m": 4,
+  "recent_90d": 19,
+  "recent_over_10k": 3,
+  "likes_per_100_views": 0.37,
   "top": [
    {
     "title": "Mini Car Vacuum, Clean Fine Car Dust In One Click #creative #viral #shorts #amazing",
-    "views": 13107907,
+    "views": 13110620,
     "url": "https://www.youtube.com/shorts/IJ6-PMq_sRk",
-    "age_days": 125,
-    "likes": 52200
+    "age_days": 126,
+    "likes": 52205
    },
    {
     "title": "Product Link in Bio ( # 2333 ) ▶️  Hyper Clean Wireless Portable Vacuum Cleaner",
-    "views": 7975442,
+    "views": 7976725,
     "url": "https://www.youtube.com/shorts/YMCH2IdMJ0g",
-    "age_days": 502,
-    "likes": 25183
-   },
-   {
-    "title": "I tested Cheap Vs Expensive Vacuum! #car #viral #shorts",
-    "views": 3605392,
-    "url": "https://www.youtube.com/shorts/e0KQ31K5S-A",
-    "age_days": 1393,
-    "likes": 171882
+    "age_days": 503,
+    "likes": 25184
    },
    {
     "title": "Portable TEXUM TVC Vacuum Cleaner Unboxing🔥",
-    "views": 2873362,
+    "views": 2880493,
     "url": "https://www.youtube.com/shorts/Z-OTg4-VbEM",
-    "age_days": 456,
-    "likes": 10465
+    "age_days": 457,
+    "likes": 10482
    },
    {
-    "title": "Product Link in Bio ( # 2333 ) ✅ Cordless High Power Handheld Vacuum Cleaner",
-    "views": 2074553,
-    "url": "https://www.youtube.com/shorts/x8pLzIw3_9g",
-    "age_days": 40,
-    "likes": 9046
+    "title": "Rechargeable Turbo Blower VS 2in1 Vacuum Cleaner Machine Unboxing",
+    "views": 2385846,
+    "url": "https://www.youtube.com/shorts/NRGieFg9kS8",
+    "age_days": 326,
+    "likes": 9447
+   },
+   {
+    "title": "New Gadget 🌟 Powerful Handheld Vacuum cleaner",
+    "views": 921107,
+    "url": "https://www.youtube.com/shorts/v6p4KVQ1lss",
+    "age_days": 712,
+    "likes": 3054
    }
   ],
   "status": "LIVE",
   "via": "pagina+api",
   "comparable": true,
-  "_measured_ts": 1798030068.5111387,
-  "_measured_at": "2026-12-23 12:47 UTC"
+  "_measured_ts": 1798169684.4966578,
+  "_measured_at": "2026-12-25 03:34 UTC"
  },
  "youtube|dog lick mat": {
   "keyword": "dog lick mat",
@@ -2383,55 +2383,55 @@
  "youtube|foot massager machine": {
   "keyword": "foot massager machine",
   "shorts_found": 32,
-  "median_views_top10": 3400881,
-  "max_views": 145515652,
-  "over_100k": 18,
-  "over_1m": 10,
-  "recent_90d": 10,
-  "recent_over_10k": 5,
-  "likes_per_100_views": 0.49,
+  "median_views_top10": 1700823,
+  "max_views": 145848749,
+  "over_100k": 9,
+  "over_1m": 6,
+  "recent_90d": 9,
+  "recent_over_10k": 2,
+  "likes_per_100_views": 0.52,
   "top": [
    {
     "title": "Larger Shower Foot Scrubber Mat Non-Slip Suction Cup Exfoliating Massage Cleaner! 🦶🛀",
-    "views": 145515652,
+    "views": 145848749,
     "url": "https://www.youtube.com/shorts/MZmDSftP_SM",
-    "age_days": 98,
-    "likes": 512975
-   },
-   {
-    "title": "This Hair Massager Is Surprisingly Satisfying 😍✨ #Shorts",
-    "views": 29125788,
-    "url": "https://www.youtube.com/shorts/itEvK4cKG9s",
-    "age_days": 114,
-    "likes": 69254
+    "age_days": 100,
+    "likes": 514011
    },
    {
     "title": "No Parlour, No Problem – Bring the Foot Spa Home! 🫧⋆｡",
-    "views": 24722487,
+    "views": 24723799,
     "url": "https://www.youtube.com/shorts/fNexsE9qYGI",
-    "age_days": 613,
-    "likes": 340613
+    "age_days": 615,
+    "likes": 340597
    },
    {
     "title": "🫪Snake inside leg massager🤔 #shorts #meeshofinds #amazonfinds #homefinds",
-    "views": 9203687,
+    "views": 9412166,
     "url": "https://www.youtube.com/shorts/ZvoIBEQOXRM",
-    "age_days": 59,
-    "likes": 51045
+    "age_days": 61,
+    "likes": 52059
    },
    {
-    "title": "No Parlour, No Problem – Bring the Foot Spa Home! 🫧⋆｡",
-    "views": 3426535,
-    "url": "https://www.youtube.com/shorts/eDp6_l9Dgrw",
-    "age_days": 549,
-    "likes": 44757
+    "title": "Have A Great Relaxing Foot Massage With Satisfying ASMR Sound #shorts #footmassage",
+    "views": 3377702,
+    "url": "https://www.youtube.com/shorts/odGY2wlBFm8",
+    "age_days": 1318,
+    "likes": 40455
+   },
+   {
+    "title": "Mini Massager Foot Pain Relief Uses Physiotherapy #shorts #shortvideo #physiotherapy",
+    "views": 2028971,
+    "url": "https://www.youtube.com/shorts/muh4awUNlJg",
+    "age_days": 1239,
+    "likes": 11709
    }
   ],
   "status": "LIVE",
   "via": "pagina+api",
   "comparable": true,
-  "_measured_ts": 1797997621.7225072,
-  "_measured_at": "2026-12-23 03:47 UTC"
+  "_measured_ts": 1798169641.9147036,
+  "_measured_at": "2026-12-25 03:34 UTC"
  },
  "youtube|galaxy projector": {
   "keyword": "galaxy projector",
@@ -2488,55 +2488,55 @@
  "youtube|heated eye massager": {
   "keyword": "heated eye massager",
   "shorts_found": 34,
-  "median_views_top10": 7706,
-  "max_views": 46699,
-  "over_100k": 0,
+  "median_views_top10": 9990,
+  "max_views": 207560,
+  "over_100k": 2,
   "over_1m": 0,
-  "recent_90d": 17,
-  "recent_over_10k": 1,
-  "likes_per_100_views": 1.0,
+  "recent_90d": 19,
+  "recent_over_10k": 2,
+  "likes_per_100_views": 0.71,
   "top": [
    {
+    "title": "The Best Eye Massager Ever 😍",
+    "views": 207560,
+    "url": "https://www.youtube.com/shorts/thdjBqLyFNc",
+    "age_days": 1284,
+    "likes": 688
+   },
+   {
+    "title": "Eye Massager 😳 Relax Tired Eyes in Minutes Gadget #shorts #amazonelevate #amazongreatindianfestival",
+    "views": 118740,
+    "url": "https://www.youtube.com/shorts/8G32SeWXYQg",
+    "age_days": 78,
+    "likes": 1522
+   },
+   {
     "title": "This Eye Massager does wonders for your self-care routine!",
-    "views": 46699,
+    "views": 47105,
     "url": "https://www.youtube.com/shorts/oz0hXuyg1dc",
-    "age_days": 742,
+    "age_days": 744,
     "likes": 193
    },
    {
     "title": "BAGS BE GONE WITH THE STYLPRO HEATED EYE MASSAGER🤍 #shorts",
-    "views": 30582,
+    "views": 30677,
     "url": "https://www.youtube.com/shorts/glNxtxq6TJE",
-    "age_days": 917,
-    "likes": 145
-   },
-   {
-    "title": "Testing out the VIRAL EYE MASSAGE technique 👀 #shorts",
-    "views": 25902,
-    "url": "https://www.youtube.com/shorts/otht78Ss-cQ",
-    "age_days": 842,
-    "likes": 491
+    "age_days": 918,
+    "likes": 146
    },
    {
     "title": "A Heated Eye Massager With Music | Headache and Migraine Relief Massager | Product Finds",
-    "views": 10674,
+    "views": 10704,
     "url": "https://www.youtube.com/shorts/h0ugeAatz3s",
-    "age_days": 60,
+    "age_days": 61,
     "likes": 82
-   },
-   {
-    "title": "RENPHO Eyeris Masc vs Eyeris 3 - Two Best Eye Massagers  #migrainerelief",
-    "views": 8953,
-    "url": "https://www.youtube.com/shorts/VyKF7hWbwlw",
-    "age_days": 122,
-    "likes": 30
    }
   ],
   "status": "LIVE",
   "via": "pagina+api",
   "comparable": true,
-  "_measured_ts": 1798030047.3848188,
-  "_measured_at": "2026-12-23 12:47 UTC"
+  "_measured_ts": 1798169652.59537,
+  "_measured_at": "2026-12-25 03:34 UTC"
  },
  "youtube|ice roller face": {
   "keyword": "ice roller face",
@@ -2854,108 +2854,108 @@
  "youtube|mini massage gun": {
   "keyword": "mini massage gun",
   "shorts_found": 39,
-  "median_views_top10": 1861631,
-  "max_views": 4905591,
+  "median_views_top10": 1864349,
+  "max_views": 4912204,
   "over_100k": 14,
   "over_1m": 9,
-  "recent_90d": 17,
-  "recent_over_10k": 0,
-  "likes_per_100_views": 0.99,
+  "recent_90d": 22,
+  "recent_over_10k": 1,
+  "likes_per_100_views": 0.97,
   "top": [
    {
     "title": "UltraGun - A Powerful Massage Gun | UltraCare PRO",
-    "views": 4905591,
+    "views": 4912204,
     "url": "https://www.youtube.com/shorts/-iTaF26yQ_Q",
-    "age_days": 1152,
-    "likes": 28586
+    "age_days": 1154,
+    "likes": 28600
    },
    {
     "title": "How To Use Massage Gun for Rounded Shoulders Posture Shoulder Pain Hypervolt Theragun",
-    "views": 4166797,
+    "views": 4170703,
     "url": "https://www.youtube.com/shorts/P9H4BVpnqjI",
-    "age_days": 1620,
-    "likes": 51282
+    "age_days": 1622,
+    "likes": 51292
    },
    {
     "title": "cheapest massage gun, full body massage gun, face massage machine, best massager #massager",
-    "views": 4022766,
+    "views": 4033690,
     "url": "https://www.youtube.com/shorts/9mBTlNNy6KU",
-    "age_days": 708,
-    "likes": 14015
+    "age_days": 710,
+    "likes": 14041
    },
    {
     "title": "The Vibration of this will blow your mind 🤯Massage gun | Honest product reviews episode 13 #shorts",
-    "views": 3584942,
+    "views": 3588238,
     "url": "https://www.youtube.com/shorts/8sXb_onx338",
-    "age_days": 588,
-    "likes": 105232
+    "age_days": 590,
+    "likes": 105243
    },
    {
     "title": "Heated Head Massage Gun by Best Chiropractor in Beverly Hills for Neck Pain Headaches",
-    "views": 2011895,
+    "views": 2014509,
     "url": "https://www.youtube.com/shorts/XVOGyyrYirs",
-    "age_days": 1112,
-    "likes": 17679
+    "age_days": 1114,
+    "likes": 17685
    }
   ],
   "status": "LIVE",
   "via": "pagina+api",
   "comparable": true,
-  "_measured_ts": 1798030054.6275685,
-  "_measured_at": "2026-12-23 12:47 UTC"
+  "_measured_ts": 1798169663.5177975,
+  "_measured_at": "2026-12-25 03:34 UTC"
  },
  "youtube|neck stretcher cervical traction": {
   "keyword": "neck stretcher cervical traction",
-  "shorts_found": 27,
-  "median_views_top10": 164351,
-  "max_views": 11671694,
-  "over_100k": 8,
+  "shorts_found": 28,
+  "median_views_top10": 151823,
+  "max_views": 11673356,
+  "over_100k": 7,
   "over_1m": 2,
-  "recent_90d": 15,
-  "recent_over_10k": 4,
+  "recent_90d": 12,
+  "recent_over_10k": 3,
   "likes_per_100_views": 1.38,
   "top": [
    {
     "title": "Stop living with neck stiffness: Try this decompression move #chiropractic #relief #shorts",
-    "views": 11671694,
+    "views": 11673356,
     "url": "https://www.youtube.com/shorts/bhLS0E7wY7w",
-    "age_days": 1181,
-    "likes": 239020
+    "age_days": 1183,
+    "likes": 239023
    },
    {
     "title": "Cervical Traction in Action – Easing Neck Pressure One Click at a Time 🪑💆",
-    "views": 5959178,
+    "views": 5960043,
     "url": "https://www.youtube.com/shorts/5PARbwZXGOI",
-    "age_days": 168,
-    "likes": 6763
+    "age_days": 170,
+    "likes": 6761
    },
    {
     "title": "Most Satisfying Neck Stretch 😱 #shorts",
-    "views": 418665,
+    "views": 418741,
     "url": "https://www.youtube.com/shorts/NZ9iampU0Fs",
-    "age_days": 1736,
+    "age_days": 1738,
     "likes": 8440
    },
    {
     "title": "Would You Try Neck Traction? | Spinal Therapy  #shorts #neckpain #chiropractic #tractiontherapy",
-    "views": 182619,
+    "views": 183277,
     "url": "https://www.youtube.com/shorts/WrwRGREJfMo",
-    "age_days": 42,
-    "likes": 1631
+    "age_days": 44,
+    "likes": 1633
    },
    {
     "title": "Cervical Traction Therapy: Inside the Clinic  #shorts #neckpain #chiropractic #tractiontherapy #dr",
-    "views": 168548,
+    "views": 169440,
     "url": "https://www.youtube.com/shorts/XkTkkBDbBbE",
-    "age_days": 41,
-    "likes": 1524
+    "age_days": 43,
+    "likes": 1527
    }
   ],
   "status": "LIVE",
   "via": "pagina+api",
   "comparable": true,
-  "_measured_ts": 1797997609.443987,
-  "_measured_at": "2026-12-23 03:46 UTC"
+  "_measured_ts": 1798169635.602771,
+  "_measured_at": "2026-12-25 03:33 UTC"
  },
  "youtube|oil sprayer for cooking": {
   "keyword": "oil sprayer for cooking",

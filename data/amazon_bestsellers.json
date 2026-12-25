@@ -1,7 +1,7 @@
 {
  "pet-supplies": {
-  "ts": 1798084209.5699854,
-  "at": "2026-12-24 03:50 UTC",
+  "ts": 1798169688.8391368,
+  "at": "2026-12-25 03:34 UTC",
   "items": [
    {
     "asin": "B09BBL8T4Z",
@@ -22,16 +22,16 @@
     "price": 19.2
    },
    {
-    "asin": "B00JN9IWNG",
+    "asin": "B089PM6FRC",
     "rank": 4,
-    "title": "Purina Fancy Feast Gravy Lovers Wet Cat Food, 3 oz Cans, 30-Pack | Variety Pack with poultry and beef grilled gourmet recipes",
-    "price": 28.06
+    "title": "Fresh Step Advanced Odor Shield Clumping Cat Litter with Gain, 18.5 lb, 2Pk | Odor Shield with Ammonia Block Technology, Low",
+    "price": 27.7
    },
    {
-    "asin": "B000VDR8LA",
+    "asin": "B00JN9IWNG",
     "rank": 5,
-    "title": "Fresh Step Odor Shield Multi Cat Clumping Cat Litter, 14 lb. | Febreze Freshness, Odor Shield with Ammonia Block Technology,",
-    "price": 10.99
+    "title": "Purina Fancy Feast Gravy Lovers Wet Cat Food, 3 oz Cans, 30-Pack | Variety Pack with poultry and beef grilled gourmet recipes",
+    "price": 28.06
    },
    {
     "asin": "B0B52D7BBD",
@@ -52,16 +52,16 @@
     "price": 14.99
    },
    {
-    "asin": "B003P9XG68",
+    "asin": "B0009YWKUA",
     "rank": 9,
-    "title": "Blue Buffalo Health Bars Pumpkin & Cinnamon Dog Biscuits, 16 oz | Oven-Baked, Crunchy Texture, No Chicken By-Product, Corn, W",
-    "price": 4.98
+    "title": "Blue Buffalo Life Protection Formula Chicken Adult Dry Dog Food, 30 lb | Real Chicken #1 Ingredient, Supports Immunity with A",
+    "price": 67.97
    },
    {
-    "asin": "B0DC91H3JK",
+    "asin": "B003P9XG68",
     "rank": 10,
-    "title": "Amazon Echo Show 11 (newest model), Vibrant Full-HD 11\" display with more viewing area and spatial audio, Designed for Alexa+",
-    "price": 154.99
+    "title": "Blue Buffalo Health Bars Pumpkin & Cinnamon Dog Biscuits, 16 oz | Oven-Baked, Crunchy Texture, No Chicken By-Product, Corn, W",
+    "price": 4.98
    },
    {
     "asin": "B07NHL31CC",
@@ -70,64 +70,64 @@
     "price": 9.99
    },
    {
-    "asin": "B0009YWKUA",
+    "asin": "B0DC91H3JK",
     "rank": 12,
-    "title": "Blue Buffalo Life Protection Formula Chicken Adult Dry Dog Food, 30 lb | Real Chicken #1 Ingredient, Supports Immunity with A",
-    "price": 67.97
-   },
-   {
-    "asin": "B0C15N2QB5",
-    "rank": 13,
-    "title": "WOOF Pupsicle Peanut Butter & Beef Refill Pops Dog Treats, Large, 7 Count | For large Pupsicles, peanut butter & beef flavor,",
-    "price": 14.99
-   },
-   {
-    "asin": "B0BWBNT8JX",
-    "rank": 14,
-    "title": "Vital Essentials Freeze Dried Dog Treats, Beef Liver, 2.1 oz Bag | Single Ingredient, Made with 100% Beef Liver, Grain-Free T",
-    "price": 5.99
-   },
-   {
-    "asin": "B0018CLXTG",
-    "rank": 15,
-    "title": "Milk-Bone Original Biscuits Large Dog Treats, 10 Lb.",
-    "price": 14.98
+    "title": "Amazon Echo Show 11 (newest model), Vibrant Full-HD 11\" display with more viewing area and spatial audio, Designed for Alexa+",
+    "price": 154.99
    },
    {
     "asin": "B07C22NTL4",
-    "rank": 16,
+    "rank": 13,
     "title": "HoneyCare All-Absorb A26 Male Dog Wrap, 50 Count, Small",
     "price": 17.7
    },
    {
-    "asin": "B00CPDWT2M",
-    "rank": 17,
-    "title": "Benebone Wishbone Dog Chew Toy for Aggressive Chewers, Real Bacon, Medium | Durable, Super Chewer, Made in USA, Dog Bones, Lo",
-    "price": 12.78
+    "asin": "B0018CLXTG",
+    "rank": 14,
+    "title": "Milk-Bone Original Biscuits Large Dog Treats, 10 Lb.",
+    "price": 14.98
+   },
+   {
+    "asin": "B0C15N2QB5",
+    "rank": 15,
+    "title": "WOOF Pupsicle Peanut Butter & Beef Refill Pops Dog Treats, Large, 7 Count | For large Pupsicles, peanut butter & beef flavor,",
+    "price": 14.99
    },
    {
     "asin": "B07S2TDDCK",
-    "rank": 18,
+    "rank": 16,
     "title": "Greenies Pill Pockets Large Size Dog Treats, Peanut Butter, 15.8 oz | Vet-Recommended, Masks Pill Smell & Taste, moldable Tex",
     "price": 19.96
    },
    {
-    "asin": "B000KAHPZ8",
-    "rank": 19,
-    "title": "Greenies Teenie Original Natural Dental Dog Treats, Chicken, 43 Count | Veterinarian-Recommended, Supports Oral Health & fres",
-    "price": 17.96
+    "asin": "B0BWBNT8JX",
+    "rank": 17,
+    "title": "Vital Essentials Freeze Dried Dog Treats, Beef Liver, 2.1 oz Bag | Single Ingredient, Made with 100% Beef Liver, Grain-Free T",
+    "price": 5.99
    },
    {
     "asin": "B089LLHMQL",
-    "rank": 20,
+    "rank": 18,
     "title": "ARM & HAMMER Slide Platinum Easy Clean-Up Clumping Cat Litter, 18 lbs | 24/7 Odor Control, Triple-Action Freshness, Non-Stick",
     "price": 18.5
    },
    {
     "asin": "B001QCKS4O",
-    "rank": 21,
+    "rank": 19,
     "title": "PRO PLAN Purina Complete Essentials Chicken & Rice Dry Dog Food, 35 lb Bag | Shredded Blend Crunchy Kibble with Tender Pieces",
     "price": 74.48
+   },
+   {
+    "asin": "B00CPDWT2M",
+    "rank": 20,
+    "title": "Benebone Wishbone Dog Chew Toy for Aggressive Chewers, Real Bacon, Medium | Durable, Super Chewer, Made in USA, Dog Bones, Lo",
+    "price": 12.78
+   },
+   {
+    "asin": "B000KAHPZ8",
+    "rank": 21,
+    "title": "Greenies Teenie Original Natural Dental Dog Treats, Chicken, 43 Count | Veterinarian-Recommended, Supports Oral Health & fres",
+    "price": 17.96
    },
    {
     "asin": "B001650NNW",
@@ -136,22 +136,22 @@
     "price": 30.99
    },
    {
-    "asin": "B07NJLMDNQ",
-    "rank": 23,
-    "title": "Pedigree Dentastix Large Breed Dental Dog Treats, Fresh, 36 Count | Triple Action Dental Care, Reduces Tartar buildup, Cleans",
-    "price": 14.98
-   },
-   {
     "asin": "B009IOCCD2",
-    "rank": 24,
+    "rank": 23,
     "title": "Purina ONE Lamb and Rice Formula Dry Dog Food for Digestive Support | Dog food with real lamb as first ingredient, Microbiome",
     "price": 48.98
    },
    {
-    "asin": "B00NABTC8M",
+    "asin": "B07NJLMDNQ",
+    "rank": 24,
+    "title": "Pedigree Dentastix Large Breed Dental Dog Treats, Fresh, 36 Count | Triple Action Dental Care, Reduces Tartar buildup, Cleans",
+    "price": 14.98
+   },
+   {
+    "asin": "B000R4H2MI",
     "rank": 25,
-    "title": "Amazon Basics Dog Poop Leak Proof Bags with Dispenser and Leash Clip, Unscented, 13\" x 9\" Large Size, 300 Count",
-    "price": 10.05
+    "title": "Purina ONE Tender Selects Dry Cat Food, Salmon, 7 lb Bag | Real salmon is the #1 ingredient made with carrots, peas, vitamins",
+    "price": 17.46
    },
    {
     "asin": "B006HKA6II",
@@ -160,16 +160,16 @@
     "price": 14.48
    },
    {
-    "asin": "B0DLRH694Y",
+    "asin": "B01EY9KQ2Y",
     "rank": 27,
-    "title": "BABORUI Interactive Cat Toy Ball - Automatic Interactive Cat Toys for Indoor Cats with 3 Tails, 2 Speeds Rechargeable Cat Enr",
-    "price": 9.98
+    "title": "PRO PLAN Purina Sensitive Skin & Stomach Dry Dog Food, Salmon, 30 lb Bag | Real Salmon & Rice Formula, with prebiotic Fiber,",
+    "price": 77.48
    },
    {
-    "asin": "B000R4H2MI",
+    "asin": "B00NABTC8M",
     "rank": 28,
-    "title": "Purina ONE Tender Selects Dry Cat Food, Salmon, 7 lb Bag | Real salmon is the #1 ingredient made with carrots, peas, vitamins",
-    "price": 17.46
+    "title": "Amazon Basics Dog Poop Leak Proof Bags with Dispenser and Leash Clip, Unscented, 13\" x 9\" Large Size, 300 Count",
+    "price": 10.05
    },
    {
     "asin": "B0114BNXQ6",
@@ -178,49 +178,49 @@
     "price": 11.48
    },
    {
-    "asin": "B01EY9KQ2Y",
+    "asin": "B072DTFZHL",
     "rank": 30,
-    "title": "PRO PLAN Purina Sensitive Skin & Stomach Dry Dog Food, Salmon, 30 lb Bag | Real Salmon & Rice Formula, with prebiotic Fiber,",
-    "price": 77.48
+    "title": "Sheba Perfect Portions Cuts Wet Cat Food, Multipack, 2.6 oz, 24 ct | Chicken, Salmon & Turkey cuts in gravy, grain-free, prot",
+    "price": 25.16
    }
   ],
-  "prev_at": "2026-12-23 03:47 UTC",
+  "prev_at": "2026-12-24 03:50 UTC",
   "prev": {
    "B09BBL8T4Z": 1,
    "B0009X29WK": 2,
    "B00MW8G62E": 3,
    "B00JN9IWNG": 4,
-   "B0B52D7BBD": 5,
-   "B000VDR8LA": 6,
+   "B000VDR8LA": 5,
+   "B0B52D7BBD": 6,
    "B01LNB6SA0": 7,
    "B00BSYR7K8": 8,
-   "B0DC91H3JK": 9,
-   "B003P9XG68": 10,
+   "B003P9XG68": 9,
+   "B0DC91H3JK": 10,
    "B07NHL31CC": 11,
-   "B0BWBNT8JX": 12,
+   "B0009YWKUA": 12,
    "B0C15N2QB5": 13,
-   "B00CPDWT2M": 14,
+   "B0BWBNT8JX": 14,
    "B0018CLXTG": 15,
    "B07C22NTL4": 16,
-   "B07S2TDDCK": 17,
-   "B09K8YYVWV": 18,
+   "B00CPDWT2M": 17,
+   "B07S2TDDCK": 18,
    "B000KAHPZ8": 19,
    "B089LLHMQL": 20,
    "B001QCKS4O": 21,
-   "B07NJLMDNQ": 22,
-   "B0DLRH694Y": 23,
-   "B001650NNW": 24,
+   "B001650NNW": 22,
+   "B07NJLMDNQ": 23,
+   "B009IOCCD2": 24,
    "B00NABTC8M": 25,
-   "B09B2SBHQK": 26,
-   "B009IOCCD2": 27,
-   "B006HKA6II": 28,
+   "B006HKA6II": 26,
+   "B0DLRH694Y": 27,
+   "B000R4H2MI": 28,
    "B0114BNXQ6": 29,
-   "B000R4H2MI": 30
+   "B01EY9KQ2Y": 30
   }
  },
  "home-garden": {
-  "ts": 1798084209.5699854,
-  "at": "2026-12-24 03:50 UTC",
+  "ts": 1798169688.8391368,
+  "at": "2026-12-25 03:34 UTC",
   "items": [
    {
     "asin": "B0CP9Z56SW",
@@ -229,22 +229,22 @@
     "price": null
    },
    {
-    "asin": "B0DF472VMZ",
-    "rank": 2,
-    "title": "Owala SmoothSip Slider Insulated Travel Coffee Cup 12 oz Vanilla Bean | Stainless Steel | 100% Leakproof Lid | Cup Holder Fri",
-    "price": 24.99
-   },
-   {
     "asin": "B0BQR2BQYZ",
-    "rank": 3,
+    "rank": 2,
     "title": "upsimples 11x14 Picture Frame, Wall Decor Photo Frames, Black 1 Pack | 11 x 14 Frame, 8x10 Frame with Mat for Gallery Wall, F",
     "price": 6.29
    },
    {
-    "asin": "B0BZYCJK89",
+    "asin": "B0DF472VMZ",
+    "rank": 3,
+    "title": "Owala SmoothSip Slider Insulated Travel Coffee Cup 12 oz Vanilla Bean | Stainless Steel | 100% Leakproof Lid | Cup Holder Fri",
+    "price": 24.99
+   },
+   {
+    "asin": "B0C59BYVTQ",
     "rank": 4,
-    "title": "Owala FreeSip Stainless Steel Water Bottle 24 oz Denim | 2-in-1 Sip or Swig Spout | Leakproof when Locked | Cup Holder Friend",
-    "price": 29.99
+    "title": "Owala FreeSip Stainless Steel Water Bottle 24 oz Dreamy Field | 2-in-1 Sip or Swig Spout | Leakproof when Locked | Cup Holder",
+    "price": 29.98
    },
    {
     "asin": "B0H4WB5B3G",
@@ -259,40 +259,40 @@
     "price": 24.99
    },
    {
-    "asin": "B0BFC7WQ6R",
+    "asin": "B06X9W2QP2",
     "rank": 7,
+    "title": "Amazon Basics Lightweight Super Soft Easy Care Breathable Microfiber 4-Piece Bed Sheet Set with 14-Inch Deep Pockets, Wrinkle",
+    "price": 13.22
+   },
+   {
+    "asin": "B0BFC7WQ6R",
+    "rank": 8,
     "title": "Amazon Echo Spot, Great for nightstands, offices and kitchens, Smart alarm clock, Designed for Alexa+, Black",
     "price": 44.99
    },
    {
     "asin": "B0CTJGJL2T",
-    "rank": 8,
+    "rank": 9,
     "title": "GODONLIF Candle Warmer Lamp with Timer, Birthday Gifts for Women Home Decor | 24h Cycle Timer Dimmable Wax Melt Warmer with 2",
     "price": 18.99
    },
    {
-    "asin": "B06X9W2QP2",
-    "rank": 9,
-    "title": "Amazon Basics Lightweight Super Soft Easy Care Breathable Microfiber 4-Piece Bed Sheet Set with 14-Inch Deep Pockets, Wrinkle",
-    "price": 13.22
-   },
-   {
-    "asin": "B00S93EQUK",
+    "asin": "B0C2C9NHZW",
     "rank": 10,
-    "title": "Alpha Grillers Meat Thermometer Digital, Stocking Stuffers Gifts for Men | 1-2 Second Ultra-Fast Response Time, Bright Backli",
-    "price": 15.98
+    "title": "Levoit Top Fill Humidifiers for Bedroom, 2.5L Tank for Large Room, 25dB | Easy to Fill & Clean, Quiet Cool Mist Air Humidifie",
+    "price": 29.76
    },
    {
     "asin": "B00FXNAAW2",
     "rank": 11,
     "title": "Amazon Basics Slim Velvet Non-Slip Space Saving Suit Clothes Hangers, Closet Organizer, Black, 50-Pack",
-    "price": 19.78
+    "price": 19.99
    },
    {
-    "asin": "B0C2C9NHZW",
+    "asin": "B00S93EQUK",
     "rank": 12,
-    "title": "Levoit Top Fill Humidifiers for Bedroom, 2.5L Tank for Large Room, 25dB | Easy to Fill & Clean, Quiet Cool Mist Air Humidifie",
-    "price": 29.76
+    "title": "Alpha Grillers Meat Thermometer Digital, Stocking Stuffers Gifts for Men | 1-2 Second Ultra-Fast Response Time, Bright Backli",
+    "price": 15.98
    },
    {
     "asin": "B0F3DQSZKT",
@@ -301,64 +301,64 @@
     "price": 19.97
    },
    {
-    "asin": "B0DZFGTCLR",
-    "rank": 14,
-    "title": "Innqoo Candle Warmer Lamp with Timer Home Decor Birthday Gifts for Women | Dimmable Candle Warmer for Jar Candles, Height Adj",
-    "price": 18.99
-   },
-   {
     "asin": "B0DC91H3JK",
-    "rank": 15,
+    "rank": 14,
     "title": "Amazon Echo Show 11 (newest model), Vibrant Full-HD 11\" display with more viewing area and spatial audio, Designed for Alexa+",
     "price": 154.99
    },
    {
-    "asin": "B0BPLB81LX",
-    "rank": 16,
-    "title": "Bedsure GentleSoft White Throw Blanket for Couch - Christmas Decorations for Home Room Decor, Valentines Day Birthday Gifts f",
-    "price": 19.99
-   },
-   {
-    "asin": "B0764HS4SL",
-    "rank": 17,
-    "title": "Fullstar Pro Original Vegetable Chopper & Spiralizer, All-in-1 Kitchen Tool | Multi-Blade Veggie Chopper, 5-Cup Container Oni",
-    "price": 29.99
-   },
-   {
     "asin": "B08QRFZ6TH",
-    "rank": 18,
+    "rank": 15,
     "title": "Barossa Design Oeko-tex Certified Shower Curtain Liner Standard Size, Clear | Waterproof PEVA, Rustproof Grommets, 3 Bottom M",
     "price": 8.95
    },
    {
-    "asin": "B0CWVMNNFV",
-    "rank": 19,
-    "title": "Grab The Mic - Award Winning Karaoke Party Game for Bad Singers w Foam Mic | 120 Word Cards (250 Words), 2-12 Players for Age",
-    "price": 17.97
+    "asin": "B0DZFGTCLR",
+    "rank": 16,
+    "title": "Innqoo Candle Warmer Lamp with Timer Home Decor Birthday Gifts for Women | Dimmable Candle Warmer for Jar Candles, Height Adj",
+    "price": 18.99
    },
    {
-    "asin": "B0C1NNYJGB",
-    "rank": 20,
-    "title": "BEDLORE Waterproof Mattress Protector, Queen Size Mattress Pad Noiseless | Deep Pockets Fit 6\"-18\" Mattresses, Soft Breathabl",
-    "price": 25.49
+    "asin": "B0BPLB81LX",
+    "rank": 17,
+    "title": "Bedsure GentleSoft White Throw Blanket for Couch - Christmas Decorations for Home Room Decor, Valentines Day Birthday Gifts f",
+    "price": 19.99
    },
    {
     "asin": "B0C6FCKQML",
-    "rank": 21,
+    "rank": 18,
     "title": "DREO Space Heater, Portable Electric Heaters for Indoor Use with Thermostat | 2026 Upgraded, 34dB Quiet, 12H Timer, 5 Mode, R",
     "price": 39.99
    },
    {
-    "asin": "B0CWCPZNKQ",
-    "rank": 22,
-    "title": "Kitsch Satin Pillowcase with Zipper - Standard Size, Haze Blue | Softer Than Silk Pillow Cases, Smooth Cooling Satin Pillow C",
-    "price": 19.99
+    "asin": "B0C1NNYJGB",
+    "rank": 19,
+    "title": "BEDLORE Waterproof Mattress Protector, Queen Size Mattress Pad Noiseless | Deep Pockets Fit 6\"-18\" Mattresses, Soft Breathabl",
+    "price": 25.49
+   },
+   {
+    "asin": "B0DLMX1GP9",
+    "rank": 20,
+    "title": "ZATAYE 2 Pack Red Foil Curtain Backdrop Birthday Party Decorations | Red, Metallic Foil, 3.28 x 7.05 FT, Tinsel Backdrop, Foi",
+    "price": 5.98
    },
    {
     "asin": "B082314NFL",
-    "rank": 23,
+    "rank": 21,
     "title": "Zulay Kitchen Milk Frother Handheld, Coffee Frother Drink Mixer Wand, Black | Electric Whisk, Coffee Mixer, Durable Foam Make",
     "price": 7.89
+   },
+   {
+    "asin": "B0CWVMNNFV",
+    "rank": 22,
+    "title": "Grab The Mic - Award Winning Karaoke Party Game for Bad Singers w Foam Mic | 120 Word Cards (250 Words), 2-12 Players for Age",
+    "price": 17.97
+   },
+   {
+    "asin": "B0764HS4SL",
+    "rank": 23,
+    "title": "Fullstar Pro Original Vegetable Chopper & Spiralizer, All-in-1 Kitchen Tool | Multi-Blade Veggie Chopper, 5-Cup Container Oni",
+    "price": 29.99
    },
    {
     "asin": "B0BZR6YBHK",
@@ -367,79 +367,79 @@
     "price": 43.99
    },
    {
-    "asin": "B0H1YJ7D42",
-    "rank": 25,
-    "title": "STANLEY Quencher ProTour Flipstraw Tumbler, 30 oz, Honeydew Garden | Built-In Straw & Handle | Cupholder Compatible for Trave",
-    "price": 29.97
-   },
-   {
-    "asin": "B003OAJGJO",
-    "rank": 26,
-    "title": "Crock-Pot Oval Manual Slow Cooker, Stainless Steel, 7-Quart | 7-Quart Capacity, Serves 8+ People, High/Low Cook Settings, War",
-    "price": 31.99
-   },
-   {
-    "asin": "B0DLMX1GP9",
-    "rank": 27,
-    "title": "ZATAYE 2 Pack Red Foil Curtain Backdrop Birthday Party Decorations | Red, Metallic Foil, 3.28 x 7.05 FT, Tinsel Backdrop, Foi",
-    "price": 5.98
-   },
-   {
     "asin": "B09GTRVJQM",
-    "rank": 28,
+    "rank": 25,
     "title": "Levoit Air Purifiers for Bedroom Home Pets Travel, Small Air Purifiers | Filter Cleaner with Fragrance Sponge, Filters Smoke,",
     "price": 39.98
    },
    {
-    "asin": "B08616PS69",
-    "rank": 29,
-    "title": "Bedsure Satin Pillowcases Queen Set of 2, Similar to Silk Pillow Case, 100% Polyester, Reduces Hair Frizz & Skin Friction, De",
-    "price": 8.99
+    "asin": "B0D5RMVMWF",
+    "rank": 26,
+    "title": "Airscent Hotel Diffuser Oil No. 1014 - Iconic 5-Star Hotel Blend - 10 mL | Lemon Bergamot Sea Breeze - Coastal Hotel Scent -",
+    "price": 9.99
    },
    {
-    "asin": "B0D5RMVMWF",
+    "asin": "B0H1YJM5W8",
+    "rank": 27,
+    "title": "STANLEY Quencher ProTour Flipstraw Tumbler, 30 oz, Sorbet Garden | Built-In Straw & Handle | Cupholder Compatible for Travel",
+    "price": 24.0
+   },
+   {
+    "asin": "B003OAJGJO",
+    "rank": 28,
+    "title": "Crock-Pot Oval Manual Slow Cooker, Stainless Steel, 7-Quart | 7-Quart Capacity, Serves 8+ People, High/Low Cook Settings, War",
+    "price": 31.99
+   },
+   {
+    "asin": "B0CWCPZNKQ",
+    "rank": 29,
+    "title": "Kitsch Satin Pillowcase with Zipper - Standard Size, Haze Blue | Softer Than Silk Pillow Cases, Smooth Cooling Satin Pillow C",
+    "price": 19.99
+   },
+   {
+    "asin": "B0GVM8N2CK",
     "rank": 30,
-    "title": "Airscent Hotel Diffuser Oil No. 1014 - Iconic 5-Star Hotel Blend - 10 mL | Lemon Bergamot Sea Breeze - Coastal Hotel Scent -",
-    "price": 5.31
+    "title": "Meat Thermometer Digital, 1-2 Sec Instant Read, Stocking Stuffers for Men | Bright Backlit Display, Waterproof for Food, Cook",
+    "price": 9.97
    }
   ],
-  "prev_at": "2026-12-23 03:47 UTC",
+  "prev_at": "2026-12-24 03:50 UTC",
   "prev": {
    "B0CP9Z56SW": 1,
    "B0DF472VMZ": 2,
-   "B0BZYCJK89": 3,
-   "B0BQR2BQYZ": 4,
-   "B01M16WBW1": 5,
-   "B0H4WB5B3G": 6,
-   "B0CTJGJL2T": 7,
-   "B0BFC7WQ6R": 8,
+   "B0BQR2BQYZ": 3,
+   "B0BZYCJK89": 4,
+   "B0H4WB5B3G": 5,
+   "B01M16WBW1": 6,
+   "B0BFC7WQ6R": 7,
+   "B0CTJGJL2T": 8,
    "B06X9W2QP2": 9,
    "B00S93EQUK": 10,
-   "B0DZFGTCLR": 11,
-   "B0764HS4SL": 12,
-   "B00FXNAAW2": 13,
-   "B0C2C9NHZW": 14,
-   "B0F3DQSZKT": 15,
-   "B0CWVMNNFV": 16,
-   "B0BPLB81LX": 17,
-   "B0DC91H3JK": 18,
-   "B0CWCPZNKQ": 19,
-   "B08QRFZ6TH": 20,
-   "B0C1NNYJGB": 21,
-   "B0FH6YL3XC": 22,
-   "B07JHN77L3": 23,
-   "B0C6FCKQML": 24,
+   "B00FXNAAW2": 11,
+   "B0C2C9NHZW": 12,
+   "B0F3DQSZKT": 13,
+   "B0DZFGTCLR": 14,
+   "B0DC91H3JK": 15,
+   "B0BPLB81LX": 16,
+   "B0764HS4SL": 17,
+   "B08QRFZ6TH": 18,
+   "B0CWVMNNFV": 19,
+   "B0C1NNYJGB": 20,
+   "B0C6FCKQML": 21,
+   "B0CWCPZNKQ": 22,
+   "B082314NFL": 23,
+   "B0BZR6YBHK": 24,
    "B0H1YJ7D42": 25,
-   "B0BZR6YBHK": 26,
-   "B003OAJGJO": 27,
-   "B082314NFL": 28,
-   "B07H23HFGZ": 29,
-   "B09B2SBHQK": 30
+   "B003OAJGJO": 26,
+   "B0DLMX1GP9": 27,
+   "B09GTRVJQM": 28,
+   "B08616PS69": 29,
+   "B0D5RMVMWF": 30
   }
  },
  "kitchen": {
-  "ts": 1798084209.5699854,
-  "at": "2026-12-24 03:50 UTC",
+  "ts": 1798169688.8391368,
+  "at": "2026-12-25 03:34 UTC",
   "items": [
    {
     "asin": "B0CP9Z56SW",
@@ -454,10 +454,10 @@
     "price": 24.99
    },
    {
-    "asin": "B0BZYCJK89",
+    "asin": "B0C59BYVTQ",
     "rank": 3,
-    "title": "Owala FreeSip Stainless Steel Water Bottle 24 oz Denim | 2-in-1 Sip or Swig Spout | Leakproof when Locked | Cup Holder Friend",
-    "price": 29.99
+    "title": "Owala FreeSip Stainless Steel Water Bottle 24 oz Dreamy Field | 2-in-1 Sip or Swig Spout | Leakproof when Locked | Cup Holder",
+    "price": 29.98
    },
    {
     "asin": "B0H4WB5B3G",
@@ -487,85 +487,85 @@
     "asin": "B0H1YJ7D42",
     "rank": 8,
     "title": "STANLEY Quencher ProTour Flipstraw Tumbler, 30 oz, Honeydew Garden | Built-In Straw & Handle | Cupholder Compatible for Trave",
-    "price": 29.97
-   },
-   {
-    "asin": "B0FH6YL3XC",
-    "rank": 9,
-    "title": "Astercook Bamboo Cutting Boards for Kitchen | Reversible boards with wood storage stand, juice grooves and easy-grip handles",
-    "price": 24.99
+    "price": 24.0
    },
    {
     "asin": "B0GVM8N2CK",
-    "rank": 10,
+    "rank": 9,
     "title": "Meat Thermometer Digital, 1-2 Sec Instant Read, Stocking Stuffers for Men | Bright Backlit Display, Waterproof for Food, Cook",
     "price": 9.97
    },
    {
     "asin": "B0113UZJE2",
-    "rank": 11,
+    "rank": 10,
     "title": "Etekcity Food Kitchen Scale, Digital Grams and Ounces, 11lb | Tare Function, Ideal for Baking, Weight Loss, Keto, Meal prep,",
     "price": 9.99
    },
    {
     "asin": "B0D3ZBFMW6",
-    "rank": 12,
+    "rank": 11,
     "title": "Chef Preserve Compact Vacuum Sealer for Food (Vacuum Sealer Machine + 30 Reusable Vacuum Bags) Powerful Handheld Vacuum Seale",
-    "price": 79.0
+    "price": 81.0
    },
    {
     "asin": "B0DR9PMK1W",
-    "rank": 13,
+    "rank": 12,
     "title": "STANLEY IceFlow 2.0 Flip Straw Tumbler, 30 oz, Black 2.0 | Easy Carry Handle | Twist On Lid and Flip Up Straw | Leak Resistan",
     "price": 34.99
    },
    {
-    "asin": "B09BDGQYW5",
+    "asin": "B0FH6YL3XC",
+    "rank": 13,
+    "title": "Astercook Bamboo Cutting Boards for Kitchen | Reversible boards with wood storage stand, juice grooves and easy-grip handles",
+    "price": 24.99
+   },
+   {
+    "asin": "B06X9NQ8GX",
     "rank": 14,
+    "title": "Amazon Basics Digital Kitchen Scale with LCD Display, Tare Function, Multiple Units, Weighs up to 11 Pounds, Batteries Includ",
+    "price": 8.6
+   },
+   {
+    "asin": "B09BDGQYW5",
+    "rank": 15,
     "title": "Crock-Pot Electric Lunch Box, Portable Food Warmer, Blush Pink, 20 oz | Personal 20-Oz. Size, Spill-Free Lid, Soft-Touch Exte",
     "price": 29.99
    },
    {
     "asin": "B0CYJBB2JQ",
-    "rank": 15,
+    "rank": 16,
     "title": "bella Fits-anywhere™ 2-Slice Slim Toaster, Long Slot & Extra Wide, Oatmilk | Extra-wide 10\" slot fits thick artisan bread or",
     "price": 24.98
    },
    {
-    "asin": "B0B2P1126K",
-    "rank": 16,
-    "title": "Christmas Cheesecloth Table Runner Burgundy Red Wedding Birthday Home Decor | Rustic Gauze 10FT 120in Cheese Cloth Sheer Farm",
-    "price": 7.99
-   },
-   {
-    "asin": "B06X9NQ8GX",
-    "rank": 17,
-    "title": "Amazon Basics Digital Kitchen Scale with LCD Display, Tare Function, Multiple Units, Weighs up to 11 Pounds, Batteries Includ",
-    "price": 8.6
-   },
-   {
     "asin": "B0CPLVLFK2",
-    "rank": 18,
+    "rank": 17,
     "title": "Turelar Immersion Blender Handheld Corded, 1100W 5 in 1 Hand Blender Set | Trigger Variable Speed, Emulsion Stick Mixer with",
     "price": 35.99
+   },
+   {
+    "asin": "B0D3W6XGLR",
+    "rank": 18,
+    "title": "Dash Rapid Egg Cooker, Hard Boiled & Poached, Black | Electric Egg Poacher, Boiler, Steamer & Omelette Maker Machine, Soft, M",
+    "price": 19.99
    },
    {
     "asin": "B0DZF2ZM19",
     "rank": 19,
     "title": "CHEF iQ Sense | Smart Wireless Meat Thermometer | Ultra-Thin Probe | WiFi Unlimited Range | 1000°F Heat Safe | 5 Sensors | BB",
-    "price": 59.99
-   },
-   {
-    "asin": "B0BJV68C17",
-    "rank": 20,
-    "title": "Whiskey Smoker Kit with Torch - 6 Flavors Wood Chips, 2 Glasses, 2 Ice Ball Molds - Cocktail Smoker Infuser Kit, Old Fashione",
-    "price": 49.99
+    "price": 59.98
    },
    {
     "asin": "B0CHGFG64S",
-    "rank": 21,
+    "rank": 20,
     "title": "ChefAide 5 Pieces Silicone Spatulas Set, Heat Resistant Rubber Spatula | Food Grade Silicone, Heat Resistant Up to 600°F, Upg",
     "price": 8.99
+   },
+   {
+    "asin": "B0B2P1126K",
+    "rank": 21,
+    "title": "Christmas Cheesecloth Table Runner Burgundy Red Wedding Birthday Home Decor | Rustic Gauze 10FT 120in Cheese Cloth Sheer Farm",
+    "price": 7.99
    },
    {
     "asin": "B07QVWJ6VN",
@@ -574,46 +574,46 @@
     "price": 7.99
    },
    {
-    "asin": "B0D3W6XGLR",
-    "rank": 23,
-    "title": "Dash Rapid Egg Cooker, Hard Boiled & Poached, Black | Electric Egg Poacher, Boiler, Steamer & Omelette Maker Machine, Soft, M",
-    "price": 19.99
-   },
-   {
     "asin": "B00G2XGC88",
-    "rank": 24,
+    "rank": 23,
     "title": "Lodge Pre-Seasoned Cast Iron Skillet with Silicone Handle Holder, 12 Inches | Non-Toxic & Naturally Non-Stick Frying Pan with",
     "price": 34.9
    },
    {
-    "asin": "B0BYB99QZQ",
+    "asin": "B09NQGXJ5C",
+    "rank": 24,
+    "title": "Amazon Basics Parchment Paper, 90 Sq Ft Roll, Packaging May Vary",
+    "price": 5.74
+   },
+   {
+    "asin": "B0BJV68C17",
     "rank": 25,
-    "title": "Sok It JavaSok Iced Coffee & Cold Soda Insulated Neoprene Cup Sleeve (Like Fine China, Medium: 22-28oz)",
-    "price": 16.99
+    "title": "Whiskey Smoker Kit with Torch - 6 Flavors Wood Chips, 2 Glasses, 2 Ice Ball Molds - Cocktail Smoker Infuser Kit, Old Fashione",
+    "price": 49.99
+   },
+   {
+    "asin": "B07PFYT8MC",
+    "rank": 26,
+    "title": "Reynolds Kitchens Unbleached Parchment Paper Roll, 45sq ft | Chlorine-Free, Nonstick Baking Parchment Paper, Microwave and Ov",
+    "price": 3.59
+   },
+   {
+    "asin": "B07YP2VH4B",
+    "rank": 27,
+    "title": "KitchenAid Classic Multifunction Can Opener and Bottle Opener Easy to Use, Razor Sharp Stainless Steel Cutting Wheel, Soft Er",
+    "price": 15.99
    },
    {
     "asin": "B0G67239QQ",
-    "rank": 26,
+    "rank": 28,
     "title": "YETI Rambler 20 oz Stainless Steel Vacuum Insulated Tumbler w/MagSlider Lid",
     "price": 28.0
    },
    {
     "asin": "B0FK1MWXCW",
-    "rank": 27,
+    "rank": 29,
     "title": "Owala FreeSip Sway Stainless Steel Water Bottle 40 oz Black Cherry | 2-in-1 Sip or Swig Spout | Leakproof | Cup Holder Friend",
     "price": 44.99
-   },
-   {
-    "asin": "B07D1KW3PB",
-    "rank": 28,
-    "title": "Saucemoto Dip Clip | An in-car sauce holder for ketchup and dipping sauces. As seen on Shark Tank (2 Pack, Black)",
-    "price": 9.99
-   },
-   {
-    "asin": "B07PFYT8MC",
-    "rank": 29,
-    "title": "Reynolds Kitchens Unbleached Parchment Paper Roll, 45sq ft | Chlorine-Free, Nonstick Baking Parchment Paper, Microwave and Ov",
-    "price": 3.59
    },
    {
     "asin": "B08J8GZXKZ",
@@ -622,7 +622,7 @@
     "price": 15.53
    }
   ],
-  "prev_at": "2026-12-23 03:47 UTC",
+  "prev_at": "2026-12-24 03:50 UTC",
   "prev": {
    "B0CP9Z56SW": 1,
    "B0DF472VMZ": 2,
@@ -630,30 +630,30 @@
    "B0H4WB5B3G": 4,
    "B00S93EQUK": 5,
    "B0764HS4SL": 6,
-   "B0FH6YL3XC": 7,
-   "B003OAJGJO": 8,
-   "B0H1YJ7D42": 9,
+   "B003OAJGJO": 7,
+   "B0H1YJ7D42": 8,
+   "B0FH6YL3XC": 9,
    "B0GVM8N2CK": 10,
-   "B09BDGQYW5": 11,
+   "B0113UZJE2": 11,
    "B0D3ZBFMW6": 12,
-   "B0113UZJE2": 13,
-   "B0DR9PMK1W": 14,
-   "B0B2P1126K": 15,
-   "B0CYJBB2JQ": 16,
-   "B0CPLVLFK2": 17,
-   "B0BJV68C17": 18,
-   "B0BYB99QZQ": 19,
-   "B0DZF2ZM19": 20,
-   "B07QVWJ6VN": 21,
-   "B0D3W6XGLR": 22,
-   "B0CHGFG64S": 23,
+   "B0DR9PMK1W": 13,
+   "B09BDGQYW5": 14,
+   "B0CYJBB2JQ": 15,
+   "B0B2P1126K": 16,
+   "B06X9NQ8GX": 17,
+   "B0CPLVLFK2": 18,
+   "B0DZF2ZM19": 19,
+   "B0BJV68C17": 20,
+   "B0CHGFG64S": 21,
+   "B07QVWJ6VN": 22,
+   "B0D3W6XGLR": 23,
    "B00G2XGC88": 24,
-   "B06X9NQ8GX": 25,
-   "B07D1KW3PB": 26,
-   "B0G67239QQ": 27,
-   "B08J8GZXKZ": 28,
-   "B0FK1MWXCW": 29,
-   "B079M8FPTW": 30
+   "B0BYB99QZQ": 25,
+   "B0G67239QQ": 26,
+   "B0FK1MWXCW": 27,
+   "B07D1KW3PB": 28,
+   "B07PFYT8MC": 29,
+   "B08J8GZXKZ": 30
   }
  },
  "beauty": {
