@@ -31,9 +31,9 @@
     },
     "data_status": {
       "trends": "CACHED",
-      "youtube": "LIVE",
-      "amazon": "CACHED",
-      "shopping": "LIVE",
+      "youtube": "CACHED",
+      "amazon": "LIVE",
+      "shopping": "CACHED",
       "reddit": "UNAVAILABLE",
       "meta": "UNAVAILABLE",
       "tiktok": "UNAVAILABLE",
@@ -219,23 +219,24 @@
       "via": "pagina+api",
       "comparable": true,
       "_measured_ts": 1798236899.5472293,
-      "_measured_at": "2026-12-25 22:14 UTC"
+      "_measured_at": "2026-12-25 22:14 UTC",
+      "_cached": true
     },
     "amazon": {
       "keyword": "steamy cat brush",
-      "listings": 48,
-      "matched": 41,
+      "listings": 55,
+      "matched": 47,
       "low_sample": false,
-      "units_month_top10": 6800,
+      "units_month_top10": 5600,
       "sellers_1k": 2,
       "median_price": 9.99,
       "top": [
         {
-          "asin": "B0FGPLYLXM",
-          "title": "Cat Brush for Shedding,Pet Steam Brush for Cat-1 Waterless Shampoo",
-          "units": 3000,
-          "price": 18.99,
-          "url": "https://www.amazon.com/dp/B0FGPLYLXM"
+          "asin": "B0F43RJZRL",
+          "title": "Pecute Self-Cleaning Steam Dog Cat Brush for Heavy Shedding/Long Coats",
+          "units": 1000,
+          "price": 12.59,
+          "url": "https://www.amazon.com/dp/B0F43RJZRL"
         },
         {
           "asin": "B0GLFG2JFS",
@@ -253,9 +254,8 @@
         }
       ],
       "status": "LIVE",
-      "_measured_ts": 1798116737.696609,
-      "_measured_at": "2026-12-24 12:52 UTC",
-      "_cached": true
+      "_measured_ts": 1798255908.7157872,
+      "_measured_at": "2026-12-26 03:31 UTC"
     },
     "shopping": {
       "keyword": "steamy cat brush",
@@ -265,7 +265,8 @@
       ],
       "status": "LIVE",
       "_measured_ts": 1798236902.2053123,
-      "_measured_at": "2026-12-25 22:15 UTC"
+      "_measured_at": "2026-12-25 22:15 UTC",
+      "_cached": true
     },
     "reddit": null,
     "meta_ads": null
@@ -302,9 +303,9 @@
     },
     "data_status": {
       "trends": "CACHED",
-      "youtube": "LIVE",
-      "amazon": "CACHED",
-      "shopping": "LIVE",
+      "youtube": "CACHED",
+      "amazon": "LIVE",
+      "shopping": "CACHED",
       "reddit": "UNAVAILABLE",
       "meta": "UNAVAILABLE",
       "tiktok": "UNAVAILABLE",
@@ -490,16 +491,17 @@
       "via": "pagina+api",
       "comparable": true,
       "_measured_ts": 1798236905.8468552,
-      "_measured_at": "2026-12-25 22:15 UTC"
+      "_measured_at": "2026-12-25 22:15 UTC",
+      "_cached": true
     },
     "amazon": {
       "keyword": "ultrasonic tooth cleaner",
       "listings": 48,
-      "matched": 6,
+      "matched": 5,
       "low_sample": false,
-      "units_month_top10": 9800,
+      "units_month_top10": 9200,
       "sellers_1k": 3,
-      "median_price": 34.99,
+      "median_price": 35.99,
       "top": [
         {
           "asin": "B0FFG49HC7",
@@ -524,9 +526,8 @@
         }
       ],
       "status": "LIVE",
-      "_measured_ts": 1798116742.0713732,
-      "_measured_at": "2026-12-24 12:52 UTC",
-      "_cached": true
+      "_measured_ts": 1798255911.7212586,
+      "_measured_at": "2026-12-26 03:31 UTC"
     },
     "shopping": {
       "keyword": "ultrasonic tooth cleaner",
@@ -543,7 +544,8 @@
       ],
       "status": "LIVE",
       "_measured_ts": 1798236908.8859506,
-      "_measured_at": "2026-12-25 22:15 UTC"
+      "_measured_at": "2026-12-25 22:15 UTC",
+      "_cached": true
     },
     "reddit": null,
     "meta_ads": null
@@ -584,9 +586,9 @@
     },
     "data_status": {
       "trends": "CACHED",
-      "youtube": "LIVE",
-      "amazon": "CACHED",
-      "shopping": "LIVE",
+      "youtube": "CACHED",
+      "amazon": "LIVE",
+      "shopping": "CACHED",
       "reddit": "UNAVAILABLE",
       "meta": "UNAVAILABLE",
       "tiktok": "UNAVAILABLE",
@@ -772,16 +774,17 @@
       "via": "pagina+api",
       "comparable": true,
       "_measured_ts": 1798236912.8409035,
-      "_measured_at": "2026-12-25 22:15 UTC"
+      "_measured_at": "2026-12-25 22:15 UTC",
+      "_cached": true
     },
     "amazon": {
       "keyword": "lumbar traction belt",
       "listings": 48,
-      "matched": 10,
+      "matched": 9,
       "low_sample": false,
       "units_month_top10": 100,
       "sellers_1k": 0,
-      "median_price": 38.44,
+      "median_price": 39.99,
       "top": [
         {
           "asin": "B08595HN2G",
@@ -792,9 +795,8 @@
         }
       ],
       "status": "LIVE",
-      "_measured_ts": 1798116748.5382698,
-      "_measured_at": "2026-12-24 12:52 UTC",
-      "_cached": true
+      "_measured_ts": 1798255915.249428,
+      "_measured_at": "2026-12-26 03:31 UTC"
     },
     "shopping": {
       "keyword": "lumbar traction belt",
@@ -805,7 +807,8 @@
       ],
       "status": "LIVE",
       "_measured_ts": 1798236913.3747027,
-      "_measured_at": "2026-12-25 22:15 UTC"
+      "_measured_at": "2026-12-25 22:15 UTC",
+      "_cached": true
     },
     "reddit": null,
     "meta_ads": null
@@ -842,9 +845,9 @@
     },
     "data_status": {
       "trends": "CACHED",
-      "youtube": "LIVE",
-      "amazon": "CACHED",
-      "shopping": "LIVE",
+      "youtube": "CACHED",
+      "amazon": "LIVE",
+      "shopping": "CACHED",
       "reddit": "UNAVAILABLE",
       "meta": "UNAVAILABLE",
       "tiktok": "UNAVAILABLE",
@@ -1030,24 +1033,18 @@
       "via": "pagina+api",
       "comparable": true,
       "_measured_ts": 1798236917.120207,
-      "_measured_at": "2026-12-25 22:15 UTC"
+      "_measured_at": "2026-12-25 22:15 UTC",
+      "_cached": true
     },
     "amazon": {
       "keyword": "turbo jet fan",
       "listings": 16,
-      "matched": 3,
-      "low_sample": false,
-      "units_month_top10": 2500,
+      "matched": 2,
+      "low_sample": true,
+      "units_month_top10": 2000,
       "sellers_1k": 2,
-      "median_price": 19.79,
+      "median_price": 18.89,
       "top": [
-        {
-          "asin": "B0F1BF5NBB",
-          "title": "X3 Cordless Air Duster 130,000RPM High-Speed Mini Blower, 4-Gear Adjustable Power Turbo Jet Fan, Portable Dust Blower for Cleaning Electroni",
-          "units": 1000,
-          "price": 16.19,
-          "url": "https://www.amazon.com/dp/B0F1BF5NBB"
-        },
         {
           "asin": "B0D97T6TJ4",
           "title": "Compressed Air Duster -Turbo Fan,150000RPM Cordless Electric air Duster for Keyboard PC Cleaning,No Canned,Jet Dry Blower Air Blower for Hom",
@@ -1056,17 +1053,16 @@
           "url": "https://www.amazon.com/dp/B0D97T6TJ4"
         },
         {
-          "asin": "B077BMBR5B",
-          "title": "NIKOLATOY Jet Engine Fan Model Desk Gadget with Wireless Charger, Turbofan Engine Model Display with Rotating LED Blades, Creative Desktop J",
-          "units": 500,
-          "price": 84.49,
-          "url": "https://www.amazon.com/dp/B077BMBR5B"
+          "asin": "B0F1BF5NBB",
+          "title": "X3 Cordless Air Duster 130,000RPM High-Speed Mini Blower, 4-Gear Adjustable Power Turbo Jet Fan, Portable Dust Blower for Cleaning Electroni",
+          "units": 1000,
+          "price": 17.99,
+          "url": "https://www.amazon.com/dp/B0F1BF5NBB"
         }
       ],
       "status": "LIVE",
-      "_measured_ts": 1798116753.2739873,
-      "_measured_at": "2026-12-24 12:52 UTC",
-      "_cached": true
+      "_measured_ts": 1798255918.3914304,
+      "_measured_at": "2026-12-26 03:31 UTC"
     },
     "shopping": {
       "keyword": "turbo jet fan",
@@ -1083,7 +1079,8 @@
       ],
       "status": "LIVE",
       "_measured_ts": 1798236917.6560016,
-      "_measured_at": "2026-12-25 22:15 UTC"
+      "_measured_at": "2026-12-25 22:15 UTC",
+      "_cached": true
     },
     "reddit": null,
     "meta_ads": null
@@ -1120,9 +1117,9 @@
     },
     "data_status": {
       "trends": "CACHED",
-      "youtube": "LIVE",
-      "amazon": "CACHED",
-      "shopping": "LIVE",
+      "youtube": "CACHED",
+      "amazon": "LIVE",
+      "shopping": "CACHED",
       "reddit": "UNAVAILABLE",
       "meta": "UNAVAILABLE",
       "tiktok": "UNAVAILABLE",
@@ -1307,7 +1304,8 @@
       "via": "pagina+api",
       "comparable": true,
       "_measured_ts": 1798236921.0270119,
-      "_measured_at": "2026-12-25 22:15 UTC"
+      "_measured_at": "2026-12-25 22:15 UTC",
+      "_cached": true
     },
     "amazon": {
       "keyword": "baby nail trimmer electric",
@@ -1315,8 +1313,8 @@
       "matched": 36,
       "low_sample": false,
       "units_month_top10": 37000,
-      "sellers_1k": 12,
-      "median_price": 15.74,
+      "sellers_1k": 10,
+      "median_price": 16.99,
       "top": [
         {
           "asin": "B0CL4G33BX",
@@ -1341,9 +1339,8 @@
         }
       ],
       "status": "LIVE",
-      "_measured_ts": 1798116758.116065,
-      "_measured_at": "2026-12-24 12:52 UTC",
-      "_cached": true
+      "_measured_ts": 1798255921.453939,
+      "_measured_at": "2026-12-26 03:32 UTC"
     },
     "shopping": {
       "keyword": "baby nail trimmer electric",
@@ -1356,7 +1353,8 @@
       ],
       "status": "LIVE",
       "_measured_ts": 1798236921.5632362,
-      "_measured_at": "2026-12-25 22:15 UTC"
+      "_measured_at": "2026-12-25 22:15 UTC",
+      "_cached": true
     },
     "reddit": null,
     "meta_ads": null
@@ -1393,9 +1391,9 @@
     },
     "data_status": {
       "trends": "CACHED",
-      "youtube": "LIVE",
-      "amazon": "CACHED",
-      "shopping": "LIVE",
+      "youtube": "CACHED",
+      "amazon": "LIVE",
+      "shopping": "CACHED",
       "reddit": "UNAVAILABLE",
       "meta": "UNAVAILABLE",
       "tiktok": "UNAVAILABLE",
@@ -1580,16 +1578,17 @@
       "via": "pagina+api",
       "comparable": true,
       "_measured_ts": 1798236924.7076094,
-      "_measured_at": "2026-12-25 22:15 UTC"
+      "_measured_at": "2026-12-25 22:15 UTC",
+      "_cached": true
     },
     "amazon": {
       "keyword": "fabric shaver lint remover",
-      "listings": 56,
-      "matched": 49,
+      "listings": 48,
+      "matched": 43,
       "low_sample": false,
-      "units_month_top10": 215000,
-      "sellers_1k": 29,
-      "median_price": 19.97,
+      "units_month_top10": 214000,
+      "sellers_1k": 28,
+      "median_price": 19.99,
       "top": [
         {
           "asin": "B01NAQD0KD",
@@ -1614,9 +1613,8 @@
         }
       ],
       "status": "LIVE",
-      "_measured_ts": 1798116765.4552586,
-      "_measured_at": "2026-12-24 12:52 UTC",
-      "_cached": true
+      "_measured_ts": 1798255924.2818978,
+      "_measured_at": "2026-12-26 03:32 UTC"
     },
     "shopping": {
       "keyword": "fabric shaver lint remover",
@@ -1632,7 +1630,8 @@
       ],
       "status": "LIVE",
       "_measured_ts": 1798236925.2434828,
-      "_measured_at": "2026-12-25 22:15 UTC"
+      "_measured_at": "2026-12-25 22:15 UTC",
+      "_cached": true
     },
     "reddit": null,
     "meta_ads": null
@@ -1669,9 +1668,9 @@
     },
     "data_status": {
       "trends": "CACHED",
-      "youtube": "LIVE",
-      "amazon": "CACHED",
-      "shopping": "LIVE",
+      "youtube": "CACHED",
+      "amazon": "LIVE",
+      "shopping": "CACHED",
       "reddit": "UNAVAILABLE",
       "meta": "UNAVAILABLE",
       "tiktok": "UNAVAILABLE",
@@ -1857,22 +1856,23 @@
       "via": "pagina+api",
       "comparable": true,
       "_measured_ts": 1798236929.4698734,
-      "_measured_at": "2026-12-25 22:15 UTC"
+      "_measured_at": "2026-12-25 22:15 UTC",
+      "_cached": true
     },
     "amazon": {
       "keyword": "solar garden lights",
       "listings": 48,
-      "matched": 31,
+      "matched": 32,
       "low_sample": false,
-      "units_month_top10": 59000,
-      "sellers_1k": 21,
-      "median_price": 26.99,
+      "units_month_top10": 65000,
+      "sellers_1k": 23,
+      "median_price": 26.48,
       "top": [
         {
           "asin": "B0CPHZL35M",
           "title": "GIGALUMI 2 Pack Solar Firework Lights Outdoor, Christmas Garden Decorations",
           "units": 10000,
-          "price": 14.99,
+          "price": 16.99,
           "url": "https://www.amazon.com/dp/B0CPHZL35M"
         },
         {
@@ -1891,9 +1891,8 @@
         }
       ],
       "status": "LIVE",
-      "_measured_ts": 1798116770.826622,
-      "_measured_at": "2026-12-24 12:52 UTC",
-      "_cached": true
+      "_measured_ts": 1798255928.0698113,
+      "_measured_at": "2026-12-26 03:32 UTC"
     },
     "shopping": {
       "keyword": "solar garden lights",
@@ -1910,7 +1909,8 @@
       ],
       "status": "LIVE",
       "_measured_ts": 1798236929.999005,
-      "_measured_at": "2026-12-25 22:15 UTC"
+      "_measured_at": "2026-12-25 22:15 UTC",
+      "_cached": true
     },
     "reddit": null,
     "meta_ads": null
@@ -1947,9 +1947,9 @@
     },
     "data_status": {
       "trends": "CACHED",
-      "youtube": "LIVE",
-      "amazon": "CACHED",
-      "shopping": "LIVE",
+      "youtube": "CACHED",
+      "amazon": "LIVE",
+      "shopping": "CACHED",
       "reddit": "UNAVAILABLE",
       "meta": "UNAVAILABLE",
       "tiktok": "UNAVAILABLE",
@@ -2135,16 +2135,17 @@
       "via": "pagina+api",
       "comparable": true,
       "_measured_ts": 1798236933.348621,
-      "_measured_at": "2026-12-25 22:15 UTC"
+      "_measured_at": "2026-12-25 22:15 UTC",
+      "_cached": true
     },
     "amazon": {
       "keyword": "magnetic window cleaner",
       "listings": 48,
-      "matched": 32,
+      "matched": 33,
       "low_sample": false,
       "units_month_top10": 1600,
       "sellers_1k": 0,
-      "median_price": 29.07,
+      "median_price": 29.99,
       "top": [
         {
           "asin": "B0HMHRQJ9J",
@@ -2161,17 +2162,16 @@
           "url": "https://www.amazon.com/dp/B0HLVNKP2G"
         },
         {
-          "asin": "B0HP1VY7Z9",
-          "title": "Windshield Cleaner Tool, Magnetic Double-Sided Glass Cleaner",
+          "asin": "B00F8FEGMK",
+          "title": "Tyroler Outside Magnetic Window Cleaner Tool, Fits Only 0.1\"- 0.3\" Windows",
           "units": 200,
-          "price": 32.99,
-          "url": "https://www.amazon.com/dp/B0HP1VY7Z9"
+          "price": 43.98,
+          "url": "https://www.amazon.com/dp/B00F8FEGMK"
         }
       ],
       "status": "LIVE",
-      "_measured_ts": 1798116776.5607557,
-      "_measured_at": "2026-12-24 12:52 UTC",
-      "_cached": true
+      "_measured_ts": 1798255930.7372913,
+      "_measured_at": "2026-12-26 03:32 UTC"
     },
     "shopping": {
       "keyword": "magnetic window cleaner",
@@ -2188,7 +2188,8 @@
       ],
       "status": "LIVE",
       "_measured_ts": 1798236933.8761077,
-      "_measured_at": "2026-12-25 22:15 UTC"
+      "_measured_at": "2026-12-25 22:15 UTC",
+      "_cached": true
     },
     "reddit": null,
     "meta_ads": null
@@ -2225,9 +2226,9 @@
     },
     "data_status": {
       "trends": "CACHED",
-      "youtube": "LIVE",
-      "amazon": "CACHED",
-      "shopping": "LIVE",
+      "youtube": "CACHED",
+      "amazon": "LIVE",
+      "shopping": "CACHED",
       "reddit": "UNAVAILABLE",
       "meta": "UNAVAILABLE",
       "tiktok": "UNAVAILABLE",
@@ -2413,21 +2414,22 @@
       "via": "pagina+api",
       "comparable": true,
       "_measured_ts": 1798236937.5794597,
-      "_measured_at": "2026-12-25 22:15 UTC"
+      "_measured_at": "2026-12-25 22:15 UTC",
+      "_cached": true
     },
     "amazon": {
       "keyword": "vegetable chopper",
-      "listings": 55,
-      "matched": 44,
+      "listings": 48,
+      "matched": 40,
       "low_sample": false,
-      "units_month_top10": 197000,
-      "sellers_1k": 30,
-      "median_price": 29.99,
+      "units_month_top10": 217000,
+      "sellers_1k": 28,
+      "median_price": 28.98,
       "top": [
         {
           "asin": "B0764HS4SL",
           "title": "Fullstar Pro Original Vegetable Chopper & Spiralizer, All-in-1 Kitchen Tool",
-          "units": 90000,
+          "units": 100000,
           "price": 29.99,
           "url": "https://www.amazon.com/dp/B0764HS4SL"
         },
@@ -2435,21 +2437,20 @@
           "asin": "B0DCKCK326",
           "title": "Mueller Vegetable Chopper Mandoline Slicer, Food, Cook's Tool, Veggie Chopper Onion Vegetable Cutter with Container, Dicer, Kitchen Gadgets ",
           "units": 30000,
-          "price": 21.98,
+          "price": 23.99,
           "url": "https://www.amazon.com/dp/B0DCKCK326"
         },
         {
-          "asin": "B06Y2GZWCJ",
-          "title": "Hamilton Beach 3 Cup Electric Vegetable Chopper & Mini Food Processor",
+          "asin": "B0DJL1DNM3",
+          "title": "GDL Food Chopper, Manual Slap Vegetable Chopper Onion Dicer, Garlic Mincer | Hand Chopper for Onion Nut Pepper Celery Tomato, Easy & Safe Ch",
           "units": 20000,
-          "price": 24.95,
-          "url": "https://www.amazon.com/dp/B06Y2GZWCJ"
+          "price": 15.99,
+          "url": "https://www.amazon.com/dp/B0DJL1DNM3"
         }
       ],
       "status": "LIVE",
-      "_measured_ts": 1798116782.9532685,
-      "_measured_at": "2026-12-24 12:53 UTC",
-      "_cached": true
+      "_measured_ts": 1798255933.321936,
+      "_measured_at": "2026-12-26 03:32 UTC"
     },
     "shopping": {
       "keyword": "vegetable chopper",
@@ -2466,7 +2467,8 @@
       ],
       "status": "LIVE",
       "_measured_ts": 1798236938.1088862,
-      "_measured_at": "2026-12-25 22:15 UTC"
+      "_measured_at": "2026-12-25 22:15 UTC",
+      "_cached": true
     },
     "reddit": null,
     "meta_ads": null
