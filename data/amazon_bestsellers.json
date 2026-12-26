@@ -657,8 +657,8 @@
   }
  },
  "beauty": {
-  "ts": 1798202673.919938,
-  "at": "2026-12-25 12:44 UTC",
+  "ts": 1798286488.8859842,
+  "at": "2026-12-26 12:01 UTC",
   "items": [
    {
     "asin": "B08KT2Z93D",
@@ -703,176 +703,176 @@
     "price": 23.0
    },
    {
-    "asin": "B0054LHI5A",
-    "rank": 8,
-    "title": "Burt's Bees 100% Natural Moisturizing Lip Balm (Original Beeswax) | Moisturizing Lip Balm with Peppermint Oil, Tint-Free, Mat",
-    "price": 9.99
-   },
-   {
     "asin": "B0DGTMR754",
-    "rank": 9,
+    "rank": 8,
     "title": "medicube Jelly Gel Mask with Salmon DNA PDRN Pink Collagen, Plump & Hydrate | Overnight Face Mask for Glass Glow Skin - Hydra",
     "price": 19.0
    },
    {
     "asin": "B07PBXXNCY",
-    "rank": 10,
+    "rank": 9,
     "title": "Clean Skin Club Clean Towels XL®, 100% USDA Biobased Face Towel, Disposable Face Towelette, Eczema Association Accepted, Make",
     "price": 17.95
    },
    {
-    "asin": "B0BX2TZZWG",
-    "rank": 11,
-    "title": "Tree Hut Vanilla Body Scrub, Exfoliating Sugar Scrub, Vegan, 18 Oz | Exfoliating & Nourishing with Shea Butter & Essential Oi",
-    "price": 8.94
+    "asin": "B0054LHI5A",
+    "rank": 10,
+    "title": "Burt's Bees 100% Natural Moisturizing Lip Balm (Original Beeswax) | Moisturizing Lip Balm with Peppermint Oil, Tint-Free, Mat",
+    "price": 9.99
    },
    {
     "asin": "B00U2VQZDS",
-    "rank": 12,
+    "rank": 11,
     "title": "Neutrogena Makeup Remover Wipes, 2 Pack of 25 Ct | Daily Ultra-Soft Face Cleansing Towelettes, Gently Remove Oil & Waterproof",
     "price": 9.97
    },
    {
-    "asin": "B09QP658PT",
-    "rank": 13,
-    "title": "eos Shea Better Hand Cream - Vanilla Cashmere, Instant Hydration, 2.5 oz | Blend of Nourishing Butters & Oils, 100% Vegan & C",
-    "price": 3.97
-   },
-   {
-    "asin": "B014E2D6BY",
-    "rank": 14,
-    "title": "grace & stella Award Winning Eye Patches for Women (24 Pairs, Gold) - Vegan | Gold Under Eye Mask for Dark Circles, Puffy Eye",
-    "price": 23.95
+    "asin": "B00NU9MJYS",
+    "rank": 12,
+    "title": "MRS. MEYER'S CLEAN DAY Liquid Hand Soap, Lemon Verbena, 12.5 fl oz, 3 Pack | Moisturizing Liquid Hand Soap, Softens and Clean",
+    "price": 10.78
    },
    {
     "asin": "B0G1VBDXYF",
-    "rank": 15,
+    "rank": 13,
     "title": "Luxe Color Changing Foundation for Mature Skin, Color Matching, Medium | Color Matching, Adapts to Your Skin Tone, Lightweigh",
-    "price": 29.99
+    "price": 29.75
    },
    {
-    "asin": "B0DFRL3GHB",
-    "rank": 16,
-    "title": "EADEM Tinted Lip Balm, Moisturizing Lip Gloss Tube for Women, Butter Mochi | Le Chouchou, Lip Softening Balm with Cooling Met",
-    "price": 24.0
+    "asin": "B0BX2TZZWG",
+    "rank": 14,
+    "title": "Tree Hut Vanilla Body Scrub, Exfoliating Sugar Scrub, Vegan, 18 Oz | Exfoliating & Nourishing with Shea Butter & Essential Oi",
+    "price": 8.94
+   },
+   {
+    "asin": "B09541P9WH",
+    "rank": 15,
+    "title": "Amazon Essentials Cotton Swabs, 500 Count (Previously Amazon Basics)",
+    "price": 2.57
    },
    {
     "asin": "B08H3JPH74",
-    "rank": 17,
+    "rank": 16,
     "title": "Maybelline Lash Sensational Sky High Mascara, Volumizing, Blackest Black | Lengthening, Defining, Curling, Multiplying, Build",
     "price": 10.82
    },
    {
     "asin": "B0DPHQRLJC",
-    "rank": 18,
+    "rank": 17,
     "title": "eos Cashmere Body Wash- Vanilla Cashmere, Creamy Gel with Shea Butter, 16 fl oz",
     "price": 9.98
    },
    {
-    "asin": "B09541P9WH",
-    "rank": 19,
-    "title": "Amazon Essentials Cotton Swabs, 500 Count (Previously Amazon Basics)",
-    "price": 2.57
-   },
-   {
-    "asin": "B00NU9MJYS",
-    "rank": 20,
-    "title": "MRS. MEYER'S CLEAN DAY Liquid Hand Soap, Lemon Verbena, 12.5 fl oz, 3 Pack | Moisturizing Liquid Hand Soap, Softens and Clean",
-    "price": 8.16
+    "asin": "B014E2D6BY",
+    "rank": 18,
+    "title": "grace & stella Award Winning Eye Patches for Women (24 Pairs, Gold) - Vegan | Gold Under Eye Mask for Dark Circles, Puffy Eye",
+    "price": 23.95
    },
    {
     "asin": "B09542G9ZN",
-    "rank": 21,
+    "rank": 19,
     "title": "Amazon Essentials 100% Cotton Rounds, 100 Count (Previously Amazon Basics)",
     "price": 3.23
    },
    {
+    "asin": "B0DFRL3GHB",
+    "rank": 20,
+    "title": "EADEM Tinted Lip Balm, Moisturizing Lip Gloss Tube for Women, Butter Mochi | Le Chouchou, Lip Softening Balm with Cooling Met",
+    "price": 24.0
+   },
+   {
     "asin": "B01N9SPQHQ",
-    "rank": 22,
+    "rank": 21,
     "title": "La Roche-Posay Toleriane Double Repair Face Moisturizer | Daily face cream with glycerin, niacinamide and ceramide for all sk",
     "price": 24.99
    },
    {
-    "asin": "B0BJS1NVKM",
+    "asin": "B0FKGJYFC8",
+    "rank": 22,
+    "title": "Dr.Althea 345 Relief Cream, 1.69 Fl Oz (Ver.2 - Pack of 1) | Instant Hydration, Blemish & Post-Acne Vegan Face Moisturizer fo",
+    "price": 27.0
+   },
+   {
+    "asin": "B09QP658PT",
     "rank": 23,
-    "title": "Kitsch Satin Scrunchies for Women - Softer Than Silk, No-Damage Ponytail Holders for Hair | Eucalyptus, 6pcs",
-    "price": 9.99
+    "title": "eos Shea Better Hand Cream - Vanilla Cashmere, Instant Hydration, 2.5 oz | Blend of Nourishing Butters & Oils, 100% Vegan & C",
+    "price": 3.97
+   },
+   {
+    "asin": "B00262227E",
+    "rank": 24,
+    "title": "Mrs. Meyer's Clean Day, Hand Soap Refill, Lavender Scent, 33 Fl Oz",
+    "price": 7.39
+   },
+   {
+    "asin": "B07GB3NVN1",
+    "rank": 25,
+    "title": "Native Aluminum-Free Deodorant for Women & Men, Coconut & Vanilla, 2.65oz | Contains Naturally Derived Ingredients | 100-Hour",
+    "price": 13.97
    },
    {
     "asin": "B0GHMZXX8Y",
-    "rank": 24,
+    "rank": 26,
     "title": "medicube Multi Balm Stick PDRN Collagen Volume, Firming Face & Body Blam | Volufiline, NAD Stick Balm for the Look of Fine Li",
     "price": 19.9
    },
    {
-    "asin": "B0C42HJRBF",
-    "rank": 25,
-    "title": "Summer Fridays Lip Butter Balm - Moisturizing Lip Gloss for Instant Shine + Sheer Color - With Nourishing Shea Butter - Every",
-    "price": 24.0
-   },
-   {
-    "asin": "B0FKGJYFC8",
-    "rank": 26,
-    "title": "Dr.Althea 345 Relief Cream, 1.69 Fl Oz (Ver.2 - Pack of 1) | Instant Hydration, Blemish & Post-Acne Vegan Face Moisturizer fo",
-    "price": 18.88
-   },
-   {
-    "asin": "B0CM2PPNMW",
+    "asin": "B0BJS1NVKM",
     "rank": 27,
-    "title": "medicube Collagen Jelly Cream, Moisturizing Cream for Plump Skin, 3.71fl.oz | Freeze-Dried Hydrolyzed Collagen & Niacinamide",
-    "price": 19.98
+    "title": "Kitsch Satin Scrunchies for Women - Softer Than Silk, No-Damage Ponytail Holders for Hair | Eucalyptus, 6pcs",
+    "price": 9.99
+   },
+   {
+    "asin": "B071914GGL",
+    "rank": 28,
+    "title": "The Ordinary Glycolic Acid 7% Exfoliating Toner, Brightening and Smoothing Daily Toner for More Even-Looking Skin Tone",
+    "price": 13.5
    },
    {
     "asin": "B0DYTQ5GYQ",
-    "rank": 28,
+    "rank": 29,
     "title": "medicube Facial Cleanser Zero Pore Capsule Foam Cleanser | Daily Gentle Face Wash for Pore, Skin Texture Care, AHA BHA PHA fo",
     "price": 14.9
    },
    {
-    "asin": "B07SRRLVQ1",
-    "rank": 29,
-    "title": "Aquaphor Lip Repair Stick, Value Pack, 2 x 0.17 OZ | Lip Balm Moisturizers with Jojoba Oil and Shea Butter, Immediate Dry Lip",
-    "price": 8.39
-   },
-   {
-    "asin": "B00T0C9XRK",
+    "asin": "B0CM2PPNMW",
     "rank": 30,
-    "title": "essence Lash Princess False Lash Effect Mascara, Black (Pack of 1) | Volumizing & Lengthening, Clump-Free Fiber Brush, Define",
-    "price": 4.84
+    "title": "medicube Collagen Jelly Cream, Moisturizing Cream for Plump Skin, 3.71fl.oz | Freeze-Dried Hydrolyzed Collagen & Niacinamide",
+    "price": 19.98
    }
   ],
-  "prev_at": "2026-12-24 12:53 UTC",
+  "prev_at": "2026-12-25 12:44 UTC",
   "prev": {
    "B08KT2Z93D": 1,
    "B09V7Z4TJG": 2,
-   "B07L5QGF38": 3,
-   "B074PVTPBW": 4,
-   "B0B2RM68G2": 5,
+   "B074PVTPBW": 3,
+   "B0B2RM68G2": 4,
+   "B07L5QGF38": 5,
    "B08BC88KG1": 6,
-   "B0054LHI5A": 7,
-   "B0DGTMR754": 8,
-   "B0GD6R7CFJ": 9,
-   "B0BX2TZZWG": 10,
-   "B07PBXXNCY": 11,
-   "B09QP658PT": 12,
-   "B014E2D6BY": 13,
-   "B00U2VQZDS": 14,
-   "B0DFRL3GHB": 15,
-   "B0G1VBDXYF": 16,
+   "B0GD6R7CFJ": 7,
+   "B0054LHI5A": 8,
+   "B0DGTMR754": 9,
+   "B07PBXXNCY": 10,
+   "B0BX2TZZWG": 11,
+   "B00U2VQZDS": 12,
+   "B09QP658PT": 13,
+   "B014E2D6BY": 14,
+   "B0G1VBDXYF": 15,
+   "B0DFRL3GHB": 16,
    "B08H3JPH74": 17,
-   "B0BJS1NVKM": 18,
-   "B0DPHQRLJC": 19,
-   "B09541P9WH": 20,
-   "B0C42HJRBF": 21,
-   "B0GHMZXX8Y": 22,
-   "B01N9SPQHQ": 23,
-   "B00NU9MJYS": 24,
-   "B0CM2PPNMW": 25,
-   "B0DYTQ5GYQ": 26,
-   "B09542G9ZN": 27,
-   "B09GYRBHBP": 28,
-   "B0DBF65JYY": 29,
-   "B07SRRLVQ1": 30
+   "B0DPHQRLJC": 18,
+   "B09541P9WH": 19,
+   "B00NU9MJYS": 20,
+   "B09542G9ZN": 21,
+   "B01N9SPQHQ": 22,
+   "B0BJS1NVKM": 23,
+   "B0GHMZXX8Y": 24,
+   "B0C42HJRBF": 25,
+   "B0FKGJYFC8": 26,
+   "B0CM2PPNMW": 27,
+   "B0DYTQ5GYQ": 28,
+   "B07SRRLVQ1": 29,
+   "B00T0C9XRK": 30
   }
  },
  "automotive": {
