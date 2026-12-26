@@ -876,239 +876,239 @@
   }
  },
  "automotive": {
-  "ts": 1798236973.064667,
-  "at": "2026-12-25 22:16 UTC",
+  "ts": 1798319380.6565747,
+  "at": "2026-12-26 21:09 UTC",
   "items": [
    {
-    "asin": "B081T7N948",
-    "rank": 1,
-    "title": "PULIDIKI Car Cleaning Gel Car Clean Putty, Universal Car Interior Cleaner | Cleaning Kit Supplies, Car Cleaner Slime, Auto De",
-    "price": 6.29
-   },
-   {
     "asin": "B0C1HJV7BJ",
-    "rank": 2,
+    "rank": 1,
     "title": "Drift Wood Car Air Freshener Starter Kit with Visor Clip - Teak Scent | The Original Wood Air Freshener, Car Odor Eliminator,",
     "price": 12.95
    },
    {
-    "asin": "B0CS3B7MD8",
-    "rank": 3,
-    "title": "AstroAI L7 Tire Inflator Portable Air Compressor,150 PSI Cordless Bike Pump | For Car Tires, Bikes, Motorcycles and Balls; Au",
-    "price": 26.99
+    "asin": "B081T7N948",
+    "rank": 2,
+    "title": "PULIDIKI Car Cleaning Gel Car Clean Putty, Universal Car Interior Cleaner | Cleaning Kit Supplies, Car Cleaner Slime, Auto De",
+    "price": 6.29
    },
    {
     "asin": "B0C1Y8Z6VT",
-    "rank": 4,
+    "rank": 3,
     "title": "Kaistyle for Magsafe Car Mount【Strong Magnet】 Magnetic Phone Holder for Car Phone Holder Mount Dash Mounted Holders Phone Hol",
     "price": 9.99
    },
    {
-    "asin": "B015TKUPIC",
+    "asin": "B0CS3B7MD8",
+    "rank": 4,
+    "title": "AstroAI L7 Tire Inflator Portable Air Compressor,150 PSI Cordless Bike Pump | For Car Tires, Bikes, Motorcycles and Balls; Au",
+    "price": 26.99
+   },
+   {
+    "asin": "B08BRJHJF9",
     "rank": 5,
+    "title": "USANOOKS Microfiber Cleaning Cloth Grey - 12 Pcs (12.5\"x12.5\") - High Performance - 1200 Washes, Ultra Absorbent Microfiber T",
+    "price": 6.98
+   },
+   {
+    "asin": "B009FUF6DM",
+    "rank": 6,
+    "title": "Amazon Basics Microfiber Cleaning Cloths, Ultra Absorbent, Lint Free, Streak Free, Non-Abrasive, Reusable and Washable, 16\" x",
+    "price": 10.0
+   },
+   {
+    "asin": "B015TKUPIC",
+    "rank": 7,
     "title": "NOCO Boost GB40 12V 1000A UltraSafe Portable Lithium Jump Starter | Spark-Proof & Reverse Polarity Protection, For Car, Truck",
     "price": 99.95
    },
    {
     "asin": "B07V37GVY9",
-    "rank": 6,
+    "rank": 8,
     "title": "AstroAI 27\" 2-in-1 Detachable Snow Brush & Ice Scrapers for Car Windshield | Snow Removers with No-Scratch Bristles, Ergonomi",
     "price": 13.99
    },
    {
-    "asin": "B08BRJHJF9",
-    "rank": 7,
-    "title": "USANOOKS Microfiber Cleaning Cloth Grey - 12 Pcs (12.5\"x12.5\") - High Performance - 1200 Washes, Ultra Absorbent Microfiber T",
-    "price": 6.98
-   },
-   {
-    "asin": "B01J8DLGU2",
-    "rank": 8,
-    "title": "AstroAI Digital Tire Pressure Gauge 150PSI, ±1PSI Accuracy for Car Truck | Industrial Tire Gauge Calibrated to ANSI B40.7 wit",
-    "price": 6.99
-   },
-   {
-    "asin": "B009FUF6DM",
-    "rank": 9,
-    "title": "Amazon Basics Microfiber Cleaning Cloths, Ultra Absorbent, Lint Free, Streak Free, Non-Abrasive, Reusable and Washable, 16\" x",
-    "price": 10.01
-   },
-   {
-    "asin": "B07SGQJ6C9",
-    "rank": 10,
-    "title": "XINDELL Windshield Cleaner Tool – Car Interior Window Cleaning Kit with Extendable Handle & 6 Microfiber Pads, Auto Wiper Ins",
-    "price": 20.49
-   },
-   {
     "asin": "B00GZKC6EW",
-    "rank": 11,
+    "rank": 9,
     "title": "Valvoline Advanced Full Synthetic SAE 0W-20 Motor Oil 5 QT | Proven to maximize engine life, 40% stronger wear protection, 15",
     "price": 33.97
    },
    {
     "asin": "B0DXW2FP8Y",
-    "rank": 12,
+    "rank": 10,
     "title": "Rain-X 810363 Repellency Water Repellent Wiper Blades, 22\" & 22\" (2 Pack) | Premium Water Repellent Beam Blade, All-Weather S",
     "price": 41.39
    },
    {
-    "asin": "B079SQJCB4",
-    "rank": 13,
-    "title": "Armor All Car Detailing Kit: Car Interior Pack | 90 pre-moistened cleaning wipes, ammonia-free glass cleaner, protectant wipe",
-    "price": 12.79
-   },
-   {
-    "asin": "B09VKPZRN4",
-    "rank": 14,
-    "title": "PULIDIKI Car Cleaning Gel, Auto Detailing Putty, Car Interior Cleaner Slime | Reusable Car Cleaning Putty, Clean Slime for Du",
-    "price": 6.99
+    "asin": "B07SGQJ6C9",
+    "rank": 11,
+    "title": "XINDELL Windshield Cleaner Tool – Car Interior Window Cleaning Kit with Extendable Handle & 6 Microfiber Pads, Auto Wiper Ins",
+    "price": 20.49
    },
    {
     "asin": "B00J00X5YO",
-    "rank": 15,
+    "rank": 12,
     "title": "Mobil 1 Advanced Fuel Economy Full Synthetic Motor Oil 0W-20, 5 Quart | Enhanced Fuel Economy | 10,000-Mile Protection | Trip",
     "price": 35.97
    },
    {
     "asin": "B07W46BX31",
-    "rank": 16,
+    "rank": 13,
     "title": "NOCO GENIUS1 1A 6/12V Smart Battery Charger, Trickle Charger & Maintainer | Overcharge Protection, Desulfator, Temperature Co",
     "price": 29.95
    },
    {
+    "asin": "B07WSNDYDT",
+    "rank": 14,
+    "title": "SAITAG Balaclava Ski Mask, Winter Warm Fleece, Cold Weather for Men Women | Soft Warm Fleece, Breathable Mesh, Movable Face C",
+    "price": 11.99
+   },
+   {
     "asin": "B08C7K99WW",
-    "rank": 17,
+    "rank": 15,
     "title": "AstroAI 21\" Extra-Long Windshield Cleaner Tool & Car Interior Detailing Kit | Extendable Handle, 4 Reusable Microfiber Pads,",
     "price": 15.99
    },
    {
     "asin": "B0FPQ8KGWH",
-    "rank": 18,
+    "rank": 16,
     "title": "2PCS Cabin Air Filter with Activated Carbon for Tesla Model 3 (2017-2026), Model Y (2020-2026), OE# 1107681-00-A, CF12774, XC",
     "price": 15.99
    },
    {
-    "asin": "B0BXMNC25J",
-    "rank": 19,
-    "title": "Febreze Car Air Freshener, Odor-Fighting Automotive Vent Clip, Scented Car Accessories, Long Lasting for Strong Odors, Unstop",
-    "price": 12.88
+    "asin": "B01J8DLGU2",
+    "rank": 17,
+    "title": "AstroAI Digital Tire Pressure Gauge 150PSI, ±1PSI Accuracy for Car Truck | Industrial Tire Gauge Calibrated to ANSI B40.7 wit",
+    "price": 6.99
    },
    {
     "asin": "B0C1HG7DJ3",
-    "rank": 20,
+    "rank": 18,
     "title": "Drift Wood Car Air Freshener Refill, 3 Pack, Teak - No Clip Included | The Original Wood Air Freshener, Car Odor Eliminator,",
     "price": 25.99
    },
    {
-    "asin": "B094DMH7ZM",
+    "asin": "B00AM1Z67O",
+    "rank": 19,
+    "title": "Valvoline MaxLife High Mileage 5W-30 Synthetic Blend Motor Oil 5 Quart | #1 High Mileage Motor Oil Brand, helps protect aging",
+    "price": 26.97
+   },
+   {
+    "asin": "B079SQJCB4",
+    "rank": 20,
+    "title": "Armor All Car Detailing Kit: Car Interior Pack | 90 pre-moistened cleaning wipes, ammonia-free glass cleaner, protectant wipe",
+    "price": 12.79
+   },
+   {
+    "asin": "B0BXMNC25J",
     "rank": 21,
-    "title": "Airmoto Tire Inflator Portable Air Compressor for Cars, Bikes and Bicycles | Cordless Air Pump with Digital Pressure Gauge, B",
-    "price": 69.99
+    "title": "Febreze Car Air Freshener, Odor-Fighting Automotive Vent Clip, Scented Car Accessories, Long Lasting for Strong Odors, Unstop",
+    "price": 12.88
    },
    {
-    "asin": "B0D463CFT6",
+    "asin": "B0F4KKQKL9",
     "rank": 22,
-    "title": "Drift Stone Car Air Freshener Starter Kit with Visor Clip - Cabana Scent | Stone Air Freshener, Car Odor Eliminator, Long Las",
-    "price": 18.95
+    "title": "2 Pack Universal Car Seat Hooks for Headrest，Back Seat Car Organizer Storage Hook, Purse and Grocery Bag Holder, Double-Hook",
+    "price": 1.38
    },
    {
-    "asin": "B0CM6KVCSX",
+    "asin": "B0CWQ8QMKT",
     "rank": 23,
-    "title": "HOTOR Trunk Organizer - Foldable Car Organizer for SUVs & Sedans Storage | Sturdy Car Organization for Men & Women, Car Acces",
-    "price": 12.99
+    "title": "SINGARO Car Cup Holder Coaster, Silicone Cup Holder Insert, Universal Non-Slip Cup Holders, Car Accessories Interior for Wome",
+    "price": 6.99
    },
    {
     "asin": "B0GHY6D5B2",
     "rank": 24,
     "title": "Miracase for MagSafe Car Mount [3800gf Strong Magnet & 90+LBS Suction Base] Magnetic Phone Holders for Your Car, 360° Adjusta",
-    "price": 21.99
+    "price": 19.78
+   },
+   {
+    "asin": "B0CM6KVCSX",
+    "rank": 25,
+    "title": "HOTOR Trunk Organizer - Foldable Car Organizer for SUVs & Sedans Storage | Sturdy Car Organization for Men & Women, Car Acces",
+    "price": 12.99
+   },
+   {
+    "asin": "B084RQKLV8",
+    "rank": 26,
+    "title": "CERAKOTE® Ceramic Headlight Restoration Kit, 10 Wipe Kit | Restores clouded, yellowed headlights, ceramic UV protection, 3-st",
+    "price": 17.95
    },
    {
     "asin": "B0D4DLXNR1",
-    "rank": 25,
+    "rank": 27,
     "title": "GOOLOO A3 12V 3000A Portable Jump Starter with Air Compressor | Supersafe Car Battery Booster Pack (9L Gas/6.5L Diesel) - Boo",
     "price": 89.99
    },
    {
-    "asin": "B0BY2GD9VC",
-    "rank": 26,
-    "title": "ETENWOLF T300 Digital Tire Pressure Gauge 200 PSI for Car, RV, Truck, Bikes | with Replaceable AAA Batteries, Industrial Tire",
-    "price": 7.98
+    "asin": "B094DMH7ZM",
+    "rank": 28,
+    "title": "Airmoto Tire Inflator Portable Air Compressor for Cars, Bikes and Bicycles | Cordless Air Pump with Digital Pressure Gauge, B",
+    "price": 63.98
    },
    {
     "asin": "B0D4JDNSCF",
-    "rank": 27,
+    "rank": 29,
     "title": "OXILAM Jump Starter 6000A for All Gas/12L Diesel, Car Battery Jumper Starter Portable, 12V Lithium Jump Box with Jumper Cable",
     "price": 59.99
    },
    {
-    "asin": "B00AM1Z67O",
-    "rank": 28,
-    "title": "Valvoline MaxLife High Mileage 5W-30 Synthetic Blend Motor Oil 5 Quart | #1 High Mileage Motor Oil Brand, helps protect aging",
-    "price": 26.97
-   },
-   {
-    "asin": "B07WSNDYDT",
-    "rank": 29,
-    "title": "SAITAG Balaclava Ski Mask, Winter Warm Fleece, Cold Weather for Men Women | Soft Warm Fleece, Breathable Mesh, Movable Face C",
-    "price": 11.99
-   },
-   {
-    "asin": "B0CWQ8QMKT",
+    "asin": "B01G5EA74I",
     "rank": 30,
-    "title": "SINGARO Car Cup Holder Coaster, Silicone Cup Holder Insert, Universal Non-Slip Cup Holders, Car Accessories Interior for Wome",
-    "price": 6.99
+    "title": "ANCEL AD310 Classic Enhanced Universal OBD II Scanner Car Engine Fault Code Reader CAN Diagnostic Scan Tool, Read and Clear E",
+    "price": 26.99
    }
   ],
-  "prev_at": "2026-12-24 12:53 UTC",
+  "prev_at": "2026-12-25 22:16 UTC",
   "prev": {
    "B081T7N948": 1,
    "B0C1HJV7BJ": 2,
    "B0CS3B7MD8": 3,
    "B0C1Y8Z6VT": 4,
    "B015TKUPIC": 5,
-   "B01J8DLGU2": 6,
+   "B07V37GVY9": 6,
    "B08BRJHJF9": 7,
-   "B07V37GVY9": 8,
+   "B01J8DLGU2": 8,
    "B009FUF6DM": 9,
-   "B09VKPZRN4": 10,
-   "B07SGQJ6C9": 11,
-   "B079SQJCB4": 12,
-   "B00GZKC6EW": 13,
-   "B094DMH7ZM": 14,
-   "B0DXW2FP8Y": 15,
-   "B0BY2GD9VC": 16,
-   "B00J00X5YO": 17,
-   "B07W46BX31": 18,
-   "B08C7K99WW": 19,
-   "B0BXMNC25J": 20,
-   "B0C1HG7DJ3": 21,
-   "B0FPQ8KGWH": 22,
-   "B0D463CFT6": 23,
-   "B0D4JDNSCF": 24,
-   "B0CM6KVCSX": 25,
-   "B0GHY6D5B2": 26,
-   "B0D4DLXNR1": 27,
-   "B0D2PCCJVK": 28,
-   "B0DRTK9BJ8": 29,
+   "B07SGQJ6C9": 10,
+   "B00GZKC6EW": 11,
+   "B0DXW2FP8Y": 12,
+   "B079SQJCB4": 13,
+   "B09VKPZRN4": 14,
+   "B00J00X5YO": 15,
+   "B07W46BX31": 16,
+   "B08C7K99WW": 17,
+   "B0FPQ8KGWH": 18,
+   "B0BXMNC25J": 19,
+   "B0C1HG7DJ3": 20,
+   "B094DMH7ZM": 21,
+   "B0D463CFT6": 22,
+   "B0CM6KVCSX": 23,
+   "B0GHY6D5B2": 24,
+   "B0D4DLXNR1": 25,
+   "B0BY2GD9VC": 26,
+   "B0D4JDNSCF": 27,
+   "B00AM1Z67O": 28,
+   "B07WSNDYDT": 29,
    "B0CWQ8QMKT": 30
   }
  },
  "baby-products": {
-  "ts": 1798236973.064667,
-  "at": "2026-12-25 22:16 UTC",
+  "ts": 1798319380.6565747,
+  "at": "2026-12-26 21:09 UTC",
   "items": [
    {
-    "asin": "B01M35MVDE",
-    "rank": 1,
-    "title": "Pampers Swaddlers Diapers, Size 6 (23-44 lbs), 108 Count, Fragrance Free, Hypoallergenic, Absorbent, Pediatrician Recommended",
-    "price": 49.77
-   },
-   {
     "asin": "B07SCL613T",
-    "rank": 2,
+    "rank": 1,
     "title": "Huggies Natural Care Sensitive Baby Wipes, Unscented, 12 Packs, 768 Wipes | Fragrance Free, Gentle Clean, Hypoallergenic, Der",
     "price": 24.97
+   },
+   {
+    "asin": "B01M35MVDE",
+    "rank": 2,
+    "title": "Pampers Swaddlers Diapers, Size 6 (23-44 lbs), 108 Count, Fragrance Free, Hypoallergenic, Absorbent, Pediatrician Recommended",
+    "price": 49.77
    },
    {
     "asin": "B08QRKY3NJ",
@@ -1117,16 +1117,16 @@
     "price": 16.97
    },
    {
-    "asin": "B086LKQDJG",
-    "rank": 4,
-    "title": "The Honest Company Multi-Use Baby Wipes, Pattern Play, 720 Count | Baby Wipes, 720 Ct. Hypoallergenic, Fragrance-Free, Plant-",
-    "price": 40.36
-   },
-   {
     "asin": "B01C3H4ZTY",
-    "rank": 5,
+    "rank": 4,
     "title": "Pampers Sensitive Baby Wipes, Unscented, Fragrance Free, Clinically Proven, Water Based, Hypoallergenic, Multi-Use, Hand Wipe",
     "price": 17.99
+   },
+   {
+    "asin": "B086LKQDJG",
+    "rank": 5,
+    "title": "The Honest Company Multi-Use Baby Wipes, Pattern Play, 720 Count | Baby Wipes, 720 Ct. Hypoallergenic, Fragrance-Free, Plant-",
+    "price": 40.36
    },
    {
     "asin": "B0DKYWMHDX",
@@ -1162,13 +1162,13 @@
     "asin": "B00ZQXT4EY",
     "rank": 11,
     "title": "Desitin Maximum Strength Diaper Rash Paste, 40% Zinc Oxide, 4.8 oz | Helps Treat, Relieve & Prevent Diaper Rash, 40% Zinc Oxi",
-    "price": 7.54
+    "price": 7.68
    },
    {
-    "asin": "B078WBDSBF",
+    "asin": "B0DZJ7HDZM",
     "rank": 12,
-    "title": "Easy Ups Girls & Boys Potty Training Pants, Size 6 (4T-5T), 104 Count, Bluey Absorbent Pull Up Training Underwear, Up to 100%",
-    "price": 46.99
+    "title": "Easy Ups Girls & Boys Potty Training Pants, Size 8 (6T-7T), 70 Count, Bluey Absorbent Pull Up Training Underwear, Up to 100%",
+    "price": 43.41
    },
    {
     "asin": "B072QXWXS6",
@@ -1177,111 +1177,111 @@
     "price": 10.97
    },
    {
-    "asin": "B0CD42KQ3K",
-    "rank": 14,
-    "title": "Baby Montessori Sensory Teething Toy 0-6 6-12 Months, Teether Ball & Rattle | 12 Textured Silicone Teething Ball, BPA Free, E",
-    "price": 9.99
-   },
-   {
-    "asin": "B0DVT3XL2L",
-    "rank": 15,
-    "title": "Zak Designs Sesame Street Kelso 15oz Leak-Proof Toddler Straw Cups, 2-Pack | BPA Free, Plastic, Sippy Cups, Cupholder Friendl",
-    "price": 13.99
-   },
-   {
-    "asin": "B0CWVJL456",
-    "rank": 16,
-    "title": "Night Light for Kids, 93 Lighting+3 Films Star Projector, Gift for 3-5 | with Remote Control, Dimmable, 1/2/4hrs Timer, Silen",
-    "price": 19.99
-   },
-   {
-    "asin": "B0DFPZH8LR",
-    "rank": 17,
-    "title": "Star Projector for Kids, 3 Films+93 Colors Kids Projector Night Light, Gift | 360° Rotating All Night, Remote+Dimmable+Timer,",
-    "price": 19.99
-   },
-   {
-    "asin": "B00U0NRI0W",
-    "rank": 18,
-    "title": "GoodNites Boys Nighttime Underwear, Size S/M, 44 Ct, 2 Packs of 22 | Zoned Protection, Discreet Fit, Soft & Breathable, Secur",
-    "price": 32.49
-   },
-   {
     "asin": "B015XBYDLM",
-    "rank": 19,
+    "rank": 14,
     "title": "Dr. Brown's Natural Flow Level 2 Narrow Baby Bottle Nipple, Medium Flow, 3m+, 100% Silicone, 6 Count",
     "price": 10.98
    },
    {
-    "asin": "B0DF1FDKR4",
-    "rank": 20,
-    "title": "Momcozy Official Detergent Tablets for Momcozy Bottle Washers, 120 Tablets | Official Tablets for Momcozy DeepClean & KleanPa",
-    "price": 19.99
-   },
-   {
-    "asin": "B0FXYGBMGH",
-    "rank": 21,
-    "title": "Pampers Amore, Size 2 (10-22 lbs), 74 Count, Our Best Diaper – Hypoallergenic & Fragrance Free, Up to 100% Leakproof, Soft as",
-    "price": 24.97
-   },
-   {
-    "asin": "B07XCVWZ51",
-    "rank": 22,
-    "title": "Pull-Ups Boys' Potty Training Pants, Size 3T-4T, 112 Count | Easy Open Sides, Disposable, Refastenable Fit, Wetness Indicator",
-    "price": 47.95
-   },
-   {
     "asin": "B07SXBX1DM",
-    "rank": 23,
+    "rank": 15,
     "title": "Amazon Brand - Mama Bear Gentle Touch Baby Diapers, Size 5, 27+ lb, Leak Protection, 12 Hours Protection, Wetness Indicator,",
     "price": 33.73
    },
    {
+    "asin": "B00U0NRI0W",
+    "rank": 16,
+    "title": "GoodNites Boys Nighttime Underwear, Size S/M, 44 Ct, 2 Packs of 22 | Zoned Protection, Discreet Fit, Soft & Breathable, Secur",
+    "price": 32.49
+   },
+   {
+    "asin": "B0DF1FDKR4",
+    "rank": 17,
+    "title": "Momcozy Official Detergent Tablets for Momcozy Bottle Washers, 120 Tablets | Official Tablets for Momcozy DeepClean & KleanPa",
+    "price": 19.99
+   },
+   {
+    "asin": "B0FXYG6PVW",
+    "rank": 18,
+    "title": "Pampers Amore, Size 0 (up to 10 lbs), 76 Count, Our Best Diaper – Hypoallergenic & Fragrance Free, Up to 100% Leakproof, Soft",
+    "price": 24.97
+   },
+   {
+    "asin": "B07XCVWZ51",
+    "rank": 19,
+    "title": "Pull-Ups Boys' Potty Training Pants, Size 3T-4T, 112 Count | Easy Open Sides, Disposable, Refastenable Fit, Wetness Indicator",
+    "price": 47.95
+   },
+   {
+    "asin": "B0DVT3XL2L",
+    "rank": 20,
+    "title": "Zak Designs Sesame Street Kelso 15oz Leak-Proof Toddler Straw Cups, 2-Pack | BPA Free, Plastic, Sippy Cups, Cupholder Friendl",
+    "price": 13.99
+   },
+   {
+    "asin": "B0CD42KQ3K",
+    "rank": 21,
+    "title": "Baby Montessori Sensory Teething Toy 0-6 6-12 Months, Teether Ball & Rattle | 12 Textured Silicone Teething Ball, BPA Free, E",
+    "price": 9.99
+   },
+   {
+    "asin": "B08SW9LVZD",
+    "rank": 22,
+    "title": "Huggies Overnites Diapers Size 6, 84 Count (2 Packs of 42) | Extra Absorbency, Nighttime Leak Protection, 4X Sleep Protection",
+    "price": 50.74
+   },
+   {
     "asin": "B07H3QY56J",
-    "rank": 24,
+    "rank": 23,
     "title": "Pampers Baby Dry Ultra Cushiony Diapers, Size 6 (23-44 lbs), 144 Count, Up to 100% Leakproof (Packaging May Vary)",
     "price": 49.77
    },
    {
-    "asin": "B08QS2KQ3F",
-    "rank": 25,
-    "title": "Huggies Overnites Diapers Size 5, 50 Count | Extra Absorbency, Nighttime Leak Protection, 4X Sleep Protection, Pillowy Soft L",
-    "price": 28.49
+    "asin": "B09ZLL7MRQ",
+    "rank": 24,
+    "title": "Amazon Elements Baby Wipes, Sensitive, 810 Count Flip-Top Packs",
+    "price": null
    },
    {
     "asin": "B0D9GFYJBV",
-    "rank": 26,
+    "rank": 25,
     "title": "OLANLY Area Rugs for Living Room and Bedroom, Machine Washable, 4x5.9 ft | Soft Fluffy Shaggy Bedside Rug, Indoor Floor Carpe",
     "price": 12.99
    },
    {
-    "asin": "B01LDZJHAE",
-    "rank": 27,
-    "title": "The Honest Company Bubble Bath, Hypoallergenic, Lavender Calm, 12 fl oz | Foaming Bubble Bath, 12 Fl Oz. Tear-Free, Hypoaller",
-    "price": 11.99
-   },
-   {
     "asin": "B0DFRHY91R",
-    "rank": 28,
+    "rank": 26,
     "title": "Huggies Snug & Dry Diapers Size 4, 92 Count | Ultra Soft and Ultra Dry, Day & Night Protection, GentleAbsorb Liner, Wetness I",
     "price": 24.99
    },
    {
+    "asin": "B0CKV1Q24F",
+    "rank": 27,
+    "title": "The Honest Company Daytime Diapers, All the Alpacas, Size 4, 104ct | Baby Diapers, Size 4 (22-37 Lbs), 104 Ct. Hypoallergenic",
+    "price": 49.49
+   },
+   {
     "asin": "B0BJ14XCDV",
-    "rank": 29,
+    "rank": 28,
     "title": "Pampers ZZZ Overnight Diapers, Size 7 (26-50 lbs), 36 Count, Nighttime Protection Disposable Baby Diaper",
     "price": 27.97
    },
    {
-    "asin": "B0CKV1Q24F",
+    "asin": "B07X8ND2B6",
+    "rank": 29,
+    "title": "Pull-Ups Girls' Potty Training Pants, Size 3T-4T, 112 Count | Easy Open Sides, Disposable, Refastenable Fit, Wetness Indicato",
+    "price": 47.99
+   },
+   {
+    "asin": "B0CPPLFQKB",
     "rank": 30,
-    "title": "The Honest Company Daytime Diapers, All the Alpacas, Size 4, 104ct | Baby Diapers, Size 4 (22-37 Lbs), 104 Ct. Hypoallergenic",
-    "price": 49.49
+    "title": "50 Count 30” x 36” Super Absorbency Disposable Underpads | Leakproof Quick Drying, Baby Puppy & Adults Bed Pads Disposable Ad",
+    "price": 32.98
    }
   ],
-  "prev_at": "2026-12-24 12:53 UTC",
+  "prev_at": "2026-12-25 22:16 UTC",
   "prev": {
-   "B07SRBR7HW": 1,
+   "B01M35MVDE": 1,
    "B07SCL613T": 2,
    "B08QRKY3NJ": 3,
    "B086LKQDJG": 4,
@@ -1291,31 +1291,31 @@
    "B0DLZMH2WF": 8,
    "B08PX2V7PG": 9,
    "B0824XNJSW": 10,
-   "B0CD42KQ3K": 11,
-   "B00ZQXT4EY": 12,
+   "B00ZQXT4EY": 11,
+   "B078WBDSBF": 12,
    "B072QXWXS6": 13,
-   "B078WBDSBF": 14,
-   "B0DFPZH8LR": 15,
+   "B0CD42KQ3K": 14,
+   "B0DVT3XL2L": 15,
    "B0CWVJL456": 16,
-   "B0DVT3XL2L": 17,
-   "B015XBYDLM": 18,
-   "B0FXYGBMGH": 19,
-   "B07XCVWZ51": 20,
-   "B0DF1FDKR4": 21,
-   "B00U0NRI0W": 22,
-   "B0CJ5HJB37": 23,
-   "B0D9GFYJBV": 24,
-   "B07H3QY56J": 25,
-   "B07SXBX1DM": 26,
+   "B0DFPZH8LR": 17,
+   "B00U0NRI0W": 18,
+   "B015XBYDLM": 19,
+   "B0DF1FDKR4": 20,
+   "B0FXYGBMGH": 21,
+   "B07XCVWZ51": 22,
+   "B07SXBX1DM": 23,
+   "B07H3QY56J": 24,
+   "B08QS2KQ3F": 25,
+   "B0D9GFYJBV": 26,
    "B01LDZJHAE": 27,
-   "B08QS2KQ3F": 28,
-   "B0DFR4MG96": 29,
-   "B0BJ14XCDV": 30
+   "B0DFRHY91R": 28,
+   "B0BJ14XCDV": 29,
+   "B0CKV1Q24F": 30
   }
  },
  "lawn-garden": {
-  "ts": 1798236973.064667,
-  "at": "2026-12-25 22:16 UTC",
+  "ts": 1798319380.6565747,
+  "at": "2026-12-26 21:09 UTC",
   "items": [
    {
     "asin": "B0C3FTCYZL",
@@ -1327,7 +1327,7 @@
     "asin": "B00E4GACB8",
     "rank": 2,
     "title": "TERRO Liquid Ant Killer Bait Stations, 12-Pack, Indoor Ant Traps, T300B | Borax Formula, Kills the Queen & the Entire Colony,",
-    "price": 10.86
+    "price": 10.91
    },
    {
     "asin": "B07XXSYLL8",
@@ -1336,205 +1336,205 @@
     "price": 13.99
    },
    {
-    "asin": "B06XH2ZDTM",
-    "rank": 4,
-    "title": "Bonsai Tree Kit for Beginners & Plant Lovers - Grow Your Own Bonsai | 4 Species Starter Kit with Burlap Pots, Shears, Soil Di",
-    "price": 9.99
-   },
-   {
     "asin": "B00LHE5OSQ",
-    "rank": 5,
+    "rank": 4,
     "title": "Wagner's 53002 Farmer's Delight Wild Bird Food with Cherry Flavor, 10-Pound Bag",
     "price": 12.48
    },
    {
-    "asin": "B0B3LVT3CD",
-    "rank": 6,
-    "title": "Seesii Mini Chainsaw, 6-inch Mini Chainsaw Cordless, Handheld Electric Power Chain Saw with 2 Batteries, for Tree Trimming Wo",
-    "price": 33.99
+    "asin": "B0148W0WOE",
+    "rank": 5,
+    "title": "Syngenta 383920 Advion Cockroach Gel Bait 4 X 30 Gram Tubes Roach Control | Targets German American & Other Major Cockroach S",
+    "price": null
    },
    {
-    "asin": "B07T869RNY",
-    "rank": 7,
-    "title": "Zevo Flying Insect Trap for Fruit Flies & Gnats, 1 Plug-in Base & 1 Refills | Catches Fruit Flies & Gnats Near Fruit Bowls &",
-    "price": 19.97
+    "asin": "B0CKY689WQ",
+    "rank": 6,
+    "title": "Zevo Flying Insect Trap for Fruit Flies & Gnats, 1 Plug-In Base & 3 Refills | Catches Fruit Flies & Gnats Near Fruit Bowls &",
+    "price": 25.96
    },
    {
     "asin": "B0CQ8RSTC9",
-    "rank": 8,
+    "rank": 7,
     "title": "Victor Metal Pedal Mouse Traps, 12-Pack, Reusable Wooden Snap Traps | FSC Certified Wood, Indoor Mice Control Pest Eliminatio",
     "price": 12.61
    },
    {
-    "asin": "B0CXFCS2MD",
-    "rank": 9,
-    "title": "Gifts for Men, White Elephant Gifts Christmas Stocking Stuffers for Dad Men | Heat Resistant Silicone Grill Mat, Protects Cou",
-    "price": 15.99
-   },
-   {
-    "asin": "B0148W0WOE",
-    "rank": 10,
-    "title": "Syngenta 383920 Advion Cockroach Gel Bait 4 X 30 Gram Tubes Roach Control | Targets German American & Other Major Cockroach S",
-    "price": 28.5
-   },
-   {
     "asin": "B00CEFPWV6",
-    "rank": 11,
+    "rank": 8,
     "title": "Catchmaster Rat & Mouse Glue Traps 10 Pack, Large Heavy Duty Sticky Traps | Extra Large Glue Trays For Rats, Mice, Snakes & S",
     "price": 22.49
    },
    {
     "asin": "B01H1R0K68",
-    "rank": 12,
+    "rank": 9,
     "title": "TempPro TP50 Digital Hygrometer Indoor Thermometer Room Thermometer | Humidity Meter Humidity Gauge with Temperature Humidity",
     "price": 10.99
    },
    {
-    "asin": "B07D29P5Z1",
-    "rank": 13,
-    "title": "XXXFLOWER Plant Terrarium with Wooden Stand, Air Planter Bulb Glass Vase Metal Swivel Holder Retro Tabletop for Hydroponics H",
-    "price": 18.98
-   },
-   {
-    "asin": "B0CSDF3YFB",
-    "rank": 14,
-    "title": "BEQHAUSE Dirt Trapper Door Mat 20\" x 32\", Non-Slip Washable Doormats, Beige | Entrance Mat Dirt Resistant and Absorbent Welco",
-    "price": 17.99
-   },
-   {
     "asin": "B0CG9N76FG",
-    "rank": 15,
+    "rank": 10,
     "title": "Pennington Classic in Shell Peanuts 5 pounds | Peanuts in Shell for Squirrels, Peanuts for Birds, 100% Whole; Use on Ground N",
     "price": 13.97
    },
    {
+    "asin": "B06XH2ZDTM",
+    "rank": 11,
+    "title": "Bonsai Tree Kit for Beginners & Plant Lovers - Grow Your Own Bonsai | 4 Species Starter Kit with Burlap Pots, Shears, Soil Di",
+    "price": 9.99
+   },
+   {
     "asin": "B07QYCJ1VV",
-    "rank": 16,
+    "rank": 12,
     "title": "Kaytee Ultimate Birder's Blend Food, Wild Bird Seed, 10 Pounds | Attract More Songbirds, Bird Food for Outside feeders, Cardi",
     "price": 18.25
    },
    {
-    "asin": "B01MZH6E6E",
-    "rank": 17,
-    "title": "Snow Joe Amazon Exclusive, Melt-2-Go, Ice and Snow Melt, Fast Acting CMA Blended Ice Melter, Effective at Sub Zero -10 Degree",
-    "price": 33.22
-   },
-   {
-    "asin": "B07JMDYDVJ",
-    "rank": 18,
-    "title": "Grandpa Gus's Mouse Repellent Pouches, Peppermint & Cinnamon, Pack of 10 | Plant-Based, Natural Rodent Repellent and Nesting",
-    "price": 32.99
+    "asin": "B0CSDF3YFB",
+    "rank": 13,
+    "title": "BEQHAUSE Dirt Trapper Door Mat 20\" x 32\", Non-Slip Washable Doormats, Beige | Entrance Mat Dirt Resistant and Absorbent Welco",
+    "price": 17.99
    },
    {
     "asin": "B0GX4T18J1",
-    "rank": 19,
+    "rank": 14,
     "title": "FAOGO 990,000 RPM Cordless Leaf Blower with 2 Batteries & Charger - Electric Handheld Blower, Lightweight, Double Run Time fo",
     "price": 69.99
    },
    {
-    "asin": "B085P1J7LL",
-    "rank": 20,
-    "title": "HOME GROWN Bonsai Tree Starter Kit, Grow 4 Bonsai Trees, Gardening Gift | Gift for Men & Women | Grow 4 Bonsai Trees | DIY Cr",
-    "price": 34.99
+    "asin": "B07JMDYDVJ",
+    "rank": 15,
+    "title": "Grandpa Gus's Mouse Repellent Pouches, Peppermint & Cinnamon, Pack of 10 | Plant-Based, Natural Rodent Repellent and Nesting",
+    "price": 32.99
    },
    {
-    "asin": "B0D6XQX1BM",
-    "rank": 21,
-    "title": "2 Pack Outdoor Faucet Covers for Winter Freeze Protection | 8.5″x5.9″x1.9″ with Reflective Strips Thicker Hose Bib Insulation",
-    "price": 9.99
+    "asin": "B0B3LVT3CD",
+    "rank": 16,
+    "title": "Seesii Mini Chainsaw, 6-inch Mini Chainsaw Cordless, Handheld Electric Power Chain Saw with 2 Batteries, for Tree Trimming Wo",
+    "price": 33.99
    },
    {
     "asin": "B0BRTJB518",
-    "rank": 22,
+    "rank": 17,
     "title": "Indoor Plant Food, Complete Liquid Fertilizer for Houseplants, 8oz | Encourages New Growth, Kelp-Enriched Formula, Liquid Con",
     "price": 9.98
    },
    {
     "asin": "B007E83LUM",
-    "rank": 23,
+    "rank": 18,
     "title": "Catchmaster Max-Catch Glue Traps 36pk, Sticky Mouse Traps Indoor for Home | Bulk Glue Boards for mice & Insects, Pesticide-Fr",
     "price": 23.99
    },
    {
+    "asin": "B01MZH6E6E",
+    "rank": 19,
+    "title": "Snow Joe Amazon Exclusive, Melt-2-Go, Ice and Snow Melt, Fast Acting CMA Blended Ice Melter, Effective at Sub Zero -10 Degree",
+    "price": 33.22
+   },
+   {
+    "asin": "B0DHJ4TY4L",
+    "rank": 20,
+    "title": "Traeger Signature Blend Wood Pellets for Pellet Grills & Smokers, 18 lb Bag | Smoke, BBQ, bake, roast & braise; hickory, mapl",
+    "price": 19.99
+   },
+   {
     "asin": "B0BLG8NL23",
-    "rank": 24,
+    "rank": 21,
     "title": "LULUCATCH Mouse & Insect Traps 12 Pack, Heavier Sticky Traps with Non-Toxic Glue for Small Mice & Insects. Sticky Mouse Traps",
     "price": 11.99
    },
    {
-    "asin": "B07MY7XVB1",
-    "rank": 25,
-    "title": "HOPELF 6\" Natural Bamboo Skewers for BBQ，Appetiser，Fruit，Cocktail，Kabob，Chocolate Fountain，Grilling，Barbecue，Kitchen，Crafting",
-    "price": 4.98
-   },
-   {
-    "asin": "B09J746BHB",
-    "rank": 26,
-    "title": "Alpha Grillers Stocking Stuffers for Men Meat Shredder Claws for BBQ Smoker | Smoker & BBQ Grilling Accessories, Chicken & Pu",
-    "price": 13.98
-   },
-   {
-    "asin": "B01MRHXM0I",
-    "rank": 27,
-    "title": "TERRO Fruit Fly Trap 4-Pack, 180 Day Lure Supply, Food-Based Lure | Apple-Shaped Design for Kitchen Counters, Fruit Bowls, Tr",
-    "price": 13.54
-   },
-   {
     "asin": "B0CQ8RSTDW",
-    "rank": 28,
+    "rank": 22,
     "title": "Safer Home Flying Insect Trap, Plug-in Fruit Fly Trap for Indoors, 2-Pack | Flying Insect, Moth, & Gnat Trap, Fruit Fly Kille",
     "price": 9.29
    },
    {
-    "asin": "B088RLLQBG",
-    "rank": 29,
-    "title": "YEAHOME Garden Flag Holder Stand, Premium Yard Flag Holder Weather-Proof Metal Powder-Coated Flagpole with Clip and Stopper f",
-    "price": 7.99
-   },
-   {
     "asin": "B0BV2Y8HMW",
-    "rank": 30,
+    "rank": 23,
     "title": "Back to the Roots Organic Indoor Potting Soil for Indoor Plants, 6 Quart | Indoor potting mix and houseplant soil for pothos,",
     "price": 8.29
+   },
+   {
+    "asin": "B0CQSKPZ3S",
+    "rank": 24,
+    "title": "6 Pack Mouse Traps Indoor for Home,Mice Traps for House,Reusable Mouse Trap that Work,Small Mice Catchers for Home Indoor, Qu",
+    "price": 9.99
+   },
+   {
+    "asin": "B01MRHXM0I",
+    "rank": 25,
+    "title": "TERRO Fruit Fly Trap 4-Pack, 180 Day Lure Supply, Food-Based Lure | Apple-Shaped Design for Kitchen Counters, Fruit Bowls, Tr",
+    "price": 13.54
+   },
+   {
+    "asin": "B0CXFCS2MD",
+    "rank": 26,
+    "title": "Gifts for Men, White Elephant Gifts Christmas Stocking Stuffers for Dad Men | Heat Resistant Silicone Grill Mat, Protects Cou",
+    "price": 15.99
+   },
+   {
+    "asin": "B07Y36FWTT",
+    "rank": 27,
+    "title": "Govee Indoor Hygrometer Thermometer H5075 with Bluetooth App Control | Room Temperature Humidity Meter, 164ft Remote Monitor,",
+    "price": 12.99
+   },
+   {
+    "asin": "B0D6XQX1BM",
+    "rank": 28,
+    "title": "2 Pack Outdoor Faucet Covers for Winter Freeze Protection | 8.5″x5.9″x1.9″ with Reflective Strips Thicker Hose Bib Insulation",
+    "price": 9.99
+   },
+   {
+    "asin": "B0H81WQBHR",
+    "rank": 29,
+    "title": "BugMD Vamoose! Pro Mouse and Rat Repellent Pouches, Mineral Pumice | No Corn or Grain Fill, Nothing for Mice to Eat - Rodent",
+    "price": 27.99
+   },
+   {
+    "asin": "B07D29P5Z1",
+    "rank": 30,
+    "title": "XXXFLOWER Plant Terrarium with Wooden Stand, Air Planter Bulb Glass Vase Metal Swivel Holder Retro Tabletop for Hydroponics H",
+    "price": 18.98
    }
   ],
-  "prev_at": "2026-12-24 12:53 UTC",
+  "prev_at": "2026-12-25 22:16 UTC",
   "prev": {
    "B0C3FTCYZL": 1,
    "B00E4GACB8": 2,
    "B07XXSYLL8": 3,
    "B06XH2ZDTM": 4,
-   "B0B3LVT3CD": 5,
-   "B00LHE5OSQ": 6,
-   "B0CXFCS2MD": 7,
+   "B00LHE5OSQ": 5,
+   "B0B3LVT3CD": 6,
+   "B07T869RNY": 7,
    "B0CQ8RSTC9": 8,
-   "B0CKY689WQ": 9,
-   "B085P1J7LL": 10,
-   "B07D29P5Z1": 11,
-   "B0148W0WOE": 12,
-   "B0GX4T18J1": 13,
-   "B01H1R0K68": 14,
-   "B09J746BHB": 15,
+   "B0CXFCS2MD": 9,
+   "B0148W0WOE": 10,
+   "B00CEFPWV6": 11,
+   "B01H1R0K68": 12,
+   "B07D29P5Z1": 13,
+   "B0CSDF3YFB": 14,
+   "B0CG9N76FG": 15,
    "B07QYCJ1VV": 16,
-   "B0CG9N76FG": 17,
-   "B00CEFPWV6": 18,
-   "B0CSDF3YFB": 19,
-   "B07JMDYDVJ": 20,
-   "B0BLG8NL23": 21,
-   "B0D6XQX1BM": 22,
-   "B01MZH6E6E": 23,
-   "B07MY7XVB1": 24,
-   "B007E83LUM": 25,
-   "B0BRTJB518": 26,
-   "B0CHDSB1HB": 27,
-   "B088RLLQBG": 28,
-   "B0DHJ4TY4L": 29,
-   "B0CQ8RSTDW": 30
+   "B01MZH6E6E": 17,
+   "B07JMDYDVJ": 18,
+   "B0GX4T18J1": 19,
+   "B085P1J7LL": 20,
+   "B0D6XQX1BM": 21,
+   "B0BRTJB518": 22,
+   "B007E83LUM": 23,
+   "B0BLG8NL23": 24,
+   "B07MY7XVB1": 25,
+   "B09J746BHB": 26,
+   "B01MRHXM0I": 27,
+   "B0CQ8RSTDW": 28,
+   "B088RLLQBG": 29,
+   "B0BV2Y8HMW": 30
   }
  },
  "hpc": {
-  "ts": 1798236973.064667,
-  "at": "2026-12-25 22:16 UTC",
+  "ts": 1798319380.6565747,
+  "at": "2026-12-26 21:09 UTC",
   "items": [
    {
     "asin": "B00NTCH52W",
@@ -1555,94 +1555,94 @@
     "price": 5.68
    },
    {
-    "asin": "B09M5XF6JV",
+    "asin": "B00LH3DMUO",
     "rank": 4,
-    "title": "Kleenex Ultra Soft Facial Tissues, 4 Cube Boxes, 60 Tissues per Box | 3-Ply, Silky Soft Tissues, Hypoallergenic, Helps Preven",
-    "price": 5.88
+    "title": "Amazon Basics AAA Alkaline Batteries, 36-Count, 1.5 Volt | Long-Lasting, Reliable Performance, 10-Year Shelf Life, Emergency",
+    "price": 13.7
+   },
+   {
+    "asin": "B0798DVT68",
+    "rank": 5,
+    "title": "Charmin Ultra Soft Cushiony Touch Toilet Paper, 24 Family Mega = 123 Regular Rolls, White",
+    "price": 39.73
    },
    {
     "asin": "B0DQYPYVB6",
-    "rank": 5,
+    "rank": 6,
     "title": "Bounty Select-A-Size Paper Towels, White, 8 Triple Rolls = 24 Regular Roll",
     "price": 22.46
    },
    {
-    "asin": "B01NAPQ4QP",
-    "rank": 6,
-    "title": "DUDE Wipes Unscented Adult Flushable Wet Wipes, Sensitive Skin, 144 Count | Fragrance free XL flushable butt wipes. Septic sa",
-    "price": 12.28
+    "asin": "B0CTD3M2HD",
+    "rank": 7,
+    "title": "Kleenex Ultra Soft Facial Tissues, 8 Flat Boxes, 180 Tissues per Box | 3-Ply, Silky Soft Tissues, Hypoallergenic, Helps Preve",
+    "price": 16.42
    },
    {
     "asin": "B0FN4NH4K8",
-    "rank": 7,
+    "rank": 8,
     "title": "Angel Soft Toilet Paper, 2-Ply, 18 Rolls | Long-lasting bath tissue with softness and strength, septic safe; household essent",
     "price": 13.44
    },
    {
-    "asin": "B0C2CY22B8",
-    "rank": 8,
-    "title": "Amazon Basics Everyday Disposable Paper Plates, 8.62 Inch, Microwave-Safe, Cut Resistant, Soak-Proof, 100 Count, Packaging Ma",
-    "price": 5.96
-   },
-   {
-    "asin": "B0798DVT68",
+    "asin": "B095CN96JS",
     "rank": 9,
-    "title": "Charmin Ultra Soft Cushiony Touch Toilet Paper, 24 Family Mega = 123 Regular Rolls, White",
-    "price": 39.57
+    "title": "Amazon Basics 2-Ply Soft Toilet Paper, 30 Rolls (5 Packs of 6), 350 Sheets per Roll, Septic Safe, Equivalent to 185 Regular R",
+    "price": 25.21
    },
    {
     "asin": "B0CQMJFR1S",
     "rank": 10,
     "title": "Quilted Northern Ultra Plush Toilet Paper, 24 Mega Rolls = 96 Regular Rolls | 3-ply toilet paper for softness; high-absorbenc",
-    "price": 23.49
+    "price": 23.98
    },
    {
-    "asin": "B095CN96JS",
+    "asin": "B0C2CY22B8",
     "rank": 11,
-    "title": "Amazon Basics 2-Ply Soft Toilet Paper, 30 Rolls (5 Packs of 6), 350 Sheets per Roll, Septic Safe, Equivalent to 185 Regular R",
-    "price": 25.21
+    "title": "Amazon Basics Everyday Disposable Paper Plates, 8.62 Inch, Microwave-Safe, Cut Resistant, Soak-Proof, 100 Count, Packaging Ma",
+    "price": 5.96
    },
    {
-    "asin": "B00LH3DMUO",
+    "asin": "B01NAPQ4QP",
     "rank": 12,
-    "title": "Amazon Basics AAA Alkaline Batteries, 36-Count, 1.5 Volt | Long-Lasting, Reliable Performance, 10-Year Shelf Life, Emergency",
-    "price": 13.7
+    "title": "DUDE Wipes Unscented Adult Flushable Wet Wipes, Sensitive Skin, 144 Count | Fragrance free XL flushable butt wipes. Septic sa",
+    "price": 12.28
+   },
+   {
+    "asin": "B0CM4NXMV2",
+    "rank": 13,
+    "title": "Cottonelle Ultra Clean Toilet Paper, 24 Family Mega Rolls=132 Regular Rolls",
+    "price": 27.59
+   },
+   {
+    "asin": "B0FX5X647R",
+    "rank": 14,
+    "title": "Dawn Ultra Dish Soap Refill Jug, Large Size Original Blue Liquid | 51.5 oz, Powerful Dish Soap for Grease",
+    "price": 6.87
    },
    {
     "asin": "B0DF8RSVJK",
-    "rank": 13,
+    "rank": 15,
     "title": "Scott Paper Towels, Choose-A-Sheet, 6 Double Rolls, 108 Sheets Per Roll | Absorbent, Deep-Cleaning Ridges, Virtually Lint-Fre",
-    "price": null
-   },
-   {
-    "asin": "B0BBPNPZTC",
-    "rank": 14,
-    "title": "Dawn Original Dish Soap Liquid Dishwashing Detergent, 38 Fl Oz (Pack of 1)",
-    "price": 4.94
+    "price": 6.96
    },
    {
     "asin": "B09RTVN5GN",
-    "rank": 15,
+    "rank": 16,
     "title": "Energizer Alkaline Power AAA Batteries (32 Pack), Long-Lasting | For wireless mouse, flashlights, thermometers, smart home de",
     "price": 14.13
    },
    {
-    "asin": "B0748J34WZ",
-    "rank": 16,
-    "title": "Dixie Paper Plates 8.5 Inch, Medium Disposable Plates, 90 Count | Durable paper plates, microwave-safe, soak-proof, cut-resis",
-    "price": 5.89
+    "asin": "B0F5Z1W4Y1",
+    "rank": 17,
+    "title": "Brawny Tear-A-Square 3-Ply Paper Towels, 12 XL Family Rolls = 30 Regular | Strong, absorbent, and durable to tackle any tough",
+    "price": 30.99
    },
    {
     "asin": "B083JHCCV2",
-    "rank": 17,
+    "rank": 18,
     "title": "Boka Toothpaste - Nano Hydroxyapatite Toothpaste, Fluoride Free Toothpaste | Appropriate for Sensitive Teeth - Adult Oral Car",
     "price": 9.99
-   },
-   {
-    "asin": "B0CM4NXMV2",
-    "rank": 18,
-    "title": "Cottonelle Ultra Clean Toilet Paper, 24 Family Mega Rolls=132 Regular Rolls",
-    "price": 27.59
    },
    {
     "asin": "B09BWFX1L6",
@@ -1651,104 +1651,104 @@
     "price": 22.85
    },
    {
-    "asin": "B0035LCFNQ",
+    "asin": "B0748J34WZ",
     "rank": 20,
-    "title": "Duracell Coppertop AA Batteries, 24 Count, 12-Year Shelf Life, Long-lasting | AA Batteries with Power Boost Ingredients, Long",
-    "price": 21.75
-   },
-   {
-    "asin": "B0FFPF97RV",
-    "rank": 21,
-    "title": "Charmin Toilet Paper Ultra Soft, 12 Mega Rolls = 48 Regular Rolls, 2-ply Bath Tissue",
-    "price": 14.97
-   },
-   {
-    "asin": "B0DFHMZ922",
-    "rank": 22,
-    "title": "Brawny Tear-A-Square 3-Ply Paper Towels, 6 Double Rolls = 12 Regular Rolls | Strong, absorbent, and durable to tackle any tou",
-    "price": 10.58
-   },
-   {
-    "asin": "B0FTGJGPTM",
-    "rank": 23,
-    "title": "LMNT Zero Sugar Electrolytes - Variety Pack Bundle | Drink Mix | 18-Count",
-    "price": 26.99
-   },
-   {
-    "asin": "B01EIG6A4Q",
-    "rank": 24,
-    "title": "Miss Mouth's Messy Eater Stain Treater Spray, Baby Stain Remover, 4 fl oz | Effective Stain Remover: Clothing, Sheets, Baby E",
-    "price": 7.96
-   },
-   {
-    "asin": "B01BZ0LXL8",
-    "rank": 25,
-    "title": "Hefty Ultra Strong 13 Gal Kitchen Trash Bags, White, Lavender Vanilla, 80ct | 13G Tall White Trash Bags with Drawstrings for",
-    "price": 15.52
+    "title": "Dixie Paper Plates 8.5 Inch, Medium Disposable Plates, 90 Count | Durable paper plates, microwave-safe, soak-proof, cut-resis",
+    "price": 5.89
    },
    {
     "asin": "B09YKYV9N9",
-    "rank": 26,
+    "rank": 21,
     "title": "Charmin Toilet Paper Ultra Strong Clean Touch, 24 Family Mega Rolls, 2-ply Bath Tissue",
     "price": 35.49
    },
    {
-    "asin": "B07P5K7DQP",
-    "rank": 27,
-    "title": "Pure Encapsulations Magnesium (Glycinate), 90 Capsules | Supplement to Support Stress Relief, Sleep, Heart Health, Nerves, Mu",
-    "price": 27.0
+    "asin": "B0FFPF97RV",
+    "rank": 22,
+    "title": "Charmin Toilet Paper Ultra Soft, 12 Mega Rolls = 48 Regular Rolls, 2-ply Bath Tissue",
+    "price": 14.97
    },
    {
-    "asin": "B07BVYZL88",
-    "rank": 28,
-    "title": "LUMIFY Eye Drops for Red Eyes, Redness Reliever for Brighter Looking Eyes, Works in 1 Minute & Lasts Up to 8 Hours, Eye Drops",
-    "price": 16.63
+    "asin": "B0035LCFNQ",
+    "rank": 23,
+    "title": "Duracell Coppertop AA Batteries, 24 Count, 12-Year Shelf Life, Long-lasting | AA Batteries with Power Boost Ingredients, Long",
+    "price": 21.75
    },
    {
-    "asin": "B093CKHPKK",
-    "rank": 29,
-    "title": "Scott 1000 Trusted Clean Toilet Paper, 32 Rolls, 1000 Sheets per Roll",
-    "price": 32.99
+    "asin": "B01BZ0LXL8",
+    "rank": 24,
+    "title": "Hefty Ultra Strong 13 Gal Kitchen Trash Bags, White, Lavender Vanilla, 80ct | 13G Tall White Trash Bags with Drawstrings for",
+    "price": 15.52
    },
    {
     "asin": "B0CM5C15ZD",
-    "rank": 30,
+    "rank": 25,
     "title": "Cottonelle Ultra Soft Toilet Paper, 24 Family Mega Rolls=108 Regular Rolls",
     "price": 27.59
+   },
+   {
+    "asin": "B07P5K7DQP",
+    "rank": 26,
+    "title": "Pure Encapsulations Magnesium (Glycinate), 90 Capsules | Supplement to Support Stress Relief, Sleep, Heart Health, Nerves, Mu",
+    "price": null
+   },
+   {
+    "asin": "B0FTGJGPTM",
+    "rank": 27,
+    "title": "LMNT Zero Sugar Electrolytes - Variety Pack Bundle | Drink Mix | 18-Count",
+    "price": 26.99
+   },
+   {
+    "asin": "B093CKHPKK",
+    "rank": 28,
+    "title": "Scott 1000 Trusted Clean Toilet Paper, 32 Rolls, 1000 Sheets per Roll",
+    "price": 26.32
+   },
+   {
+    "asin": "B0GWRZSRH7",
+    "rank": 29,
+    "title": "Resilia Odorless Aged Garlic Softgels (60 Count) | 600mg Aged Garlic Per Serving | with CoQ10 Ubiquinol & Vitamin K2 (MK-7) |",
+    "price": 29.99
+   },
+   {
+    "asin": "B093X8QQ12",
+    "rank": 30,
+    "title": "Amazon Basics Trash Bags, Tall Kitchen Drawstring, Unscented, 13 Gallon, 120 Count, Pack of 1, Packaging May Vary",
+    "price": 13.63
    }
   ],
-  "prev_at": "2026-12-24 12:53 UTC",
+  "prev_at": "2026-12-25 22:16 UTC",
   "prev": {
    "B00NTCH52W": 1,
-   "B07BGLT25K": 2,
-   "B079VP6DH5": 3,
-   "B01NAPQ4QP": 4,
-   "B09M5XF6JV": 5,
-   "B0DQYR6X8R": 6,
+   "B079VP6DH5": 2,
+   "B07BGLT25K": 3,
+   "B09M5XF6JV": 4,
+   "B0DQYPYVB6": 5,
+   "B01NAPQ4QP": 6,
    "B0FN4NH4K8": 7,
    "B0C2CY22B8": 8,
-   "B00LH3DMUO": 9,
-   "B09RTVN5GN": 10,
-   "B0CQMJFR1S": 11,
-   "B0798DVT68": 12,
+   "B0798DVT68": 9,
+   "B0CQMJFR1S": 10,
+   "B095CN96JS": 11,
+   "B00LH3DMUO": 12,
    "B0DF8RSVJK": 13,
-   "B095CN96JS": 14,
-   "B0BBPNPZTC": 15,
+   "B0BBPNPZTC": 14,
+   "B09RTVN5GN": 15,
    "B0748J34WZ": 16,
-   "B0035LCFNQ": 17,
-   "B0FFPF97RV": 18,
+   "B083JHCCV2": 17,
+   "B0CM4NXMV2": 18,
    "B09BWFX1L6": 19,
-   "B0BVXQQNBB": 20,
-   "B0CM4NXMV2": 21,
-   "B07P5K7DQP": 22,
+   "B0035LCFNQ": 20,
+   "B0FFPF97RV": 21,
+   "B0DFHMZ922": 22,
    "B0FTGJGPTM": 23,
-   "B0DFHMZ922": 24,
+   "B01EIG6A4Q": 24,
    "B01BZ0LXL8": 25,
-   "B07BVYZL88": 26,
-   "B000QXH4PK": 27,
-   "B09RTVD1GF": 28,
-   "B019ND0DU6": 29,
-   "B00GL2HMES": 30
+   "B09YKYV9N9": 26,
+   "B07P5K7DQP": 27,
+   "B07BVYZL88": 28,
+   "B093CKHPKK": 29,
+   "B0CM5C15ZD": 30
   }
  }
 }
