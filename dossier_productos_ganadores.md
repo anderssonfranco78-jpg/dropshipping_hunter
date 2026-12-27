@@ -2,16 +2,16 @@
 title: "Dossier Oficial de Productos Ganadores Validados"
 source: "dropshipping_hunter"
 date: "2026-12-27"
-generated_at: "2026-12-27T03:00:28.562672+00:00"
+generated_at: "2026-12-27T12:14:30.483251+00:00"
 evaluation_engine_version: "1.0.0"
 audit_standard: "Antigravity 7 Golden Rules"
 scoring_threshold_approval: 80
 currency: "USD"
 summary:
   total_candidates_analyzed: 9
-  winners_approved: 6
-  avg_markup_factor: 3.42
-  avg_net_margin_percentage: 65.0
+  winners_approved: 5
+  avg_markup_factor: 3.46
+  avg_net_margin_percentage: 65.1
 products:
   - id: "babyhalo-pro"
     name: "BabyHalo Pro™ — Whisper-Quiet USB Baby Nail Trimmer with Night LED"
@@ -33,18 +33,14 @@ products:
     name: "LuxeWeave Pro™ — Smart LED Digital Electric Fabric Shaver & Lint Remover"
     score: 86.0
     status: "WINNER"
-  - id: "solarfirefly-pro"
-    name: "SolarFirefly Pro™ — Swaying Waterproof Solar Garden Lights (IP65)"
-    score: 86.0
-    status: "WINNER"
 ---
 
 # DOSSIER OFICIAL: PRODUCTOS GANADORES VALIDADOS (2026)
 
 > **Estándar de Evaluación**: Filtro de Acero de las 7 Reglas de Oro de Antigravity  
 > **Fecha de Generación**: 2026-12-27 | **Entorno**: 100% Programático & Headless  
-> **Candidatos Analizados**: 9 | **Ganadores Aprobados**: 6  
-> **Markup Promedio**: 3.42x | **Margen Neto Promedio**: 65.0%
+> **Candidatos Analizados**: 9 | **Ganadores Aprobados**: 5  
+> **Markup Promedio**: 3.46x | **Margen Neto Promedio**: 65.1%
 
 ---
 
@@ -658,127 +654,6 @@ A continuación se detallan los 4 guiones técnicos segundo a segundo bajo la pa
 | **1.2 - 2.0s** | Lado derecho: Resultado impecable y limpio con luz radiante. | Snap zoom al lado derecho brillante y saturado. | Voz Creador (es-US-Neural2-B): 'A dejarlo perfecto en menos de un minuto.' | [SFX: WHOOSH_SWOOSH] | 'DESPUÉS' en verde esmeralda 3D |
 | **2.0 - 3.0s** | CONGELADO EN EL CORTE CENTRAL DEL SPLIT SCREEN. | Silencio dramático riguroso de 1.0s. | Silencio absoluto. | [SFX: SILENCIO_TOTAL] | Cero texto en pantalla |
 | **3.0 - 4.5s** | LuxeWeave Pro™ ejecutando la transformación sin cortes. | Beat Drop. Flash blanco y cámara lenta técnica (0.18x plateau). | Entra la música al 100% (mastering a -19.7 LUFS). | [SFX: BEAT_DROP] | 'EN TIEMPO REAL' en oro 3D flotante |
-| **4.5 - 7.0s** | Demostración del resultado final impecable y sin esfuerzo. | Rotación 3D volumétrica. | Voz Creador (es-US-Neural2-B): 'La transformación instantánea que todos tus amigos van a notar.' | [SFX: SHINE_CHIME] | 'RESULTADO 10/10' en cian neón |
-| **7.0 - 10.0s** | Presentación del unboxing y botón de compra rápida. | Zoom out fluido. | Voz Creador (es-US-Neural2-B): 'Envío rápido de 7 a 10 días garantizado. Ordena el tuyo ahora.' | [SFX: BELL_CHIME] | 'ENVÍO EXPRESS 7-10D' |
-
-
----
-
-### 🏆 GANADOR #6: SolarFirefly Pro™ — Swaying Waterproof Solar Garden Lights (IP65)
-
-**Categoría / Nicho**: Garden & Outdoor Lighting  
-**ID de Referencia**: `solarfirefly-pro`  
-**Puntuación Compuesta**: **86.0 / 100** | **Estado**: `🏆 WINNER`  
-**Descripción**: 10-LED swaying solar firefly garden stake light in Warm Golden White with flexible wind-responsive stems, IP65 all-weather waterproof rating, and automatic 8-12h dusk-to-dawn illumination.
-
-#### Ficha Técnica y Desglose Financiero
-
-| Parámetro Financiero | Valor USD / % | Estándar Canónico Antigravity | Estado |
-|---|:---:|:---:|:---:|
-| **Costo de Proveedor** (CoGS) | $10.48 USD | Costo mayorista de fábrica | ✅ Verificado |
-| **Costo de Envío Tracked** | $1.99 USD | AliExpress Selection Standard / USPS (10-19 Days / 8-14 Business Days) | ✅ Verificado |
-| **Landed Cost** (Costo Puesto) | $12.47 USD | CoGS + Flete internacional | ✅ Calculado |
-| **Precio de Venta Sugerido** (SRP) | $39.99 USD | Sweet spot de impulso ($29 – $69 USD) | ✅ Cumple R5 |
-| **Markup Multiplier** | **3.21x** | Mínimo requerido: $\ge 3.0\text{x}$ | ✅ SUPERADO |
-| **Comisión Pasarela** (Wompi El Salvador 3%) | $1.20 USD | Deducción automática por transacción | ✅ Incluido |
-| **Buffer de Reserva** (1.0%) | $0.40 USD | Fondo para imprevistos / chargebacks | ✅ Incluido |
-| **Beneficio Neto Limpio por Unidad** | **$25.92 USD** | Ganancia neta líquida operativa | ✅ Auditado |
-| **Margen Neto** (%) | **64.8%** | Mínimo requerido: $\ge 65.0\%$ | ⚠️ MARGINAL |
-
-#### Enlaces a Proveedores y Logística
-
-- **Proveedor Mayorista AliExpress**: [https://www.aliexpress.us/item/3256809548020754.html](https://www.aliexpress.us/item/3256809548020754.html)
-- **Sourcing Directo CJ Dropshipping**: [https://cjdropshipping.com/list-detail.html?search=solarfirefly-pro](https://cjdropshipping.com/list-detail.html?search=solarfirefly-pro)
-- **Línea Logística Homologada**: AliExpress Selection Standard / USPS (10-19 Days / 8-14 Business Days) (8 a 14 días laborables)
-- **Especificación de Empaque**: Empaque individual sellado neutro para dropshipping
-- **Países Tier 1 Homologados**: US, UK, CA, AU
-
-#### Auditoría Forense de las 7 Reglas de Oro
-
-- **Regla 1 (Visual WOW (0-3s))**: ✅ Score: 100.0/100 (Ponderado: 20.0 pts) — Aprobado
-- **Regla 2 (Acute Pain / Passion)**: ✅ Score: 100.0/100 (Ponderado: 20.0 pts) — Aprobado
-- **Regla 3 (Retail Scarcity)**: ✅ Score: 100.0/100 (Ponderado: 10.0 pts) — Aprobado
-- **Regla 4 (Unit Economics & Markup)**: ⚠️ Score: 50.0/100 (Ponderado: 10.0 pts) — Marginal
-- **Regla 5 (Ticket Range Sweet Spot)**: ✅ Score: 100.0/100 (Ponderado: 10.0 pts) — Aprobado
-- **Regla 6 (Zero Sizing / Fragility)**: ✅ Score: 100.0/100 (Ponderado: 10.0 pts) — Aprobado
-- **Regla 7 (Fast Tracked Logistics)**: ✅ Score: 60.0/100 (Ponderado: 6.0 pts) — Aprobado
-- **Puertas de Knockout (KO-1 a KO-4)**: ✅ Limpio (Cero puertas KO activadas: Ninguna)
-
-#### Estrategia Demográfica y Franja Horaria Recomendada
-
-- **Age**: 28-68
-- **Gender**: all
-- **Interests**: gardening, backyard patio decor, home improvement, landscape lighting
-
-**Franja Horaria Recomendada de Publicación Orgánica**:
-- **Slot 1 (Matutino)** (07:00 – 08:30 Hora local): Primera revisión matutina del teléfono.
-- **Slot 2 (Tarde / Prime)** (18:30 – 21:00 Hora local): Pico de ocio nocturno y mayor tasa de conversión.
-
-#### Mecanismo WOW de Demostración (0 a 3 Segundos)
-
-> Demostración instantánea de alto contraste en 1.5 segundos mostrando la transformación física directa.
-
-#### Ganchos de Conversión (Remotion Modalidad 3)
-
-A continuación se detallan los 4 guiones técnicos segundo a segundo bajo la partitura canónica de Remotion Modalidad 3:
-
-##### 🪝 Gancho 1: Curiosidad Disruptiva (Pattern Interrupt)
-*Curiosidad Disruptiva: El Secreto Detrás de SolarFirefly Pro™*
-
-- **Voz Cliente (`es-US-Neural2-C`)**: *"El 90% de las personas comete este grave error al buscar soluciones para garden & outdoor lighting..."*
-- **Voz Creador (`es-US-Neural2-B`)**: *"Y por eso siguen sufriendo hasta que descubren cómo funciona SolarFirefly Pro™."*
-
-| Tiempo (s) | Video & Composición Visual | Movimiento Remotion (Speed Ramp) | Pista de Audio / Voces Neural2 | SFX & Beat Drop | Tipografía 3D Flotante (Floating3DText) |
-|:---:|:---|:---|:---|:---|:---|
-| **0.0 - 1.2s** | Primer plano de alto impacto demostrando el problema de garden & outdoor lighting. | Snap Zoom violento (1.0x -> 1.35x) con desenfoque radial. | Voz Cliente (es-US-Neural2-C): 'El 90% comete este grave error...' | [SFX: WHOOSH_FAST] | '¿ESTE ERROR?' en rojo neón extruido arriba (rotateX: 12deg) |
-| **1.2 - 2.0s** | Presentación del mecanismo central de SolarFirefly Pro™. | Paneo lateral acelerado (1.8x rush). | Voz Creador (es-US-Neural2-B): 'Y por eso siguen perdiendo tiempo y dinero.' | [SFX: VINE_BOOM] | 'SOLARFIREFLY PRO™' en verde esmeralda 3D |
-| **2.0 - 3.0s** | PANTALLA CONGELADA EN EL MOMENTO DE MÁXIMA EXPECTATIVA. | Cero movimiento (Pausa dramática de 1.0s de tensión acústica). | Silencio absoluto de 1.0 segundo (cero voz). | [SFX: SILENCIO_TOTAL] | Cero texto en pantalla |
-| **3.0 - 4.5s** | Demostración visual WOW en 1.5 segundos. Alto contraste visual. | Beat Drop. Flash blanco y Speed Ramp no lineal (2.0x -> 0.18x meseta técnica). | Entra bajo potente y track musical (LiQWYD - Show Me). | [SFX: BEAT_DROP + IMPACT] | 'TRANSFORMACIÓN REAL' en dorado 3D sin cajas ni pills |
-| **4.5 - 7.0s** | Detalle del funcionamiento: 10-LED swaying solar firefly garden stake light in Warm Golden White with flexible wind-responsive stems, IP65 all-weath... | Snap zoom focal con tracking volumétrico. | Voz Creador (es-US-Neural2-B): 'Resuelve el problema de raíz sin complicaciones.' | [SFX: DING_SUCCESS] | 'EFECTIVIDAD COMPROBADA' en cian neón 3D |
-| **7.0 - 10.0s** | Usuario satisfecho utilizando el producto. Vista de empaque completo. | Zoom out continuo (0.95x) hacia la llamada a la acción. | Voz Creador (es-US-Neural2-B): 'Pruébalo con garantía total. Enlace en bio con descuento hoy.' | [SFX: CASH_REGISTER] | 'GARANTÍA 100%' en amarillo brillante |
-
-##### 🪝 Gancho 2: Agitación de Dolor Real (Emotional Visceral Trigger)
-*Agitación de Dolor Real: El Sufrimiento Cotidiano en Garden & Outdoor Lighting*
-
-- **Voz Cliente (`es-US-Neural2-C`)**: *"Si tu dolor y frustración con garden & outdoor lighting te impiden disfrutar tu día..."*
-- **Voz Creador (`es-US-Neural2-B`)**: *"Este mecanismo patentado erradica esa molestia desde el primer uso."*
-
-| Tiempo (s) | Video & Composición Visual | Movimiento Remotion (Speed Ramp) | Pista de Audio / Voces Neural2 | SFX & Beat Drop | Tipografía 3D Flotante (Floating3DText) |
-|:---:|:---|:---|:---|:---|:---|
-| **0.0 - 1.2s** | Persona sufriendo la fricción directa y cotidiana del problema. | Snap zoom agresivo al rostro de frustración (1.0x -> 1.4x). | Voz Cliente (es-US-Neural2-C): 'Si este problema te arruina el día...' | [SFX: HEARTBEAT_LOW] | '¿DOLOR REAL?' en rojo fuego 3D |
-| **1.2 - 2.0s** | Detalle en primer plano de la molestia o desgaste acumulado. | Camera shake de impacto emocional. | Voz Creador (es-US-Neural2-B): 'Y no encuentras ninguna solución que realmente funcione.' | [SFX: VINE_BOOM] | 'FRUSTRACIÓN TOTAL' en amarillo neón |
-| **2.0 - 3.0s** | CONGELADO EN EL INSTANTE DE MAYOR FRICCIÓN. | Silencio acústico riguroso de 1.0s. | Cero voz, pausa absoluta. | [SFX: SILENCIO_TOTAL] | Cero texto en pantalla |
-| **3.0 - 4.5s** | SolarFirefly Pro™ en acción disolviendo el dolor en vivo. | Beat Drop. Flash blanco y Speed Ramp (1.8x rush -> 0.18x meseta). | Entra beat y bajo enérgico LiQWYD. | [SFX: BEAT_DROP + RELIEF] | 'ALIVIO DIRECTO' en titanio 3D reflectivo |
-| **4.5 - 7.0s** | Expresión facial cambiando de estrés a alivio completo. | Paneo suave de abajo hacia arriba. | Voz Creador (es-US-Neural2-B): 'Diseñado específicamente para eliminar esa fricción en minutos.' | [SFX: EXHALE_RELIEF] | 'EN MENOS DE 2 MIN' en verde esmeralda |
-| **7.0 - 10.0s** | Demostración de uso práctico en el hogar o trabajo. | Tracking dinámico 3D. | Voz Creador (es-US-Neural2-B): 'Recupera tu tranquilidad hoy. Pídelo en el botón de abajo.' | [SFX: CLICK_POP] | 'PÍDELO HOY' en oro 3D |
-
-##### 🪝 Gancho 3: Contrariano (Challenging Conventional Wisdom)
-*Contrariano: Por Qué los Métodos Tradicionales de Garden & Outdoor Lighting Fracasan*
-
-- **Voz Cliente (`es-US-Neural2-C`)**: *"Por qué gastar cientos de dólares en productos genéricos empeora tu situación..."*
-- **Voz Creador (`es-US-Neural2-B`)**: *"Porque no atacan la causa física real como lo hace SolarFirefly Pro™."*
-
-| Tiempo (s) | Video & Composición Visual | Movimiento Remotion (Speed Ramp) | Pista de Audio / Voces Neural2 | SFX & Beat Drop | Tipografía 3D Flotante (Floating3DText) |
-|:---:|:---|:---|:---|:---|:---|
-| **0.0 - 1.2s** | Un producto genérico convencional arrojado al cubo de basura. | Snap Zoom directo al cubo de basura. | Voz Cliente (es-US-Neural2-C): 'Por qué tirar tu dinero en alternativas que no funcionan...' | [SFX: TRASH_SLAM] | 'NO SIRVEN' en rojo sangre |
-| **1.2 - 2.0s** | Comparación técnica explicando el fallo del diseño convencional. | Giro 3D volumétrico (rotateY: -15deg). | Voz Creador (es-US-Neural2-B): 'Solo gastas dinero sin solucionar el origen del problema.' | [SFX: VINE_BOOM] | 'MÉTODO OBSOLETO' en naranja 3D |
-| **2.0 - 3.0s** | PANTALLA EN NEGRO / SILENCIO DE CONTRADICCIÓN. | Pausa acústica estricta de 1.0s. | Silencio sepulcral total. | [SFX: SILENCIO_TOTAL] | Cero texto en pantalla |
-| **3.0 - 4.5s** | Entrada del SolarFirefly Pro™ resolviendo la limitación tradicional. | Beat Drop. Flash blanco y Speed Ramp dinámico. | Explota la base musical rítmica. | [SFX: BEAT_DROP + WIN] | 'INNOVACIÓN REAL' en titanio reflectivo |
-| **4.5 - 7.0s** | Split screen comparando método convencional vs solución innovadora. | Split screen animado con indicadores gráficos. | Voz Creador (es-US-Neural2-B): 'Tecnología inteligente diseñada para máxima durabilidad y resultado.' | [SFX: DING_WIN] | '3X MÁS EFECTIVO' en cian neón |
-| **7.0 - 10.0s** | Vista del producto con todos sus accesorios incluidos. | Paneo lateral suave a 60 fps. | Voz Creador (es-US-Neural2-B): 'La alternativa definitiva que sí cumple. Consíguelo con descuento directo.' | [SFX: DISCORD_PING] | 'OFERTA EXCLUSIVA' en amarillo 3D |
-
-##### 🪝 Gancho 4: Transformación Inmediata (Before vs After)
-*Transformación Inmediata: Antes y Después con SolarFirefly Pro™*
-
-- **Voz Cliente (`es-US-Neural2-C`)**: *"De perder horas luchando con este problema de garden & outdoor lighting..."*
-- **Voz Creador (`es-US-Neural2-B`)**: *"A solucionarlo al 100% en menos de 2 segundos."*
-
-| Tiempo (s) | Video & Composición Visual | Movimiento Remotion (Speed Ramp) | Pista de Audio / Voces Neural2 | SFX & Beat Drop | Tipografía 3D Flotante (Floating3DText) |
-|:---:|:---|:---|:---|:---|:---|
-| **0.0 - 1.2s** | Pantalla dividida: Lado izquierdo (situación de colapso o suciedad desaturada). | Zoom in hacia la izquierda desaturada. | Voz Cliente (es-US-Neural2-C): 'De sufrir horas con este problema...' | [SFX: RECORD_SCRATCH] | 'ANTES' en rojo desaturado |
-| **1.2 - 2.0s** | Lado derecho: Resultado impecable y limpio con luz radiante. | Snap zoom al lado derecho brillante y saturado. | Voz Creador (es-US-Neural2-B): 'A dejarlo perfecto en menos de un minuto.' | [SFX: WHOOSH_SWOOSH] | 'DESPUÉS' en verde esmeralda 3D |
-| **2.0 - 3.0s** | CONGELADO EN EL CORTE CENTRAL DEL SPLIT SCREEN. | Silencio dramático riguroso de 1.0s. | Silencio absoluto. | [SFX: SILENCIO_TOTAL] | Cero texto en pantalla |
-| **3.0 - 4.5s** | SolarFirefly Pro™ ejecutando la transformación sin cortes. | Beat Drop. Flash blanco y cámara lenta técnica (0.18x plateau). | Entra la música al 100% (mastering a -19.7 LUFS). | [SFX: BEAT_DROP] | 'EN TIEMPO REAL' en oro 3D flotante |
 | **4.5 - 7.0s** | Demostración del resultado final impecable y sin esfuerzo. | Rotación 3D volumétrica. | Voz Creador (es-US-Neural2-B): 'La transformación instantánea que todos tus amigos van a notar.' | [SFX: SHINE_CHIME] | 'RESULTADO 10/10' en cian neón |
 | **7.0 - 10.0s** | Presentación del unboxing y botón de compra rápida. | Zoom out fluido. | Voz Creador (es-US-Neural2-B): 'Envío rápido de 7 a 10 días garantizado. Ordena el tuyo ahora.' | [SFX: BELL_CHIME] | 'ENVÍO EXPRESS 7-10D' |
 
