@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28 03:33:40 UTC",
+ "updated_at": "2026-12-28 14:58:06 UTC",
  "ideas": {
   "cat-water-fountain": {
    "youtube": {
@@ -3378,113 +3378,113 @@
   "heated-eye-massager": {
    "youtube": {
     "keyword": "heated eye massager",
-    "shorts_found": 31,
-    "median_views_top10": 17882,
-    "max_views": 208310,
+    "shorts_found": 38,
+    "median_views_top10": 28406,
+    "max_views": 209106,
     "over_100k": 3,
     "over_1m": 0,
     "recent_90d": 23,
-    "recent_over_10k": 1,
-    "likes_per_100_views": 1.14,
+    "recent_over_10k": 2,
+    "likes_per_100_views": 1.13,
     "top": [
      {
       "title": "The Best Eye Massager Ever 😍",
-      "views": 208310,
+      "views": 209106,
       "url": "https://www.youtube.com/shorts/thdjBqLyFNc",
-      "age_days": 1285,
-      "likes": 691
+      "age_days": 1287,
+      "likes": 692
      },
      {
       "title": "The Best Eye Massager?",
-      "views": 171189,
+      "views": 171592,
       "url": "https://www.youtube.com/shorts/DBtiyUcxgw4",
-      "age_days": 147,
-      "likes": 3715
+      "age_days": 149,
+      "likes": 3716
      },
      {
       "title": "Eye Massager 😳 Relax Tired Eyes in Minutes Gadget #shorts #amazonelevate #amazongreatindianfestival",
-      "views": 118846,
+      "views": 119039,
       "url": "https://www.youtube.com/shorts/8G32SeWXYQg",
-      "age_days": 80,
+      "age_days": 82,
       "likes": 1522
      },
      {
       "title": "This Eye Massager does wonders for your self-care routine!",
-      "views": 47543,
+      "views": 48087,
       "url": "https://www.youtube.com/shorts/oz0hXuyg1dc",
-      "age_days": 745,
-      "likes": 195
+      "age_days": 747,
+      "likes": 196
      },
      {
-      "title": "Testing out the VIRAL EYE MASSAGE technique 👀 #shorts",
-      "views": 25961,
-      "url": "https://www.youtube.com/shorts/otht78Ss-cQ",
-      "age_days": 846,
-      "likes": 491
+      "title": "BAGS BE GONE WITH THE STYLPRO HEATED EYE MASSAGER🤍 #shorts",
+      "views": 30816,
+      "url": "https://www.youtube.com/shorts/glNxtxq6TJE",
+      "age_days": 922,
+      "likes": 146
      }
     ],
     "status": "LIVE",
     "via": "pagina+api",
     "comparable": true,
-    "_measured_ts": 1798305696.5647824,
-    "_measured_at": "2026-12-26 17:21 UTC"
+    "_measured_ts": 1798469835.323974,
+    "_measured_at": "2026-12-28 14:57 UTC"
    },
    "youtube_status": "LIVE",
    "trends_status": "LIVE",
    "market": {
-    "score": 79,
-    "video_score": 61,
+    "score": 81,
+    "video_score": 66,
     "trend_score": 100,
-    "buy_score": 90,
+    "buy_score": 88,
     "crowding": "baja",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 18K vistas (el mayor, 208K)",
+     "Shorts: los 10 más vistos tienen una mediana de 28K vistas (el mayor, 209K)",
      "Competencia baja: casi nadie pasa el millón de vistas todavía",
-     "Últimos 90 días: 23 Shorts nuevos, 1 ya pasan las 10K vistas",
-     "Google (EE. UU.): sube +136% en las últimas 4 semanas vs las 12 anteriores",
-     "Amazon (EE. UU.): los 10 que más venden suman al menos 98K compras al mes · precio típico $59.99 · medido el 2026-12-25 03:34 UTC"
+     "Últimos 90 días: 23 Shorts nuevos, 2 ya pasan las 10K vistas",
+     "Google (EE. UU.): sube +184% en las últimas 4 semanas vs las 12 anteriores",
+     "Amazon (EE. UU.): los 10 que más venden suman al menos 83K compras al mes · precio típico $59.99"
     ]
    },
-   "measured_at": "2026-12-26 17:21:37 UTC",
+   "measured_at": "2026-12-28 14:57:23 UTC",
    "trends": {
-    "momentum_pct": 136.3,
+    "momentum_pct": 183.9,
     "low_volume": false,
-    "peak_ratio": 0.38,
-    "mean_recent": 38.0
+    "peak_ratio": 0.48,
+    "mean_recent": 48.5
    },
    "trends_series": [
-    54,
-    24,
     23,
-    17,
+    22,
+    16,
     14,
-    12,
-    17,
+    11,
+    18,
     15,
     13,
-    13,
-    15,
-    14,
-    15,
-    17,
-    14,
+    9,
     14,
     12,
     14,
-    17,
+    16,
     14,
-    23,
+    14,
+    14,
+    14,
+    18,
+    15,
+    20,
     24,
-    29,
-    32,
-    40,
-    51
+    30,
+    34,
+    39,
+    50,
+    71
    ],
-   "trends_at": "2026-12-25 03:34 UTC",
+   "trends_at": "2026-12-28 14:57:16 UTC",
    "rising": [
     {
-     "query": "homedics essential percussion massager",
+     "query": "renpho eyeris 3 eye massager with heat and cooling",
      "growth": "Breakout"
     },
     {
@@ -3492,32 +3492,32 @@
      "growth": "Breakout"
     },
     {
+     "query": "ezoo smart eye massager",
+     "growth": "Breakout"
+    },
+    {
+     "query": "homedics essential percussion massager",
+     "growth": "Breakout"
+    },
+    {
      "query": "back massager",
-     "growth": "+250%"
+     "growth": "+300%"
     },
     {
      "query": "neck massager",
      "growth": "+250%"
-    },
-    {
-     "query": "heated eye mask massager",
-     "growth": "+200%"
-    },
-    {
-     "query": "renpho eye massager with heat",
-     "growth": "+200%"
     }
    ],
-   "rising_at": "2026-12-25 03:34:16 UTC",
-   "youtube_at": "2026-12-26 17:21 UTC",
+   "rising_at": "2026-12-28 14:57:18 UTC",
+   "youtube_at": "2026-12-28 14:57 UTC",
    "demand": {
     "amazon": {
      "keyword": "heated eye massager",
-     "listings": 55,
-     "matched": 50,
+     "listings": 48,
+     "matched": 43,
      "low_sample": false,
-     "units_month_top10": 98000,
-     "sellers_1k": 24,
+     "units_month_top10": 83000,
+     "sellers_1k": 22,
      "median_price": 59.99,
      "top": [
       {
@@ -3530,7 +3530,7 @@
       {
        "asin": "B0C7KCQFBY",
        "title": "RENPHO Eyeris 3 Eye Massager with Heat and Cooling, Massaging Eye Mask",
-       "units": 20000,
+       "units": 10000,
        "price": 69.99,
        "url": "https://www.amazon.com/dp/B0C7KCQFBY"
       },
@@ -3538,14 +3538,13 @@
        "asin": "B0DD1K3HD6",
        "title": "Therabody SmartGoggles 2nd Gen | Heated Eye & Temple Massager",
        "units": 6000,
-       "price": 159.99,
+       "price": 219.99,
        "url": "https://www.amazon.com/dp/B0DD1K3HD6"
       }
      ],
      "status": "LIVE",
-     "_measured_ts": 1798169659.1622295,
-     "_measured_at": "2026-12-25 03:34 UTC",
-     "_cached": true
+     "_measured_ts": 1798469842.530835,
+     "_measured_at": "2026-12-28 14:57 UTC"
     },
     "shopping": {
      "keyword": "heated eye massager",
@@ -3555,64 +3554,64 @@
       "heated massage eye mask"
      ],
      "status": "LIVE",
-     "_measured_ts": 1798305697.0908582,
-     "_measured_at": "2026-12-26 17:21 UTC"
+     "_measured_ts": 1798469843.1378007,
+     "_measured_at": "2026-12-28 14:57 UTC"
     }
    }
   },
   "mini-massage-gun": {
    "youtube": {
     "keyword": "mini massage gun",
-    "shorts_found": 42,
-    "median_views_top10": 1428964,
-    "max_views": 4920014,
-    "over_100k": 13,
-    "over_1m": 7,
-    "recent_90d": 23,
+    "shorts_found": 45,
+    "median_views_top10": 1877435,
+    "max_views": 4927829,
+    "over_100k": 17,
+    "over_1m": 9,
+    "recent_90d": 20,
     "recent_over_10k": 1,
-    "likes_per_100_views": 1.01,
+    "likes_per_100_views": 0.98,
     "top": [
      {
       "title": "UltraGun - A Powerful Massage Gun | UltraCare PRO",
-      "views": 4920014,
+      "views": 4927829,
       "url": "https://www.youtube.com/shorts/-iTaF26yQ_Q",
-      "age_days": 1156,
-      "likes": 28614
+      "age_days": 1158,
+      "likes": 28629
      },
      {
       "title": "How To Use Massage Gun for Rounded Shoulders Posture Shoulder Pain Hypervolt Theragun",
-      "views": 4175140,
+      "views": 4180127,
       "url": "https://www.youtube.com/shorts/P9H4BVpnqjI",
-      "age_days": 1623,
-      "likes": 51307
+      "age_days": 1625,
+      "likes": 51316
      },
      {
       "title": "cheapest massage gun, full body massage gun, face massage machine, best massager #massager",
-      "views": 4045859,
+      "views": 4058950,
       "url": "https://www.youtube.com/shorts/9mBTlNNy6KU",
-      "age_days": 712,
-      "likes": 14061
+      "age_days": 714,
+      "likes": 14089
      },
      {
       "title": "The Vibration of this will blow your mind 🤯Massage gun | Honest product reviews episode 13 #shorts",
-      "views": 3591404,
+      "views": 3595087,
       "url": "https://www.youtube.com/shorts/8sXb_onx338",
-      "age_days": 592,
-      "likes": 105244
+      "age_days": 594,
+      "likes": 105255
      },
      {
-      "title": "Using a Mini Massage Gun for Foot and Ankle Rehab",
-      "views": 1723703,
-      "url": "https://www.youtube.com/shorts/WLWkx2V__kU",
-      "age_days": 1444,
-      "likes": 5454
+      "title": "Heated Head Massage Gun by Best Chiropractor in Beverly Hills for Neck Pain Headaches",
+      "views": 2020505,
+      "url": "https://www.youtube.com/shorts/XVOGyyrYirs",
+      "age_days": 1118,
+      "likes": 17692
      }
     ],
     "status": "LIVE",
     "via": "pagina+api",
     "comparable": true,
-    "_measured_ts": 1798305700.0356815,
-    "_measured_at": "2026-12-26 17:21 UTC"
+    "_measured_ts": 1798469846.388309,
+    "_measured_at": "2026-12-28 14:57 UTC"
    },
    "youtube_status": "LIVE",
    "trends_status": "LIVE",
@@ -3620,92 +3619,116 @@
     "score": 82,
     "video_score": 100,
     "trend_score": 100,
-    "buy_score": 87,
+    "buy_score": 85,
     "crowding": "alta",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 1.4M vistas (el mayor, 4.9M)",
-     "Competencia alta: 7 Shorts pasan el millón de vistas",
-     "Últimos 90 días: 23 Shorts nuevos, 1 ya pasan las 10K vistas",
-     "Google (EE. UU.): sube +66% en las últimas 4 semanas vs las 12 anteriores",
-     "Amazon (EE. UU.): los 10 que más venden suman al menos 78K compras al mes · precio típico $46.64 · medido el 2026-12-25 03:34 UTC"
+     "Shorts: los 10 más vistos tienen una mediana de 1.9M vistas (el mayor, 4.9M)",
+     "Competencia alta: 9 Shorts pasan el millón de vistas",
+     "Últimos 90 días: 20 Shorts nuevos, 1 ya pasan las 10K vistas",
+     "Google (EE. UU.): sube +74% en las últimas 4 semanas vs las 12 anteriores",
+     "Amazon (EE. UU.): los 10 que más venden suman al menos 64K compras al mes · precio típico $44.99"
     ]
    },
-   "measured_at": "2026-12-26 17:21:40 UTC",
+   "measured_at": "2026-12-28 14:57:35 UTC",
    "trends": {
-    "momentum_pct": 65.8,
+    "momentum_pct": 73.5,
     "low_volume": false,
-    "peak_ratio": 0.59,
-    "mean_recent": 59.0
+    "peak_ratio": 0.72,
+    "mean_recent": 72.0
    },
    "trends_series": [
-    77,
-    43,
-    41,
-    37,
-    37,
-    37,
-    36,
-    38,
-    49,
-    35,
-    36,
-    38,
-    32,
-    33,
-    34,
-    35,
-    35,
-    32,
-    33,
-    35,
-    37,
+    48,
     47,
-    53,
-    56,
-    58,
-    69
+    42,
+    41,
+    42,
+    41,
+    41,
+    55,
+    40,
+    40,
+    44,
+    36,
+    37,
+    38,
+    38,
+    40,
+    36,
+    37,
+    39,
+    42,
+    52,
+    59,
+    63,
+    61,
+    76,
+    88
    ],
-   "trends_at": "2026-12-25 03:34 UTC",
-   "rising": [],
-   "rising_at": "2026-11-22 13:41:46 UTC",
-   "youtube_at": "2026-12-26 17:21 UTC",
+   "trends_at": "2026-12-28 14:57:27 UTC",
+   "rising": [
+    {
+     "query": "nht massage gun",
+     "growth": "Breakout"
+    },
+    {
+     "query": "best massage gun 2026",
+     "growth": "+1,400%"
+    },
+    {
+     "query": "brookstone deep tissue massage gun",
+     "growth": "+900%"
+    },
+    {
+     "query": "lifepro sonic handheld percussion massage gun",
+     "growth": "+750%"
+    },
+    {
+     "query": "portable massage gun",
+     "growth": "+450%"
+    },
+    {
+     "query": "massage chair",
+     "growth": "+350%"
+    }
+   ],
+   "rising_at": "2026-12-28 14:57:31 UTC",
+   "youtube_at": "2026-12-28 14:57 UTC",
    "demand": {
     "amazon": {
      "keyword": "mini massage gun",
-     "listings": 54,
-     "matched": 38,
+     "listings": 48,
+     "matched": 34,
      "low_sample": false,
-     "units_month_top10": 78000,
-     "sellers_1k": 22,
-     "median_price": 46.64,
+     "units_month_top10": 64000,
+     "sellers_1k": 18,
+     "median_price": 44.99,
      "top": [
       {
-       "asin": "B0D1NZGMXS",
-       "title": "SEIGA Mini Massage Gun, Deep Tissue Percussion Massager, 0.4 lb, Portable | Up to 4-Hour Runtime,Quiet(42 dB),Pressure-Responsive,3 Massage ",
-       "units": 20000,
-       "price": 19.99,
-       "url": "https://www.amazon.com/dp/B0D1NZGMXS"
-      },
-      {
        "asin": "B0D7CLCJKW",
-       "title": "RENPHO Mini Thermal Massage Gun with Heat, Christmas Gift, FSA Eligible HSA",
+       "title": "RENPHO Mini Thermal Massage Gun with Heat, FSA Eligible HSA, Gift for Men",
        "units": 10000,
        "price": 49.98,
        "url": "https://www.amazon.com/dp/B0D7CLCJKW"
       },
       {
+       "asin": "B0D1NZGMXS",
+       "title": "Massage Gun Deep Tissue Mini Muscle Massager for Pain Relief, Blue",
+       "units": 10000,
+       "price": 19.69,
+       "url": "https://www.amazon.com/dp/B0D1NZGMXS"
+      },
+      {
        "asin": "B0DV7JN7ZD",
        "title": "Theragun Therabody Mini 3rd Gen Massage Gun | Travel Essential, Black",
        "units": 10000,
-       "price": 151.99,
+       "price": 179.99,
        "url": "https://www.amazon.com/dp/B0DV7JN7ZD"
       }
      ],
      "status": "LIVE",
-     "_measured_ts": 1798169668.8519447,
-     "_measured_at": "2026-12-25 03:34 UTC",
-     "_cached": true
+     "_measured_ts": 1798469855.1086686,
+     "_measured_at": "2026-12-28 14:57 UTC"
     },
     "shopping": {
      "keyword": "mini massage gun",
@@ -3721,118 +3744,118 @@
       "mini massage gun price"
      ],
      "status": "LIVE",
-     "_measured_ts": 1798305700.5529904,
-     "_measured_at": "2026-12-26 17:21 UTC"
+     "_measured_ts": 1798469855.655877,
+     "_measured_at": "2026-12-28 14:57 UTC"
     }
    }
   },
   "car-gap-filler": {
    "youtube": {
     "keyword": "car seat gap filler",
-    "shorts_found": 36,
-    "median_views_top10": 3361,
-    "max_views": 3022121,
-    "over_100k": 1,
-    "over_1m": 1,
+    "shorts_found": 35,
+    "median_views_top10": 55833,
+    "max_views": 9804940,
+    "over_100k": 3,
+    "over_1m": 2,
     "recent_90d": 22,
-    "recent_over_10k": 0,
-    "likes_per_100_views": 0.03,
+    "recent_over_10k": 1,
+    "likes_per_100_views": 0.86,
     "top": [
+     {
+      "title": "Product Link in Bio ( 258 ) ▶️Auto Seat Gap Organizer with Wireless Charger",
+      "views": 9804940,
+      "url": "https://www.youtube.com/shorts/1lTLQjdKeQk",
+      "age_days": 1213,
+      "likes": 109358
+     },
      {
       "title": "Seat Gap Filler: Stop Losing Things Between Your Seats in 2024! #shorts",
       "views": 3022121,
       "url": "https://www.youtube.com/shorts/zYs0I63sw1w",
-      "age_days": 757,
+      "age_days": 759,
       "likes": 586
      },
      {
-      "title": "Car Seat Gap Filler Strip | Universal Car Seat Side Crevice Storage Filler Pad | Prevents Items",
-      "views": 33029,
-      "url": "https://www.youtube.com/shorts/4KBBLeJoaJ4",
-      "age_days": 138,
-      "likes": 208
+      "title": "Car seat gap filler|Blazexel#car #cargadgets #cargoodthing",
+      "views": 149025,
+      "url": "https://www.youtube.com/shorts/FdIrF5J6KeY",
+      "age_days": 700,
+      "likes": 2538
      },
      {
-      "title": "Clever car seat gap filler: increase storage space!#carhack #carorganizer #seatgapfiller",
-      "views": 9587,
-      "url": "https://www.youtube.com/shorts/TUqlvSJk5QI",
-      "age_days": 634,
-      "likes": 17
+      "title": "Seatseal car seat gap filler, super convenient and cheap!",
+      "views": 87276,
+      "url": "https://www.youtube.com/shorts/L8bdjHkhIUE",
+      "age_days": 502,
+      "likes": 207
      },
      {
-      "title": "Car seat gap filler built for any car #viral #gadgets #car #shorts",
-      "views": 4305,
-      "url": "https://www.youtube.com/shorts/hAo3wz45zog",
-      "age_days": 1161,
-      "likes": 43
-     },
-     {
-      "title": "Car seat gap filler review #viral #gadgets #car #shorts",
-      "views": 3468,
-      "url": "https://www.youtube.com/shorts/Wj-hAlTSado",
-      "age_days": 1161,
-      "likes": 29
+      "title": "Car Seat Gap Filler Link in bio Trendly.pk! #shorts #viral",
+      "views": 78564,
+      "url": "https://www.youtube.com/shorts/bcd1gZDuNa0",
+      "age_days": 23,
+      "likes": 227
      }
     ],
     "status": "LIVE",
     "via": "pagina+api",
     "comparable": true,
-    "_measured_ts": 1798319327.6452892,
-    "_measured_at": "2026-12-26 21:08 UTC"
+    "_measured_ts": 1798469858.9075446,
+    "_measured_at": "2026-12-28 14:57 UTC"
    },
    "youtube_status": "LIVE",
    "trends_status": "LIVE",
    "market": {
-    "score": 70,
-    "video_score": 43,
+    "score": 79,
+    "video_score": 74,
     "trend_score": 100,
-    "buy_score": 86,
-    "crowding": "baja",
+    "buy_score": 83,
+    "crowding": "media",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 3K vistas (el mayor, 3M)",
-     "Competencia baja: casi nadie pasa el millón de vistas todavía",
-     "Últimos 90 días: 22 Shorts nuevos, 0 ya pasan las 10K vistas",
-     "Google (EE. UU.): sube +37% en las últimas 4 semanas vs las 12 anteriores",
-     "Amazon (EE. UU.): los 10 que más venden suman al menos 71K compras al mes · precio típico $13.99"
+     "Shorts: los 10 más vistos tienen una mediana de 56K vistas (el mayor, 9.8M)",
+     "Competencia media: 2 Shorts pasan el millón de vistas",
+     "Últimos 90 días: 22 Shorts nuevos, 1 ya pasan las 10K vistas",
+     "Google (EE. UU.): sube +38% en las últimas 4 semanas vs las 12 anteriores",
+     "Amazon (EE. UU.): los 10 que más venden suman al menos 53K compras al mes · precio típico $12.99"
     ]
    },
-   "measured_at": "2026-12-26 21:08:51 UTC",
+   "measured_at": "2026-12-28 14:57:44 UTC",
    "trends": {
-    "momentum_pct": 37.1,
+    "momentum_pct": 38.0,
     "low_volume": false,
     "peak_ratio": 0.12,
-    "mean_recent": 12.0
+    "mean_recent": 11.5
    },
    "trends_series": [
-    28,
     14,
-    17,
+    16,
+    14,
     13,
-    13,
-    8,
-    11,
-    10,
-    7,
-    11,
-    11,
-    7,
-    6,
-    10,
-    8,
-    11,
     9,
-    12,
+    9,
+    11,
+    7,
+    10,
+    10,
+    8,
+    6,
+    9,
+    9,
+    11,
+    10,
+    8,
     5,
     9,
-    9,
-    8,
+    10,
+    6,
     9,
     12,
-    16,
-    11
+    13,
+    9,
+    12
    ],
-   "trends_at": "2026-12-25 03:34 UTC",
+   "trends_at": "2026-12-28 14:57:40 UTC",
    "rising": [
     {
      "query": "car seat gap filler organizer",
@@ -3844,42 +3867,42 @@
     }
    ],
    "rising_at": "2026-12-21 23:52:52 UTC",
-   "youtube_at": "2026-12-26 21:08 UTC",
+   "youtube_at": "2026-12-28 14:57 UTC",
    "demand": {
     "amazon": {
      "keyword": "car seat gap filler",
      "listings": 48,
      "matched": 46,
      "low_sample": false,
-     "units_month_top10": 71000,
-     "sellers_1k": 16,
-     "median_price": 13.99,
+     "units_month_top10": 53000,
+     "sellers_1k": 13,
+     "median_price": 12.99,
      "top": [
       {
        "asin": "B00BYH6C1E",
        "title": "Drop Stop – 2 Original Car Seat Gap Fillers (Shark Tank) + Dash Pad + Light",
-       "units": 30000,
+       "units": 20000,
        "price": 24.99,
        "url": "https://www.amazon.com/dp/B00BYH6C1E"
       },
       {
        "asin": "B0CBJTXH64",
-       "title": "Car Seat Gap Filler Organizer 2Pack Soft Foam 3IN1 Multifunctional",
+       "title": "Drop Stop – 2 Original Car Seat Gap Fillers (Shark Tank) + Dash Pad + Light | Car Accessories for Men & Women, Between Seats Console Organiz",
        "units": 9000,
        "price": 19.68,
        "url": "https://www.amazon.com/dp/B0CBJTXH64"
       },
       {
-       "asin": "B0HNF1KSJK",
-       "title": "Car Seat Gap Filler Organizer Compatible with Subaru Forester 2025-2026 2027 Accessories, Prevent Small Items from Falling, 2 Pack Gap Fille",
-       "units": 8000,
-       "price": 15.99,
-       "url": "https://www.amazon.com/dp/B0HNF1KSJK"
+       "asin": "B0CJRVK5Q1",
+       "title": "Car Seat Gap Filler 2 Pack, Universal Fit PU Leather Car Seat Gap Plug to Fill The Gap Between Seat and Console, Car Seat Crevice Blocker St",
+       "units": 7000,
+       "price": 11.99,
+       "url": "https://www.amazon.com/dp/B0CJRVK5Q1"
       }
      ],
      "status": "LIVE",
-     "_measured_ts": 1798319331.4557607,
-     "_measured_at": "2026-12-26 21:08 UTC"
+     "_measured_ts": 1798469863.7721725,
+     "_measured_at": "2026-12-28 14:57 UTC"
     },
     "shopping": {
      "keyword": "car seat gap filler",
@@ -3895,83 +3918,83 @@
       "car seat gap filler mercedes"
      ],
      "status": "LIVE",
-     "_measured_ts": 1798319331.9841769,
-     "_measured_at": "2026-12-26 21:08 UTC"
+     "_measured_ts": 1798469864.294549,
+     "_measured_at": "2026-12-28 14:57 UTC"
     }
    }
   },
   "cordless-car-vacuum": {
    "youtube": {
     "keyword": "cordless car vacuum",
-    "shorts_found": 30,
-    "median_views_top10": 2814967,
-    "max_views": 24750796,
-    "over_100k": 13,
-    "over_1m": 6,
-    "recent_90d": 13,
+    "shorts_found": 31,
+    "median_views_top10": 3252881,
+    "max_views": 108073481,
+    "over_100k": 17,
+    "over_1m": 10,
+    "recent_90d": 12,
     "recent_over_10k": 4,
-    "likes_per_100_views": 1.23,
+    "likes_per_100_views": 0.88,
     "top": [
      {
+      "title": "Portable vacuum 3in1 only 300 Rs 😱❤️ #rechargeable #vacuum #3in1vacuum #trendyourstyle",
+      "views": 108073481,
+      "url": "https://www.youtube.com/shorts/L0X79KR9J6M",
+      "age_days": 921,
+      "likes": 740337
+     },
+     {
       "title": "Portable Cleaning & Inflation: Cordless Power for Home, Car & Anywhere!",
-      "views": 24750796,
+      "views": 24807111,
       "url": "https://www.youtube.com/shorts/xS_822zhIUA",
-      "age_days": 822,
-      "likes": 367548
+      "age_days": 824,
+      "likes": 368047
      },
      {
       "title": "Mini Car Vacuum, Clean Fine Car Dust In One Click #creative #viral #shorts #amazing",
-      "views": 13112182,
+      "views": 13113267,
       "url": "https://www.youtube.com/shorts/IJ6-PMq_sRk",
-      "age_days": 128,
-      "likes": 52192
+      "age_days": 130,
+      "likes": 52179
      },
      {
       "title": "Product Link in Bio ( # 2333 ) ▶️  Hyper Clean Wireless Portable Vacuum Cleaner",
-      "views": 7978283,
+      "views": 7979725,
       "url": "https://www.youtube.com/shorts/YMCH2IdMJ0g",
-      "age_days": 505,
+      "age_days": 507,
       "likes": 25185
      },
      {
       "title": "I tested Cheap Vs Expensive Vacuum! #car #viral #shorts",
-      "views": 3605779,
+      "views": 3605956,
       "url": "https://www.youtube.com/shorts/e0KQ31K5S-A",
-      "age_days": 1397,
-      "likes": 171879
-     },
-     {
-      "title": "Portable TEXUM TVC Vacuum Cleaner Unboxing🔥",
-      "views": 2891088,
-      "url": "https://www.youtube.com/shorts/Z-OTg4-VbEM",
-      "age_days": 459,
-      "likes": 10516
+      "age_days": 1399,
+      "likes": 171872
      }
     ],
     "status": "LIVE",
     "via": "pagina+api",
     "comparable": true,
-    "_measured_ts": 1798319335.2582614,
-    "_measured_at": "2026-12-26 21:08 UTC"
+    "_measured_ts": 1798469868.0883427,
+    "_measured_at": "2026-12-28 14:57 UTC"
    },
    "youtube_status": "LIVE",
    "trends_status": "LIVE",
    "market": {
-    "score": 73,
+    "score": 71,
     "video_score": 100,
     "trend_score": 65,
-    "buy_score": 94,
+    "buy_score": 85,
     "crowding": "alta",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 2.8M vistas (el mayor, 24.8M)",
-     "Competencia alta: 6 Shorts pasan el millón de vistas",
-     "Últimos 90 días: 13 Shorts nuevos, 4 ya pasan las 10K vistas",
+     "Shorts: los 10 más vistos tienen una mediana de 3.3M vistas (el mayor, 108.1M)",
+     "Competencia alta: 10 Shorts pasan el millón de vistas",
+     "Últimos 90 días: 12 Shorts nuevos, 4 ya pasan las 10K vistas",
      "Google (EE. UU.): estable +6% en las últimas 4 semanas vs las 12 anteriores",
-     "Amazon (EE. UU.): los 10 que más venden suman al menos 151K compras al mes · precio típico $59.99"
+     "Amazon (EE. UU.): los 10 que más venden suman al menos 66K compras al mes · precio típico $59.99"
     ]
    },
-   "measured_at": "2026-12-26 21:09:04 UTC",
+   "measured_at": "2026-12-28 14:57:51 UTC",
    "trends": {
     "momentum_pct": 6.5,
     "low_volume": false,
@@ -4006,7 +4029,7 @@
     20,
     18
    ],
-   "trends_at": "2026-12-26 21:08:57 UTC",
+   "trends_at": "2026-12-26 21:08 UTC",
    "rising": [
     {
      "query": "allstate car insurance quote",
@@ -4034,24 +4057,17 @@
     }
    ],
    "rising_at": "2026-12-26 21:09:00 UTC",
-   "youtube_at": "2026-12-26 21:08 UTC",
+   "youtube_at": "2026-12-28 14:57 UTC",
    "demand": {
     "amazon": {
      "keyword": "cordless car vacuum",
      "listings": 16,
      "matched": 11,
      "low_sample": false,
-     "units_month_top10": 151000,
+     "units_month_top10": 66000,
      "sellers_1k": 9,
      "median_price": 59.99,
      "top": [
-      {
-       "asin": "B006LXOJC0",
-       "title": "BLACK+DECKER dustbuster AdvancedClean Handheld Vacuum Cordless, Compact Home and Car Vacuum with Crevice Tool, Rotating Nozzle and Charging ",
-       "units": 70000,
-       "price": 49.99,
-       "url": "https://www.amazon.com/dp/B006LXOJC0"
-      },
       {
        "asin": "B0CQYTNNW7",
        "title": "Fanttik Slim V8 APEX Cordless Car Vacuum & Air Duster, 4-in-1 Portable Mini Vacuum with 19000pa Suction Power for Pet Hair, Type-C Charge, O",
@@ -4060,16 +4076,23 @@
        "url": "https://www.amazon.com/dp/B0CQYTNNW7"
       },
       {
-       "asin": "B0DXVJ5Y39",
-       "title": "Fanttik Slim V10 APEX Cordless Car Vacuum, 4-in-1 Portable Mini Handheld Vac, Upgraded Smart Digital Display, 19kPa Suction Power, 2 Suction",
-       "units": 20000,
-       "price": 79.99,
-       "url": "https://www.amazon.com/dp/B0DXVJ5Y39"
+       "asin": "B0HDNSNG4K",
+       "title": "Cordless Handheld Vacuum Cleaner, 2-in-1 Vacuum & Blower, 36000Pa Suction Brushless Motor, Car Vacuum with LED Light, Lightweight, Covers fo",
+       "units": 9000,
+       "price": 44.99,
+       "url": "https://www.amazon.com/dp/B0HDNSNG4K"
+      },
+      {
+       "asin": "B09YXZ4L8T",
+       "title": "DEWALT 20V Handheld Vacuum Cordless, Car Vacuum with HEPA Filter, 6 Attachments and LED Light, High Performance Dry Only Small Shop Vac, Bat",
+       "units": 8000,
+       "price": 99.0,
+       "url": "https://www.amazon.com/dp/B09YXZ4L8T"
       }
      ],
      "status": "LIVE",
-     "_measured_ts": 1798319344.0025694,
-     "_measured_at": "2026-12-26 21:09 UTC"
+     "_measured_ts": 1798469871.2328613,
+     "_measured_at": "2026-12-28 14:57 UTC"
     },
     "shopping": {
      "keyword": "cordless car vacuum",
@@ -4085,83 +4108,83 @@
       "cordless car vacuum pet hair"
      ],
      "status": "LIVE",
-     "_measured_ts": 1798319344.5276194,
-     "_measured_at": "2026-12-26 21:09 UTC"
+     "_measured_ts": 1798469871.754109,
+     "_measured_at": "2026-12-28 14:57 UTC"
     }
    }
   },
   "magsafe-car-mount": {
    "youtube": {
     "keyword": "magnetic phone car mount",
-    "shorts_found": 34,
-    "median_views_top10": 488216,
-    "max_views": 7321873,
-    "over_100k": 8,
-    "over_1m": 3,
+    "shorts_found": 33,
+    "median_views_top10": 1126938,
+    "max_views": 21198256,
+    "over_100k": 14,
+    "over_1m": 5,
     "recent_90d": 16,
-    "recent_over_10k": 3,
-    "likes_per_100_views": 0.61,
+    "recent_over_10k": 6,
+    "likes_per_100_views": 0.79,
     "top": [
      {
+      "title": "Smart Auto-Clamp Car Holder with Fast Wireless Charging @MaviGadgets",
+      "views": 21198256,
+      "url": "https://www.youtube.com/shorts/F6G9shLJ5QE",
+      "age_days": 1389,
+      "likes": 174637
+     },
+     {
       "title": "Magnetic phone car mount magnet cell phone holder for dashboard| By Amazon ProBox",
-      "views": 7321873,
+      "views": 7324399,
       "url": "https://www.youtube.com/shorts/02-PNHwELa4",
-      "age_days": 1287,
-      "likes": 36002
+      "age_days": 1289,
+      "likes": 36005
+     },
+     {
+      "title": "Product Link in Comments ▶️ Metal Magnetic Secure Drive Car Phone Holder",
+      "views": 6555101,
+      "url": "https://www.youtube.com/shorts/ghnYxwHbxEs",
+      "age_days": 1361,
+      "likes": 67517
      },
      {
       "title": "iPhone Duo Weak Magnet Magsafe",
-      "views": 1831705,
+      "views": 1862950,
       "url": "https://www.youtube.com/shorts/9Y8PHkLq2mM",
-      "age_days": 40,
-      "likes": 18187
+      "age_days": 41,
+      "likes": 18467
      },
      {
       "title": "Portronics Hold X Magnetic Vacuum Suction Mobile Holder",
-      "views": 1329909,
+      "views": 1339809,
       "url": "https://www.youtube.com/shorts/_xdih3hEhj4",
-      "age_days": 441,
-      "likes": 4905
-     },
-     {
-      "title": "Car Magsafe Mobile Holder",
-      "views": 912833,
-      "url": "https://www.youtube.com/shorts/SfXPLrJZow0",
-      "age_days": 678,
-      "likes": 10606
-     },
-     {
-      "title": "360° Rotation Foldable Mobile Phone Holder #phoneholder #mobileholder #phonestand #stand",
-      "views": 533283,
-      "url": "https://www.youtube.com/shorts/D_KycHLqpi4",
-      "age_days": 507,
-      "likes": 2380
+      "age_days": 443,
+      "likes": 4921
      }
     ],
     "status": "LIVE",
     "via": "pagina+api",
     "comparable": true,
-    "_measured_ts": 1798319348.1409283,
-    "_measured_at": "2026-12-26 21:09 UTC"
+    "_measured_ts": 1798469875.199845,
+    "_measured_at": "2026-12-28 14:57 UTC"
    },
    "youtube_status": "LIVE",
    "trends_status": "LIVE",
    "market": {
-    "score": 80,
-    "video_score": 97,
+    "score": 71,
+    "video_score": 100,
     "trend_score": 65,
     "buy_score": 87,
-    "crowding": "media",
+    "crowding": "alta",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 488K vistas (el mayor, 7.3M)",
-     "Competencia media: 3 Shorts pasan el millón de vistas",
-     "Últimos 90 días: 16 Shorts nuevos, 3 ya pasan las 10K vistas",
+     "Shorts: los 10 más vistos tienen una mediana de 1.1M vistas (el mayor, 21.2M)",
+     "Competencia alta: 5 Shorts pasan el millón de vistas",
+     "Últimos 90 días: 16 Shorts nuevos, 6 ya pasan las 10K vistas",
      "Google (EE. UU.): estable -2% en las últimas 4 semanas vs las 12 anteriores",
      "Amazon (EE. UU.): los 10 que más venden suman al menos 76K compras al mes · precio típico $16.45"
     ]
    },
-   "measured_at": "2026-12-26 21:09:16 UTC",
+   "measured_at": "2026-12-28 14:58:00 UTC",
    "trends": {
     "momentum_pct": -2.1,
     "low_volume": false,
@@ -4196,7 +4219,7 @@
     20,
     20
    ],
-   "trends_at": "2026-12-26 21:09:09 UTC",
+   "trends_at": "2026-12-26 21:09 UTC",
    "rising": [
     {
      "query": "magnetic phone mount for car",
@@ -4220,7 +4243,7 @@
     }
    ],
    "rising_at": "2026-12-26 21:09:12 UTC",
-   "youtube_at": "2026-12-26 21:09 UTC",
+   "youtube_at": "2026-12-28 14:57 UTC",
    "demand": {
     "amazon": {
      "keyword": "magnetic phone car mount",
@@ -4254,8 +4277,8 @@
       }
      ],
      "status": "LIVE",
-     "_measured_ts": 1798319355.504717,
-     "_measured_at": "2026-12-26 21:09 UTC"
+     "_measured_ts": 1798469879.5553913,
+     "_measured_at": "2026-12-28 14:57 UTC"
     },
     "shopping": {
      "keyword": "magnetic phone car mount",
@@ -4266,8 +4289,8 @@
       "coolpow magnetic phone car mount"
      ],
      "status": "LIVE",
-     "_measured_ts": 1798319356.043022,
-     "_measured_at": "2026-12-26 21:09 UTC"
+     "_measured_ts": 1798469880.0878825,
+     "_measured_at": "2026-12-28 14:58 UTC"
     }
    }
   },
@@ -5366,56 +5389,56 @@
   "camping-lantern": {
    "youtube": {
     "keyword": "rechargeable camping lantern",
-    "shorts_found": 40,
-    "median_views_top10": 83352,
-    "max_views": 1642001,
+    "shorts_found": 35,
+    "median_views_top10": 83570,
+    "max_views": 1669377,
     "over_100k": 4,
-    "over_1m": 1,
-    "recent_90d": 25,
-    "recent_over_10k": 4,
-    "likes_per_100_views": 0.7,
+    "over_1m": 2,
+    "recent_90d": 20,
+    "recent_over_10k": 2,
+    "likes_per_100_views": 1.52,
     "top": [
      {
       "title": "Best Portable Solar LED Camping Light & Waterproof Emergency Hanging Bulb! ☀️💡 #shorts #light",
-      "views": 1642001,
+      "views": 1669377,
       "url": "https://www.youtube.com/shorts/PppOaW4rI8Y",
-      "age_days": 119,
-      "likes": 8960
+      "age_days": 121,
+      "likes": 9105
+     },
+     {
+      "title": "Emergency Candle Lantern UCO",
+      "views": 1125871,
+      "url": "https://www.youtube.com/shorts/KWu1i7rR0ug",
+      "age_days": 417,
+      "likes": 37393
      },
      {
       "title": "Solar Powered Rechargeable Emergency LED Light Bulb, Portable Waterproof Hanging Camping Lantern",
-      "views": 269758,
+      "views": 271693,
       "url": "https://www.youtube.com/shorts/fM-LVRJ6fz8",
-      "age_days": 563,
-      "likes": 1794
+      "age_days": 565,
+      "likes": 1804
      },
      {
       "title": "🔋 Rechargeable Camping Light | Solar + USB Power #trending",
-      "views": 201134,
+      "views": 201200,
       "url": "https://www.youtube.com/shorts/4n4FqaF51s4",
-      "age_days": 79,
+      "age_days": 81,
       "likes": 1249
      },
      {
-      "title": "This Solar Bulb Works Without Electricity | Solar Hanging Bulb Light For Home & Garden | No Wiring",
-      "views": 125756,
-      "url": "https://www.youtube.com/shorts/UoSkKEyEqaI",
-      "age_days": 4,
-      "likes": 595
-     },
-     {
       "title": "Solar Rechargeable Led Camping Lantern Light | Camping Lantern #shorts",
-      "views": 91823,
+      "views": 92105,
       "url": "https://www.youtube.com/shorts/Al7xj5KgraU",
-      "age_days": 880,
-      "likes": 657
+      "age_days": 882,
+      "likes": 659
      }
     ],
     "status": "LIVE",
     "via": "pagina+api",
     "comparable": true,
-    "_measured_ts": 1798319359.6722748,
-    "_measured_at": "2026-12-26 21:09 UTC"
+    "_measured_ts": 1798469883.1507578,
+    "_measured_at": "2026-12-28 14:58 UTC"
    },
    "youtube_status": "LIVE",
    "trends": {
@@ -5453,7 +5476,7 @@
     18
    ],
    "trends_status": "LIVE",
-   "trends_at": "2026-12-26 21:09:21 UTC",
+   "trends_at": "2026-12-26 21:09 UTC",
    "rising": [
     {
      "query": "led lantern",
@@ -5482,31 +5505,31 @@
    ],
    "rising_at": "2026-12-11 22:31:56 UTC",
    "market": {
-    "score": 74,
+    "score": 69,
     "video_score": 78,
     "trend_score": 65,
-    "buy_score": 78,
-    "crowding": "baja",
+    "buy_score": 77,
+    "crowding": "media",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 83K vistas (el mayor, 1.6M)",
-     "Competencia baja: casi nadie pasa el millón de vistas todavía",
-     "Últimos 90 días: 25 Shorts nuevos, 4 ya pasan las 10K vistas",
+     "Shorts: los 10 más vistos tienen una mediana de 84K vistas (el mayor, 1.7M)",
+     "Competencia media: 2 Shorts pasan el millón de vistas",
+     "Últimos 90 días: 20 Shorts nuevos, 2 ya pasan las 10K vistas",
      "Google (EE. UU.): estable +0% en las últimas 4 semanas vs las 12 anteriores",
-     "Amazon (EE. UU.): los 10 que más venden suman al menos 33K compras al mes · precio típico $33.99"
+     "Amazon (EE. UU.): los 10 que más venden suman al menos 31K compras al mes · precio típico $34.49"
     ]
    },
-   "measured_at": "2026-12-26 21:09:25 UTC",
-   "youtube_at": "2026-12-26 21:09 UTC",
+   "measured_at": "2026-12-28 14:58:06 UTC",
+   "youtube_at": "2026-12-28 14:58 UTC",
    "demand": {
     "amazon": {
      "keyword": "rechargeable camping lantern",
      "listings": 48,
      "matched": 38,
      "low_sample": false,
-     "units_month_top10": 33000,
-     "sellers_1k": 18,
-     "median_price": 33.99,
+     "units_month_top10": 31000,
+     "sellers_1k": 16,
+     "median_price": 34.49,
      "top": [
       {
        "asin": "B0915B6X66",
@@ -5517,7 +5540,7 @@
       },
       {
        "asin": "B0FL22QSGP",
-       "title": "Glocusent LED Rechargeable Camping Lantern, Camping Light with 5000mAh",
+       "title": "LUXPRO Rechargeable Dual-Power 1100 Lumen LED Lantern Adjustable Brightness | Up to 150 Hours of Use - Camping Lantern with Built-in Power B",
        "units": 5000,
        "price": 26.99,
        "url": "https://www.amazon.com/dp/B0FL22QSGP"
@@ -5526,13 +5549,13 @@
        "asin": "B08YF4VY7P",
        "title": "AlpsWolf Camping Lantern Rechargeable, LED Flashlight Spotlight Lantern with 800LM, 3600 mAh, Strap Included Portable Bright Camping Light f",
        "units": 4000,
-       "price": 24.29,
+       "price": 29.99,
        "url": "https://www.amazon.com/dp/B08YF4VY7P"
       }
      ],
      "status": "LIVE",
-     "_measured_ts": 1798319365.1301978,
-     "_measured_at": "2026-12-26 21:09 UTC"
+     "_measured_ts": 1798469885.5558796,
+     "_measured_at": "2026-12-28 14:58 UTC"
     },
     "shopping": {
      "keyword": "rechargeable camping lantern",
@@ -5543,8 +5566,8 @@
       "brightest rechargeable camping lantern"
      ],
      "status": "LIVE",
-     "_measured_ts": 1798319365.6649582,
-     "_measured_at": "2026-12-26 21:09 UTC"
+     "_measured_ts": 1798469886.0860348,
+     "_measured_at": "2026-12-28 14:58 UTC"
     }
    }
   },
