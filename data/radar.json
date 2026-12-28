@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27 21:38:57 UTC",
+ "updated_at": "2026-12-28 03:33:40 UTC",
  "ideas": {
   "cat-water-fountain": {
    "youtube": {
@@ -2432,56 +2432,56 @@
   "scalp-massager": {
    "youtube": {
     "keyword": "electric scalp massager",
-    "shorts_found": 33,
-    "median_views_top10": 4007771,
-    "max_views": 79568389,
-    "over_100k": 16,
-    "over_1m": 10,
-    "recent_90d": 18,
+    "shorts_found": 35,
+    "median_views_top10": 4034705,
+    "max_views": 79885000,
+    "over_100k": 20,
+    "over_1m": 13,
+    "recent_90d": 16,
     "recent_over_10k": 10,
-    "likes_per_100_views": 0.54,
+    "likes_per_100_views": 0.61,
     "top": [
      {
       "title": "Best Gift for Dad♥️",
-      "views": 79568389,
+      "views": 79885000,
       "url": "https://www.youtube.com/shorts/F5iKlb7BbZc",
-      "age_days": 152,
-      "likes": 489771
+      "age_days": 153,
+      "likes": 491068
      },
      {
       "title": "This Hair Massager Is Surprisingly Satisfying 😍✨ #Shorts",
-      "views": 29205518,
+      "views": 29227875,
       "url": "https://www.youtube.com/shorts/itEvK4cKG9s",
-      "age_days": 117,
-      "likes": 69425
+      "age_days": 119,
+      "likes": 69453
      },
      {
-      "title": "😍 Hair Growth Secret Gadget! 2-in-1 Scalp Massager & Hair Oil Applicator #meeshofinds #shortsfeed",
-      "views": 27001717,
-      "url": "https://www.youtube.com/shorts/Jt50j_4ux8A",
-      "age_days": 189,
-      "likes": 160718
+      "title": "Hair Scalp massager.                             #diyprojects #science #experiment #diy #electronic",
+      "views": 6359959,
+      "url": "https://www.youtube.com/shorts/mKSWVebA_xc",
+      "age_days": 697,
+      "likes": 146981
      },
      {
       "title": "Head Massager 🧠✨ This Scalp Massage Is So Satisfying! #shorts",
-      "views": 5419047,
+      "views": 5422881,
       "url": "https://www.youtube.com/shorts/E1u2JtxYfUA",
-      "age_days": 82,
-      "likes": 13609
+      "age_days": 84,
+      "likes": 13615
      },
      {
       "title": "Grow your hair long in 30days | Scalp massager | Hair Growth #youtubeshorts #hairchaircut #scalpcare",
-      "views": 4270156,
+      "views": 4274253,
       "url": "https://www.youtube.com/shorts/Hcg1ZVzSwnI",
-      "age_days": 581,
-      "likes": 27490
+      "age_days": 583,
+      "likes": 27509
      }
     ],
     "status": "LIVE",
     "via": "pagina+api",
     "comparable": true,
-    "_measured_ts": 1798286475.4489675,
-    "_measured_at": "2026-12-26 12:01 UTC"
+    "_measured_ts": 1798428793.896332,
+    "_measured_at": "2026-12-28 03:33 UTC"
    },
    "youtube_status": "LIVE",
    "trends_status": "LIVE",
@@ -2493,14 +2493,14 @@
     "crowding": "alta",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 4M vistas (el mayor, 79.6M)",
-     "Competencia alta: 10 Shorts pasan el millón de vistas",
-     "Últimos 90 días: 18 Shorts nuevos, 10 ya pasan las 10K vistas",
+     "Shorts: los 10 más vistos tienen una mediana de 4M vistas (el mayor, 79.9M)",
+     "Competencia alta: 13 Shorts pasan el millón de vistas",
+     "Últimos 90 días: 16 Shorts nuevos, 10 ya pasan las 10K vistas",
      "Google (EE. UU.): sube +19% en las últimas 4 semanas vs las 12 anteriores",
-     "Amazon (EE. UU.): los 10 que más venden suman al menos 15K compras al mes · precio típico $32.99"
+     "Amazon (EE. UU.): los 10 que más venden suman al menos 15K compras al mes · precio típico $32.99 · medido el 2026-12-26 12:01 UTC"
     ]
    },
-   "measured_at": "2026-12-26 12:01:22 UTC",
+   "measured_at": "2026-12-28 03:33:14 UTC",
    "trends": {
     "momentum_pct": 19.4,
     "low_volume": false,
@@ -2535,7 +2535,7 @@
     32,
     32
    ],
-   "trends_at": "2026-12-26 12:01:17 UTC",
+   "trends_at": "2026-12-26 12:01 UTC",
    "rising": [
     {
      "query": "hair scalp massager shampoo brush",
@@ -2563,7 +2563,7 @@
     }
    ],
    "rising_at": "2026-12-26 12:01:19 UTC",
-   "youtube_at": "2026-12-26 12:01 UTC",
+   "youtube_at": "2026-12-28 03:33 UTC",
    "demand": {
     "amazon": {
      "keyword": "electric scalp massager",
@@ -2598,7 +2598,8 @@
      ],
      "status": "LIVE",
      "_measured_ts": 1798286482.345503,
-     "_measured_at": "2026-12-26 12:01 UTC"
+     "_measured_at": "2026-12-26 12:01 UTC",
+     "_cached": true
     },
     "shopping": {
      "keyword": "electric scalp massager",
@@ -2614,8 +2615,8 @@
       "electric scalp massager brush"
      ],
      "status": "LIVE",
-     "_measured_ts": 1798286482.87659,
-     "_measured_at": "2026-12-26 12:01 UTC"
+     "_measured_ts": 1798428794.5253406,
+     "_measured_at": "2026-12-28 03:33 UTC"
     }
    }
   },
@@ -3001,55 +3002,55 @@
    "youtube": {
     "keyword": "neck stretcher cervical traction",
     "shorts_found": 29,
-    "median_views_top10": 217202,
-    "max_views": 11674594,
+    "median_views_top10": 218707,
+    "max_views": 11675930,
     "over_100k": 9,
     "over_1m": 2,
     "recent_90d": 12,
     "recent_over_10k": 4,
-    "likes_per_100_views": 1.36,
+    "likes_per_100_views": 1.37,
     "top": [
      {
       "title": "Stop living with neck stiffness: Try this decompression move #chiropractic #relief #shorts",
-      "views": 11674594,
+      "views": 11675930,
       "url": "https://www.youtube.com/shorts/bhLS0E7wY7w",
-      "age_days": 1184,
-      "likes": 239019
+      "age_days": 1186,
+      "likes": 239026
      },
      {
       "title": "Cervical Traction in Action – Easing Neck Pressure One Click at a Time 🪑💆",
-      "views": 5960633,
+      "views": 5961216,
       "url": "https://www.youtube.com/shorts/5PARbwZXGOI",
-      "age_days": 172,
-      "likes": 6762
+      "age_days": 173,
+      "likes": 6763
      },
      {
       "title": "Ever Seen This Neck-Stretching Machine?",
-      "views": 568522,
+      "views": 570730,
       "url": "https://www.youtube.com/shorts/2hrRnffV2c4",
-      "age_days": 582,
-      "likes": 4578
+      "age_days": 584,
+      "likes": 4602
      },
      {
       "title": "Most Satisfying Neck Stretch 😱 #shorts",
-      "views": 418799,
+      "views": 418849,
       "url": "https://www.youtube.com/shorts/NZ9iampU0Fs",
-      "age_days": 1739,
+      "age_days": 1741,
       "likes": 8439
      },
      {
       "title": "Wait for the Last One… Neck Traction Reactions 😮 #shorts",
-      "views": 250766,
+      "views": 253457,
       "url": "https://www.youtube.com/shorts/gApgi2MvgbQ",
-      "age_days": 20,
-      "likes": 3390
+      "age_days": 21,
+      "likes": 3431
      }
     ],
     "status": "LIVE",
     "via": "pagina+api",
     "comparable": true,
-    "_measured_ts": 1798305682.7795625,
-    "_measured_at": "2026-12-26 17:21 UTC"
+    "_measured_ts": 1798428816.2953477,
+    "_measured_at": "2026-12-28 03:33 UTC"
    },
    "youtube_status": "LIVE",
    "trends_status": "LIVE",
@@ -3061,14 +3062,14 @@
     "crowding": "media",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 217K vistas (el mayor, 11.7M)",
+     "Shorts: los 10 más vistos tienen una mediana de 219K vistas (el mayor, 11.7M)",
      "Competencia media: 2 Shorts pasan el millón de vistas",
      "Últimos 90 días: 12 Shorts nuevos, 4 ya pasan las 10K vistas",
      "Google (EE. UU.): sube +20% en las últimas 4 semanas vs las 12 anteriores",
      "Amazon (EE. UU.): los 10 que más venden suman al menos 11K compras al mes · precio típico $29.99 · medido el 2026-12-25 03:33 UTC"
     ]
    },
-   "measured_at": "2026-12-26 17:21:29 UTC",
+   "measured_at": "2026-12-28 03:33:36 UTC",
    "trends": {
     "momentum_pct": 20.2,
     "low_volume": false,
@@ -3103,7 +3104,7 @@
     32,
     26
    ],
-   "trends_at": "2026-12-26 17:21:25 UTC",
+   "trends_at": "2026-12-26 17:21 UTC",
    "rising": [
     {
      "query": "mediness neck stretcher",
@@ -3131,7 +3132,7 @@
     }
    ],
    "rising_at": "2026-12-26 17:21:26 UTC",
-   "youtube_at": "2026-12-26 17:21 UTC",
+   "youtube_at": "2026-12-28 03:33 UTC",
    "demand": {
     "amazon": {
      "keyword": "neck stretcher cervical traction",
@@ -3178,64 +3179,64 @@
       "neck stretcher red light therapy cervical traction"
      ],
      "status": "LIVE",
-     "_measured_ts": 1798305689.4176066,
-     "_measured_at": "2026-12-26 17:21 UTC"
+     "_measured_ts": 1798428816.8387728,
+     "_measured_at": "2026-12-28 03:33 UTC"
     }
    }
   },
   "foot-massager": {
    "youtube": {
     "keyword": "foot massager machine",
-    "shorts_found": 28,
-    "median_views_top10": 2705069,
-    "max_views": 146055442,
-    "over_100k": 13,
-    "over_1m": 7,
-    "recent_90d": 10,
+    "shorts_found": 31,
+    "median_views_top10": 6553091,
+    "max_views": 146097077,
+    "over_100k": 17,
+    "over_1m": 8,
+    "recent_90d": 9,
     "recent_over_10k": 3,
-    "likes_per_100_views": 0.53,
+    "likes_per_100_views": 0.52,
     "top": [
      {
       "title": "Larger Shower Foot Scrubber Mat Non-Slip Suction Cup Exfoliating Massage Cleaner! 🦶🛀",
-      "views": 146055442,
+      "views": 146097077,
       "url": "https://www.youtube.com/shorts/MZmDSftP_SM",
-      "age_days": 102,
-      "likes": 514568
+      "age_days": 103,
+      "likes": 514618
+     },
+     {
+      "title": "Best Gift for Dad♥️",
+      "views": 79885000,
+      "url": "https://www.youtube.com/shorts/F5iKlb7BbZc",
+      "age_days": 153,
+      "likes": 491068
+     },
+     {
+      "title": "This Hair Massager Is Surprisingly Satisfying 😍✨ #Shorts",
+      "views": 29227875,
+      "url": "https://www.youtube.com/shorts/itEvK4cKG9s",
+      "age_days": 119,
+      "likes": 69453
      },
      {
       "title": "No Parlour, No Problem – Bring the Foot Spa Home! 🫧⋆｡",
-      "views": 24727073,
+      "views": 24729692,
       "url": "https://www.youtube.com/shorts/fNexsE9qYGI",
-      "age_days": 617,
-      "likes": 340562
-     },
-     {
-      "title": "Instant Foot Pain Relief 🦶Your partner will love this! #shorts",
-      "views": 14063312,
-      "url": "https://www.youtube.com/shorts/-jBYD5VTk0o",
-      "age_days": 611,
-      "likes": 96494
+      "age_days": 618,
+      "likes": 340546
      },
      {
       "title": "🫪Snake inside leg massager🤔 #shorts #meeshofinds #amazonfinds #homefinds",
-      "views": 9622921,
+      "views": 9724257,
       "url": "https://www.youtube.com/shorts/ZvoIBEQOXRM",
-      "age_days": 63,
-      "likes": 53168
-     },
-     {
-      "title": "Have A Great Relaxing Foot Massage With Satisfying ASMR Sound #shorts #footmassage",
-      "views": 3379775,
-      "url": "https://www.youtube.com/shorts/odGY2wlBFm8",
-      "age_days": 1320,
-      "likes": 40467
+      "age_days": 64,
+      "likes": 53558
      }
     ],
     "status": "LIVE",
     "via": "pagina+api",
     "comparable": true,
-    "_measured_ts": 1798305692.9027824,
-    "_measured_at": "2026-12-26 17:21 UTC"
+    "_measured_ts": 1798428820.043804,
+    "_measured_at": "2026-12-28 03:33 UTC"
    },
    "youtube_status": "LIVE",
    "trends_status": "LIVE",
@@ -3247,14 +3248,14 @@
     "crowding": "alta",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 2.7M vistas (el mayor, 146.1M)",
-     "Competencia alta: 7 Shorts pasan el millón de vistas",
-     "Últimos 90 días: 10 Shorts nuevos, 3 ya pasan las 10K vistas",
+     "Shorts: los 10 más vistos tienen una mediana de 6.6M vistas (el mayor, 146.1M)",
+     "Competencia alta: 8 Shorts pasan el millón de vistas",
+     "Últimos 90 días: 9 Shorts nuevos, 3 ya pasan las 10K vistas",
      "Google (EE. UU.): sube +156% en las últimas 4 semanas vs las 12 anteriores",
      "Amazon (EE. UU.): los 10 que más venden suman al menos 30K compras al mes · precio típico $79.99 · medido el 2026-12-25 03:34 UTC"
     ]
    },
-   "measured_at": "2026-12-26 17:21:33 UTC",
+   "measured_at": "2026-12-28 03:33:40 UTC",
    "trends": {
     "momentum_pct": 156.5,
     "low_volume": false,
@@ -3317,7 +3318,7 @@
     }
    ],
    "rising_at": "2026-12-25 03:34:06 UTC",
-   "youtube_at": "2026-12-26 17:21 UTC",
+   "youtube_at": "2026-12-28 03:33 UTC",
    "demand": {
     "amazon": {
      "keyword": "foot massager machine",
@@ -3369,8 +3370,8 @@
       "foot massager machine near me"
      ],
      "status": "LIVE",
-     "_measured_ts": 1798305693.4203358,
-     "_measured_at": "2026-12-26 17:21 UTC"
+     "_measured_ts": 1798428820.5724366,
+     "_measured_at": "2026-12-28 03:33 UTC"
     }
    }
   },
@@ -4652,126 +4653,138 @@
   "sleep-headband": {
    "youtube": {
     "keyword": "sleep headphones headband",
-    "shorts_found": 30,
-    "median_views_top10": 70614,
-    "max_views": 3736645,
-    "over_100k": 3,
-    "over_1m": 1,
-    "recent_90d": 16,
+    "shorts_found": 32,
+    "median_views_top10": 1772,
+    "max_views": 824214,
+    "over_100k": 2,
+    "over_1m": 0,
+    "recent_90d": 20,
     "recent_over_10k": 0,
-    "likes_per_100_views": 1.33,
+    "likes_per_100_views": 5.78,
     "top": [
      {
-      "title": "SnoozeBand Original Sleep Headphones Review",
-      "views": 3736645,
-      "url": "https://www.youtube.com/shorts/zHcKVSwAZIA",
-      "age_days": 1537,
-      "likes": 1596
-     },
-     {
       "title": "Angry Pinchu ft. Sleep Mask With Headphone #shorts #gadgets",
-      "views": 823818,
+      "views": 824214,
       "url": "https://www.youtube.com/shorts/6HWPiojd3D0",
-      "age_days": 1049,
-      "likes": 60685
+      "age_days": 1050,
+      "likes": 60678
      },
      {
       "title": "MUSICOZY Sleep Headphones Review: The Ultimate Sleep Aid for Insomnia Relief #shorts #shortvideo",
-      "views": 102914,
+      "views": 103373,
       "url": "https://www.youtube.com/shorts/Q0uAcTAPQO8",
-      "age_days": 1014,
-      "likes": 803
-     },
-     {
-      "title": "Would you try sleeping headphones?",
-      "views": 98214,
-      "url": "https://www.youtube.com/shorts/gnHIGw6E6cc",
-      "age_days": 1612,
-      "likes": 1587
+      "age_days": 1015,
+      "likes": 805
      },
      {
       "title": "Sleep & Train Like a Pro 🔥 2025 Bluetooth Headband Earphones Unboxed #techgadgets",
-      "views": 91833,
+      "views": 92470,
       "url": "https://www.youtube.com/shorts/qiOqRUph9oY",
-      "age_days": 584,
-      "likes": 493
+      "age_days": 586,
+      "likes": 495
+     },
+     {
+      "title": "Headband Bluetooth Sleeping Headphones 🌐 #bluetooth #sleepmusic #shorts #headband #headphones",
+      "views": 49604,
+      "url": "https://www.youtube.com/shorts/0OIeDrSR0oQ",
+      "age_days": 620,
+      "likes": 247
+     },
+     {
+      "title": "Can’t Sleep? 😴 This Bluetooth Sleep Headband Is Amazing! 🎧✨ #Shorts",
+      "views": 1927,
+      "url": "https://www.youtube.com/shorts/sRwSfXcUrkM",
+      "age_days": 120,
+      "likes": 15
      }
     ],
     "status": "LIVE",
     "via": "pagina+api",
     "comparable": true,
-    "_measured_ts": 1798286486.0769923,
-    "_measured_at": "2026-12-26 12:01 UTC"
+    "_measured_ts": 1798428798.190512,
+    "_measured_at": "2026-12-28 03:33 UTC"
    },
    "youtube_status": "LIVE",
    "trends_status": "LIVE",
    "market": {
-    "score": 84,
-    "video_score": 76,
+    "score": 64,
+    "video_score": 36,
     "trend_score": 100,
     "buy_score": 76,
     "crowding": "baja",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 71K vistas (el mayor, 3.7M)",
+     "Shorts: los 10 más vistos tienen una mediana de 2K vistas (el mayor, 824K)",
      "Competencia baja: casi nadie pasa el millón de vistas todavía",
-     "Últimos 90 días: 16 Shorts nuevos, 0 ya pasan las 10K vistas",
-     "Google (EE. UU.): sube +38% en las últimas 4 semanas vs las 12 anteriores",
-     "Amazon (EE. UU.): los 10 que más venden suman al menos 27K compras al mes · precio típico $19.99"
+     "Últimos 90 días: 20 Shorts nuevos, 0 ya pasan las 10K vistas",
+     "Google (EE. UU.): sube +27% en las últimas 4 semanas vs las 12 anteriores",
+     "Amazon (EE. UU.): los 10 que más venden suman al menos 27K compras al mes · precio típico $19.99 · medido el 2026-12-26 12:01 UTC"
     ]
    },
-   "measured_at": "2026-12-26 12:01:28 UTC",
+   "measured_at": "2026-12-28 03:33:24 UTC",
    "trends": {
-    "momentum_pct": 38.0,
+    "momentum_pct": 27.4,
     "low_volume": false,
-    "peak_ratio": 0.12,
-    "mean_recent": 11.5
+    "peak_ratio": 0.11,
+    "mean_recent": 11.2
    },
    "trends_series": [
-    42,
-    20,
+    19,
     15,
-    9,
-    8,
-    8,
-    9,
+    10,
     9,
     8,
     9,
-    8,
+    9,
     8,
     9,
     8,
     8,
+    8,
     9,
+    8,
+    9,
+    8,
     8,
     7,
-    7,
     8,
     8,
+    13,
     12,
     12,
     12,
     11,
-    11
+    10
    ],
-   "trends_at": "2026-12-24 22:17 UTC",
+   "trends_at": "2026-12-28 03:33:20 UTC",
    "rising": [
     {
+     "query": "beats studio pro wireless headphones",
+     "growth": "Breakout"
+    },
+    {
+     "query": "olly sleep",
+     "growth": "Breakout"
+    },
+    {
+     "query": "beats solo 4 on-ear wireless headphones",
+     "growth": "Breakout"
+    },
+    {
+     "query": "sony wh-1000xm5 wireless noise canceling headphones",
+     "growth": "Breakout"
+    },
+    {
      "query": "bluetooth sleep headphones",
-     "growth": "+250%"
+     "growth": "+200%"
     },
     {
-     "query": "sleep headphones headband",
-     "growth": "+120%"
-    },
-    {
-     "query": "headphones for sleep",
-     "growth": "+60%"
+     "query": "bose quietcomfort ultra headphones",
+     "growth": "+200%"
     }
    ],
-   "rising_at": "2026-11-17 14:59:33 UTC",
-   "youtube_at": "2026-12-26 12:01 UTC",
+   "rising_at": "2026-12-28 03:33:23 UTC",
+   "youtube_at": "2026-12-28 03:33 UTC",
    "demand": {
     "amazon": {
      "keyword": "sleep headphones headband",
@@ -4806,7 +4819,8 @@
      ],
      "status": "LIVE",
      "_measured_ts": 1798286488.3420873,
-     "_measured_at": "2026-12-26 12:01 UTC"
+     "_measured_at": "2026-12-26 12:01 UTC",
+     "_cached": true
     },
     "shopping": {
      "keyword": "sleep headphones headband",
@@ -4818,8 +4832,8 @@
       "perytong wireless bluetooth sleep headphones headband"
      ],
      "status": "LIVE",
-     "_measured_ts": 1798286488.8804557,
-     "_measured_at": "2026-12-26 12:01 UTC"
+     "_measured_ts": 1798428804.543791,
+     "_measured_at": "2026-12-28 03:33 UTC"
     }
    }
   },
@@ -5000,72 +5014,68 @@
    "youtube_status": "LIVE",
    "trends_status": "LIVE",
    "market": {
-    "score": 90,
-    "video_score": 93,
+    "score": 91,
+    "video_score": 95,
     "trend_score": 100,
     "buy_score": 94,
     "crowding": "media",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 335K vistas (el mayor, 4.6M)",
+     "Shorts: los 10 más vistos tienen una mediana de 389K vistas (el mayor, 4.6M)",
      "Competencia media: 2 Shorts pasan el millón de vistas",
-     "Últimos 90 días: 11 Shorts nuevos, 3 ya pasan las 10K vistas",
-     "Google (EE. UU.): sube +82% en las últimas 4 semanas vs las 12 anteriores",
+     "Últimos 90 días: 10 Shorts nuevos, 3 ya pasan las 10K vistas",
+     "Google (EE. UU.): sube +67% en las últimas 4 semanas vs las 12 anteriores",
      "Amazon (EE. UU.): los 10 que más venden suman al menos 140K compras al mes · precio típico $20.49 · medido el 2026-12-24 22:17 UTC"
     ]
    },
-   "measured_at": "2026-12-26 17:21:19 UTC",
+   "measured_at": "2026-12-28 03:33:32 UTC",
    "trends": {
-    "momentum_pct": 82.5,
+    "momentum_pct": 66.7,
     "low_volume": false,
-    "peak_ratio": 0.26,
-    "mean_recent": 26.0
+    "peak_ratio": 0.25,
+    "mean_recent": 25.0
    },
    "trends_series": [
-    33,
     26,
-    21,
-    22,
+    18,
+    23,
+    0,
     15,
-    12,
     14,
     0,
-    21,
-    10,
-    13,
-    17,
-    16,
-    0,
-    19,
-    19,
-    12,
-    0,
     18,
-    16,
-    22,
+    14,
+    18,
+    13,
+    21,
+    0,
+    20,
+    18,
+    11,
+    10,
     19,
-    24,
+    16,
+    15,
+    17,
+    20,
     23,
-    29,
-    28
+    28,
+    22,
+    27
    ],
-   "trends_at": "2026-12-24 22:17 UTC",
+   "trends_at": "2026-12-28 03:33:30 UTC",
    "rising": [
     {
-     "query": "mafiti lcd writing tablet",
-     "growth": "Breakout"
+     "query": "bravokids lcd writing tablet",
+     "growth": "+200%"
     },
     {
      "query": "richgv lcd writing tablet",
-     "growth": "+350%"
+     "growth": "+130%"
     },
     {
-     "query": "lcd writing tablet 12 inch",
-     "growth": "+120%"
-    },
-    {
-     "query": "lcd writing tablet 10 inch",
-     "growth": "+100%"
+     "query": "mafiti lcd writing tablet",
+     "growth": "+90%"
     },
     {
      "query": "8.5 inch lcd writing tablet",
@@ -5073,63 +5083,63 @@
     },
     {
      "query": "8.5 lcd writing tablet",
-     "growth": "+60%"
+     "growth": "+40%"
     }
    ],
-   "rising_at": "2026-12-21 13:39:55 UTC",
+   "rising_at": "2026-12-28 03:33:31 UTC",
    "youtube": {
     "keyword": "lcd writing tablet kids",
     "shorts_found": 19,
-    "median_views_top10": 334690,
-    "max_views": 4587441,
+    "median_views_top10": 388584,
+    "max_views": 4617170,
     "over_100k": 8,
     "over_1m": 2,
-    "recent_90d": 11,
+    "recent_90d": 10,
     "recent_over_10k": 3,
     "likes_per_100_views": 0.59,
     "top": [
      {
       "title": "LCD Writing Tablet #forkids #writingtablet #art #shorts #alphabet #abcd #tutorial #short #drawing",
-      "views": 4587441,
+      "views": 4617170,
       "url": "https://www.youtube.com/shorts/qKMsAji6yKw",
-      "age_days": 924,
-      "likes": 22061
+      "age_days": 925,
+      "likes": 22225
      },
      {
       "title": "LCD Panel Writing 🖍️Tablet Unboxing Testing 🔥",
-      "views": 1570165,
+      "views": 1575895,
       "url": "https://www.youtube.com/shorts/P2AG63NeqAA",
-      "age_days": 515,
-      "likes": 6003
+      "age_days": 516,
+      "likes": 6023
      },
      {
       "title": "Amazing LCD Writing Tablet📳🤩✨ #funny #sprunki",
-      "views": 769393,
+      "views": 769707,
       "url": "https://www.youtube.com/shorts/ozY7DJzogYQ",
-      "age_days": 487,
-      "likes": 11158
+      "age_days": 488,
+      "likes": 11157
      },
      {
       "title": "Amazing Mini Keychain Drawing Board 🤩🎨✨ #shorts #stationery",
-      "views": 538808,
+      "views": 559034,
       "url": "https://www.youtube.com/shorts/Yf5pjV3xbdc",
-      "age_days": 7
+      "age_days": 9
      },
      {
-      "title": "Unboxing LCD Writing Tablet 🤪",
-      "views": 387316,
-      "url": "https://www.youtube.com/shorts/lHyJrk6kgF8",
-      "age_days": 499,
-      "likes": 1721
+      "title": "Rihana Got a Surprise Gift! 😍🎁 | LCD Writing Tablet Drawing Challenge #shorts",
+      "views": 388871,
+      "url": "https://www.youtube.com/shorts/dytrQ-XzYS0",
+      "age_days": 30,
+      "likes": 3541
      }
     ],
     "status": "LIVE",
     "via": "pagina+api",
     "comparable": true,
-    "_measured_ts": 1798305676.0683787,
-    "_measured_at": "2026-12-26 17:21 UTC"
+    "_measured_ts": 1798428808.1259623,
+    "_measured_at": "2026-12-28 03:33 UTC"
    },
-   "youtube_at": "2026-12-26 17:21 UTC",
+   "youtube_at": "2026-12-28 03:33 UTC",
    "demand": {
     "amazon": {
      "keyword": "lcd writing tablet kids",
@@ -5180,137 +5190,137 @@
       "kids' lcd writing & drawing tablet"
      ],
      "status": "LIVE",
-     "_measured_ts": 1798305679.1107059,
-     "_measured_at": "2026-12-26 17:21 UTC"
+     "_measured_ts": 1798428812.2699614,
+     "_measured_at": "2026-12-28 03:33 UTC"
     }
    }
   },
   "solar-garden-lights": {
    "youtube": {
     "keyword": "solar garden lights",
-    "shorts_found": 33,
-    "median_views_top10": 1925101,
-    "max_views": 8072080,
-    "over_100k": 20,
-    "over_1m": 9,
-    "recent_90d": 17,
-    "recent_over_10k": 16,
-    "likes_per_100_views": 0.79,
+    "shorts_found": 34,
+    "median_views_top10": 2259329,
+    "max_views": 8072241,
+    "over_100k": 22,
+    "over_1m": 10,
+    "recent_90d": 19,
+    "recent_over_10k": 15,
+    "likes_per_100_views": 0.78,
     "top": [
      {
       "title": "Outdoor Solar Light #gadgets #products #youtubeshorts #shorts",
-      "views": 8072080,
+      "views": 8072241,
       "url": "https://www.youtube.com/shorts/Ik5zGy5NBMM",
-      "age_days": 1164,
+      "age_days": 1166,
       "likes": 57451
      },
      {
       "title": "No Electricity Bill! 😱 | Outdoor Solar Light",
-      "views": 7304199,
+      "views": 7376686,
       "url": "https://www.youtube.com/shorts/AwMC7LAEDfY",
-      "age_days": 145,
-      "likes": 45069
+      "age_days": 147,
+      "likes": 45531
      },
      {
       "title": "Best solar lights for balcony and terrace garden 🪴 #sustainability #solarenergy",
-      "views": 2561080,
+      "views": 2620773,
       "url": "https://www.youtube.com/shorts/3z1jL4xTRDc",
-      "age_days": 178,
-      "likes": 25517
+      "age_days": 180,
+      "likes": 26121
      },
      {
       "title": "🔥 100W Solar Flood Light | Super Bright Lighting ☀️💡 No Electricity Bill #shorts  #shortsfeed",
-      "views": 2376189,
+      "views": 2400356,
       "url": "https://www.youtube.com/shorts/Mehf1jhIbLc",
-      "age_days": 112,
-      "likes": 16086
+      "age_days": 114,
+      "likes": 16278
      },
      {
-      "title": "Waterproof LED Solar light,Wall Garden,Pathway, Backyard #solarlight #outdoorlighting #light #decor",
-      "views": 2176021,
-      "url": "https://www.youtube.com/shorts/nqGMMa9l92I",
-      "age_days": 546,
-      "likes": 14484
+      "title": "Solar Outdoor Light ☀️#SolarOutdoorLight #SolarLight #Gadgets #VIRALREELS",
+      "views": 2338881,
+      "url": "https://www.youtube.com/shorts/XGYDZOjXmWs",
+      "age_days": 65,
+      "likes": 17588
      }
     ],
     "status": "LIVE",
     "via": "pagina+api",
     "comparable": true,
-    "_measured_ts": 1798236929.4698734,
-    "_measured_at": "2026-12-25 22:15 UTC",
+    "_measured_ts": 1798407486.7048814,
+    "_measured_at": "2026-12-27 21:38 UTC",
     "_cached": true
    },
    "youtube_status": "LIVE",
    "trends_status": "LIVE",
    "market": {
-    "score": 71,
+    "score": 63,
     "video_score": 100,
-    "trend_score": 65,
-    "buy_score": 85,
+    "trend_score": 40,
+    "buy_score": 84,
     "crowding": "alta",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 1.9M vistas (el mayor, 8.1M)",
-     "Competencia alta: 9 Shorts pasan el millón de vistas",
-     "Últimos 90 días: 17 Shorts nuevos, 16 ya pasan las 10K vistas",
-     "Google (EE. UU.): estable +4% en las últimas 4 semanas vs las 12 anteriores",
-     "Amazon (EE. UU.): los 10 que más venden suman al menos 65K compras al mes · precio típico $26.48 · medido el 2026-12-26 03:32 UTC"
+     "Shorts: los 10 más vistos tienen una mediana de 2.3M vistas (el mayor, 8.1M)",
+     "Competencia alta: 10 Shorts pasan el millón de vistas",
+     "Últimos 90 días: 19 Shorts nuevos, 15 ya pasan las 10K vistas",
+     "Google (EE. UU.): baja -10% en las últimas 4 semanas vs las 12 anteriores",
+     "Amazon (EE. UU.): los 10 que más venden suman al menos 59K compras al mes · precio típico $26.48 · medido el 2026-12-27 02:59 UTC"
     ]
    },
-   "measured_at": "2026-12-26 17:21:19 UTC",
+   "measured_at": "2026-12-28 03:33:32 UTC",
    "trends": {
-    "momentum_pct": 4.5,
+    "momentum_pct": -10.2,
     "low_volume": false,
-    "peak_ratio": 0.45,
-    "mean_recent": 44.5
+    "peak_ratio": 0.38,
+    "mean_recent": 37.5
    },
    "trends_series": [
-    76,
     52,
     43,
-    43,
+    40,
+    39,
+    39,
+    38,
+    37,
+    38,
+    38,
+    38,
+    39,
+    38,
     40,
     37,
-    39,
+    42,
     38,
-    39,
-    39,
-    40,
+    36,
     41,
-    44,
-    42,
-    38,
-    44,
-    39,
-    39,
-    42,
-    44,
-    50,
-    48,
-    50,
+    43,
+    47,
     49,
-    46,
-    33
+    51,
+    50,
+    43,
+    33,
+    24
    ],
-   "trends_at": "2026-12-26 12:00 UTC",
+   "trends_at": "2026-12-27 12:13 UTC",
    "rising": [],
    "rising_at": "2026-11-10 13:51:37 UTC",
-   "youtube_at": "2026-12-25 22:15 UTC",
+   "youtube_at": "2026-12-27 21:38 UTC",
    "demand": {
     "amazon": {
      "keyword": "solar garden lights",
      "listings": 48,
-     "matched": 32,
+     "matched": 30,
      "low_sample": false,
-     "units_month_top10": 65000,
-     "sellers_1k": 23,
+     "units_month_top10": 59000,
+     "sellers_1k": 21,
      "median_price": 26.48,
      "top": [
       {
        "asin": "B0CPHZL35M",
        "title": "GIGALUMI 2 Pack Solar Firework Lights Outdoor, Christmas Garden Decorations",
        "units": 10000,
-       "price": 16.99,
+       "price": 15.99,
        "url": "https://www.amazon.com/dp/B0CPHZL35M"
       },
       {
@@ -5329,8 +5339,8 @@
       }
      ],
      "status": "LIVE",
-     "_measured_ts": 1798255928.0698113,
-     "_measured_at": "2026-12-26 03:32 UTC",
+     "_measured_ts": 1798340391.2937264,
+     "_measured_at": "2026-12-27 02:59 UTC",
      "_cached": true
     },
     "shopping": {
@@ -5347,8 +5357,8 @@
       "solar garden lights home depot"
      ],
      "status": "LIVE",
-     "_measured_ts": 1798236929.999005,
-     "_measured_at": "2026-12-25 22:15 UTC",
+     "_measured_ts": 1798407487.2259514,
+     "_measured_at": "2026-12-27 21:38 UTC",
      "_cached": true
     }
    }
