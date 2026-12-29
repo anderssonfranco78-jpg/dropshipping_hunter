@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29 01:20:54 UTC",
+ "updated_at": "2026-12-29 14:05:50 UTC",
  "ideas": {
   "cat-water-fountain": {
    "youtube": {
@@ -365,56 +365,56 @@
   "lick-mat": {
    "youtube": {
     "keyword": "dog lick mat",
-    "shorts_found": 30,
-    "median_views_top10": 9078,
-    "max_views": 1320056,
+    "shorts_found": 29,
+    "median_views_top10": 2060,
+    "max_views": 1321070,
     "over_100k": 2,
     "over_1m": 1,
-    "recent_90d": 23,
+    "recent_90d": 26,
     "recent_over_10k": 0,
-    "likes_per_100_views": 3.36,
+    "likes_per_100_views": 3.37,
     "top": [
      {
       "title": "Cat Lickmat Enrichment #catasmr #catenrichment",
-      "views": 1320056,
+      "views": 1321070,
       "url": "https://www.youtube.com/shorts/gjOMcoYGlkc",
-      "age_days": 696,
-      "likes": 48279
+      "age_days": 698,
+      "likes": 48290
      },
      {
       "title": "*ASMR* PUPPY LICK MAT! #asmr #restock #dog #petproducts #amazonstorefront",
-      "views": 448217,
+      "views": 448565,
       "url": "https://www.youtube.com/shorts/MYuszDwVx7A",
-      "age_days": 858,
-      "likes": 11353
+      "age_days": 860,
+      "likes": 11352
      },
      {
       "title": "Perfect lick mat for any dog! #shorts #dachshund #lickmat #enrichment #dogenrichment #dogs",
-      "views": 19588,
+      "views": 19591,
       "url": "https://www.youtube.com/shorts/MBO-h6SpZtM",
-      "age_days": 1244,
+      "age_days": 1246,
       "likes": 913
      },
      {
-      "title": "Enrichment lick mat for dogs #shorts",
-      "views": 14712,
-      "url": "https://www.youtube.com/shorts/dpSc2MAdaFk",
-      "age_days": 1343,
-      "likes": 374
+      "title": "Try This Lick Mat Trick for Easier Dog Bath Time! 🛁🐶 #Shorts",
+      "views": 2620,
+      "url": "https://www.youtube.com/shorts/hdJ-Z26_0n0",
+      "age_days": 3,
+      "likes": 18
      },
      {
-      "title": "Benefits Of Lick Mats For Dogs #shorts",
-      "views": 11203,
-      "url": "https://www.youtube.com/shorts/gOpe_vJBv7o",
-      "age_days": 870,
-      "likes": 466
+      "title": "Bath Time Trick! 🛁 Lick Mat Keeps Dogs Calm #Shorts",
+      "views": 2562,
+      "url": "https://www.youtube.com/shorts/8nf_tDHc-P0",
+      "age_days": 17,
+      "likes": 28
      }
     ],
     "status": "LIVE",
     "via": "pagina+api",
     "comparable": true,
-    "_measured_ts": 1798373623.339664,
-    "_measured_at": "2026-12-27 12:13 UTC"
+    "_measured_ts": 1798553118.6329148,
+    "_measured_at": "2026-12-29 14:05 UTC"
    },
    "youtube_status": "LIVE",
    "trends": {
@@ -453,22 +453,22 @@
    ],
    "trends_status": "LIVE",
    "market": {
-    "score": 62,
-    "video_score": 54,
+    "score": 54,
+    "video_score": 38,
     "trend_score": 65,
     "buy_score": 76,
     "crowding": "baja",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 9K vistas (el mayor, 1.3M)",
+     "Shorts: los 10 más vistos tienen una mediana de 2K vistas (el mayor, 1.3M)",
      "Competencia baja: casi nadie pasa el millón de vistas todavía",
-     "Últimos 90 días: 23 Shorts nuevos, 0 ya pasan las 10K vistas",
+     "Últimos 90 días: 26 Shorts nuevos, 0 ya pasan las 10K vistas",
      "Google (EE. UU.): estable -0% en las últimas 4 semanas vs las 12 anteriores",
      "Amazon (EE. UU.): los 10 que más venden suman al menos 27K compras al mes · precio típico $9.99"
     ]
    },
-   "measured_at": "2026-12-27 12:13:51 UTC",
-   "trends_at": "2026-12-27 12:13:46 UTC",
+   "measured_at": "2026-12-29 14:05:22 UTC",
+   "trends_at": "2026-12-27 12:13 UTC",
    "rising": [
     {
      "query": "stainless steel lick mat",
@@ -480,12 +480,12 @@
     }
    ],
    "rising_at": "2026-12-27 12:13:47 UTC",
-   "youtube_at": "2026-12-27 12:13 UTC",
+   "youtube_at": "2026-12-29 14:05 UTC",
    "demand": {
     "amazon": {
      "keyword": "dog lick mat",
      "listings": 48,
-     "matched": 43,
+     "matched": 42,
      "low_sample": false,
      "units_month_top10": 27000,
      "sellers_1k": 14,
@@ -500,7 +500,7 @@
       },
       {
        "asin": "B0DK6VVQJ3",
-       "title": "Slow Feeder Dog Lick Bowl & Lick Mat with Rolling Ball for Liquid Treats | Dog Enrichment Toys, 2-in-1 Puzzle Feeder, Suction-Base Design, A",
+       "title": "Stainless Steel Lick Mat for Dogs & Cats - Dishwasher Safe, Suction Cups | Chew-Proof Metal Licking Pad & Slow Feeder for Peanut Butter, Wet",
        "units": 6000,
        "price": 6.19,
        "url": "https://www.amazon.com/dp/B0DK6VVQJ3"
@@ -514,8 +514,8 @@
       }
      ],
      "status": "LIVE",
-     "_measured_ts": 1798373630.4574215,
-     "_measured_at": "2026-12-27 12:13 UTC"
+     "_measured_ts": 1798553121.5697534,
+     "_measured_at": "2026-12-29 14:05 UTC"
     },
     "shopping": {
      "keyword": "dog lick mat",
@@ -531,8 +531,8 @@
       "small dog lick mat"
      ],
      "status": "LIVE",
-     "_measured_ts": 1798373631.08976,
-     "_measured_at": "2026-12-27 12:13 UTC"
+     "_measured_ts": 1798553122.1174896,
+     "_measured_at": "2026-12-29 14:05 UTC"
     }
    }
   },
@@ -724,115 +724,111 @@
   "pet-hair-roller": {
    "youtube": {
     "keyword": "pet hair remover roller",
-    "shorts_found": 31,
-    "median_views_top10": 120938,
-    "max_views": 8902055,
-    "over_100k": 5,
-    "over_1m": 1,
-    "recent_90d": 26,
-    "recent_over_10k": 2,
-    "likes_per_100_views": 1.42,
+    "shorts_found": 34,
+    "median_views_top10": 346728,
+    "max_views": 389921113,
+    "over_100k": 11,
+    "over_1m": 2,
+    "recent_90d": 23,
+    "recent_over_10k": 1,
+    "likes_per_100_views": 1.18,
     "top": [
      {
-      "title": "An Honest Review of Pet Hair Removal Tools🔍 #pethairremoval #pethairremover #pethair #petparents",
-      "views": 8902055,
-      "url": "https://www.youtube.com/shorts/vRm-SuMBl-0",
-      "age_days": 36,
-      "likes": 122330
+      "title": "This is the best and fastest way to remove pet hair! I use this everywhere #cleaning #petbrush #cat",
+      "views": 389921113,
+      "url": "https://www.youtube.com/shorts/sdNKcmKzcko",
+      "age_days": 539,
+      "likes": 4540217
+     },
+     {
+      "title": "Pet Hair Removal Gloves 🧤😲",
+      "views": 2039564,
+      "url": "https://www.youtube.com/shorts/r3YB6IxKEs8",
+      "age_days": 311,
+      "likes": 77425
+     },
+     {
+      "title": "Pet Hair Remover for Clothes🐈shasha hair dress la iruntha ithulathan remove pannuven #cat #shorts",
+      "views": 753271,
+      "url": "https://www.youtube.com/shorts/6Yvbksv0fa8",
+      "age_days": 442,
+      "likes": 9846
      },
      {
       "title": "ShaSha unnalathan itha vangiruken!Pet hair remover lint roller for clothes furniture sofa #shorts",
-      "views": 368748,
+      "views": 368933,
       "url": "https://www.youtube.com/shorts/fXNOkCJU4uI",
-      "age_days": 132,
-      "likes": 5191
+      "age_days": 134,
+      "likes": 5192
      },
      {
-      "title": "Testing The Best Pet Pet Hair Remover! Does It Work?",
-      "views": 291433,
-      "url": "https://www.youtube.com/shorts/d_nn2-z_6ls",
-      "age_days": 1397,
-      "likes": 4838
-     },
-     {
-      "title": "The holy grail laundry hack for removing pet hair from indigopetco #laundry #pethairremoval",
-      "views": 264658,
-      "url": "https://www.youtube.com/shorts/51Clw6n2Cd0",
-      "age_days": 1333,
-      "likes": 2704
-     },
-     {
-      "title": "Testing the world’s most popular fur removing product! #bestpetsupplies #amazonfinds",
-      "views": 192305,
-      "url": "https://www.youtube.com/shorts/7nCh3gGMlcg",
-      "age_days": 1320,
-      "likes": 7383
+      "title": "Testing Out The ChomChom Pet Hair Removal Roller | The Pack",
+      "views": 346823,
+      "url": "https://www.youtube.com/shorts/-ODkUQHCeYk",
+      "age_days": 686,
+      "likes": 11676
      }
     ],
     "status": "LIVE",
     "via": "pagina+api",
     "comparable": true,
-    "_measured_ts": 1798373634.147557,
-    "_measured_at": "2026-12-27 12:13 UTC"
+    "_measured_ts": 1798553124.9327376,
+    "_measured_at": "2026-12-29 14:05 UTC"
    },
    "youtube_status": "LIVE",
    "trends": {
-    "momentum_pct": 1.8,
+    "momentum_pct": 5.0,
     "low_volume": false,
     "peak_ratio": 0.14,
     "mean_recent": 14.0
    },
    "trends_series": [
-    48,
     25,
-    20,
+    21,
     15,
     16,
-    13,
-    13,
+    14,
+    12,
     15,
     14,
     11,
+    17,
+    14,
+    12,
+    15,
+    13,
+    13,
+    14,
+    13,
+    13,
+    11,
+    13,
+    15,
+    14,
     16,
+    11,
     15,
-    13,
-    15,
-    13,
-    13,
-    14,
-    13,
-    13,
-    12,
-    14,
-    14,
-    15,
-    15,
-    12,
     14
    ],
    "trends_status": "LIVE",
    "market": {
-    "score": 77,
-    "video_score": 82,
+    "score": 78,
+    "video_score": 93,
     "trend_score": 65,
-    "buy_score": 86,
-    "crowding": "baja",
+    "buy_score": 87,
+    "crowding": "media",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 121K vistas (el mayor, 8.9M)",
-     "Competencia baja: casi nadie pasa el millón de vistas todavía",
-     "Últimos 90 días: 26 Shorts nuevos, 2 ya pasan las 10K vistas",
-     "Google (EE. UU.): estable +2% en las últimas 4 semanas vs las 12 anteriores",
-     "Amazon (EE. UU.): los 10 que más venden suman al menos 72K compras al mes · precio típico $15.99"
+     "Shorts: los 10 más vistos tienen una mediana de 347K vistas (el mayor, 389.9M)",
+     "Competencia media: 2 Shorts pasan el millón de vistas",
+     "Últimos 90 días: 23 Shorts nuevos, 1 ya pasan las 10K vistas",
+     "Google (EE. UU.): estable +5% en las últimas 4 semanas vs las 12 anteriores",
+     "Amazon (EE. UU.): los 10 que más venden suman al menos 79K compras al mes · precio típico $15.99"
     ]
    },
-   "measured_at": "2026-12-27 12:13:57 UTC",
-   "trends_at": "2026-12-25 22:16 UTC",
+   "measured_at": "2026-12-29 14:05:32 UTC",
+   "trends_at": "2026-12-29 14:05:27 UTC",
    "rising": [
-    {
-     "query": "pure path pet hair remover reviews",
-     "growth": "Breakout"
-    },
     {
      "query": "odoban pet oxy stain remover",
      "growth": "Breakout"
@@ -842,28 +838,32 @@
      "growth": "Breakout"
     },
     {
-     "query": "pure path pet hair remover",
-     "growth": "+600%"
+     "query": "ace2ace pet hair remover roller",
+     "growth": "Breakout"
     },
     {
-     "query": "chomchom roller pet hair remover",
-     "growth": "+250%"
+     "query": "pure path pet hair remover",
+     "growth": "+450%"
     },
     {
      "query": "chomchom pet hair remover",
      "growth": "+200%"
+    },
+    {
+     "query": "uproot pet hair remover",
+     "growth": "+200%"
     }
    ],
-   "rising_at": "2026-12-22 13:02:59 UTC",
-   "youtube_at": "2026-12-27 12:13 UTC",
+   "rising_at": "2026-12-29 14:05:29 UTC",
+   "youtube_at": "2026-12-29 14:05 UTC",
    "demand": {
     "amazon": {
      "keyword": "pet hair remover roller",
      "listings": 48,
-     "matched": 23,
+     "matched": 24,
      "low_sample": false,
-     "units_month_top10": 72000,
-     "sellers_1k": 15,
+     "units_month_top10": 79000,
+     "sellers_1k": 17,
      "median_price": 15.99,
      "top": [
       {
@@ -889,8 +889,8 @@
       }
      ],
      "status": "LIVE",
-     "_measured_ts": 1798373636.866009,
-     "_measured_at": "2026-12-27 12:13 UTC"
+     "_measured_ts": 1798553131.7014282,
+     "_measured_at": "2026-12-29 14:05 UTC"
     },
     "shopping": {
      "keyword": "pet hair remover roller",
@@ -903,118 +903,118 @@
       "lint roller pet hair remover"
      ],
      "status": "LIVE",
-     "_measured_ts": 1798373637.4422653,
-     "_measured_at": "2026-12-27 12:13 UTC"
+     "_measured_ts": 1798553132.2368252,
+     "_measured_at": "2026-12-29 14:05 UTC"
     }
    }
   },
   "spin-scrubber": {
    "youtube": {
     "keyword": "electric spin scrubber",
-    "shorts_found": 32,
-    "median_views_top10": 104854,
-    "max_views": 2198452,
+    "shorts_found": 36,
+    "median_views_top10": 123729,
+    "max_views": 2199504,
     "over_100k": 5,
     "over_1m": 2,
-    "recent_90d": 27,
-    "recent_over_10k": 1,
-    "likes_per_100_views": 0.57,
+    "recent_90d": 30,
+    "recent_over_10k": 2,
+    "likes_per_100_views": 0.56,
     "top": [
      {
       "title": "Multi-Functional 5-in-1 Electric Spin Scrubber | Magic Power Cleaning Tool for Home 🧼✨",
-      "views": 2198452,
+      "views": 2199504,
       "url": "https://www.youtube.com/shorts/1gudMQbGsv0",
-      "age_days": 518,
-      "likes": 7600
+      "age_days": 520,
+      "likes": 7603
      },
      {
       "title": "New RYOBI USB Power Scrubber 🫧",
-      "views": 2139458,
+      "views": 2140956,
       "url": "https://www.youtube.com/shorts/es5ssAzZbnY",
-      "age_days": 1282,
-      "likes": 15842
+      "age_days": 1284,
+      "likes": 15847
      },
      {
       "title": "Home Cleaning Hacks | Easy Home Cleaning Tools | Agaro Spin Scrubber 🥳 #homefinds #finds #flipkart",
-      "views": 947240,
+      "views": 952663,
       "url": "https://www.youtube.com/shorts/_tBx4F-4DBg",
-      "age_days": 608,
-      "likes": 5915
+      "age_days": 610,
+      "likes": 5940
      },
      {
       "title": "Electric Spin Scrubber AMAZON FINDS",
-      "views": 423591,
+      "views": 424750,
       "url": "https://www.youtube.com/shorts/1wNm9y-8-7A",
-      "age_days": 1446,
-      "likes": 3442
+      "age_days": 1448,
+      "likes": 3444
      },
      {
       "title": "Bathroom Cleaning இனி Easy! AGARO Electric Spin Scrubber 🧹 #CleaningGadgets #HomeCleaning #Shorts",
-      "views": 204526,
+      "views": 208147,
       "url": "https://www.youtube.com/shorts/NzhF2laIuts",
-      "age_days": 40,
-      "likes": 788
+      "age_days": 42,
+      "likes": 806
      }
     ],
     "status": "LIVE",
     "via": "pagina+api",
     "comparable": true,
-    "_measured_ts": 1798373641.0216217,
-    "_measured_at": "2026-12-27 12:14 UTC"
+    "_measured_ts": 1798553135.4403672,
+    "_measured_at": "2026-12-29 14:05 UTC"
    },
    "youtube_status": "LIVE",
    "trends": {
-    "momentum_pct": -4.8,
+    "momentum_pct": 2.9,
     "low_volume": false,
-    "peak_ratio": 0.23,
-    "mean_recent": 23.0
+    "peak_ratio": 0.24,
+    "mean_recent": 23.8
    },
    "trends_series": [
-    69,
     41,
-    41,
-    31,
+    42,
+    29,
+    28,
+    33,
     28,
     31,
-    27,
-    30,
-    35,
+    33,
     28,
     30,
-    27,
+    25,
     18,
     27,
     22,
-    25,
+    24,
+    26,
+    22,
+    19,
+    23,
+    22,
     26,
     23,
-    19,
-    24,
-    22,
-    27,
-    24,
     22,
     20,
-    26
+    25,
+    28
    ],
    "trends_status": "LIVE",
    "market": {
     "score": 72,
-    "video_score": 81,
+    "video_score": 82,
     "trend_score": 65,
     "buy_score": 85,
     "crowding": "media",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 105K vistas (el mayor, 2.2M)",
+     "Shorts: los 10 más vistos tienen una mediana de 124K vistas (el mayor, 2.2M)",
      "Competencia media: 2 Shorts pasan el millón de vistas",
-     "Últimos 90 días: 27 Shorts nuevos, 1 ya pasan las 10K vistas",
-     "Google (EE. UU.): estable -5% en las últimas 4 semanas vs las 12 anteriores",
-     "Amazon (EE. UU.): los 10 que más venden suman al menos 64K compras al mes · precio típico $34.48"
+     "Últimos 90 días: 30 Shorts nuevos, 2 ya pasan las 10K vistas",
+     "Google (EE. UU.): estable +3% en las últimas 4 semanas vs las 12 anteriores",
+     "Amazon (EE. UU.): los 10 que más venden suman al menos 62K compras al mes · precio típico $35.99"
     ]
    },
-   "measured_at": "2026-12-27 12:14:04 UTC",
-   "trends_at": "2026-12-26 03:32 UTC",
+   "measured_at": "2026-12-29 14:05:41 UTC",
+   "trends_at": "2026-12-29 14:05:37 UTC",
    "rising": [
     {
      "query": "hoto grip cordless spin scrubber",
@@ -1042,16 +1042,16 @@
     }
    ],
    "rising_at": "2026-12-26 03:32:20 UTC",
-   "youtube_at": "2026-12-27 12:14 UTC",
+   "youtube_at": "2026-12-29 14:05 UTC",
    "demand": {
     "amazon": {
      "keyword": "electric spin scrubber",
      "listings": 48,
-     "matched": 44,
+     "matched": 45,
      "low_sample": false,
-     "units_month_top10": 64000,
-     "sellers_1k": 19,
-     "median_price": 34.48,
+     "units_month_top10": 62000,
+     "sellers_1k": 21,
+     "median_price": 35.99,
      "top": [
       {
        "asin": "B0C1NJDTTX",
@@ -1064,7 +1064,7 @@
        "asin": "B0B7RSV894",
        "title": "Electric Spin Scrubber, Power Shower Cleaning Brush with Long Handle",
        "units": 10000,
-       "price": 39.99,
+       "price": 35.99,
        "url": "https://www.amazon.com/dp/B0B7RSV894"
       },
       {
@@ -1076,8 +1076,8 @@
       }
      ],
      "status": "LIVE",
-     "_measured_ts": 1798373643.6619866,
-     "_measured_at": "2026-12-27 12:14 UTC"
+     "_measured_ts": 1798553140.8977547,
+     "_measured_at": "2026-12-29 14:05 UTC"
     },
     "shopping": {
      "keyword": "electric spin scrubber",
@@ -1093,8 +1093,8 @@
       "electric spin scrubber brush"
      ],
      "status": "LIVE",
-     "_measured_ts": 1798373644.195001,
-     "_measured_at": "2026-12-27 12:14 UTC"
+     "_measured_ts": 1798553141.4225366,
+     "_measured_at": "2026-12-29 14:05 UTC"
     }
    }
   },
@@ -1673,111 +1673,111 @@
   "veggie-chopper": {
    "youtube": {
     "keyword": "vegetable chopper",
-    "shorts_found": 35,
-    "median_views_top10": 352159,
-    "max_views": 3044632,
-    "over_100k": 5,
-    "over_1m": 3,
-    "recent_90d": 32,
-    "recent_over_10k": 12,
-    "likes_per_100_views": 0.39,
+    "shorts_found": 42,
+    "median_views_top10": 2083447,
+    "max_views": 49295980,
+    "over_100k": 20,
+    "over_1m": 8,
+    "recent_90d": 27,
+    "recent_over_10k": 16,
+    "likes_per_100_views": 1.29,
     "top": [
      {
+      "title": "Viral Vegetable Slicer Test 🥕",
+      "views": 49295980,
+      "url": "https://www.youtube.com/shorts/s7W-fLzgfaA",
+      "age_days": 114,
+      "likes": 803505
+     },
+     {
+      "title": "Professional Wooden Handle Stainless Steel Peeler | 2-in-1 Shredder & Slicer! 🥕🔪 #shorts",
+      "views": 15231733,
+      "url": "https://www.youtube.com/shorts/JFZRkXNVl4E",
+      "age_days": 173,
+      "likes": 123329
+     },
+     {
+      "title": "12 in 1 Nicer Dicer Multi Use Vegetable and Fruit Kitchen Gadget Unboxing testing 🔥😍 #shorts",
+      "views": 3705403,
+      "url": "https://www.youtube.com/shorts/b33YSRWN0FI",
+      "age_days": 76,
+      "likes": 21827
+     },
+     {
       "title": "Handpress Vegetable Chopper || Viral chopper Review #shortsfeed #shorts #viral",
-      "views": 3044632,
+      "views": 3058447,
       "url": "https://www.youtube.com/shorts/DCMlBk3hUps",
-      "age_days": 932,
-      "likes": 9027
-     },
-     {
-      "title": "2 Ta Nicer Dicer Vegetable Cutter Machine Vs 12 in 1 Multi Function Vegetable Cutter Unboxing🔥",
-      "views": 3010279,
-      "url": "https://www.youtube.com/shorts/0pCuolt1Xvk",
-      "age_days": 2,
-      "likes": 11112
-     },
-     {
-      "title": "Multipurpose Vegetable Chopper 🤩 #vegetables #chopper #vegetable #cutter #shorts",
-      "views": 1183705,
-      "url": "https://www.youtube.com/shorts/QqgiTDk9jfQ",
-      "age_days": 40,
-      "likes": 8348
-     },
-     {
-      "title": "Professional Vegetable Chopper | Chop Vegetables in Seconds 🥕 #Shorts",
-      "views": 747146,
-      "url": "https://www.youtube.com/shorts/BV6DUkPtpFo",
-      "age_days": 150,
-      "likes": 2302
+      "age_days": 934,
+      "likes": 9061
      },
      {
       "title": "Premium Manual Pull Food Chopper | Multi-Function Kitchen Chopper #shorts",
-      "views": 665134,
-      "url": "https://www.youtube.com/shorts/tM990IaLH8c",
-      "age_days": 138,
-      "likes": 3330
+      "views": 2493232,
+      "url": "https://www.youtube.com/shorts/DFJ_lX16p5w",
+      "age_days": 115,
+      "likes": 13993
      }
     ],
     "status": "LIVE",
     "via": "pagina+api",
     "comparable": true,
-    "_measured_ts": 1798319323.7627506,
-    "_measured_at": "2026-12-26 21:08 UTC",
+    "_measured_ts": 1798507207.2736847,
+    "_measured_at": "2026-12-29 01:20 UTC",
     "_cached": true
    },
    "youtube_status": "LIVE",
    "trends_status": "LIVE",
    "market": {
-    "score": 92,
-    "video_score": 94,
+    "score": 84,
+    "video_score": 100,
     "trend_score": 100,
-    "buy_score": 99,
-    "crowding": "media",
+    "buy_score": 96,
+    "crowding": "alta",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 352K vistas (el mayor, 3M)",
-     "Competencia media: 3 Shorts pasan el millón de vistas",
-     "Últimos 90 días: 32 Shorts nuevos, 12 ya pasan las 10K vistas",
-     "Google (EE. UU.): sube +67% en las últimas 4 semanas vs las 12 anteriores",
-     "Amazon (EE. UU.): los 10 que más venden suman al menos 232K compras al mes · precio típico $29.99 · medido el 2026-12-27 02:59 UTC"
+     "Shorts: los 10 más vistos tienen una mediana de 2.1M vistas (el mayor, 49.3M)",
+     "Competencia alta: 8 Shorts pasan el millón de vistas",
+     "Últimos 90 días: 27 Shorts nuevos, 16 ya pasan las 10K vistas",
+     "Google (EE. UU.): sube +38% en las últimas 4 semanas vs las 12 anteriores",
+     "Amazon (EE. UU.): los 10 que más venden suman al menos 166K compras al mes · precio típico $29.99 · medido el 2026-12-29 14:05 UTC"
     ]
    },
-   "measured_at": "2026-12-27 03:00:13 UTC",
+   "measured_at": "2026-12-29 14:05:03 UTC",
    "trends": {
-    "momentum_pct": 67.1,
+    "momentum_pct": 38.3,
     "low_volume": false,
-    "peak_ratio": 0.48,
-    "mean_recent": 47.8
+    "peak_ratio": 0.43,
+    "mean_recent": 43.0
    },
    "trends_series": [
-    83,
-    38,
-    36,
+    37,
     36,
     34,
-    36,
-    27,
-    32,
+    33,
+    33,
+    28,
+    33,
+    29,
     31,
-    30,
     32,
-    27,
     25,
-    24,
-    27,
+    26,
+    28,
+    28,
     39,
     27,
-    23,
-    33,
-    22,
-    32,
-    32,
-    55,
-    50,
-    40,
-    46
+    26,
+    34,
+    21,
+    31,
+    34,
+    54,
+    49,
+    41,
+    39,
+    43
    ],
-   "trends_at": "2026-12-26 12:00 UTC",
+   "trends_at": "2026-12-29 14:04 UTC",
    "rising": [
     {
      "query": "oxo good grips vegetable chopper",
@@ -1805,21 +1805,21 @@
     }
    ],
    "rising_at": "2026-11-03 22:38:30 UTC",
-   "youtube_at": "2026-12-26 21:08 UTC",
+   "youtube_at": "2026-12-29 01:20 UTC",
    "demand": {
     "amazon": {
      "keyword": "vegetable chopper",
      "listings": 48,
-     "matched": 39,
+     "matched": 37,
      "low_sample": false,
-     "units_month_top10": 232000,
-     "sellers_1k": 31,
+     "units_month_top10": 166000,
+     "sellers_1k": 25,
      "median_price": 29.99,
      "top": [
       {
        "asin": "B0764HS4SL",
        "title": "Fullstar Pro Original Vegetable Chopper & Spiralizer, All-in-1 Kitchen Tool",
-       "units": 90000,
+       "units": 80000,
        "price": 29.99,
        "url": "https://www.amazon.com/dp/B0764HS4SL"
       },
@@ -1831,16 +1831,16 @@
        "url": "https://www.amazon.com/dp/B0DCKCK326"
       },
       {
-       "asin": "B0000645YM",
-       "title": "LINKChef Food Processor, 6 Cup Electric Food Chopper, 250W Meat Grinder | Sharp Stainless Steel Blades Chop Meat, Vegetables, Onions and Bab",
-       "units": 30000,
-       "price": 29.95,
-       "url": "https://www.amazon.com/dp/B0000645YM"
+       "asin": "B0FLXY2CBC",
+       "title": "8-Blade Mandolines Slicer and Vegetable Chopper Set with Containers, White",
+       "units": 10000,
+       "price": 16.97,
+       "url": "https://www.amazon.com/dp/B0FLXY2CBC"
       }
      ],
      "status": "LIVE",
-     "_measured_ts": 1798340398.6517186,
-     "_measured_at": "2026-12-27 02:59 UTC",
+     "_measured_ts": 1798553103.248038,
+     "_measured_at": "2026-12-29 14:05 UTC",
      "_cached": true
     },
     "shopping": {
@@ -1857,8 +1857,8 @@
       "vegetable chopper costco"
      ],
      "status": "LIVE",
-     "_measured_ts": 1798319324.29005,
-     "_measured_at": "2026-12-26 21:08 UTC",
+     "_measured_ts": 1798507207.8113098,
+     "_measured_at": "2026-12-29 01:20 UTC",
      "_cached": true
     }
    }
@@ -2627,153 +2627,137 @@
   "ice-roller": {
    "youtube": {
     "keyword": "ice roller face",
-    "shorts_found": 41,
-    "median_views_top10": 3275384,
-    "max_views": 39492184,
-    "over_100k": 14,
-    "over_1m": 9,
-    "recent_90d": 12,
-    "recent_over_10k": 2,
-    "likes_per_100_views": 1.44,
+    "shorts_found": 39,
+    "median_views_top10": 1364068,
+    "max_views": 17325829,
+    "over_100k": 10,
+    "over_1m": 6,
+    "recent_90d": 13,
+    "recent_over_10k": 1,
+    "likes_per_100_views": 1.39,
     "top": [
      {
-      "title": "Benefits of Chiaseeds icing for your skin👀👇",
-      "views": 39492184,
-      "url": "https://www.youtube.com/shorts/ZuElRVDbdlQ",
-      "age_days": 254
-     },
-     {
       "title": "Best skincare hacks for bright & glowing skin✨*Ice Rollers*#skincare #homeremedies #glowingskin#tips",
-      "views": 17307810,
+      "views": 17325829,
       "url": "https://www.youtube.com/shorts/nX6DXcLlDKY",
-      "age_days": 282,
-      "likes": 141998
+      "age_days": 285,
+      "likes": 142102
      },
      {
       "title": "Ice Roller #meesho #unboxing #unboxingvideo #iceroller #meeshounboxing",
-      "views": 14201178,
+      "views": 14202232,
       "url": "https://www.youtube.com/shorts/dlVI2DIn3cg",
-      "age_days": 620
-     },
-     {
-      "title": "❄️ Aloe Vera Ice Cubes for Pimples & Acne #skincare #shorts #youtubeshorts",
-      "views": 4799068,
-      "url": "https://www.youtube.com/shorts/izz_xMm9V9c",
-      "age_days": 454,
-      "likes": 60342
+      "age_days": 623
      },
      {
       "title": "77/-rs Meesho Ice Roller 😱🤯🧊🍓 #short #shorts #viral #viralshort #makeuphacks #meesho #iceroller #ice",
-      "views": 3865510,
+      "views": 3865765,
       "url": "https://www.youtube.com/shorts/vxQ3QJJgF30",
-      "age_days": 1225,
-      "likes": 167154
+      "age_days": 1227,
+      "likes": 167156
+     },
+     {
+      "title": "Ice roller✨💗 #skincare #brightskin #iceroller #beauty #homeremedies #skincareroutine  #shorts",
+      "views": 2685276,
+      "url": "https://www.youtube.com/shorts/2bSCfEv3_F8",
+      "age_days": 203
+     },
+     {
+      "title": "DIY Ice Roller | Madhuri Dixit’s Skincare Tips #youtubeshorts #ashortaday #beautytips#trendingshorts",
+      "views": 1388209,
+      "url": "https://www.youtube.com/shorts/PqwhagzXoiU",
+      "age_days": 932
      }
     ],
     "status": "LIVE",
     "via": "pagina+api",
     "comparable": true,
-    "_measured_ts": 1798340416.5010014,
-    "_measured_at": "2026-12-27 03:00 UTC"
+    "_measured_ts": 1798553107.1238725,
+    "_measured_at": "2026-12-29 14:05 UTC"
    },
    "youtube_status": "LIVE",
    "trends_status": "LIVE",
    "market": {
-    "score": 82,
+    "score": 81,
     "video_score": 100,
     "trend_score": 100,
-    "buy_score": 86,
+    "buy_score": 80,
     "crowding": "alta",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 3.3M vistas (el mayor, 39.5M)",
-     "Competencia alta: 9 Shorts pasan el millón de vistas",
-     "Últimos 90 días: 12 Shorts nuevos, 2 ya pasan las 10K vistas",
-     "Google (EE. UU.): sube +68% en las últimas 4 semanas vs las 12 anteriores",
-     "Amazon (EE. UU.): los 10 que más venden suman al menos 72K compras al mes · precio típico $9.99"
+     "Shorts: los 10 más vistos tienen una mediana de 1.4M vistas (el mayor, 17.3M)",
+     "Competencia alta: 6 Shorts pasan el millón de vistas",
+     "Últimos 90 días: 13 Shorts nuevos, 1 ya pasan las 10K vistas",
+     "Google (EE. UU.): sube +74% en las últimas 4 semanas vs las 12 anteriores",
+     "Amazon (EE. UU.): los 10 que más venden suman al menos 41K compras al mes · precio típico $9.99"
     ]
    },
-   "measured_at": "2026-12-27 03:00:19 UTC",
+   "measured_at": "2026-12-29 14:05:15 UTC",
    "trends": {
-    "momentum_pct": 67.7,
+    "momentum_pct": 73.7,
     "low_volume": false,
-    "peak_ratio": 0.46,
-    "mean_recent": 46.2
+    "peak_ratio": 0.49,
+    "mean_recent": 49.5
    },
    "trends_series": [
-    58,
     35,
-    28,
+    29,
     26,
     29,
-    23,
-    25,
-    25,
-    25,
-    23,
+    24,
+    24,
     27,
-    29,
     25,
+    24,
+    28,
+    28,
+    24,
     27,
     24,
     25,
-    26,
-    26,
+    25,
+    28,
     26,
     25,
-    34,
-    37,
+    33,
+    36,
     41,
-    45,
-    48,
-    51
+    46,
+    49,
+    47,
+    56
    ],
-   "trends_at": "2026-12-25 22:16 UTC",
+   "trends_at": "2026-12-29 14:05:09 UTC",
    "rising": [
     {
-     "query": "triggerpoint grid foam roller",
-     "growth": "Breakout"
+     "query": "roller ice cream maker",
+     "growth": "+250%"
     },
     {
-     "query": "2026 winter olympics ice hockey",
-     "growth": "+850%"
+     "query": "ice cream maker",
+     "growth": "+250%"
     },
     {
-     "query": "ice or roller cookie jam",
-     "growth": "+550%"
+     "query": "ice cream roller",
+     "growth": "+80%"
     },
     {
-     "query": "shark ice roller",
-     "growth": "+400%"
-    },
-    {
-     "query": "foam roller",
-     "growth": "+400%"
-    },
-    {
-     "query": "roller bag",
-     "growth": "+400%"
+     "query": "facial ice roller",
+     "growth": "+40%"
     }
    ],
-   "rising_at": "2026-12-12 12:37:36 UTC",
-   "youtube_at": "2026-12-27 03:00 UTC",
+   "rising_at": "2026-12-29 14:05:11 UTC",
+   "youtube_at": "2026-12-29 14:05 UTC",
    "demand": {
     "amazon": {
      "keyword": "ice roller face",
      "listings": 48,
-     "matched": 40,
+     "matched": 39,
      "low_sample": false,
-     "units_month_top10": 72000,
-     "sellers_1k": 20,
+     "units_month_top10": 41000,
+     "sellers_1k": 16,
      "median_price": 9.99,
      "top": [
-      {
-       "asin": "B09R1KX4C2",
-       "title": "BAIMEI IcyMe Ice Roller for Face & Gua Sha Set, Depuff & Migraine Relief",
-       "units": 30000,
-       "price": 7.99,
-       "url": "https://www.amazon.com/dp/B09R1KX4C2"
-      },
       {
        "asin": "B0CP39FLF2",
        "title": "Ice Roller for Face & Eyes,Cooling Facial Massager for Puffiness",
@@ -2787,11 +2771,18 @@
        "units": 10000,
        "price": 17.99,
        "url": "https://www.amazon.com/dp/B07VHCNHF6"
+      },
+      {
+       "asin": "B09X35Q53M",
+       "title": "XHJRI Ice Cube Roller Massager for Face, Eyes and Neck Naturally Conditioning and Skin Care,De-Puff Eye Bags,Reduce Migraine Pain,Reusable M",
+       "units": 5000,
+       "price": 5.99,
+       "url": "https://www.amazon.com/dp/B09X35Q53M"
       }
      ],
      "status": "LIVE",
-     "_measured_ts": 1798340419.1411471,
-     "_measured_at": "2026-12-27 03:00 UTC"
+     "_measured_ts": 1798553115.0002666,
+     "_measured_at": "2026-12-29 14:05 UTC"
     },
     "shopping": {
      "keyword": "ice roller face",
@@ -2807,118 +2798,118 @@
       "ice face roller kmart"
      ],
      "status": "LIVE",
-     "_measured_ts": 1798340419.679213,
-     "_measured_at": "2026-12-27 03:00 UTC"
+     "_measured_ts": 1798553115.5641422,
+     "_measured_at": "2026-12-29 14:05 UTC"
     }
    }
   },
   "posture-corrector": {
    "youtube": {
     "keyword": "posture corrector",
-    "shorts_found": 31,
-    "median_views_top10": 1797940,
-    "max_views": 90063483,
-    "over_100k": 12,
-    "over_1m": 6,
-    "recent_90d": 19,
-    "recent_over_10k": 3,
-    "likes_per_100_views": 2.88,
+    "shorts_found": 33,
+    "median_views_top10": 2983969,
+    "max_views": 90066029,
+    "over_100k": 15,
+    "over_1m": 7,
+    "recent_90d": 16,
+    "recent_over_10k": 2,
+    "likes_per_100_views": 2.83,
     "top": [
      {
       "title": "Posture corrector",
-      "views": 90063483,
+      "views": 90066029,
       "url": "https://www.youtube.com/shorts/U4__0IRP31s",
-      "age_days": 1095,
-      "likes": 3734082
+      "age_days": 1097,
+      "likes": 3734074
      },
      {
       "title": "Cross Back Adjustable Supportive Bra Posture Corrector ( # 2565  ) 1️⃣",
-      "views": 74359089,
+      "views": 74365467,
       "url": "https://www.youtube.com/shorts/XLZooRAuxIQ",
-      "age_days": 485,
-      "likes": 299928
+      "age_days": 487,
+      "likes": 299932
      },
      {
       "title": "Posture Hack #shorts",
-      "views": 36229179,
+      "views": 36229742,
       "url": "https://www.youtube.com/shorts/1rVdbHYz3C0",
-      "age_days": 1523,
-      "likes": 2028301
+      "age_days": 1525,
+      "likes": 2028234
      },
      {
       "title": "Posture correcting chair from Amazon | amazon finds | shorts #amazonfinds #shorts",
-      "views": 7071193,
+      "views": 7072931,
       "url": "https://www.youtube.com/shorts/DgkfwCUCyz0",
-      "age_days": 720,
-      "likes": 48394
+      "age_days": 722,
+      "likes": 48395
      },
      {
-      "title": "You need a Posture Corrector!",
-      "views": 2195621,
-      "url": "https://www.youtube.com/shorts/WafjXjYEyn4",
-      "age_days": 900,
-      "likes": 13860
+      "title": "Adjustable Back Posture Corrector Slouching Relieve Pain Belt for Women Men #correctposture",
+      "views": 3770772,
+      "url": "https://www.youtube.com/shorts/coS-Tr_vilM",
+      "age_days": 834,
+      "likes": 13303
      }
     ],
     "status": "LIVE",
     "via": "pagina+api",
     "comparable": true,
-    "_measured_ts": 1798373647.7129905,
-    "_measured_at": "2026-12-27 12:14 UTC"
+    "_measured_ts": 1798553145.2943845,
+    "_measured_at": "2026-12-29 14:05 UTC"
    },
    "youtube_status": "LIVE",
    "trends_status": "LIVE",
    "market": {
-    "score": 70,
+    "score": 71,
     "video_score": 100,
     "trend_score": 65,
-    "buy_score": 80,
+    "buy_score": 87,
     "crowding": "alta",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 1.8M vistas (el mayor, 90.1M)",
-     "Competencia alta: 6 Shorts pasan el millón de vistas",
-     "Últimos 90 días: 19 Shorts nuevos, 3 ya pasan las 10K vistas",
-     "Google (EE. UU.): estable +9% en las últimas 4 semanas vs las 12 anteriores",
-     "Amazon (EE. UU.): los 10 que más venden suman al menos 41K compras al mes · precio típico $26.98"
+     "Shorts: los 10 más vistos tienen una mediana de 3M vistas (el mayor, 90.1M)",
+     "Competencia alta: 7 Shorts pasan el millón de vistas",
+     "Últimos 90 días: 16 Shorts nuevos, 2 ya pasan las 10K vistas",
+     "Google (EE. UU.): estable +1% en las últimas 4 semanas vs las 12 anteriores",
+     "Amazon (EE. UU.): los 10 que más venden suman al menos 78K compras al mes · precio típico $26.98"
     ]
    },
-   "measured_at": "2026-12-27 12:14:11 UTC",
+   "measured_at": "2026-12-29 14:05:50 UTC",
    "trends": {
-    "momentum_pct": 9.2,
+    "momentum_pct": 0.8,
     "low_volume": false,
-    "peak_ratio": 0.22,
-    "mean_recent": 21.8
+    "peak_ratio": 0.2,
+    "mean_recent": 20.0
    },
    "trends_series": [
-    44,
-    34,
+    33,
     32,
-    24,
-    25,
-    24,
-    23,
-    24,
     23,
     25,
+    24,
     23,
-    21,
+    24,
+    23,
+    24,
+    22,
     20,
-    16,
+    20,
+    17,
     18,
     19,
-    24,
+    25,
     22,
-    16,
+    17,
     19,
+    18,
+    22,
+    21,
+    22,
+    20,
     19,
-    22,
-    22,
-    23,
-    22,
-    20
+    19
    ],
-   "trends_at": "2026-12-26 03:32 UTC",
+   "trends_at": "2026-12-29 14:05:47 UTC",
    "rising": [
     {
      "query": "vortalex posture corrector",
@@ -2946,15 +2937,15 @@
     }
    ],
    "rising_at": "2026-12-26 03:32:33 UTC",
-   "youtube_at": "2026-12-27 12:14 UTC",
+   "youtube_at": "2026-12-29 14:05 UTC",
    "demand": {
     "amazon": {
      "keyword": "posture corrector",
      "listings": 48,
      "matched": 41,
      "low_sample": false,
-     "units_month_top10": 41000,
-     "sellers_1k": 10,
+     "units_month_top10": 78000,
+     "sellers_1k": 12,
      "median_price": 26.98,
      "top": [
       {
@@ -2965,23 +2956,23 @@
        "url": "https://www.amazon.com/dp/B07ZQPKTVV"
       },
       {
-       "asin": "B07VST9VYH",
-       "title": "Posture Corrector for Men and Women, Adjustable Breathable Back Brace, Upper Back Shoulder Support Belt, Comfortable Posture Reminder for Of",
-       "units": 5000,
-       "price": 15.99,
-       "url": "https://www.amazon.com/dp/B07VST9VYH"
+       "asin": "B0HNSZ6DZ9",
+       "title": "ComfyBrace Posture Corrector for Men and Women, Back Brace Straightener | Breathable adjustable posture brace, shoulder brace straps and upp",
+       "units": 20000,
+       "price": 19.99,
+       "url": "https://www.amazon.com/dp/B0HNSZ6DZ9"
       },
       {
-       "asin": "B0C1BVQFT9",
-       "title": "Upgraded Posture Corrector Back Brace for Men and Women, New Version Lumbar Support for Posture Improving and Pain Relief, Full Back Support",
-       "units": 4000,
-       "price": 33.99,
-       "url": "https://www.amazon.com/dp/B0C1BVQFT9"
+       "asin": "B086TPG5B8",
+       "title": "ComfyBrace Posture Corrector for Men and Women, Back Brace Straightener | Breathable adjustable posture brace, shoulder brace straps and upp",
+       "units": 20000,
+       "price": 27.3,
+       "url": "https://www.amazon.com/dp/B086TPG5B8"
       }
      ],
      "status": "LIVE",
-     "_measured_ts": 1798373650.9435616,
-     "_measured_at": "2026-12-27 12:14 UTC"
+     "_measured_ts": 1798553150.2758107,
+     "_measured_at": "2026-12-29 14:05 UTC"
     },
     "shopping": {
      "keyword": "posture corrector",
@@ -2997,8 +2988,8 @@
       "posture corrector brace"
      ],
      "status": "LIVE",
-     "_measured_ts": 1798373651.4773967,
-     "_measured_at": "2026-12-27 12:14 UTC"
+     "_measured_ts": 1798553150.8019981,
+     "_measured_at": "2026-12-29 14:05 UTC"
     }
    }
   },
