@@ -1,94 +1,94 @@
 {
- "updated_at": "2026-12-28 14:58:06 UTC",
+ "updated_at": "2026-12-29 01:20:54 UTC",
  "ideas": {
   "cat-water-fountain": {
    "youtube": {
     "keyword": "cat water fountain",
-    "shorts_found": 29,
-    "median_views_top10": 113052,
-    "max_views": 12057825,
+    "shorts_found": 34,
+    "median_views_top10": 173020,
+    "max_views": 15876589,
     "over_100k": 5,
-    "over_1m": 2,
-    "recent_90d": 21,
-    "recent_over_10k": 2,
-    "likes_per_100_views": 2.22,
+    "over_1m": 3,
+    "recent_90d": 24,
+    "recent_over_10k": 5,
+    "likes_per_100_views": 3.22,
     "top": [
      {
+      "title": "We bought Pancake a second water fountain because he flipped the first 😂💦 He saw another challenge",
+      "views": 15876589,
+      "url": "https://www.youtube.com/shorts/ZAIyLMDzr7A",
+      "age_days": 73,
+      "likes": 654911
+     },
+     {
       "title": "Anti-Gravity Water Fountain For Cats #goodtoknow #vet #medicine #educational #funfacts #lifehacks",
-      "views": 12057825,
+      "views": 12116787,
       "url": "https://www.youtube.com/shorts/dKXyh-A32Kk",
-      "age_days": 91,
-      "likes": 251717
+      "age_days": 93,
+      "likes": 252705
      },
      {
       "title": "I Bought a Water Fountain for My Cats… Now They Won’t Stop Drinking Water! 😂🐱 #catfountain",
-      "views": 1155307,
+      "views": 1166553,
       "url": "https://www.youtube.com/shorts/LHKOi1z72RA",
-      "age_days": 42,
-      "likes": 33623
+      "age_days": 44,
+      "likes": 33847
      },
      {
       "title": "This little water fountain by @oneisall_official - no cords, super quiet, and they love it!",
-      "views": 389418,
+      "views": 389929,
       "url": "https://www.youtube.com/shorts/_RMsX31WeFw",
-      "age_days": 550,
-      "likes": 17708
+      "age_days": 552,
+      "likes": 17712
      },
      {
       "title": "Cat water fountain upgrade🐱 linked in bio on Amazon! #catwaterbowl #catwaterfountain #amazongadgets",
-      "views": 290164,
+      "views": 292353,
       "url": "https://www.youtube.com/shorts/NI9oZLyLSL0",
-      "age_days": 566,
-      "likes": 1458
-     },
-     {
-      "title": "The best kinds of fountains for cats!",
-      "views": 172812,
-      "url": "https://www.youtube.com/shorts/PfP8zSZHD80",
-      "age_days": 1034,
-      "likes": 9623
+      "age_days": 569,
+      "likes": 1465
      }
     ],
     "status": "LIVE",
     "via": "pagina+api",
     "comparable": true,
-    "_measured_ts": 1798319369.159807,
-    "_measured_at": "2026-12-26 21:09 UTC"
+    "_measured_ts": 1798507213.5439239,
+    "_measured_at": "2026-12-29 01:20 UTC"
    },
    "youtube_status": "LIVE",
    "trends": {
-    "momentum_pct": 6.7,
+    "momentum_pct": 9.5,
     "low_volume": false,
-    "peak_ratio": 0.4,
-    "mean_recent": 39.8
+    "peak_ratio": 0.41,
+    "mean_recent": 41.2
    },
    "trends_series": [
-    93,
-    63,
-    53,
+    64,
+    52,
     39,
     39,
-    39,
-    36,
-    38,
-    36,
-    33,
-    39,
-    43,
-    39,
-    36,
-    38,
-    35,
-    37,
-    35,
-    35,
+    40,
     36,
     37,
+    36,
+    34,
+    39,
+    44,
+    39,
+    36,
+    39,
     37,
+    37,
+    35,
+    36,
+    35,
+    37,
+    36,
     41,
     39,
-    37,
-    42
+    39,
+    41,
+    46
    ],
    "trends_status": "LIVE",
    "rising": [
@@ -105,60 +105,53 @@
      "growth": "Breakout"
     },
     {
+     "query": "selene water fountain",
+     "growth": "Breakout"
+    },
+    {
+     "query": "purestream cat fountain",
+     "growth": "Breakout"
+    },
+    {
      "query": "filterless cat water fountain",
      "growth": "+500%"
-    },
-    {
-     "query": "dog water fountain",
-     "growth": "+250%"
-    },
-    {
-     "query": "cordless cat water fountain",
-     "growth": "+150%"
     }
    ],
-   "rising_at": "2026-12-23 22:21:08 UTC",
+   "rising_at": "2026-12-29 01:20:18 UTC",
    "market": {
-    "score": 73,
-    "video_score": 81,
+    "score": 75,
+    "video_score": 86,
     "trend_score": 65,
     "buy_score": 91,
     "crowding": "media",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 113K vistas (el mayor, 12.1M)",
-     "Competencia media: 2 Shorts pasan el millón de vistas",
-     "Últimos 90 días: 21 Shorts nuevos, 2 ya pasan las 10K vistas",
-     "Google (EE. UU.): estable +7% en las últimas 4 semanas vs las 12 anteriores",
-     "Amazon (EE. UU.): los 10 que más venden suman al menos 110K compras al mes · precio típico $28.98"
+     "Shorts: los 10 más vistos tienen una mediana de 173K vistas (el mayor, 15.9M)",
+     "Competencia media: 3 Shorts pasan el millón de vistas",
+     "Últimos 90 días: 24 Shorts nuevos, 5 ya pasan las 10K vistas",
+     "Google (EE. UU.): estable +10% en las últimas 4 semanas vs las 12 anteriores",
+     "Amazon (EE. UU.): los 10 que más venden suman al menos 109K compras al mes · precio típico $36.48"
     ]
    },
-   "measured_at": "2026-12-26 21:09:33 UTC",
-   "trends_at": "2026-12-23 22:21 UTC",
-   "youtube_at": "2026-12-26 21:09 UTC",
+   "measured_at": "2026-12-29 01:20:22 UTC",
+   "trends_at": "2026-12-29 01:20:15 UTC",
+   "youtube_at": "2026-12-29 01:20 UTC",
    "demand": {
     "amazon": {
      "keyword": "cat water fountain",
      "listings": 48,
-     "matched": 44,
+     "matched": 46,
      "low_sample": false,
-     "units_month_top10": 110000,
-     "sellers_1k": 33,
-     "median_price": 28.98,
+     "units_month_top10": 109000,
+     "sellers_1k": 34,
+     "median_price": 36.48,
      "top": [
       {
        "asin": "B0FPFZ7XFJ",
        "title": "Veken Innovation Award Winner Stainless Steel Cat Water Fountain, 108oz, C1",
        "units": 40000,
-       "price": 27.99,
+       "price": 26.99,
        "url": "https://www.amazon.com/dp/B0FPFZ7XFJ"
-      },
-      {
-       "asin": "B08NCDBT7Q",
-       "title": "Veken Innovation Award Winner 95oz/2.8L Cat Water Fountain, C1 Classic",
-       "units": 10000,
-       "price": 19.99,
-       "url": "https://www.amazon.com/dp/B08NCDBT7Q"
       },
       {
        "asin": "B0FJMF2T4J",
@@ -166,11 +159,18 @@
        "units": 10000,
        "price": 19.97,
        "url": "https://www.amazon.com/dp/B0FJMF2T4J"
+      },
+      {
+       "asin": "B08NCDBT7Q",
+       "title": "Veken Innovation Award Winner 95oz/2.8L Cat Water Fountain, C1 Classic",
+       "units": 10000,
+       "price": 19.99,
+       "url": "https://www.amazon.com/dp/B08NCDBT7Q"
       }
      ],
      "status": "LIVE",
-     "_measured_ts": 1798319373.120095,
-     "_measured_at": "2026-12-26 21:09 UTC"
+     "_measured_ts": 1798507222.0841246,
+     "_measured_at": "2026-12-29 01:20 UTC"
     },
     "shopping": {
      "keyword": "cat water fountain",
@@ -186,144 +186,148 @@
       "cat water fountain ceramic"
      ],
      "status": "LIVE",
-     "_measured_ts": 1798319373.6477811,
-     "_measured_at": "2026-12-26 21:09 UTC"
+     "_measured_ts": 1798507222.62121,
+     "_measured_at": "2026-12-29 01:20 UTC"
     }
    }
   },
   "dog-paw-cleaner": {
    "youtube": {
     "keyword": "dog paw cleaner cup",
-    "shorts_found": 31,
-    "median_views_top10": 23402,
-    "max_views": 2672377,
-    "over_100k": 2,
-    "over_1m": 1,
-    "recent_90d": 31,
-    "recent_over_10k": 7,
-    "likes_per_100_views": 0.69,
+    "shorts_found": 30,
+    "median_views_top10": 41887,
+    "max_views": 43947972,
+    "over_100k": 4,
+    "over_1m": 2,
+    "recent_90d": 27,
+    "recent_over_10k": 8,
+    "likes_per_100_views": 0.91,
     "top": [
      {
+      "title": "Dog paw Cleaner 🐾",
+      "views": 43947972,
+      "url": "https://www.youtube.com/shorts/OsTk6ZC1qyI",
+      "age_days": 317,
+      "likes": 410611
+     },
+     {
       "title": "Automatic dog paw washer cup",
-      "views": 2672377,
+      "views": 2672767,
       "url": "https://www.youtube.com/shorts/Tv8VbPnTCd8",
-      "age_days": 52,
-      "likes": 19431
+      "age_days": 54,
+      "likes": 19429
+     },
+     {
+      "title": "When your dog finally lets you clean his paws #shorts",
+      "views": 948477,
+      "url": "https://www.youtube.com/shorts/fJqAQLkfD-0",
+      "age_days": 42,
+      "likes": 3948
      },
      {
       "title": "Muddy Paws Gone in 10 Seconds 🐾✨ Paw Cleaner Cup",
-      "views": 552786,
+      "views": 552995,
       "url": "https://www.youtube.com/shorts/uuMY522MI4w",
-      "age_days": 39,
-      "likes": 2754
+      "age_days": 41,
+      "likes": 2755
      },
      {
       "title": "Muddy paws? 🐾 This paw cleaner cup for dogs #shorts",
-      "views": 49975,
+      "views": 50077,
       "url": "https://www.youtube.com/shorts/w_7DDnZijRA",
-      "age_days": 77,
-      "likes": 420
-     },
-     {
-      "title": "Muddy paws all over your clean floor? 🐾 Dog Paw Cleaner Cup — $9.99",
-      "views": 34449,
-      "url": "https://www.youtube.com/shorts/2umeSBSOLHA",
-      "age_days": 64,
-      "likes": 186
-     },
-     {
-      "title": "Silicone Pet Paw Cleaner Cup | Muddy Paws? Dip, Twist, Clean #Shorts",
-      "views": 33456,
-      "url": "https://www.youtube.com/shorts/-A1GpNxEfWs",
-      "age_days": 1,
-      "likes": 153
+      "age_days": 79,
+      "likes": 423
      }
     ],
     "status": "LIVE",
     "via": "pagina+api",
     "comparable": true,
-    "_measured_ts": 1798319376.68708,
-    "_measured_at": "2026-12-26 21:09 UTC"
+    "_measured_ts": 1798507226.7748492,
+    "_measured_at": "2026-12-29 01:20 UTC"
    },
    "youtube_status": "LIVE",
    "trends": {
-    "momentum_pct": 37.1,
+    "momentum_pct": 40.4,
     "low_volume": false,
-    "peak_ratio": 0.12,
-    "mean_recent": 12.0
+    "peak_ratio": 0.11,
+    "mean_recent": 11.0
    },
    "trends_series": [
-    35,
+    13,
+    16,
     11,
-    17,
+    10,
     9,
     9,
-    9,
-    8,
     0,
-    7,
+    0,
+    0,
     0,
     11,
     0,
     0,
-    10,
     0,
-    13,
-    13,
-    10,
-    13,
-    10,
-    11,
+    12,
+    14,
+    12,
     14,
     8,
-    13,
-    15,
+    11,
+    12,
+    0,
+    11,
+    12,
+    9,
     12
    ],
    "trends_status": "LIVE",
    "rising": [
     {
      "query": "dexas mudbuster dog paw cleaner",
-     "growth": "Breakout"
+     "growth": "+300%"
     },
     {
      "query": "mudbuster dog paw cleaner",
      "growth": "+50%"
+    },
+    {
+     "query": "automatic dog paw cleaner",
+     "growth": "+50%"
     }
    ],
-   "rising_at": "2026-12-23 22:21:19 UTC",
+   "rising_at": "2026-12-29 01:20:29 UTC",
    "market": {
-    "score": 71,
-    "video_score": 64,
+    "score": 69,
+    "video_score": 71,
     "trend_score": 100,
-    "buy_score": 41,
-    "crowding": "baja",
+    "buy_score": 40,
+    "crowding": "media",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 23K vistas (el mayor, 2.7M)",
-     "Competencia baja: casi nadie pasa el millón de vistas todavía",
-     "Últimos 90 días: 31 Shorts nuevos, 7 ya pasan las 10K vistas",
-     "Google (EE. UU.): sube +37% en las últimas 4 semanas vs las 12 anteriores",
-     "Amazon (EE. UU.): los 10 que más venden suman al menos 1K compras al mes · precio típico $16.99"
+     "Shorts: los 10 más vistos tienen una mediana de 42K vistas (el mayor, 43.9M)",
+     "Competencia media: 2 Shorts pasan el millón de vistas",
+     "Últimos 90 días: 27 Shorts nuevos, 8 ya pasan las 10K vistas",
+     "Google (EE. UU.): sube +40% en las últimas 4 semanas vs las 12 anteriores",
+     "Amazon (EE. UU.): los 10 que más venden suman al menos 1K compras al mes · precio típico $16.49"
     ]
    },
-   "measured_at": "2026-12-26 21:09:40 UTC",
-   "trends_at": "2026-12-23 22:21 UTC",
-   "youtube_at": "2026-12-26 21:09 UTC",
+   "measured_at": "2026-12-29 01:20:33 UTC",
+   "trends_at": "2026-12-29 01:20:28 UTC",
+   "youtube_at": "2026-12-29 01:20 UTC",
    "demand": {
     "amazon": {
      "keyword": "dog paw cleaner cup",
      "listings": 48,
      "matched": 16,
      "low_sample": false,
-     "units_month_top10": 1100,
+     "units_month_top10": 1000,
      "sellers_1k": 0,
-     "median_price": 16.99,
+     "median_price": 16.49,
      "top": [
       {
        "asin": "B0B92VS7SH",
        "title": "Dog Paw Cleaner Cup, Medium Dog Paw Washer with Silicone Brush",
-       "units": 300,
+       "units": 200,
        "price": 8.99,
        "url": "https://www.amazon.com/dp/B0B92VS7SH"
       },
@@ -343,8 +347,8 @@
       }
      ],
      "status": "LIVE",
-     "_measured_ts": 1798319380.1190877,
-     "_measured_at": "2026-12-26 21:09 UTC"
+     "_measured_ts": 1798507233.0932484,
+     "_measured_at": "2026-12-29 01:20 UTC"
     },
     "shopping": {
      "keyword": "dog paw cleaner cup",
@@ -353,8 +357,8 @@
       "dog paw cleaner cup"
      ],
      "status": "LIVE",
-     "_measured_ts": 1798319380.6515253,
-     "_measured_at": "2026-12-26 21:09 UTC"
+     "_measured_ts": 1798507233.6511004,
+     "_measured_at": "2026-12-29 01:20 UTC"
     }
    }
   },
@@ -1098,55 +1102,55 @@
    "youtube": {
     "keyword": "magnetic window cleaner",
     "shorts_found": 34,
-    "median_views_top10": 746944,
-    "max_views": 54483655,
-    "over_100k": 10,
-    "over_1m": 5,
-    "recent_90d": 22,
-    "recent_over_10k": 12,
-    "likes_per_100_views": 0.77,
+    "median_views_top10": 8170788,
+    "max_views": 149552591,
+    "over_100k": 13,
+    "over_1m": 6,
+    "recent_90d": 19,
+    "recent_over_10k": 13,
+    "likes_per_100_views": 1.45,
     "top": [
      {
+      "title": "Magnetic Window Cleaner Brush for Double-Sided Glass Cleaning⬇️ @MaviGadgets",
+      "views": 149552591,
+      "url": "https://www.youtube.com/shorts/csaYZ223GSs",
+      "age_days": 1568,
+      "likes": 2985656
+     },
+     {
       "title": "1️⃣ Clean both sides easily Double Side Magnetic Window Cleaner Brush Tool ( # 2121 )",
-      "views": 54483655,
+      "views": 56151538,
       "url": "https://www.youtube.com/shorts/TK9xrNzhCqM",
-      "age_days": 31,
-      "likes": 374153
+      "age_days": 33,
+      "likes": 386485
      },
      {
       "title": "▶️ Clean both sides easily Double Side Magnetic Window Cleaner Brush Tool ( # 2121 )",
-      "views": 27815062,
+      "views": 27900090,
       "url": "https://www.youtube.com/shorts/KpW-e3zhSbg",
-      "age_days": 236,
-      "likes": 92135
+      "age_days": 238,
+      "likes": 92321
      },
      {
       "title": "Glass cleaning robot for Diwali #shorts",
-      "views": 18139171,
+      "views": 18303973,
       "url": "https://www.youtube.com/shorts/TRTir0mV0Po",
-      "age_days": 49,
-      "likes": 222438
+      "age_days": 51,
+      "likes": 224363
      },
      {
       "title": "Does this magnetic window cleaner really work?",
-      "views": 15174545,
+      "views": 15175139,
       "url": "https://www.youtube.com/shorts/-CW9PIm3XJI",
-      "age_days": 1529,
-      "likes": 189878
-     },
-     {
-      "title": "The Glider Magnetic Window Cleaner Microfiber Cloth | Tyroler Bright Tools #diy #cleaning #clean",
-      "views": 1166274,
-      "url": "https://www.youtube.com/shorts/kvsQHo-HqV0",
-      "age_days": 675,
-      "likes": 4050
+      "age_days": 1531,
+      "likes": 189866
      }
     ],
     "status": "LIVE",
     "via": "pagina+api",
     "comparable": true,
-    "_measured_ts": 1798319319.7401106,
-    "_measured_at": "2026-12-26 21:08 UTC",
+    "_measured_ts": 1798507202.209028,
+    "_measured_at": "2026-12-29 01:20 UTC",
     "_cached": true
    },
    "youtube_status": "LIVE",
@@ -1155,53 +1159,53 @@
     "score": 55,
     "video_score": 100,
     "trend_score": 40,
-    "buy_score": 48,
+    "buy_score": 44,
     "crowding": "alta",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 747K vistas (el mayor, 54.5M)",
-     "Competencia alta: 5 Shorts pasan el millón de vistas",
-     "Últimos 90 días: 22 Shorts nuevos, 12 ya pasan las 10K vistas",
-     "Google (EE. UU.): baja -17% en las últimas 4 semanas vs las 12 anteriores",
-     "Amazon (EE. UU.): los 10 que más venden suman al menos 2K compras al mes · precio típico $30.99 · medido el 2026-12-27 02:59 UTC"
+     "Shorts: los 10 más vistos tienen una mediana de 8.2M vistas (el mayor, 149.6M)",
+     "Competencia alta: 6 Shorts pasan el millón de vistas",
+     "Últimos 90 días: 19 Shorts nuevos, 13 ya pasan las 10K vistas",
+     "Google (EE. UU.): baja -19% en las últimas 4 semanas vs las 12 anteriores",
+     "Amazon (EE. UU.): los 10 que más venden suman al menos 1K compras al mes · precio típico $30.99 · medido el 2026-12-28 14:57 UTC"
     ]
    },
-   "measured_at": "2026-12-27 02:59:58 UTC",
+   "measured_at": "2026-12-29 01:20:33 UTC",
    "trends": {
-    "momentum_pct": -17.4,
+    "momentum_pct": -18.9,
     "low_volume": false,
-    "peak_ratio": 0.24,
-    "mean_recent": 24.5
+    "peak_ratio": 0.21,
+    "mean_recent": 21.5
    },
    "trends_series": [
-    71,
-    41,
-    35,
-    30,
-    29,
-    35,
+    37,
     32,
-    28,
-    25,
-    29,
-    31,
-    31,
-    28,
-    29,
-    28,
-    34,
-    29,
-    33,
-    34,
-    26,
     27,
     26,
+    31,
+    29,
+    25,
     23,
-    24,
+    26,
+    29,
     28,
-    23
+    25,
+    27,
+    26,
+    31,
+    27,
+    30,
+    30,
+    23,
+    25,
+    25,
+    21,
+    22,
+    25,
+    21,
+    18
    ],
-   "trends_at": "2026-12-26 12:00 UTC",
+   "trends_at": "2026-12-28 14:57 UTC",
    "rising": [
     {
      "query": "easy off oven cleaner on car window",
@@ -1229,30 +1233,30 @@
     }
    ],
    "rising_at": "2026-11-10 22:37:01 UTC",
-   "youtube_at": "2026-12-26 21:08 UTC",
+   "youtube_at": "2026-12-29 01:20 UTC",
    "demand": {
     "amazon": {
      "keyword": "magnetic window cleaner",
      "listings": 48,
-     "matched": 34,
+     "matched": 32,
      "low_sample": false,
-     "units_month_top10": 2000,
+     "units_month_top10": 1400,
      "sellers_1k": 0,
      "median_price": 30.99,
      "top": [
-      {
-       "asin": "B0HNZM9HKZ",
-       "title": "Tyroler The Glider D-4 Magnetic Window Cleaner Tool Fits Windows 0.08\"-1.6\" | | Double Sided Outside Window Cleaner Tool Fit Windows 0.08\"-1",
-       "units": 600,
-       "price": 16.79,
-       "url": "https://www.amazon.com/dp/B0HNZM9HKZ"
-      },
       {
        "asin": "B0HLVNKP2G",
        "title": "Dual Magnetic Car Windshield Cleaner, Double Sided Window Cleaner for Car Windshields and Side Windows, Auto Glass Cleaning Tool for Interio",
        "units": 300,
        "price": 14.33,
        "url": "https://www.amazon.com/dp/B0HLVNKP2G"
+      },
+      {
+       "asin": "B0HP1VY7Z9",
+       "title": "Windshield Cleaner Tool, Magnetic Double-Sided Glass Cleaner",
+       "units": 200,
+       "price": 32.99,
+       "url": "https://www.amazon.com/dp/B0HP1VY7Z9"
       },
       {
        "asin": "B00F8FEGMK",
@@ -1263,8 +1267,8 @@
       }
      ],
      "status": "LIVE",
-     "_measured_ts": 1798340395.1485982,
-     "_measured_at": "2026-12-27 02:59 UTC",
+     "_measured_ts": 1798469826.0710437,
+     "_measured_at": "2026-12-28 14:57 UTC",
      "_cached": true
     },
     "shopping": {
@@ -1281,8 +1285,8 @@
       "magnetic window cleaner bunnings"
      ],
      "status": "LIVE",
-     "_measured_ts": 1798319320.2647254,
-     "_measured_at": "2026-12-26 21:08 UTC",
+     "_measured_ts": 1798507202.7450469,
+     "_measured_at": "2026-12-29 01:20 UTC",
      "_cached": true
     }
    }
@@ -1290,109 +1294,109 @@
   "shower-filter": {
    "youtube": {
     "keyword": "shower head filter",
-    "shorts_found": 31,
-    "median_views_top10": 165011,
-    "max_views": 1870034,
+    "shorts_found": 38,
+    "median_views_top10": 165239,
+    "max_views": 5310425,
     "over_100k": 6,
-    "over_1m": 1,
-    "recent_90d": 15,
-    "recent_over_10k": 2,
-    "likes_per_100_views": 3.46,
+    "over_1m": 2,
+    "recent_90d": 18,
+    "recent_over_10k": 1,
+    "likes_per_100_views": 2.08,
     "top": [
      {
+      "title": "I got the best shower head 🚿",
+      "views": 5310425,
+      "url": "https://www.youtube.com/shorts/W-967YXyx-A",
+      "age_days": 1534,
+      "likes": 64819
+     },
+     {
       "title": "Come replace my shower head filter that I used for a year 🚿 #acne #bacne #shorts",
-      "views": 1870034,
+      "views": 1870038,
       "url": "https://www.youtube.com/shorts/J8W5ItzbGBc",
-      "age_days": 1114,
-      "likes": 88190
+      "age_days": 1116,
+      "likes": 88191
      },
      {
       "title": "WaterScience Shower And Tap Filter For Hard Water #shorts",
-      "views": 959400,
+      "views": 963130,
       "url": "https://www.youtube.com/shorts/qwAh8mQhDL0",
-      "age_days": 798
-     },
-     {
-      "title": "Top Amazon Finds You’ll Love, Filtered Shower Head with Handheld #amazonfinds #amazongadgets",
-      "views": 335813,
-      "url": "https://www.youtube.com/shorts/vAcqXZtOzoU",
-      "age_days": 491,
-      "likes": 1319
+      "age_days": 800
      },
      {
       "title": "3 months of using my Jolie filtered shower head and I definitely see the difference in my hair",
-      "views": 248926,
+      "views": 249278,
       "url": "https://www.youtube.com/shorts/yu9DGlba1Xw",
-      "age_days": 1549,
-      "likes": 1144
+      "age_days": 1550,
+      "likes": 1145
      },
      {
       "title": "Should your shower have a water filter too?",
-      "views": 218981,
+      "views": 219390,
       "url": "https://www.youtube.com/shorts/bPkMK6Gr6sw",
-      "age_days": 126,
-      "likes": 9051
+      "age_days": 128,
+      "likes": 9054
      }
     ],
     "status": "LIVE",
     "via": "pagina+api",
     "comparable": true,
-    "_measured_ts": 1798340401.9323533,
-    "_measured_at": "2026-12-27 03:00 UTC"
+    "_measured_ts": 1798507239.1049163,
+    "_measured_at": "2026-12-29 01:20 UTC"
    },
    "youtube_status": "LIVE",
    "trends_status": "LIVE",
    "market": {
-    "score": 85,
+    "score": 74,
     "video_score": 85,
-    "trend_score": 85,
+    "trend_score": 65,
     "buy_score": 87,
-    "crowding": "baja",
+    "crowding": "media",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 165K vistas (el mayor, 1.9M)",
-     "Competencia baja: casi nadie pasa el millón de vistas todavía",
-     "Últimos 90 días: 15 Shorts nuevos, 2 ya pasan las 10K vistas",
-     "Google (EE. UU.): sube +13% en las últimas 4 semanas vs las 12 anteriores",
-     "Amazon (EE. UU.): los 10 que más venden suman al menos 75K compras al mes · precio típico $31.63"
+     "Shorts: los 10 más vistos tienen una mediana de 165K vistas (el mayor, 5.3M)",
+     "Competencia media: 2 Shorts pasan el millón de vistas",
+     "Últimos 90 días: 18 Shorts nuevos, 1 ya pasan las 10K vistas",
+     "Google (EE. UU.): estable +5% en las últimas 4 semanas vs las 12 anteriores",
+     "Amazon (EE. UU.): los 10 que más venden suman al menos 73K compras al mes · precio típico $35.97"
     ]
    },
-   "measured_at": "2026-12-27 03:00:05 UTC",
+   "measured_at": "2026-12-29 01:20:44 UTC",
    "trends": {
-    "momentum_pct": 12.7,
+    "momentum_pct": 5.1,
     "low_volume": false,
-    "peak_ratio": 0.2,
-    "mean_recent": 20.0
+    "peak_ratio": 0.19,
+    "mean_recent": 19.0
    },
    "trends_series": [
-    67,
-    37,
+    38,
     33,
     23,
     23,
+    25,
     24,
-    23,
     26,
     25,
     24,
     21,
-    18,
+    19,
     17,
     19,
     18,
     19,
-    16,
+    17,
     17,
     16,
     16,
     17,
     19,
+    23,
     22,
-    21,
     18,
-    19
+    18,
+    18
    ],
-   "trends_at": "2026-12-25 22:15 UTC",
+   "trends_at": "2026-12-29 01:20:40 UTC",
    "rising": [
     {
      "query": "shower filter replacement cartridge",
@@ -1420,16 +1424,16 @@
     }
    ],
    "rising_at": "2026-12-25 22:15:47 UTC",
-   "youtube_at": "2026-12-27 03:00 UTC",
+   "youtube_at": "2026-12-29 01:20 UTC",
    "demand": {
     "amazon": {
      "keyword": "shower head filter",
      "listings": 48,
-     "matched": 32,
+     "matched": 31,
      "low_sample": false,
-     "units_month_top10": 75000,
-     "sellers_1k": 29,
-     "median_price": 31.63,
+     "units_month_top10": 73000,
+     "sellers_1k": 27,
+     "median_price": 35.97,
      "top": [
       {
        "asin": "B07Q4MYZNC",
@@ -1446,16 +1450,16 @@
        "url": "https://www.amazon.com/dp/B01MUBU0YC"
       },
       {
-       "asin": "B0FNWXG9Q7",
-       "title": "Magichome High Pressure Handheld Filtered Shower Head, 10 Modes, Chrome",
+       "asin": "B0H392GY5R",
+       "title": "Handheld Shower Head High Pressure – Magnetic Holder,9 Spray Modes with Power Wash for Pets&Tile&Toilet, Filtered for Softer Skin & Shinier ",
        "units": 10000,
-       "price": 24.87,
-       "url": "https://www.amazon.com/dp/B0FNWXG9Q7"
+       "price": 39.99,
+       "url": "https://www.amazon.com/dp/B0H392GY5R"
       }
      ],
      "status": "LIVE",
-     "_measured_ts": 1798340404.9724503,
-     "_measured_at": "2026-12-27 03:00 UTC"
+     "_measured_ts": 1798507244.364716,
+     "_measured_at": "2026-12-29 01:20 UTC"
     },
     "shopping": {
      "keyword": "shower head filter",
@@ -1471,91 +1475,90 @@
       "shower head filter near me"
      ],
      "status": "LIVE",
-     "_measured_ts": 1798340405.5362325,
-     "_measured_at": "2026-12-27 03:00 UTC"
+     "_measured_ts": 1798507244.9015975,
+     "_measured_at": "2026-12-29 01:20 UTC"
     }
    }
   },
   "portable-blender": {
    "youtube": {
     "keyword": "portable blender",
-    "shorts_found": 36,
-    "median_views_top10": 3105149,
-    "max_views": 587367872,
-    "over_100k": 25,
-    "over_1m": 13,
-    "recent_90d": 23,
+    "shorts_found": 40,
+    "median_views_top10": 4887712,
+    "max_views": 587371030,
+    "over_100k": 24,
+    "over_1m": 12,
+    "recent_90d": 24,
     "recent_over_10k": 19,
-    "likes_per_100_views": 0.62,
+    "likes_per_100_views": 0.64,
     "top": [
      {
       "title": "Orange in portable Blender",
-      "views": 587367872,
+      "views": 587371030,
       "url": "https://www.youtube.com/shorts/r6R7VzXvxNo",
-      "age_days": 567,
-      "likes": 2957253
+      "age_days": 569,
+      "likes": 2957183
      },
      {
       "title": "Portable Blender Juicer ASMR !!",
-      "views": 55037129,
+      "views": 55041925,
       "url": "https://www.youtube.com/shorts/0elXyyaCEE8",
-      "age_days": 700,
-      "likes": 983917
+      "age_days": 702,
+      "likes": 983912
+     },
+     {
+      "title": "2-in-1 Blender Bottle You Need! 😍",
+      "views": 31867607,
+      "url": "https://www.youtube.com/shorts/VK-Mchpl7AY",
+      "age_days": 278,
+      "likes": 336714
      },
      {
       "title": "🤯 This Tiny Portable Blender 😍 Is a Game Changer! 🥤 #Shorts",
-      "views": 6046938,
+      "views": 6113768,
       "url": "https://www.youtube.com/shorts/CUzGCCeXeuc",
-      "age_days": 77,
-      "likes": 56623
+      "age_days": 79,
+      "likes": 57303
      },
      {
       "title": "Notun USB Rechargeable Juice Blender 2Ta New Unboxing & Grapes Juice Making Testing 🍇😅",
-      "views": 5234473,
+      "views": 5270870,
       "url": "https://www.youtube.com/shorts/I7iw4hk5AHo",
-      "age_days": 86,
-      "likes": 23210
-     },
-     {
-      "title": "Soap 🧼 Grated In Portable Blender #shorts #trendingshorts",
-      "views": 3355188,
-      "url": "https://www.youtube.com/shorts/-kqevZYDnd0",
-      "age_days": 3,
-      "likes": 16827
+      "age_days": 88,
+      "likes": 23369
      }
     ],
     "status": "LIVE",
     "via": "pagina+api",
     "comparable": true,
-    "_measured_ts": 1798340409.1400354,
-    "_measured_at": "2026-12-27 03:00 UTC"
+    "_measured_ts": 1798507249.673128,
+    "_measured_at": "2026-12-29 01:20 UTC"
    },
    "youtube_status": "LIVE",
    "trends_status": "LIVE",
    "market": {
-    "score": 81,
+    "score": 80,
     "video_score": 100,
     "trend_score": null,
-    "buy_score": 81,
+    "buy_score": 75,
     "crowding": "alta",
     "partial": true,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 3.1M vistas (el mayor, 587.4M)",
-     "Competencia alta: 13 Shorts pasan el millón de vistas",
-     "Últimos 90 días: 23 Shorts nuevos, 19 ya pasan las 10K vistas",
+     "Shorts: los 10 más vistos tienen una mediana de 4.9M vistas (el mayor, 587.4M)",
+     "Competencia alta: 12 Shorts pasan el millón de vistas",
+     "Últimos 90 días: 24 Shorts nuevos, 19 ya pasan las 10K vistas",
      "Google: casi no se busca por nombre (normal en gadgets que se descubren en video)",
-     "Amazon (EE. UU.): los 10 que más venden suman al menos 42K compras al mes · precio típico $59.99"
+     "Amazon (EE. UU.): los 10 que más venden suman al menos 26K compras al mes · precio típico $42.50"
     ]
    },
-   "measured_at": "2026-12-27 03:00:13 UTC",
+   "measured_at": "2026-12-29 01:20:54 UTC",
    "trends": {
-    "momentum_pct": 45.5,
+    "momentum_pct": 37.1,
     "low_volume": true,
     "peak_ratio": 0.04,
     "mean_recent": 4.0
    },
    "trends_series": [
-    18,
     6,
     5,
     3,
@@ -1572,17 +1575,18 @@
     2,
     3,
     3,
-    2,
     3,
     3,
     3,
     3,
+    3,
+    4,
     4,
     4,
     4,
     4
    ],
-   "trends_at": "2026-12-25 22:15 UTC",
+   "trends_at": "2026-12-29 01:20:51 UTC",
    "rising": [
     {
      "query": "ninja professional plus blender with auto iq",
@@ -1610,42 +1614,42 @@
     }
    ],
    "rising_at": "2026-12-25 22:15:56 UTC",
-   "youtube_at": "2026-12-27 03:00 UTC",
+   "youtube_at": "2026-12-29 01:20 UTC",
    "demand": {
     "amazon": {
      "keyword": "portable blender",
      "listings": 16,
      "matched": 12,
      "low_sample": false,
-     "units_month_top10": 42000,
-     "sellers_1k": 11,
-     "median_price": 59.99,
+     "units_month_top10": 26000,
+     "sellers_1k": 6,
+     "median_price": 42.5,
      "top": [
       {
        "asin": "B0DB6KW9SQ",
        "title": "Ninja Blast Max Portable Blender, Twist & Go, 22oz, Grey, BC251GY",
-       "units": 9000,
-       "price": 69.99,
-       "url": "https://www.amazon.com/dp/B0DB6KW9SQ"
-      },
-      {
-       "asin": "B0C2FF4JD1",
-       "title": "Ninja Blast Portable Blender, Cordless, 18oz Vessel, Black, BC151BK",
        "units": 8000,
-       "price": 39.88,
-       "url": "https://www.amazon.com/dp/B0C2FF4JD1"
+       "price": 99.99,
+       "url": "https://www.amazon.com/dp/B0DB6KW9SQ"
       },
       {
        "asin": "B0DB8ZN253",
        "title": "Ninja Blast Max Portable Blender, Twist & Go, 22oz, Navy, BC251NV",
-       "units": 8000,
-       "price": 69.99,
+       "units": 7000,
+       "price": 95.0,
        "url": "https://www.amazon.com/dp/B0DB8ZN253"
+      },
+      {
+       "asin": "B0C2FRWBD6",
+       "title": "Ninja Blast Portable Blender, Cordless, 18oz Vessel, Cranberry Red, BC151CR",
+       "units": 4000,
+       "price": 61.17,
+       "url": "https://www.amazon.com/dp/B0C2FRWBD6"
       }
      ],
      "status": "LIVE",
-     "_measured_ts": 1798340412.8375359,
-     "_measured_at": "2026-12-27 03:00 UTC"
+     "_measured_ts": 1798507253.9385605,
+     "_measured_at": "2026-12-29 01:20 UTC"
     },
     "shopping": {
      "keyword": "portable blender",
@@ -1661,8 +1665,8 @@
       "portable blender 10 oz mini personal blender cuisinart"
      ],
      "status": "LIVE",
-     "_measured_ts": 1798340413.3834147,
-     "_measured_at": "2026-12-27 03:00 UTC"
+     "_measured_ts": 1798507254.475004,
+     "_measured_at": "2026-12-29 01:20 UTC"
     }
    }
   },
@@ -5574,94 +5578,94 @@
   "electric-lint-remover": {
    "youtube": {
     "keyword": "fabric shaver lint remover",
-    "shorts_found": 39,
-    "median_views_top10": 577314,
-    "max_views": 6531532,
+    "shorts_found": 41,
+    "median_views_top10": 581539,
+    "max_views": 6656306,
     "over_100k": 12,
     "over_1m": 2,
     "recent_90d": 29,
     "recent_over_10k": 13,
-    "likes_per_100_views": 2.26,
+    "likes_per_100_views": 2.23,
     "top": [
      {
       "title": "Cheap Vs Expensive Lint Remover #shorts",
-      "views": 6531532,
+      "views": 6656306,
       "url": "https://www.youtube.com/shorts/QXPvnPcnS6o",
-      "age_days": 357,
-      "likes": 153838
+      "age_days": 359,
+      "likes": 155830
      },
      {
       "title": "Depilling Advice & Tools Recommendations",
-      "views": 5285474,
+      "views": 5288431,
       "url": "https://www.youtube.com/shorts/m0xqKXx3Ywg",
-      "age_days": 667,
-      "likes": 142941
+      "age_days": 669,
+      "likes": 142955
      },
      {
       "title": "This Affordable Lint Remover Keeps Your Winter Clothes Neat 🧶 Nova Lint Remover 🧥 #shorts",
-      "views": 743293,
+      "views": 786776,
       "url": "https://www.youtube.com/shorts/9S-v4AdUEDs",
-      "age_days": 17,
-      "likes": 5284
+      "age_days": 19,
+      "likes": 5555
      },
      {
       "title": "Clothes Lint Remover Gadget! #shorts #unboxing",
-      "views": 736485,
+      "views": 747173,
       "url": "https://www.youtube.com/shorts/BHXnzpKhlhs",
-      "age_days": 423
+      "age_days": 425
      },
      {
       "title": "This viral lint remover makes old clothes look new 😍 #viralproducts #productreview #amazonproducts",
-      "views": 599491,
+      "views": 601182,
       "url": "https://www.youtube.com/shorts/lLwN00JLxt4",
-      "age_days": 437,
-      "likes": 10793
+      "age_days": 439,
+      "likes": 10800
      }
     ],
     "status": "LIVE",
     "via": "pagina+api",
     "comparable": true,
-    "_measured_ts": 1798319311.3399189,
-    "_measured_at": "2026-12-26 21:08 UTC",
+    "_measured_ts": 1798507190.3364177,
+    "_measured_at": "2026-12-29 01:19 UTC",
     "_cached": true
    },
    "youtube_status": "LIVE",
    "trends": {
-    "momentum_pct": 39.0,
+    "momentum_pct": 30.8,
     "low_volume": false,
     "peak_ratio": 0.25,
-    "mean_recent": 25.2
+    "mean_recent": 24.8
    },
    "trends_series": [
-    37,
-    26,
-    19,
-    15,
-    13,
-    14,
-    14,
-    14,
-    18,
-    11,
-    14,
-    14,
-    13,
-    23,
-    16,
-    15,
-    18,
-    19,
-    22,
-    18,
-    21,
     25,
-    27,
-    24,
+    19,
+    14,
+    12,
+    14,
+    12,
+    13,
+    17,
+    14,
+    13,
+    15,
+    14,
+    26,
+    15,
+    15,
     20,
-    30
+    15,
+    20,
+    17,
+    20,
+    25,
+    25,
+    23,
+    19,
+    30,
+    27
    ],
    "trends_status": "LIVE",
-   "trends_at": "2026-12-26 12:00 UTC",
+   "trends_at": "2026-12-28 14:56 UTC",
    "rising": [
     {
      "query": "portable lint remover",
@@ -5693,54 +5697,54 @@
     "score": 94,
     "video_score": 99,
     "trend_score": 100,
-    "buy_score": 98,
+    "buy_score": 97,
     "crowding": "media",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 577K vistas (el mayor, 6.5M)",
+     "Shorts: los 10 más vistos tienen una mediana de 582K vistas (el mayor, 6.7M)",
      "Competencia media: 2 Shorts pasan el millón de vistas",
      "Últimos 90 días: 29 Shorts nuevos, 13 ya pasan las 10K vistas",
-     "Google (EE. UU.): sube +39% en las últimas 4 semanas vs las 12 anteriores",
-     "Amazon (EE. UU.): los 10 que más venden suman al menos 203K compras al mes · precio típico $17.49 · medido el 2026-12-27 02:59 UTC"
+     "Google (EE. UU.): sube +31% en las últimas 4 semanas vs las 12 anteriores",
+     "Amazon (EE. UU.): los 10 que más venden suman al menos 183K compras al mes · precio típico $16.48 · medido el 2026-12-28 14:56 UTC"
     ]
    },
-   "measured_at": "2026-12-27 02:59:58 UTC",
-   "youtube_at": "2026-12-26 21:08 UTC",
+   "measured_at": "2026-12-29 01:20:33 UTC",
+   "youtube_at": "2026-12-29 01:19 UTC",
    "demand": {
     "amazon": {
      "keyword": "fabric shaver lint remover",
      "listings": 48,
      "matched": 42,
      "low_sample": false,
-     "units_month_top10": 203000,
-     "sellers_1k": 28,
-     "median_price": 17.49,
+     "units_month_top10": 183000,
+     "sellers_1k": 26,
+     "median_price": 16.48,
      "top": [
       {
        "asin": "B01NAQD0KD",
        "title": "BEAUTURAL Fabric Shaver and Lint Remover, Portable Sweater Defuzzer",
-       "units": 80000,
-       "price": 11.97,
+       "units": 70000,
+       "price": 9.99,
        "url": "https://www.amazon.com/dp/B01NAQD0KD"
       },
       {
        "asin": "B0CJRM936N",
        "title": "Fabric Shaver, Lint Remover Rechargeable, Electric Portable Sweater Defuzzer with 3 Speeds, 6 Leaf Blades, Digital LED Display to Remove Pil",
-       "units": 60000,
+       "units": 50000,
        "price": 13.99,
        "url": "https://www.amazon.com/dp/B0CJRM936N"
       },
       {
-       "asin": "B0GVCCCBZF",
-       "title": "Fabric Shaver, Lint Remover Rechargeable,6-Blade Lint Shaver",
+       "asin": "B0CBL9ZHBX",
+       "title": "Electrolux Rechargeable Fabric Shaver | 3-Speed Lint Remover for Clothes & Furniture | Eliminates Fuzz & Pilling | Electric Lint Shaver with",
        "units": 10000,
-       "price": 9.99,
-       "url": "https://www.amazon.com/dp/B0GVCCCBZF"
+       "price": 35.99,
+       "url": "https://www.amazon.com/dp/B0CBL9ZHBX"
       }
      ],
      "status": "LIVE",
-     "_measured_ts": 1798340386.7761278,
-     "_measured_at": "2026-12-27 02:59 UTC",
+     "_measured_ts": 1798469816.0345871,
+     "_measured_at": "2026-12-28 14:56 UTC",
      "_cached": true
     },
     "shopping": {
@@ -5756,8 +5760,8 @@
       "singer compact fabric shaver and lint remover"
      ],
      "status": "LIVE",
-     "_measured_ts": 1798319311.875329,
-     "_measured_at": "2026-12-26 21:08 UTC",
+     "_measured_ts": 1798507190.880099,
+     "_measured_at": "2026-12-29 01:19 UTC",
      "_cached": true
     }
    }
