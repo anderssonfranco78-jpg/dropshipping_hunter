@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29 14:05:50 UTC",
+ "updated_at": "2026-12-29 22:55:37 UTC",
  "ideas": {
   "cat-water-fountain": {
    "youtube": {
@@ -539,110 +539,110 @@
   "laser-cat-toy": {
    "youtube": {
     "keyword": "automatic laser cat toy",
-    "shorts_found": 30,
-    "median_views_top10": 77500,
-    "max_views": 28617820,
-    "over_100k": 4,
-    "over_1m": 2,
-    "recent_90d": 28,
+    "shorts_found": 29,
+    "median_views_top10": 583548,
+    "max_views": 29597541,
+    "over_100k": 7,
+    "over_1m": 4,
+    "recent_90d": 27,
     "recent_over_10k": 11,
-    "likes_per_100_views": 0.41,
+    "likes_per_100_views": 0.37,
     "top": [
      {
       "title": "The best cat toy | interactive cat laser toy 😹🐭",
-      "views": 28617820,
+      "views": 29597541,
       "url": "https://www.youtube.com/shorts/HDtMFiuLKmY",
-      "age_days": 33,
-      "likes": 105127
-     },
-     {
-      "title": "Comment \"CAT\" for more info 🐱👇#cattoy #catmom #indoorcat #catorange #usa",
-      "views": 1021330,
-      "url": "https://www.youtube.com/shorts/3daYakI01CI",
-      "age_days": 37,
-      "likes": 13365
-     },
-     {
-      "title": "Comment \"ADD\" for the ultimate indoor cat laser toy! #Shorts #Cats #Pets #Gadgets",
-      "views": 911426,
-      "url": "https://www.youtube.com/shorts/j4p9Icsn18Y",
-      "age_days": 32,
-      "likes": 4402
+      "age_days": 35,
+      "likes": 107069
      },
      {
       "title": "The best cat toy | interactive cat laser toy 😹🐭",
-      "views": 251618,
-      "url": "https://www.youtube.com/shorts/JYYnj8VQJLQ",
+      "views": 11038487,
+      "url": "https://www.youtube.com/shorts/0_EF_HP5HTU",
       "age_days": 33,
-      "likes": 1199
+      "likes": 31253
      },
      {
-      "title": "Cat Laser Mouse Projector Toy 🐭🔴 Cats Go Crazy for This! #shorts",
-      "views": 85277,
-      "url": "https://www.youtube.com/shorts/dXi8Oi6uL-U",
-      "age_days": 29,
-      "likes": 756
+      "title": "Link in bio 😹🐭 interactive cat toy, cat projector, cat laser toy, indoor cat toys, toys for bor",
+      "views": 1135564,
+      "url": "https://www.youtube.com/shorts/ZBSqElaxRRA",
+      "age_days": 20,
+      "likes": 2456
+     },
+     {
+      "title": "Comment \"CAT\" for more info 🐱👇#cattoy #catmom #indoorcat #catorange #usa",
+      "views": 1023170,
+      "url": "https://www.youtube.com/shorts/3daYakI01CI",
+      "age_days": 39,
+      "likes": 13371
+     },
+     {
+      "title": "Comment \"ADD\" for the ultimate indoor cat laser toy! #Shorts #Cats #Pets #Gadgets",
+      "views": 913563,
+      "url": "https://www.youtube.com/shorts/j4p9Icsn18Y",
+      "age_days": 35,
+      "likes": 4402
      }
     ],
     "status": "LIVE",
     "via": "pagina+api",
     "comparable": true,
-    "_measured_ts": 1798373654.8941383,
-    "_measured_at": "2026-12-27 12:14 UTC"
+    "_measured_ts": 1798584891.7444599,
+    "_measured_at": "2026-12-29 22:54 UTC"
    },
    "youtube_status": "LIVE",
    "trends": {
-    "momentum_pct": 68.1,
+    "momentum_pct": 53.8,
     "low_volume": false,
-    "peak_ratio": 0.57,
-    "mean_recent": 56.8
+    "peak_ratio": 0.56,
+    "mean_recent": 56.2
    },
    "trends_series": [
-    57,
     40,
     37,
     33,
+    35,
     34,
+    32,
+    32,
+    31,
     34,
     32,
-    32,
     31,
+    29,
     33,
-    32,
-    31,
-    28,
     33,
-    32,
-    30,
-    32,
-    32,
     31,
+    32,
+    32,
+    32,
     34,
     40,
-    50,
-    59,
+    51,
+    61,
+    57,
     56,
-    55,
-    57
+    57,
+    55
    ],
    "trends_status": "LIVE",
    "market": {
-    "score": 80,
-    "video_score": 77,
+    "score": 81,
+    "video_score": 99,
     "trend_score": 100,
     "buy_score": 81,
-    "crowding": "media",
+    "crowding": "alta",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 78K vistas (el mayor, 28.6M)",
-     "Competencia media: 2 Shorts pasan el millón de vistas",
-     "Últimos 90 días: 28 Shorts nuevos, 11 ya pasan las 10K vistas",
-     "Google (EE. UU.): sube +68% en las últimas 4 semanas vs las 12 anteriores",
+     "Shorts: los 10 más vistos tienen una mediana de 584K vistas (el mayor, 29.6M)",
+     "Competencia alta: 4 Shorts pasan el millón de vistas",
+     "Últimos 90 días: 27 Shorts nuevos, 11 ya pasan las 10K vistas",
+     "Google (EE. UU.): sube +54% en las últimas 4 semanas vs las 12 anteriores",
      "Amazon (EE. UU.): los 10 que más venden suman al menos 44K compras al mes · precio típico $25.00"
     ]
    },
-   "measured_at": "2026-12-27 12:14:19 UTC",
-   "trends_at": "2026-12-24 12:53 UTC",
+   "measured_at": "2026-12-29 22:55:01 UTC",
+   "trends_at": "2026-12-29 22:54:54 UTC",
    "rising": [
     {
      "query": "wingmate cat toy",
@@ -657,27 +657,27 @@
      "growth": "Breakout"
     },
     {
-     "query": "giant q tip cat toy",
+     "query": "gecko rush cat toy",
      "growth": "Breakout"
     },
     {
-     "query": "gecko rush cat toy",
-     "growth": "+4,800%"
+     "query": "cat projector toy",
+     "growth": "+1,400%"
     },
     {
-     "query": "cat projector toy",
-     "growth": "+1,550%"
+     "query": "cat wash toy",
+     "growth": "+500%"
     }
    ],
-   "rising_at": "2026-12-24 12:53:11 UTC",
-   "youtube_at": "2026-12-27 12:14 UTC",
+   "rising_at": "2026-12-29 22:54:57 UTC",
+   "youtube_at": "2026-12-29 22:54 UTC",
    "demand": {
     "amazon": {
      "keyword": "automatic laser cat toy",
      "listings": 48,
-     "matched": 21,
+     "matched": 22,
      "low_sample": false,
-     "units_month_top10": 44400,
+     "units_month_top10": 43600,
      "sellers_1k": 6,
      "median_price": 25.0,
      "top": [
@@ -691,7 +691,7 @@
       {
        "asin": "B0C7GKY7GN",
        "title": "YVE LIFE Interactive Cat Toys Laser for Indoor Cats,Automatic Kitten Toys",
-       "units": 5000,
+       "units": 4000,
        "price": 25.0,
        "url": "https://www.amazon.com/dp/B0C7GKY7GN"
       },
@@ -704,8 +704,8 @@
       }
      ],
      "status": "LIVE",
-     "_measured_ts": 1798373658.7655544,
-     "_measured_at": "2026-12-27 12:14 UTC"
+     "_measured_ts": 1798584900.4665585,
+     "_measured_at": "2026-12-29 22:55 UTC"
     },
     "shopping": {
      "keyword": "automatic laser cat toy",
@@ -716,8 +716,8 @@
       "auto laser cat toy"
      ],
      "status": "LIVE",
-     "_measured_ts": 1798373659.3054657,
-     "_measured_at": "2026-12-27 12:14 UTC"
+     "_measured_ts": 1798584901.0041485,
+     "_measured_at": "2026-12-29 22:55 UTC"
     }
    }
   },
@@ -1866,153 +1866,137 @@
   "oil-sprayer": {
    "youtube": {
     "keyword": "oil sprayer for cooking",
-    "shorts_found": 37,
-    "median_views_top10": 551086,
-    "max_views": 2062476,
-    "over_100k": 12,
-    "over_1m": 4,
-    "recent_90d": 25,
-    "recent_over_10k": 10,
-    "likes_per_100_views": 0.88,
+    "shorts_found": 34,
+    "median_views_top10": 1714746,
+    "max_views": 13597858,
+    "over_100k": 16,
+    "over_1m": 6,
+    "recent_90d": 15,
+    "recent_over_10k": 9,
+    "likes_per_100_views": 1.67,
     "top": [
      {
+      "title": "\"Say Goodbye to Messy Bottles, This Oil Dispensers That Streamline Your Cooking Process\"",
+      "views": 13597858,
+      "url": "https://www.youtube.com/shorts/6ZWK26oY0ho",
+      "age_days": 775,
+      "likes": 187220
+     },
+     {
+      "title": "Stop Wasting Cooking Oil! 😱 2-in-1 Oil Sprayer Bottle Everyone Needs 🍳#KitchenGadgets #CookingHacks",
+      "views": 2883518,
+      "url": "https://www.youtube.com/shorts/ZDJavBw4PIU",
+      "age_days": 204,
+      "likes": 17982
+     },
+     {
       "title": "2-in-1 Oil Sprayer….#kitchen #reelitfeelit #reelkrofeeelkro #reelkrofeel #explore #viral #home",
-      "views": 2062476,
+      "views": 2074708,
       "url": "https://www.youtube.com/shorts/3-uzfOhrffg",
-      "age_days": 22,
-      "likes": 11003
+      "age_days": 24,
+      "likes": 11063
+     },
+     {
+      "title": "Testing a 2 in 1 Oil Dispenser and Sprayer from Amazon!",
+      "views": 2059068,
+      "url": "https://www.youtube.com/shorts/d6SRz7v1KCg",
+      "age_days": 968,
+      "likes": 158571
      },
      {
       "title": "olive oil spray & dispenser online shopping finds 🛍️🛒 #oildispenser #oliveoil #utilityproducts",
-      "views": 1764259,
+      "views": 1765166,
       "url": "https://www.youtube.com/shorts/UgXlrSlRKNY",
-      "age_days": 556,
-      "likes": 7666
-     },
-     {
-      "title": "2-in-1 Oil Sprayer से तेल डालना हुआ आसान | Kitchen Gadget",
-      "views": 1637041,
-      "url": "https://www.youtube.com/shorts/mszxstuCoAI",
-      "age_days": 86,
-      "likes": 8139
-     },
-     {
-      "title": "Oil Sprayer | Sister-in-law is so happy 😍 #product #online #meesho #amazonfinds",
-      "views": 1186211,
-      "url": "https://www.youtube.com/shorts/3HqX6IxzOvo",
-      "age_days": 6,
-      "likes": 10062
-     },
-     {
-      "title": "Oil Spray for Cooking - WoW",
-      "views": 688062,
-      "url": "https://www.youtube.com/shorts/Cnna0NjGFmM",
-      "age_days": 1511,
-      "likes": 31708
+      "age_days": 558,
+      "likes": 7667
      }
     ],
     "status": "LIVE",
     "via": "pagina+api",
     "comparable": true,
-    "_measured_ts": 1798373663.2319381,
-    "_measured_at": "2026-12-27 12:14 UTC"
+    "_measured_ts": 1798584905.8230724,
+    "_measured_at": "2026-12-29 22:55 UTC"
    },
    "youtube_status": "LIVE",
    "trends_status": "LIVE",
    "market": {
     "score": 64,
-    "video_score": 99,
+    "video_score": 100,
     "trend_score": 40,
     "buy_score": 93,
     "crowding": "alta",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 551K vistas (el mayor, 2.1M)",
-     "Competencia alta: 4 Shorts pasan el millón de vistas",
-     "Últimos 90 días: 25 Shorts nuevos, 10 ya pasan las 10K vistas",
-     "Google (EE. UU.): baja -17% en las últimas 4 semanas vs las 12 anteriores",
-     "Amazon (EE. UU.): los 10 que más venden suman al menos 134K compras al mes · precio típico $11.49"
+     "Shorts: los 10 más vistos tienen una mediana de 1.7M vistas (el mayor, 13.6M)",
+     "Competencia alta: 6 Shorts pasan el millón de vistas",
+     "Últimos 90 días: 15 Shorts nuevos, 9 ya pasan las 10K vistas",
+     "Google (EE. UU.): baja -14% en las últimas 4 semanas vs las 12 anteriores",
+     "Amazon (EE. UU.): los 10 que más venden suman al menos 128K compras al mes · precio típico $13.99"
     ]
    },
-   "measured_at": "2026-12-27 12:14:27 UTC",
+   "measured_at": "2026-12-29 22:55:13 UTC",
    "trends": {
-    "momentum_pct": -17.4,
+    "momentum_pct": -14.3,
     "low_volume": false,
     "peak_ratio": 0.1,
-    "mean_recent": 10.2
+    "mean_recent": 10.5
    },
    "trends_series": [
-    52,
     26,
-    18,
+    17,
     17,
     15,
     15,
+    14,
+    14,
+    14,
     15,
-    14,
-    14,
-    16,
-    14,
     13,
+    13,
+    13,
+    13,
+    11,
+    14,
     11,
     13,
     12,
-    13,
     11,
     13,
     12,
     11,
-    14,
-    12,
-    10,
     9,
     11,
-    11
+    12,
+    10
    ],
-   "trends_at": "2026-12-26 03:32 UTC",
+   "trends_at": "2026-12-29 22:55:07 UTC",
    "rising": [
     {
-     "query": "graco magnum x5 airless paint sprayer",
-     "growth": "Breakout"
+     "query": "bug sprayer",
+     "growth": "+350%"
     },
     {
-     "query": "graco magnum project painter plus paint sprayer",
-     "growth": "Breakout"
-    },
-    {
-     "query": "wagner flexio 2500 paint sprayer",
-     "growth": "Breakout"
-    },
-    {
-     "query": "graco magnum x7 airless paint sprayer",
-     "growth": "Breakout"
-    },
-    {
-     "query": "roundup backpack sprayer",
-     "growth": "Breakout"
-    },
-    {
-     "query": "wagner flexio 590 paint sprayer",
-     "growth": "Breakout"
+     "query": "kitchen oil sprayer",
+     "growth": "+80%"
     }
    ],
-   "rising_at": "2026-12-17 21:34:53 UTC",
-   "youtube_at": "2026-12-27 12:14 UTC",
+   "rising_at": "2026-12-29 22:55:09 UTC",
+   "youtube_at": "2026-12-29 22:55 UTC",
    "demand": {
     "amazon": {
      "keyword": "oil sprayer for cooking",
      "listings": 48,
-     "matched": 44,
+     "matched": 43,
      "low_sample": false,
-     "units_month_top10": 134000,
-     "sellers_1k": 23,
-     "median_price": 11.49,
+     "units_month_top10": 128000,
+     "sellers_1k": 20,
+     "median_price": 13.99,
      "top": [
       {
        "asin": "B0CJF94M8J",
        "title": "TrendPlain 16oz Olive Oil Sprayer for Cooking, Silicone Pad, Black | Olive Oil Dispenser Bottle, Oil Dispenser For Kitchen Appliances, Home ",
        "units": 40000,
-       "price": 9.99,
+       "price": 8.99,
        "url": "https://www.amazon.com/dp/B0CJF94M8J"
       },
       {
@@ -2023,16 +2007,16 @@
        "url": "https://www.amazon.com/dp/B0CP4XY9QC"
       },
       {
-       "asin": "B0D5H6GFVJ",
-       "title": "FLAIROSOL OLIVIA SIGNATURE Oil Sprayer for Cooking, 200ml Glass, Green/Gold",
+       "asin": "B0FQL2ZFVF",
+       "title": "FineDine 16 oz Glass Olive Oil Sprayer for Cooking, Oil Dispenser, Black",
        "units": 10000,
-       "price": 25.49,
-       "url": "https://www.amazon.com/dp/B0D5H6GFVJ"
+       "price": 7.99,
+       "url": "https://www.amazon.com/dp/B0FQL2ZFVF"
       }
      ],
      "status": "LIVE",
-     "_measured_ts": 1798373667.133532,
-     "_measured_at": "2026-12-27 12:14 UTC"
+     "_measured_ts": 1798584912.7995875,
+     "_measured_at": "2026-12-29 22:55 UTC"
     },
     "shopping": {
      "keyword": "oil sprayer for cooking",
@@ -2048,8 +2032,8 @@
       "avocado oil spray for cooking"
      ],
      "status": "LIVE",
-     "_measured_ts": 1798373667.6708443,
-     "_measured_at": "2026-12-27 12:14 UTC"
+     "_measured_ts": 1798584913.3362098,
+     "_measured_at": "2026-12-29 22:55 UTC"
     }
    }
   },
@@ -4292,56 +4276,56 @@
   "magnetic-power-bank": {
    "youtube": {
     "keyword": "magnetic power bank",
-    "shorts_found": 40,
-    "median_views_top10": 948386,
-    "max_views": 2137358,
-    "over_100k": 17,
+    "shorts_found": 35,
+    "median_views_top10": 994739,
+    "max_views": 2174038,
+    "over_100k": 16,
     "over_1m": 5,
-    "recent_90d": 15,
-    "recent_over_10k": 6,
-    "likes_per_100_views": 1.45,
+    "recent_90d": 14,
+    "recent_over_10k": 8,
+    "likes_per_100_views": 1.44,
     "top": [
      {
       "title": "Charging a Phone Case Sounds Insane 😅#phonecase #powerbank #wirelesscharging #phonehacks",
-      "views": 2137358,
+      "views": 2174038,
       "url": "https://www.youtube.com/shorts/7eyStRkOxAk",
-      "age_days": 60,
-      "likes": 28286
+      "age_days": 62,
+      "likes": 28745
      },
      {
       "title": "MKBHD Reviews Anker Power Bank!  #magsafecharger #portablebattery #unboxing",
-      "views": 1964813,
+      "views": 1967551,
       "url": "https://www.youtube.com/shorts/5KVFZg_943w",
-      "age_days": 1041,
-      "likes": 21219
+      "age_days": 1043,
+      "likes": 21231
      },
      {
       "title": "The World’s Fastest and Coolest Wireless Power Bank?? ANKER Maggo 2 Pro #Anker #ad #wirelesscharger",
-      "views": 1556371,
+      "views": 1611328,
       "url": "https://www.youtube.com/shorts/zkara1jdi4Q",
-      "age_days": 24,
-      "likes": 55240
+      "age_days": 26,
+      "likes": 56759
      },
      {
       "title": "Ambrane Aerosync PB 11 Wireless Powerbank Unboxing #shorts",
-      "views": 1429979,
+      "views": 1435872,
       "url": "https://www.youtube.com/shorts/k1oZgmGfd3Y",
-      "age_days": 868,
-      "likes": 11659
+      "age_days": 870,
+      "likes": 11674
      },
      {
-      "title": "Apple iPhone Air MagSafe Battery Case Hands On: 40 hours?",
-      "views": 1016446,
-      "url": "https://www.youtube.com/shorts/WPIInjTCtGA",
-      "age_days": 473,
-      "likes": 14193
+      "title": "BEST power bank on amazon🤔#amazonfinds",
+      "views": 1104243,
+      "url": "https://www.youtube.com/shorts/EXWkvvW8Rw4",
+      "age_days": 539,
+      "likes": 14357
      }
     ],
     "status": "LIVE",
     "via": "pagina+api",
     "comparable": true,
-    "_measured_ts": 1798407498.4416912,
-    "_measured_at": "2026-12-27 21:38 UTC"
+    "_measured_ts": 1798584917.0900598,
+    "_measured_at": "2026-12-29 22:55 UTC"
    },
    "youtube_status": "LIVE",
    "trends_status": "LIVE",
@@ -4349,18 +4333,18 @@
     "score": 78,
     "video_score": 100,
     "trend_score": 85,
-    "buy_score": 89,
+    "buy_score": 87,
     "crowding": "alta",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 948K vistas (el mayor, 2.1M)",
+     "Shorts: los 10 más vistos tienen una mediana de 995K vistas (el mayor, 2.2M)",
      "Competencia alta: 5 Shorts pasan el millón de vistas",
-     "Últimos 90 días: 15 Shorts nuevos, 6 ya pasan las 10K vistas",
+     "Últimos 90 días: 14 Shorts nuevos, 8 ya pasan las 10K vistas",
      "Google (EE. UU.): sube +12% en las últimas 4 semanas vs las 12 anteriores",
-     "Amazon (EE. UU.): los 10 que más venden suman al menos 90K compras al mes · precio típico $49.99"
+     "Amazon (EE. UU.): los 10 que más venden suman al menos 74K compras al mes · precio típico $35.99"
     ]
    },
-   "measured_at": "2026-12-27 21:38:26 UTC",
+   "measured_at": "2026-12-29 22:55:20 UTC",
    "trends": {
     "momentum_pct": 11.5,
     "low_volume": false,
@@ -4395,7 +4379,7 @@
     13,
     14
    ],
-   "trends_at": "2026-12-27 21:38:19 UTC",
+   "trends_at": "2026-12-27 21:38 UTC",
    "rising": [
     {
      "query": "xiaomi ultrathin magnetic power bank",
@@ -4423,16 +4407,16 @@
     }
    ],
    "rising_at": "2026-12-27 21:38:22 UTC",
-   "youtube_at": "2026-12-27 21:38 UTC",
+   "youtube_at": "2026-12-29 22:55 UTC",
    "demand": {
     "amazon": {
      "keyword": "magnetic power bank",
      "listings": 16,
-     "matched": 14,
+     "matched": 12,
      "low_sample": false,
-     "units_month_top10": 90000,
-     "sellers_1k": 14,
-     "median_price": 49.99,
+     "units_month_top10": 74000,
+     "sellers_1k": 10,
+     "median_price": 35.99,
      "top": [
       {
        "asin": "B0HMKPPM6V",
@@ -4442,23 +4426,23 @@
        "url": "https://www.amazon.com/dp/B0HMKPPM6V"
       },
       {
+       "asin": "B0DCNKDS5B",
+       "title": "Baseus Picogo AM52 MagSafe Power Bank, Qi2.2 25W 10,000mAh Magnetic Portable Charger, 0.6\" Slim Built-in 45W USB-C Cable, Fast Charging Batt",
+       "units": 10000,
+       "price": 35.99,
+       "url": "https://www.amazon.com/dp/B0DCNKDS5B"
+      },
+      {
        "asin": "B0DRVSB42V",
        "title": "Miady Magnetic Portable Charger Power Bank for iPhone 5000mAh",
        "units": 10000,
        "price": 13.99,
        "url": "https://www.amazon.com/dp/B0DRVSB42V"
-      },
-      {
-       "asin": "B0DWHDM15Q",
-       "title": "Ridge 20W Magnetic Power Bank Battery Pack 10,000mAh - Fast Charging - Portable Charger Flight-Safe Travel Powerbank - Built-in Cables & Mag",
-       "units": 10000,
-       "price": 68.99,
-       "url": "https://www.amazon.com/dp/B0DWHDM15Q"
       }
      ],
      "status": "LIVE",
-     "_measured_ts": 1798407505.6442537,
-     "_measured_at": "2026-12-27 21:38 UTC"
+     "_measured_ts": 1798584920.0163288,
+     "_measured_at": "2026-12-29 22:55 UTC"
     },
     "shopping": {
      "keyword": "magnetic power bank",
@@ -4474,82 +4458,83 @@
       "magnetic power bank for samsung"
      ],
      "status": "LIVE",
-     "_measured_ts": 1798407506.1648889,
-     "_measured_at": "2026-12-27 21:38 UTC"
+     "_measured_ts": 1798584920.551183,
+     "_measured_at": "2026-12-29 22:55 UTC"
     }
    }
   },
   "galaxy-projector": {
    "youtube": {
     "keyword": "galaxy projector",
-    "shorts_found": 28,
-    "median_views_top10": 1822167,
-    "max_views": 20233026,
+    "shorts_found": 31,
+    "median_views_top10": 418060,
+    "max_views": 71005553,
     "over_100k": 9,
-    "over_1m": 5,
-    "recent_90d": 22,
-    "recent_over_10k": 4,
-    "likes_per_100_views": 1.31,
+    "over_1m": 4,
+    "recent_90d": 23,
+    "recent_over_10k": 3,
+    "likes_per_100_views": 1.22,
     "top": [
      {
-      "title": "Itna Chhota Projector?! 😱📽️ Ghar Mein Cinema Bana Do! #shorts #viral #shopsyloot #ytshorts #fyp",
-      "views": 20233026,
-      "url": "https://www.youtube.com/shorts/KsVtSGiX4DQ",
-      "age_days": 84
+      "title": "If you're afraid of the dark, you need this🥹✨🌌 #starprojector #relaxing #galaxy #night #cozyroom",
+      "views": 71005553,
+      "url": "https://www.youtube.com/shorts/anuiTHUyNmw",
+      "age_days": 162,
+      "likes": 831363
      },
      {
       "title": "Every ADHD girl need this 🥹✨🌌 #starprojector #relaxing #galaxy #cozyroom #night",
-      "views": 12806786,
+      "views": 12807231,
       "url": "https://www.youtube.com/shorts/lviS-hwlQMc",
-      "age_days": 145,
-      "likes": 93970
+      "age_days": 147,
+      "likes": 93960
      },
      {
       "title": "Galaxy Projector 🌌✨",
-      "views": 10818716,
+      "views": 10900120,
       "url": "https://www.youtube.com/shorts/gYBHT0DxwFQ",
-      "age_days": 78,
-      "likes": 186711
-     },
-     {
-      "title": "Woah.. my room actually looks like outer space now?! 🌌✨ #projectorgalaxy #starprojector",
-      "views": 4870293,
-      "url": "https://www.youtube.com/shorts/UxgZUng7kFk",
-      "age_days": 170,
-      "likes": 49768
+      "age_days": 80,
+      "likes": 187927
      },
      {
       "title": "⭐ Product Link in Comments ⭐360 Galaxy Night Light Projector⁠ #gift #shorts #viral",
-      "views": 3381431,
+      "views": 3381859,
       "url": "https://www.youtube.com/shorts/H8vxFGcPVfI",
-      "age_days": 1426,
-      "likes": 89004
+      "age_days": 1428,
+      "likes": 89001
+     },
+     {
+      "title": "The Aurora Galaxy Projector Nothern Night Light Lamp With BT Speaker White Noise",
+      "views": 461550,
+      "url": "https://www.youtube.com/shorts/3y2uftk0Aq0",
+      "age_days": 1191,
+      "likes": 2873
      }
     ],
     "status": "LIVE",
     "via": "pagina+api",
     "comparable": true,
-    "_measured_ts": 1798407516.8438718,
-    "_measured_at": "2026-12-27 21:38 UTC"
+    "_measured_ts": 1798584933.3775103,
+    "_measured_at": "2026-12-29 22:55 UTC"
    },
    "youtube_status": "LIVE",
    "trends_status": "LIVE",
    "market": {
-    "score": 83,
-    "video_score": 100,
+    "score": 81,
+    "video_score": 96,
     "trend_score": 100,
     "buy_score": 92,
     "crowding": "alta",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 1.8M vistas (el mayor, 20.2M)",
-     "Competencia alta: 5 Shorts pasan el millón de vistas",
-     "Últimos 90 días: 22 Shorts nuevos, 4 ya pasan las 10K vistas",
+     "Shorts: los 10 más vistos tienen una mediana de 418K vistas (el mayor, 71M)",
+     "Competencia alta: 4 Shorts pasan el millón de vistas",
+     "Últimos 90 días: 23 Shorts nuevos, 3 ya pasan las 10K vistas",
      "Google (EE. UU.): sube +41% en las últimas 4 semanas vs las 12 anteriores",
-     "Amazon (EE. UU.): los 10 que más venden suman al menos 120K compras al mes · precio típico $35.98"
+     "Amazon (EE. UU.): los 10 que más venden suman al menos 118K compras al mes · precio típico $29.99"
     ]
    },
-   "measured_at": "2026-12-27 21:38:44 UTC",
+   "measured_at": "2026-12-29 22:55:37 UTC",
    "trends": {
     "momentum_pct": 41.2,
     "low_volume": false,
@@ -4584,7 +4569,7 @@
     31,
     31
    ],
-   "trends_at": "2026-12-27 21:38:38 UTC",
+   "trends_at": "2026-12-27 21:38 UTC",
    "rising": [
     {
      "query": "5d galaxy projector",
@@ -4612,16 +4597,16 @@
     }
    ],
    "rising_at": "2026-12-27 21:38:41 UTC",
-   "youtube_at": "2026-12-27 21:38 UTC",
+   "youtube_at": "2026-12-29 22:55 UTC",
    "demand": {
     "amazon": {
      "keyword": "galaxy projector",
      "listings": 48,
-     "matched": 46,
+     "matched": 43,
      "low_sample": false,
-     "units_month_top10": 120000,
-     "sellers_1k": 33,
-     "median_price": 35.98,
+     "units_month_top10": 118000,
+     "sellers_1k": 30,
+     "median_price": 29.99,
      "top": [
       {
        "asin": "B09FL6YR9L",
@@ -4634,7 +4619,7 @@
        "asin": "B0CQSJRPXF",
        "title": "Galaxy Projector,Star Projector with Timer and Remote Control for Adults Bedroom Decoration, Party,Star Night Light",
        "units": 10000,
-       "price": 19.82,
+       "price": 18.18,
        "url": "https://www.amazon.com/dp/B0CQSJRPXF"
       },
       {
@@ -4646,8 +4631,8 @@
       }
      ],
      "status": "LIVE",
-     "_measured_ts": 1798407524.0209103,
-     "_measured_at": "2026-12-27 21:38 UTC"
+     "_measured_ts": 1798584937.0080724,
+     "_measured_at": "2026-12-29 22:55 UTC"
     },
     "shopping": {
      "keyword": "galaxy projector",
@@ -4663,8 +4648,8 @@
       "galaxy projector for bedroom"
      ],
      "status": "LIVE",
-     "_measured_ts": 1798407524.5426307,
-     "_measured_at": "2026-12-27 21:38 UTC"
+     "_measured_ts": 1798584937.5355306,
+     "_measured_at": "2026-12-29 22:55 UTC"
     }
    }
   },
@@ -4859,110 +4844,109 @@
    "youtube": {
     "keyword": "baby nail trimmer electric",
     "shorts_found": 30,
-    "median_views_top10": 1246198,
-    "max_views": 7093258,
-    "over_100k": 12,
-    "over_1m": 7,
-    "recent_90d": 15,
-    "recent_over_10k": 6,
-    "likes_per_100_views": 1.79,
+    "median_views_top10": 1743431,
+    "max_views": 3358251,
+    "over_100k": 16,
+    "over_1m": 9,
+    "recent_90d": 9,
+    "recent_over_10k": 5,
+    "likes_per_100_views": 0.78,
     "top": [
      {
-      "title": "The best tool to trim baby's nails #shorts #baby",
-      "views": 7093258,
-      "url": "https://www.youtube.com/shorts/LYZp2gFloWw",
-      "age_days": 1832,
-      "likes": 223085
+      "title": "बड़े काम की चीज  #pregnancy #postpartum #babynailcutter  #newborn #newmom",
+      "views": 3358251,
+      "url": "https://www.youtube.com/shorts/3_wXtvzNVgs",
+      "age_days": 673
      },
      {
       "title": "Baby Nail Trimmer That Made Life Easier 👶✨",
-      "views": 3175414,
+      "views": 3201173,
       "url": "https://www.youtube.com/shorts/tMd94sgbRzU",
-      "age_days": 185,
-      "likes": 61958
+      "age_days": 187,
+      "likes": 62361
+     },
+     {
+      "title": "How Can You Trim Your Baby's Nails Safely? Try Baby Nail Trimmer Electric!#Shorts",
+      "views": 2823595,
+      "url": "https://www.youtube.com/shorts/sKgphzfiJ00",
+      "age_days": 794,
+      "likes": 18389
+     },
+     {
+      "title": "Baby Nail Cutter | Best Product Baby | Baby stuff #shorts #viral",
+      "views": 2352863,
+      "url": "https://www.youtube.com/shorts/BSrKZKBtFWI",
+      "age_days": 1753,
+      "likes": 14190
      },
      {
       "title": "Baby Nail Trimmer Kit: Gentle Care Designed for Delicate Newborn Nails #Baby",
-      "views": 2002562,
+      "views": 2011035,
       "url": "https://www.youtube.com/shorts/ds9mrTv-JQk",
-      "age_days": 163,
-      "likes": 6046
-     },
-     {
-      "title": "How to Safely Trim Your Baby's Nails? Baby Electric Nail Trimmer Unveiled!  #cutebaby",
-      "views": 1472450,
-      "url": "https://www.youtube.com/shorts/N3bTTBu7v90",
-      "age_days": 1220,
-      "likes": 3695
-     },
-     {
-      "title": "How Can I Safely Cut My Baby’s Nails? Try the Baby Nail Scissors Set!#Shorts",
-      "views": 1250267,
-      "url": "https://www.youtube.com/shorts/OWV5EPwbC4s",
-      "age_days": 662,
-      "likes": 3786
+      "age_days": 165,
+      "likes": 6081
      }
     ],
     "status": "LIVE",
     "via": "pagina+api",
     "comparable": true,
-    "_measured_ts": 1798407479.089783,
-    "_measured_at": "2026-12-27 21:37 UTC",
+    "_measured_ts": 1798584868.6922307,
+    "_measured_at": "2026-12-29 22:54 UTC",
     "_cached": true
    },
    "youtube_status": "LIVE",
    "trends_status": "LIVE",
    "market": {
-    "score": 81,
+    "score": 55,
     "video_score": 100,
-    "trend_score": null,
-    "buy_score": 79,
+    "trend_score": 20,
+    "buy_score": 78,
     "crowding": "alta",
-    "partial": true,
+    "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 1.2M vistas (el mayor, 7.1M)",
-     "Competencia alta: 7 Shorts pasan el millón de vistas",
-     "Últimos 90 días: 15 Shorts nuevos, 6 ya pasan las 10K vistas",
-     "Google: casi no se busca por nombre (normal en gadgets que se descubren en video)",
-     "Amazon (EE. UU.): los 10 que más venden suman al menos 37K compras al mes · precio típico $16.99 · medido el 2026-12-27 02:59 UTC"
+     "Shorts: los 10 más vistos tienen una mediana de 1.7M vistas (el mayor, 3.4M)",
+     "Competencia alta: 9 Shorts pasan el millón de vistas",
+     "Últimos 90 días: 9 Shorts nuevos, 5 ya pasan las 10K vistas",
+     "Google (EE. UU.): baja -31% en las últimas 4 semanas vs las 12 anteriores",
+     "Amazon (EE. UU.): los 10 que más venden suman al menos 32K compras al mes · precio típico $16.99 · medido el 2026-12-29 14:04 UTC"
     ]
    },
-   "measured_at": "2026-12-27 21:38:44 UTC",
+   "measured_at": "2026-12-29 22:55:37 UTC",
    "trends": {
-    "momentum_pct": 6.1,
-    "low_volume": true,
+    "momentum_pct": -31.1,
+    "low_volume": false,
     "peak_ratio": 0.09,
-    "mean_recent": 8.8
+    "mean_recent": 8.5
    },
    "trends_series": [
-    13,
-    19,
-    12,
-    0,
-    25,
-    12,
-    0,
-    14,
-    13,
-    22,
-    0,
-    0,
-    0,
-    0,
-    0,
-    14,
-    0,
-    13,
     18,
-    19,
-    16,
-    19,
+    20,
+    13,
     14,
+    23,
     0,
-    10,
+    18,
+    15,
+    0,
+    15,
+    18,
+    0,
+    0,
+    20,
+    14,
+    19,
+    12,
+    0,
+    14,
+    18,
+    16,
+    17,
+    16,
+    0,
+    7,
     11
    ],
-   "trends_at": "2026-12-27 12:13 UTC",
+   "trends_at": "2026-12-29 14:04 UTC",
    "rising": [
     {
      "query": "nail snail baby nail trimmer",
@@ -4974,28 +4958,28 @@
     }
    ],
    "rising_at": "2026-11-06 22:28:20 UTC",
-   "youtube_at": "2026-12-27 21:37 UTC",
+   "youtube_at": "2026-12-29 22:54 UTC",
    "demand": {
     "amazon": {
      "keyword": "baby nail trimmer electric",
      "listings": 48,
-     "matched": 38,
+     "matched": 37,
      "low_sample": false,
-     "units_month_top10": 37000,
+     "units_month_top10": 32000,
      "sellers_1k": 12,
      "median_price": 16.99,
      "top": [
       {
        "asin": "B0CL4G33BX",
        "title": "Momcozy Baby Nail File Electric, Gentle Night Light Baby Nail Trimmer",
-       "units": 10000,
-       "price": 24.99,
+       "units": 9000,
+       "price": 19.99,
        "url": "https://www.amazon.com/dp/B0CL4G33BX"
       },
       {
        "asin": "B0BV4SXTFZ",
        "title": "Frida Electric Nail Buffer, Safe Baby Nail File & Trimmer Kit, White",
-       "units": 6000,
+       "units": 5000,
        "price": 27.99,
        "url": "https://www.amazon.com/dp/B0BV4SXTFZ"
       },
@@ -5008,8 +4992,8 @@
       }
      ],
      "status": "LIVE",
-     "_measured_ts": 1798340383.1945546,
-     "_measured_at": "2026-12-27 02:59 UTC",
+     "_measured_ts": 1798553081.3540993,
+     "_measured_at": "2026-12-29 14:04 UTC",
      "_cached": true
     },
     "shopping": {
@@ -5022,8 +5006,8 @@
       "olababy rechargeable electric baby nail trimmer"
      ],
      "status": "LIVE",
-     "_measured_ts": 1798407479.6193843,
-     "_measured_at": "2026-12-27 21:37 UTC",
+     "_measured_ts": 1798584869.2304518,
+     "_measured_at": "2026-12-29 22:54 UTC",
      "_cached": true
     }
    }
@@ -5760,41 +5744,41 @@
   "sunset-lamp": {
    "youtube_status": "LIVE",
    "trends": {
-    "momentum_pct": 40.0,
+    "momentum_pct": 34.7,
     "low_volume": false,
     "peak_ratio": 0.39,
     "mean_recent": 38.5
    },
    "trends_series": [
-    45,
-    35,
-    25,
-    27,
-    22,
+    36,
     26,
-    30,
-    38,
+    27,
+    23,
+    26,
+    28,
+    36,
     41,
     40,
-    32,
-    35,
-    28,
-    20,
-    20,
-    24,
-    25,
+    30,
+    37,
+    27,
+    21,
+    19,
+    23,
     26,
-    24,
-    29,
-    35,
-    32,
+    27,
+    25,
+    30,
+    34,
+    36,
+    38,
+    42,
     39,
     38,
-    38,
-    39
+    35
    ],
    "trends_status": "LIVE",
-   "trends_at": "2026-12-26 03:33 UTC",
+   "trends_at": "2026-12-29 22:55:26 UTC",
    "rising": [
     {
      "query": "bauhaus sunset pendant lamp",
@@ -5826,107 +5810,107 @@
     "score": 90,
     "video_score": 97,
     "trend_score": 100,
-    "buy_score": 81,
+    "buy_score": 82,
     "crowding": "media",
     "partial": false,
     "reasons": [
      "Shorts: los 10 más vistos tienen una mediana de 459K vistas (el mayor, 2.2M)",
      "Competencia media: 2 Shorts pasan el millón de vistas",
-     "Últimos 90 días: 21 Shorts nuevos, 0 ya pasan las 10K vistas",
-     "Google (EE. UU.): sube +40% en las últimas 4 semanas vs las 12 anteriores",
-     "Amazon (EE. UU.): los 10 que más venden suman al menos 45K compras al mes · precio típico $16.98"
+     "Últimos 90 días: 27 Shorts nuevos, 0 ya pasan las 10K vistas",
+     "Google (EE. UU.): sube +35% en las últimas 4 semanas vs las 12 anteriores",
+     "Amazon (EE. UU.): los 10 que más venden suman al menos 50K compras al mes · precio típico $16.98"
     ]
    },
-   "measured_at": "2026-12-27 21:38:34 UTC",
+   "measured_at": "2026-12-29 22:55:29 UTC",
    "youtube": {
     "keyword": "sunset lamp",
-    "shorts_found": 40,
-    "median_views_top10": 458576,
-    "max_views": 2213941,
-    "over_100k": 13,
+    "shorts_found": 43,
+    "median_views_top10": 459459,
+    "max_views": 2214436,
+    "over_100k": 12,
     "over_1m": 2,
-    "recent_90d": 21,
+    "recent_90d": 27,
     "recent_over_10k": 0,
-    "likes_per_100_views": 2.36,
+    "likes_per_100_views": 2.28,
     "top": [
      {
       "title": "Finally bought the viral sunset lamp🥹❤️#millionviews #sunset #trending #pov",
-      "views": 2213941,
+      "views": 2214436,
       "url": "https://www.youtube.com/shorts/AhKU8LYRljU",
-      "age_days": 609,
-      "likes": 52694
+      "age_days": 611,
+      "likes": 52697
      },
      {
       "title": "Viral Sunset Lamp ✨ #viral #sunsetlamp #meesho #ashortaday #sgorts",
-      "views": 1008000,
+      "views": 1009122,
       "url": "https://www.youtube.com/shorts/hkXUawTNjTo",
-      "age_days": 526,
-      "likes": 18287
+      "age_days": 528,
+      "likes": 18298
      },
      {
       "title": "aesthetic 😭🤌🏻 #shorts #sunsetlamp",
-      "views": 823360,
+      "views": 823596,
       "url": "https://www.youtube.com/shorts/gtmhtOjbFBg",
-      "age_days": 333,
+      "age_days": 335,
       "likes": 22808
      },
      {
       "title": "Viral Sunset Lamp | Amazon Finds | Unboxing #amazon #amazonfinds #sunsetlamp #shorts",
-      "views": 560131,
+      "views": 561484,
       "url": "https://www.youtube.com/shorts/2UeqENAoNQw",
-      "age_days": 1402,
-      "likes": 11334
+      "age_days": 1404,
+      "likes": 11341
      },
      {
       "title": "Sunset Lamp!☀️ | Meesho Finds | #sunsetlamp #meesho #aesthetic #sunset #viralvideo #shorts #foryou",
-      "views": 507544,
+      "views": 508603,
       "url": "https://www.youtube.com/shorts/KrKBaNSRGEU",
-      "age_days": 819,
-      "likes": 8868
+      "age_days": 821,
+      "likes": 8872
      }
     ],
     "status": "LIVE",
     "via": "pagina+api",
     "comparable": true,
-    "_measured_ts": 1798407509.6044567,
-    "_measured_at": "2026-12-27 21:38 UTC"
+    "_measured_ts": 1798584924.3877294,
+    "_measured_at": "2026-12-29 22:55 UTC"
    },
-   "youtube_at": "2026-12-27 21:38 UTC",
+   "youtube_at": "2026-12-29 22:55 UTC",
    "demand": {
     "amazon": {
      "keyword": "sunset lamp",
      "listings": 48,
-     "matched": 36,
+     "matched": 37,
      "low_sample": false,
-     "units_month_top10": 45000,
+     "units_month_top10": 50000,
      "sellers_1k": 19,
      "median_price": 16.98,
      "top": [
       {
+       "asin": "B0HNNCQD5Z",
+       "title": "Balkwan Sunset Lamp Projection Rotation Rainbow Lamp Led Romantic Visual Led Light Network Red Light with USB Modern Floor Stand Night Light",
+       "units": 10000,
+       "price": 59.99,
+       "url": "https://www.amazon.com/dp/B0HNNCQD5Z"
+      },
+      {
        "asin": "B0D2K99LL6",
        "title": "Sunset Lamp Projection, Sunset Night Light Rainbow Projector 180° 16 Color Changing 4 Modes, Vlog, Photography, Decorative, Party Decor, Gif",
-       "units": 10000,
+       "units": 9000,
        "price": 14.99,
        "url": "https://www.amazon.com/dp/B0D2K99LL6"
       },
       {
-       "asin": "B0BDRSG2BT",
-       "title": "Tsrarey Sunset Lamp Projection, Not Only 21 Colors Sunset Lights, 180 Degree Rotation Led Light, Push Button Switch & APP Control Projector ",
-       "units": 7000,
-       "price": 17.98,
-       "url": "https://www.amazon.com/dp/B0BDRSG2BT"
-      },
-      {
        "asin": "B0FNWFRQMQ",
-       "title": "Sunset Lamp, Sun Light Projector for Aesthetic Room Decor,RGB Color Changing Night Light Mood Lighting for Bedroom,Gifts for Girl Kid Adults",
+       "title": "LED Sunset Lamp Projector,Multicolor Changing with USB Port,Sunset Light 180°Rotation for Room Decor,Sunset Lamp for Bedroom,Photography Par",
        "units": 7000,
        "price": 16.99,
        "url": "https://www.amazon.com/dp/B0FNWFRQMQ"
       }
      ],
      "status": "LIVE",
-     "_measured_ts": 1798407513.545538,
-     "_measured_at": "2026-12-27 21:38 UTC"
+     "_measured_ts": 1798584928.9587312,
+     "_measured_at": "2026-12-29 22:55 UTC"
     },
     "shopping": {
      "keyword": "sunset lamp",
@@ -5942,8 +5926,8 @@
       "sunset lamp five below"
      ],
      "status": "LIVE",
-     "_measured_ts": 1798407514.0658216,
-     "_measured_at": "2026-12-27 21:38 UTC"
+     "_measured_ts": 1798584929.4860628,
+     "_measured_at": "2026-12-29 22:55 UTC"
     }
    }
   }
