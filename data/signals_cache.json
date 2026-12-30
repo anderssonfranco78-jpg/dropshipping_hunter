@@ -1253,8 +1253,8 @@
    "olababy rechargeable electric baby nail trimmer"
   ],
   "status": "LIVE",
-  "_measured_ts": 1798584869.2304518,
-  "_measured_at": "2026-12-29 22:54 UTC"
+  "_measured_ts": 1798671663.6832027,
+  "_measured_at": "2026-12-30 23:01 UTC"
  },
  "shopping|car seat gap filler": {
   "keyword": "car seat gap filler",
@@ -1287,8 +1287,8 @@
    "cat water fountain ceramic"
   ],
   "status": "LIVE",
-  "_measured_ts": 1798507222.62121,
-  "_measured_at": "2026-12-29 01:20 UTC"
+  "_measured_ts": 1798671719.8932726,
+  "_measured_at": "2026-12-30 23:01 UTC"
  },
  "shopping|cordless car vacuum": {
   "keyword": "cordless car vacuum",
@@ -1331,8 +1331,8 @@
    "dog paw cleaner cup"
   ],
   "status": "LIVE",
-  "_measured_ts": 1798507233.6511004,
-  "_measured_at": "2026-12-29 01:20 UTC"
+  "_measured_ts": 1798671724.6995049,
+  "_measured_at": "2026-12-30 23:02 UTC"
  },
  "shopping|electric milk frother": {
   "keyword": "electric milk frother",
@@ -1398,8 +1398,8 @@
    "singer compact fabric shaver and lint remover"
   ],
   "status": "LIVE",
-  "_measured_ts": 1798584873.3710334,
-  "_measured_at": "2026-12-29 22:54 UTC"
+  "_measured_ts": 1798671668.0578525,
+  "_measured_at": "2026-12-30 23:01 UTC"
  },
  "shopping|foot massager machine": {
   "keyword": "foot massager machine",
@@ -1487,8 +1487,8 @@
    "lumbar traction belt price"
   ],
   "status": "LIVE",
-  "_measured_ts": 1798584859.8865967,
-  "_measured_at": "2026-12-29 22:54 UTC"
+  "_measured_ts": 1798671654.61578,
+  "_measured_at": "2026-12-30 23:00 UTC"
  },
  "shopping|magnetic phone car mount": {
   "keyword": "magnetic phone car mount",
@@ -1499,8 +1499,8 @@
    "coolpow magnetic phone car mount"
   ],
   "status": "LIVE",
-  "_measured_ts": 1798469880.0878825,
-  "_measured_at": "2026-12-28 14:58 UTC"
+  "_measured_ts": 1798671704.0400295,
+  "_measured_at": "2026-12-30 23:01 UTC"
  },
  "shopping|magnetic power bank": {
   "keyword": "magnetic power bank",
@@ -1533,8 +1533,8 @@
    "magnetic window cleaner bunnings"
   ],
   "status": "LIVE",
-  "_measured_ts": 1798584883.1485271,
-  "_measured_at": "2026-12-29 22:54 UTC"
+  "_measured_ts": 1798671678.8867095,
+  "_measured_at": "2026-12-30 23:01 UTC"
  },
  "shopping|mini massage gun": {
   "keyword": "mini massage gun",
@@ -1639,8 +1639,8 @@
    "brightest rechargeable camping lantern"
   ],
   "status": "LIVE",
-  "_measured_ts": 1798469886.0860348,
-  "_measured_at": "2026-12-28 14:58 UTC"
+  "_measured_ts": 1798671714.1452303,
+  "_measured_at": "2026-12-30 23:01 UTC"
  },
  "shopping|red light therapy wand": {
   "keyword": "red light therapy wand",
@@ -1703,8 +1703,8 @@
    "solar garden lights home depot"
   ],
   "status": "LIVE",
-  "_measured_ts": 1798584878.8590155,
-  "_measured_at": "2026-12-29 22:54 UTC"
+  "_measured_ts": 1798671673.6238344,
+  "_measured_at": "2026-12-30 23:01 UTC"
  },
  "shopping|steamy cat brush": {
   "keyword": "steamy cat brush",
@@ -1713,8 +1713,8 @@
    "generic+steamy+cat+grooming+brush"
   ],
   "status": "LIVE",
-  "_measured_ts": 1798584850.9979377,
-  "_measured_at": "2026-12-29 22:54 UTC"
+  "_measured_ts": 1798671644.7844684,
+  "_measured_at": "2026-12-30 23:00 UTC"
  },
  "shopping|sunset lamp": {
   "keyword": "sunset lamp",
@@ -1747,8 +1747,8 @@
    "mini turbo jet fan motor"
   ],
   "status": "LIVE",
-  "_measured_ts": 1798584864.4212275,
-  "_measured_at": "2026-12-29 22:54 UTC"
+  "_measured_ts": 1798671658.9320993,
+  "_measured_at": "2026-12-30 23:00 UTC"
  },
  "shopping|ultrasonic tooth cleaner": {
   "keyword": "ultrasonic tooth cleaner",
@@ -1764,8 +1764,8 @@
    "ultrasonic tooth cleaner uk"
   ],
   "status": "LIVE",
-  "_measured_ts": 1798584855.3418074,
-  "_measured_at": "2026-12-29 22:54 UTC"
+  "_measured_ts": 1798671649.5630722,
+  "_measured_at": "2026-12-30 23:00 UTC"
  },
  "shopping|vegetable chopper": {
   "keyword": "vegetable chopper",
@@ -1781,8 +1781,8 @@
    "vegetable chopper costco"
   ],
   "status": "LIVE",
-  "_measured_ts": 1798584887.6030412,
-  "_measured_at": "2026-12-29 22:54 UTC"
+  "_measured_ts": 1798671684.5581865,
+  "_measured_at": "2026-12-30 23:01 UTC"
  },
  "youtube|automatic laser cat toy": {
   "keyword": "automatic laser cat toy",
@@ -1839,55 +1839,56 @@
  },
  "youtube|baby nail trimmer electric": {
   "keyword": "baby nail trimmer electric",
-  "shorts_found": 30,
-  "median_views_top10": 1743431,
-  "max_views": 3358251,
-  "over_100k": 16,
-  "over_1m": 9,
-  "recent_90d": 9,
+  "shorts_found": 28,
+  "median_views_top10": 1253820,
+  "max_views": 2823604,
+  "over_100k": 14,
+  "over_1m": 7,
+  "recent_90d": 10,
   "recent_over_10k": 5,
-  "likes_per_100_views": 0.78,
+  "likes_per_100_views": 0.48,
   "top": [
    {
-    "title": "बड़े काम की चीज  #pregnancy #postpartum #babynailcutter  #newborn #newmom",
-    "views": 3358251,
-    "url": "https://www.youtube.com/shorts/3_wXtvzNVgs",
-    "age_days": 673
-   },
-   {
-    "title": "Baby Nail Trimmer That Made Life Easier 👶✨",
-    "views": 3201173,
-    "url": "https://www.youtube.com/shorts/tMd94sgbRzU",
-    "age_days": 187,
-    "likes": 62361
-   },
-   {
     "title": "How Can You Trim Your Baby's Nails Safely? Try Baby Nail Trimmer Electric!#Shorts",
-    "views": 2823595,
+    "views": 2823604,
     "url": "https://www.youtube.com/shorts/sKgphzfiJ00",
-    "age_days": 794,
+    "age_days": 795,
     "likes": 18389
    },
    {
     "title": "Baby Nail Cutter | Best Product Baby | Baby stuff #shorts #viral",
-    "views": 2352863,
+    "views": 2353906,
     "url": "https://www.youtube.com/shorts/BSrKZKBtFWI",
-    "age_days": 1753,
-    "likes": 14190
+    "age_days": 1754,
+    "likes": 14192
    },
    {
     "title": "Baby Nail Trimmer Kit: Gentle Care Designed for Delicate Newborn Nails #Baby",
-    "views": 2011035,
+    "views": 2014056,
     "url": "https://www.youtube.com/shorts/ds9mrTv-JQk",
-    "age_days": 165,
-    "likes": 6081
+    "age_days": 166,
+    "likes": 6092
+   },
+   {
+    "title": "How to Safely Trim Your Baby's Nails? Baby Electric Nail Trimmer Unveiled!  #cutebaby",
+    "views": 1477481,
+    "url": "https://www.youtube.com/shorts/N3bTTBu7v90",
+    "age_days": 1223,
+    "likes": 3702
+   },
+   {
+    "title": "How Can I Safely Cut My Baby’s Nails? Try the Baby Nail Scissors Set!#Shorts",
+    "views": 1259645,
+    "url": "https://www.youtube.com/shorts/OWV5EPwbC4s",
+    "age_days": 665,
+    "likes": 3812
    }
   ],
   "status": "LIVE",
   "via": "pagina+api",
   "comparable": true,
-  "_measured_ts": 1798584868.6922307,
-  "_measured_at": "2026-12-29 22:54 UTC"
+  "_measured_ts": 1798671663.1489856,
+  "_measured_at": "2026-12-30 23:01 UTC"
  },
  "youtube|car seat gap filler": {
   "keyword": "car seat gap filler",
@@ -1944,56 +1945,56 @@
  },
  "youtube|cat water fountain": {
   "keyword": "cat water fountain",
-  "shorts_found": 34,
-  "median_views_top10": 173020,
-  "max_views": 15876589,
+  "shorts_found": 32,
+  "median_views_top10": 167814,
+  "max_views": 16120809,
   "over_100k": 5,
   "over_1m": 3,
-  "recent_90d": 24,
-  "recent_over_10k": 5,
-  "likes_per_100_views": 3.22,
+  "recent_90d": 26,
+  "recent_over_10k": 4,
+  "likes_per_100_views": 3.23,
   "top": [
    {
     "title": "We bought Pancake a second water fountain because he flipped the first 😂💦 He saw another challenge",
-    "views": 15876589,
+    "views": 16120809,
     "url": "https://www.youtube.com/shorts/ZAIyLMDzr7A",
-    "age_days": 73,
-    "likes": 654911
+    "age_days": 75,
+    "likes": 664159
    },
    {
     "title": "Anti-Gravity Water Fountain For Cats #goodtoknow #vet #medicine #educational #funfacts #lifehacks",
-    "views": 12116787,
+    "views": 12164224,
     "url": "https://www.youtube.com/shorts/dKXyh-A32Kk",
-    "age_days": 93,
-    "likes": 252705
+    "age_days": 95,
+    "likes": 253701
    },
    {
     "title": "I Bought a Water Fountain for My Cats… Now They Won’t Stop Drinking Water! 😂🐱 #catfountain",
-    "views": 1166553,
+    "views": 1179879,
     "url": "https://www.youtube.com/shorts/LHKOi1z72RA",
-    "age_days": 44,
-    "likes": 33847
+    "age_days": 46,
+    "likes": 34072
    },
    {
     "title": "This little water fountain by @oneisall_official - no cords, super quiet, and they love it!",
-    "views": 389929,
+    "views": 390292,
     "url": "https://www.youtube.com/shorts/_RMsX31WeFw",
-    "age_days": 552,
-    "likes": 17712
+    "age_days": 554,
+    "likes": 17713
    },
    {
     "title": "Cat water fountain upgrade🐱 linked in bio on Amazon! #catwaterbowl #catwaterfountain #amazongadgets",
-    "views": 292353,
+    "views": 294269,
     "url": "https://www.youtube.com/shorts/NI9oZLyLSL0",
-    "age_days": 569,
-    "likes": 1465
+    "age_days": 571,
+    "likes": 1473
    }
   ],
   "status": "LIVE",
   "via": "pagina+api",
   "comparable": true,
-  "_measured_ts": 1798507213.5439239,
-  "_measured_at": "2026-12-29 01:20 UTC"
+  "_measured_ts": 1798671719.369864,
+  "_measured_at": "2026-12-30 23:01 UTC"
  },
  "youtube|cordless car vacuum": {
   "keyword": "cordless car vacuum",
@@ -2103,56 +2104,56 @@
  },
  "youtube|dog paw cleaner cup": {
   "keyword": "dog paw cleaner cup",
-  "shorts_found": 30,
-  "median_views_top10": 41887,
-  "max_views": 43947972,
-  "over_100k": 4,
+  "shorts_found": 29,
+  "median_views_top10": 300089,
+  "max_views": 43948452,
+  "over_100k": 5,
   "over_1m": 2,
-  "recent_90d": 27,
+  "recent_90d": 26,
   "recent_over_10k": 8,
   "likes_per_100_views": 0.91,
   "top": [
    {
     "title": "Dog paw Cleaner 🐾",
-    "views": 43947972,
+    "views": 43948452,
     "url": "https://www.youtube.com/shorts/OsTk6ZC1qyI",
-    "age_days": 317,
-    "likes": 410611
+    "age_days": 319,
+    "likes": 410595
    },
    {
     "title": "Automatic dog paw washer cup",
-    "views": 2672767,
+    "views": 2673215,
     "url": "https://www.youtube.com/shorts/Tv8VbPnTCd8",
-    "age_days": 54,
-    "likes": 19429
+    "age_days": 56,
+    "likes": 19428
    },
    {
-    "title": "When your dog finally lets you clean his paws #shorts",
-    "views": 948477,
-    "url": "https://www.youtube.com/shorts/fJqAQLkfD-0",
-    "age_days": 42,
-    "likes": 3948
+    "title": "An automatic paw cleaner 🙌🐾 #dog #dogs #paw #paws #clean",
+    "views": 719073,
+    "url": "https://www.youtube.com/shorts/j_aMdxdU0IA",
+    "age_days": 718,
+    "likes": 4927
    },
    {
     "title": "Muddy Paws Gone in 10 Seconds 🐾✨ Paw Cleaner Cup",
-    "views": 552995,
+    "views": 553230,
     "url": "https://www.youtube.com/shorts/uuMY522MI4w",
-    "age_days": 41,
-    "likes": 2755
+    "age_days": 43,
+    "likes": 2756
    },
    {
-    "title": "Muddy paws? 🐾 This paw cleaner cup for dogs #shorts",
-    "views": 50077,
-    "url": "https://www.youtube.com/shorts/w_7DDnZijRA",
-    "age_days": 79,
-    "likes": 423
+    "title": "This paw cleaner is a lifesaver🐶😍",
+    "views": 550007,
+    "url": "https://www.youtube.com/shorts/K3DltYUf2bA",
+    "age_days": 50,
+    "likes": 2434
    }
   ],
   "status": "LIVE",
   "via": "pagina+api",
   "comparable": true,
-  "_measured_ts": 1798507226.7748492,
-  "_measured_at": "2026-12-29 01:20 UTC"
+  "_measured_ts": 1798671724.163849,
+  "_measured_at": "2026-12-30 23:02 UTC"
  },
  "youtube|electric milk frother": {
   "keyword": "electric milk frother",
@@ -2315,56 +2316,55 @@
  },
  "youtube|fabric shaver lint remover": {
   "keyword": "fabric shaver lint remover",
-  "shorts_found": 42,
-  "median_views_top10": 756997,
-  "max_views": 6736116,
-  "over_100k": 14,
-  "over_1m": 3,
-  "recent_90d": 28,
-  "recent_over_10k": 12,
-  "likes_per_100_views": 2.05,
+  "shorts_found": 39,
+  "median_views_top10": 585901,
+  "max_views": 6822002,
+  "over_100k": 13,
+  "over_1m": 2,
+  "recent_90d": 29,
+  "recent_over_10k": 14,
+  "likes_per_100_views": 2.22,
   "top": [
    {
     "title": "Cheap Vs Expensive Lint Remover #shorts",
-    "views": 6736116,
+    "views": 6822002,
     "url": "https://www.youtube.com/shorts/QXPvnPcnS6o",
-    "age_days": 360,
-    "likes": 157332
+    "age_days": 361,
+    "likes": 158786
    },
    {
     "title": "Depilling Advice & Tools Recommendations",
-    "views": 5289829,
+    "views": 5291227,
     "url": "https://www.youtube.com/shorts/m0xqKXx3Ywg",
-    "age_days": 670,
-    "likes": 142967
-   },
-   {
-    "title": "Lint remover from clothes Amazon  #shorts Lint remover review lint remover meesho",
-    "views": 1126333,
-    "url": "https://www.youtube.com/shorts/YvCh7nRn4XM",
-    "age_days": 1094,
-    "likes": 6138
+    "age_days": 671,
+    "likes": 142975
    },
    {
     "title": "This Affordable Lint Remover Keeps Your Winter Clothes Neat 🧶 Nova Lint Remover 🧥 #shorts",
-    "views": 814048,
+    "views": 824876,
     "url": "https://www.youtube.com/shorts/9S-v4AdUEDs",
-    "age_days": 20,
-    "likes": 5718
+    "age_days": 21,
+    "likes": 5794
    },
    {
-    "title": "I Tried This Lint Remover… WOW!😲",
-    "views": 761856,
-    "url": "https://www.youtube.com/shorts/GEqxFg0eHJY",
-    "age_days": 652,
-    "likes": 3179
+    "title": "Clothes Lint Remover Gadget! #shorts #unboxing",
+    "views": 757370,
+    "url": "https://www.youtube.com/shorts/BHXnzpKhlhs",
+    "age_days": 427
+   },
+   {
+    "title": "This viral lint remover makes old clothes look new 😍 #viralproducts #productreview #amazonproducts",
+    "views": 603149,
+    "url": "https://www.youtube.com/shorts/lLwN00JLxt4",
+    "age_days": 441,
+    "likes": 10823
    }
   ],
   "status": "LIVE",
   "via": "pagina+api",
   "comparable": true,
-  "_measured_ts": 1798584872.8350348,
-  "_measured_at": "2026-12-29 22:54 UTC"
+  "_measured_ts": 1798671667.5264132,
+  "_measured_at": "2026-12-30 23:01 UTC"
  },
  "youtube|foot massager machine": {
   "keyword": "foot massager machine",
@@ -2629,109 +2629,109 @@
  },
  "youtube|lumbar traction belt": {
   "keyword": "lumbar traction belt",
-  "shorts_found": 31,
-  "median_views_top10": 50517,
-  "max_views": 79100453,
+  "shorts_found": 28,
+  "median_views_top10": 50699,
+  "max_views": 79101316,
   "over_100k": 4,
   "over_1m": 2,
-  "recent_90d": 11,
+  "recent_90d": 9,
   "recent_over_10k": 1,
   "likes_per_100_views": 0.76,
   "top": [
    {
     "title": "Back and Spine Pain Relief With Lumber Traction at #yogapeae",
-    "views": 79100453,
+    "views": 79101316,
     "url": "https://www.youtube.com/shorts/VsfXV5vUhUk",
-    "age_days": 1318,
-    "likes": 456020
+    "age_days": 1319,
+    "likes": 456017
    },
    {
     "title": "Stop living with neck stiffness: Try this decompression move #chiropractic #relief #shorts",
-    "views": 11677324,
+    "views": 11678258,
     "url": "https://www.youtube.com/shorts/bhLS0E7wY7w",
-    "age_days": 1187,
-    "likes": 239042
+    "age_days": 1188,
+    "likes": 239047
    },
    {
     "title": "Cervical Traction Therapy | Quick Relief for Neck Pain & Cervical Spondylosis #shorts",
-    "views": 136133,
+    "views": 136578,
     "url": "https://www.youtube.com/shorts/7HQDLEzhXMg",
-    "age_days": 475,
-    "likes": 736
+    "age_days": 476,
+    "likes": 737
    },
    {
     "title": "Spine and back traction using Lamber Belt at #yogapeacesansthan",
-    "views": 135464,
+    "views": 135726,
     "url": "https://www.youtube.com/shorts/bdHrn9_9vj4",
-    "age_days": 1291,
+    "age_days": 1292,
     "likes": 576
    },
    {
     "title": "Multiple air columns line the belt.Once filled,they stand firm and wrap the lower back",
-    "views": 58116,
+    "views": 58368,
     "url": "https://www.youtube.com/shorts/R4ewV4CDH8c",
-    "age_days": 6,
-    "likes": 269
+    "age_days": 7,
+    "likes": 270
    }
   ],
   "status": "LIVE",
   "via": "pagina+api",
   "comparable": true,
-  "_measured_ts": 1798584859.3520947,
-  "_measured_at": "2026-12-29 22:54 UTC"
+  "_measured_ts": 1798671654.0856347,
+  "_measured_at": "2026-12-30 23:00 UTC"
  },
  "youtube|magnetic phone car mount": {
   "keyword": "magnetic phone car mount",
-  "shorts_found": 33,
-  "median_views_top10": 1126938,
-  "max_views": 21198256,
-  "over_100k": 14,
-  "over_1m": 5,
+  "shorts_found": 32,
+  "median_views_top10": 569658,
+  "max_views": 7328038,
+  "over_100k": 11,
+  "over_1m": 3,
   "recent_90d": 16,
-  "recent_over_10k": 6,
-  "likes_per_100_views": 0.79,
+  "recent_over_10k": 5,
+  "likes_per_100_views": 0.59,
   "top": [
    {
-    "title": "Smart Auto-Clamp Car Holder with Fast Wireless Charging @MaviGadgets",
-    "views": 21198256,
-    "url": "https://www.youtube.com/shorts/F6G9shLJ5QE",
-    "age_days": 1389,
-    "likes": 174637
-   },
-   {
     "title": "Magnetic phone car mount magnet cell phone holder for dashboard| By Amazon ProBox",
-    "views": 7324399,
+    "views": 7328038,
     "url": "https://www.youtube.com/shorts/02-PNHwELa4",
-    "age_days": 1289,
-    "likes": 36005
-   },
-   {
-    "title": "Product Link in Comments ▶️ Metal Magnetic Secure Drive Car Phone Holder",
-    "views": 6555101,
-    "url": "https://www.youtube.com/shorts/ghnYxwHbxEs",
-    "age_days": 1361,
-    "likes": 67517
+    "age_days": 1291,
+    "likes": 36012
    },
    {
     "title": "iPhone Duo Weak Magnet Magsafe",
-    "views": 1862950,
+    "views": 1904681,
     "url": "https://www.youtube.com/shorts/9Y8PHkLq2mM",
-    "age_days": 41,
-    "likes": 18467
+    "age_days": 44,
+    "likes": 18807
    },
    {
     "title": "Portronics Hold X Magnetic Vacuum Suction Mobile Holder",
-    "views": 1339809,
+    "views": 1354345,
     "url": "https://www.youtube.com/shorts/_xdih3hEhj4",
-    "age_days": 443,
-    "likes": 4921
+    "age_days": 445,
+    "likes": 4954
+   },
+   {
+    "title": "Car Magsafe Mobile Holder",
+    "views": 915712,
+    "url": "https://www.youtube.com/shorts/SfXPLrJZow0",
+    "age_days": 682,
+    "likes": 10615
+   },
+   {
+    "title": "Flexible Magnetic Car Phone Holder | Detachable Mounting Design",
+    "views": 693919,
+    "url": "https://www.youtube.com/shorts/xzfFqKEZObo",
+    "age_days": 9,
+    "likes": 1823
    }
   ],
   "status": "LIVE",
   "via": "pagina+api",
   "comparable": true,
-  "_measured_ts": 1798469875.199845,
-  "_measured_at": "2026-12-28 14:57 UTC"
+  "_measured_ts": 1798671688.3597708,
+  "_measured_at": "2026-12-30 23:01 UTC"
  },
  "youtube|magnetic power bank": {
   "keyword": "magnetic power bank",
@@ -2788,56 +2788,56 @@
  },
  "youtube|magnetic window cleaner": {
   "keyword": "magnetic window cleaner",
-  "shorts_found": 35,
-  "median_views_top10": 13654048,
-  "max_views": 149552644,
-  "over_100k": 13,
-  "over_1m": 8,
-  "recent_90d": 20,
-  "recent_over_10k": 11,
-  "likes_per_100_views": 1.45,
+  "shorts_found": 33,
+  "median_views_top10": 16872971,
+  "max_views": 149552680,
+  "over_100k": 12,
+  "over_1m": 7,
+  "recent_90d": 19,
+  "recent_over_10k": 12,
+  "likes_per_100_views": 1.37,
   "top": [
    {
     "title": "Magnetic Window Cleaner Brush for Double-Sided Glass Cleaning⬇️ @MaviGadgets",
-    "views": 149552644,
+    "views": 149552680,
     "url": "https://www.youtube.com/shorts/csaYZ223GSs",
-    "age_days": 1569,
-    "likes": 2985649
+    "age_days": 1570,
+    "likes": 2985640
    },
    {
     "title": "1️⃣ Clean both sides easily Double Side Magnetic Window Cleaner Brush Tool ( # 2121 )",
-    "views": 56781427,
+    "views": 58257482,
     "url": "https://www.youtube.com/shorts/TK9xrNzhCqM",
-    "age_days": 34,
-    "likes": 391894
+    "age_days": 35,
+    "likes": 400676
+   },
+   {
+    "title": "Product Link in Bio ( 136 ) 🚀 Magnetic Mini Fish Tank Cleaner",
+    "views": 48481807,
+    "url": "https://www.youtube.com/shorts/2oEi31GVukw",
+    "age_days": 1219,
+    "likes": 462675
    },
    {
     "title": "▶️ Clean both sides easily Double Side Magnetic Window Cleaner Brush Tool ( # 2121 )",
-    "views": 27963410,
+    "views": 27996681,
     "url": "https://www.youtube.com/shorts/KpW-e3zhSbg",
-    "age_days": 239,
-    "likes": 92486
+    "age_days": 240,
+    "likes": 92562
    },
    {
     "title": "Glass cleaning robot for Diwali #shorts",
-    "views": 18426487,
+    "views": 18570282,
     "url": "https://www.youtube.com/shorts/TRTir0mV0Po",
-    "age_days": 52,
-    "likes": 225831
-   },
-   {
-    "title": "Does this magnetic window cleaner really work?",
-    "views": 15175378,
-    "url": "https://www.youtube.com/shorts/-CW9PIm3XJI",
-    "age_days": 1532,
-    "likes": 189864
+    "age_days": 53,
+    "likes": 227502
    }
   ],
   "status": "LIVE",
   "via": "pagina+api",
   "comparable": true,
-  "_measured_ts": 1798584882.6210115,
-  "_measured_at": "2026-12-29 22:54 UTC"
+  "_measured_ts": 1798671678.3639193,
+  "_measured_at": "2026-12-30 23:01 UTC"
  },
  "youtube|mini massage gun": {
   "keyword": "mini massage gun",
@@ -3159,56 +3159,56 @@
  },
  "youtube|rechargeable camping lantern": {
   "keyword": "rechargeable camping lantern",
-  "shorts_found": 35,
-  "median_views_top10": 83570,
-  "max_views": 1669377,
-  "over_100k": 4,
+  "shorts_found": 36,
+  "median_views_top10": 98583,
+  "max_views": 1708523,
+  "over_100k": 5,
   "over_1m": 2,
-  "recent_90d": 20,
-  "recent_over_10k": 2,
-  "likes_per_100_views": 1.52,
+  "recent_90d": 22,
+  "recent_over_10k": 5,
+  "likes_per_100_views": 1.54,
   "top": [
    {
     "title": "Best Portable Solar LED Camping Light & Waterproof Emergency Hanging Bulb! ☀️💡 #shorts #light",
-    "views": 1669377,
+    "views": 1708523,
     "url": "https://www.youtube.com/shorts/PppOaW4rI8Y",
-    "age_days": 121,
-    "likes": 9105
+    "age_days": 123,
+    "likes": 9291
    },
    {
     "title": "Emergency Candle Lantern UCO",
-    "views": 1125871,
+    "views": 1126857,
     "url": "https://www.youtube.com/shorts/KWu1i7rR0ug",
-    "age_days": 417,
-    "likes": 37393
+    "age_days": 420,
+    "likes": 37420
    },
    {
     "title": "Solar Powered Rechargeable Emergency LED Light Bulb, Portable Waterproof Hanging Camping Lantern",
-    "views": 271693,
+    "views": 275193,
     "url": "https://www.youtube.com/shorts/fM-LVRJ6fz8",
-    "age_days": 565,
-    "likes": 1804
+    "age_days": 567,
+    "likes": 1815
    },
    {
     "title": "🔋 Rechargeable Camping Light | Solar + USB Power #trending",
-    "views": 201200,
+    "views": 201292,
     "url": "https://www.youtube.com/shorts/4n4FqaF51s4",
-    "age_days": 81,
-    "likes": 1249
+    "age_days": 83,
+    "likes": 1250
    },
    {
-    "title": "Solar Rechargeable Led Camping Lantern Light | Camping Lantern #shorts",
-    "views": 92105,
-    "url": "https://www.youtube.com/shorts/Al7xj5KgraU",
-    "age_days": 882,
-    "likes": 659
+    "title": "Convinced My Boyfriend Our Camping Lantern Is Voice-Activated 💀⛺#shorts #couplecomedy  #funny #jinu",
+    "views": 104673,
+    "url": "https://www.youtube.com/shorts/4HSnddk6ODo",
+    "age_days": 0,
+    "likes": 2720
    }
   ],
   "status": "LIVE",
   "via": "pagina+api",
   "comparable": true,
-  "_measured_ts": 1798469883.1507578,
-  "_measured_at": "2026-12-28 14:58 UTC"
+  "_measured_ts": 1798671707.8280668,
+  "_measured_at": "2026-12-30 23:01 UTC"
  },
  "youtube|red light therapy wand": {
   "keyword": "red light therapy wand",
@@ -3370,56 +3370,56 @@
  },
  "youtube|solar garden lights": {
   "keyword": "solar garden lights",
-  "shorts_found": 33,
-  "median_views_top10": 1950994,
-  "max_views": 8072418,
-  "over_100k": 20,
-  "over_1m": 9,
+  "shorts_found": 37,
+  "median_views_top10": 1958650,
+  "max_views": 8072487,
+  "over_100k": 19,
+  "over_1m": 8,
   "recent_90d": 15,
-  "recent_over_10k": 13,
-  "likes_per_100_views": 0.79,
+  "recent_over_10k": 12,
+  "likes_per_100_views": 0.85,
   "top": [
    {
     "title": "Outdoor Solar Light #gadgets #products #youtubeshorts #shorts",
-    "views": 8072418,
+    "views": 8072487,
     "url": "https://www.youtube.com/shorts/Ik5zGy5NBMM",
-    "age_days": 1168,
+    "age_days": 1169,
     "likes": 57450
    },
    {
     "title": "No Electricity Bill! 😱 | Outdoor Solar Light",
-    "views": 7457017,
+    "views": 7502185,
     "url": "https://www.youtube.com/shorts/AwMC7LAEDfY",
-    "age_days": 149,
-    "likes": 46089
+    "age_days": 150,
+    "likes": 46379
    },
    {
     "title": "Best solar lights for balcony and terrace garden 🪴 #sustainability #solarenergy",
-    "views": 2677834,
+    "views": 2693609,
     "url": "https://www.youtube.com/shorts/3z1jL4xTRDc",
-    "age_days": 182,
-    "likes": 26639
+    "age_days": 183,
+    "likes": 26756
    },
    {
     "title": "🔥 100W Solar Flood Light | Super Bright Lighting ☀️💡 No Electricity Bill #shorts  #shortsfeed",
-    "views": 2434212,
+    "views": 2450678,
     "url": "https://www.youtube.com/shorts/Mehf1jhIbLc",
-    "age_days": 116,
-    "likes": 16513
+    "age_days": 117,
+    "likes": 16662
    },
    {
     "title": "Waterproof LED Solar light,Wall Garden,Pathway, Backyard #solarlight #outdoorlighting #light #decor",
-    "views": 2183212,
+    "views": 2185018,
     "url": "https://www.youtube.com/shorts/nqGMMa9l92I",
-    "age_days": 550,
-    "likes": 14502
+    "age_days": 551,
+    "likes": 14507
    }
   ],
   "status": "LIVE",
   "via": "pagina+api",
   "comparable": true,
-  "_measured_ts": 1798584878.328786,
-  "_measured_at": "2026-12-29 22:54 UTC"
+  "_measured_ts": 1798671673.100989,
+  "_measured_at": "2026-12-30 23:01 UTC"
  },
  "youtube|steamy cat brush": {
   "keyword": "steamy cat brush",
@@ -3529,161 +3529,161 @@
  },
  "youtube|turbo jet fan": {
   "keyword": "turbo jet fan",
-  "shorts_found": 31,
-  "median_views_top10": 1747302,
-  "max_views": 80604420,
-  "over_100k": 12,
-  "over_1m": 6,
-  "recent_90d": 8,
+  "shorts_found": 34,
+  "median_views_top10": 689565,
+  "max_views": 80604653,
+  "over_100k": 10,
+  "over_1m": 4,
+  "recent_90d": 10,
   "recent_over_10k": 3,
-  "likes_per_100_views": 0.65,
+  "likes_per_100_views": 0.5,
   "top": [
    {
     "title": "Metal Jet Fan from Electric Turbochargers | The H Lab #shorts",
-    "views": 80604420,
+    "views": 80604653,
     "url": "https://www.youtube.com/shorts/XnfuuZndsSA",
-    "age_days": 749,
-    "likes": 341166
-   },
-   {
-    "title": "How a Fan Becomes a Jet Engine #shorts",
-    "views": 6834185,
-    "url": "https://www.youtube.com/shorts/-u3uyR8zrjk",
-    "age_days": 52,
-    "likes": 153241
-   },
-   {
-    "title": "Viral Jet Blower 😍⚡️ #gadgets #shorts",
-    "views": 4053128,
-    "url": "https://www.youtube.com/shorts/9ksItmxawD0",
-    "age_days": 165,
-    "likes": 45738
+    "age_days": 750,
+    "likes": 341162
    },
    {
     "title": "This Turbo Jet Fan From Amazon is🔥",
-    "views": 2964995,
+    "views": 2965901,
     "url": "https://www.youtube.com/shorts/mlWwPS1daBM",
-    "age_days": 727,
-    "likes": 66570
+    "age_days": 728,
+    "likes": 66571
    },
    {
     "title": "Crazy Powerful Turbo Jet Fan! 🔥",
-    "views": 2422172,
+    "views": 2424672,
     "url": "https://www.youtube.com/shorts/D6LcDtfEMfI",
-    "age_days": 910,
-    "likes": 20451
+    "age_days": 911,
+    "likes": 20452
+   },
+   {
+    "title": "Mini Turbo Jet Fan Powerful Blower | Air Blower #shorts #airblower",
+    "views": 1072760,
+    "url": "https://www.youtube.com/shorts/LEDdRGg_HU4",
+    "age_days": 1169,
+    "likes": 8934
+   },
+   {
+    "title": "Mini Turbo Jet Fan Air Blower 110000RPM Turbo Violent Fan #jetfan #airblower #coolgadgets",
+    "views": 865333,
+    "url": "https://www.youtube.com/shorts/guqeVY5p8OE",
+    "age_days": 983,
+    "likes": 4646
    }
   ],
   "status": "LIVE",
   "via": "pagina+api",
   "comparable": true,
-  "_measured_ts": 1798584863.8828201,
-  "_measured_at": "2026-12-29 22:54 UTC"
+  "_measured_ts": 1798671658.3948038,
+  "_measured_at": "2026-12-30 23:00 UTC"
  },
  "youtube|ultrasonic tooth cleaner": {
   "keyword": "ultrasonic tooth cleaner",
-  "shorts_found": 32,
-  "median_views_top10": 1622820,
-  "max_views": 162131242,
+  "shorts_found": 34,
+  "median_views_top10": 1524418,
+  "max_views": 323406691,
   "over_100k": 11,
   "over_1m": 6,
-  "recent_90d": 11,
-  "recent_over_10k": 1,
-  "likes_per_100_views": 3.67,
+  "recent_90d": 16,
+  "recent_over_10k": 2,
+  "likes_per_100_views": 1.95,
   "top": [
    {
-    "title": "Toothbrush from France 🇫🇷  #shorts",
-    "views": 162131242,
-    "url": "https://www.youtube.com/shorts/L_8uNmiLW70",
-    "age_days": 2125,
-    "likes": 6439780
+    "title": "▶️ How to clean your teeth like a dentist at home ( 295 ) @MaviGadgets  ✨ Tooth Cleaning Kit",
+    "views": 323406691,
+    "url": "https://www.youtube.com/shorts/HQSN4cABFzY",
+    "age_days": 1449,
+    "likes": 3165836
    },
    {
-    "title": "Scaling tartar and calculus #dental #dentist #dentistry",
-    "views": 5622122,
-    "url": "https://www.youtube.com/shorts/sbLkVniGnhE",
-    "age_days": 866,
-    "likes": 26621
+    "title": "Toothbrush from France 🇫🇷  #shorts",
+    "views": 162133937,
+    "url": "https://www.youtube.com/shorts/L_8uNmiLW70",
+    "age_days": 2126,
+    "likes": 6439773
    },
    {
     "title": "Smile Therapy- Ultrasonic Tooth Cleaner",
-    "views": 3141731,
+    "views": 3142078,
     "url": "https://www.youtube.com/shorts/MKD6ZfFwqyk",
-    "age_days": 832,
-    "likes": 3455
+    "age_days": 833,
+    "likes": 3456
    },
    {
     "title": "Water Flossing at home like the dentist. ✨ #oralhygienetips #waterflosser #asmr #amazonfinds",
-    "views": 1986477,
+    "views": 1990234,
     "url": "https://www.youtube.com/shorts/c1rqK9gjYv0",
-    "age_days": 1016,
-    "likes": 7350
+    "age_days": 1017,
+    "likes": 7359
    },
    {
-    "title": "Teeth cleaning at a dental office #shorts #teethcleaning",
-    "views": 1759173,
-    "url": "https://www.youtube.com/shorts/h49huCMJ2RY",
-    "age_days": 1677,
-    "likes": 7151
+    "title": "How to Use Your Electric Toothbrush",
+    "views": 1562063,
+    "url": "https://www.youtube.com/shorts/58iqTRz9e1o",
+    "age_days": 996,
+    "likes": 5124
    }
   ],
   "status": "LIVE",
   "via": "pagina+api",
   "comparable": true,
-  "_measured_ts": 1798584854.7764828,
-  "_measured_at": "2026-12-29 22:54 UTC"
+  "_measured_ts": 1798671649.019058,
+  "_measured_at": "2026-12-30 23:00 UTC"
  },
  "youtube|vegetable chopper": {
   "keyword": "vegetable chopper",
-  "shorts_found": 31,
-  "median_views_top10": 2782098,
-  "max_views": 49332993,
-  "over_100k": 14,
-  "over_1m": 8,
-  "recent_90d": 19,
-  "recent_over_10k": 8,
-  "likes_per_100_views": 1.21,
+  "shorts_found": 33,
+  "median_views_top10": 2034177,
+  "max_views": 49354213,
+  "over_100k": 16,
+  "over_1m": 7,
+  "recent_90d": 21,
+  "recent_over_10k": 9,
+  "likes_per_100_views": 1.24,
   "top": [
    {
     "title": "Viral Vegetable Slicer Test 🥕",
-    "views": 49332993,
+    "views": 49354213,
     "url": "https://www.youtube.com/shorts/s7W-fLzgfaA",
-    "age_days": 115,
-    "likes": 803905
+    "age_days": 116,
+    "likes": 804127
    },
    {
     "title": "Vegetable Cutter Peeler #shorts #gadgets #vegetablecutter #products",
-    "views": 17516723,
+    "views": 17591451,
     "url": "https://www.youtube.com/shorts/Kx7kRNKrr8Y",
-    "age_days": 230,
-    "likes": 164524
+    "age_days": 231,
+    "likes": 165138
    },
    {
     "title": "Electric Mini Vegetables Chopper Grinder #shorts #products #gadgets",
-    "views": 7217551,
+    "views": 7218618,
     "url": "https://www.youtube.com/shorts/9fLRRaQuc8Y",
-    "age_days": 833,
-    "likes": 32372
-   },
-   {
-    "title": "Professional Vegetable Chopper | Slice & Chop Like a Pro! 🥕 #Shorts",
-    "views": 4945194,
-    "url": "https://www.youtube.com/shorts/iKNZA8wMgYo",
-    "age_days": 171,
-    "likes": 29228
+    "age_days": 834,
+    "likes": 32371
    },
    {
     "title": "Handpress Vegetable Chopper || Viral chopper Review #shortsfeed #shorts #viral",
-    "views": 3065251,
+    "views": 3071990,
     "url": "https://www.youtube.com/shorts/DCMlBk3hUps",
-    "age_days": 935,
-    "likes": 9076
+    "age_days": 936,
+    "likes": 9095
+   },
+   {
+    "title": "Premium Manual Pull Food Chopper | Multi-Function Kitchen Chopper #shorts",
+    "views": 2510040,
+    "url": "https://www.youtube.com/shorts/DFJ_lX16p5w",
+    "age_days": 117,
+    "likes": 14065
    }
   ],
   "status": "LIVE",
   "via": "pagina+api",
   "comparable": true,
-  "_measured_ts": 1798584887.0745125,
-  "_measured_at": "2026-12-29 22:54 UTC"
+  "_measured_ts": 1798671684.035132,
+  "_measured_at": "2026-12-30 23:01 UTC"
  }
 }

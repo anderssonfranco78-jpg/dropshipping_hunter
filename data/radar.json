@@ -1,59 +1,59 @@
 {
- "updated_at": "2026-12-30 13:17:29 UTC",
+ "updated_at": "2026-12-30 23:02:04 UTC",
  "ideas": {
   "cat-water-fountain": {
    "youtube": {
     "keyword": "cat water fountain",
-    "shorts_found": 34,
-    "median_views_top10": 173020,
-    "max_views": 15876589,
+    "shorts_found": 32,
+    "median_views_top10": 167814,
+    "max_views": 16120809,
     "over_100k": 5,
     "over_1m": 3,
-    "recent_90d": 24,
-    "recent_over_10k": 5,
-    "likes_per_100_views": 3.22,
+    "recent_90d": 26,
+    "recent_over_10k": 4,
+    "likes_per_100_views": 3.23,
     "top": [
      {
       "title": "We bought Pancake a second water fountain because he flipped the first 😂💦 He saw another challenge",
-      "views": 15876589,
+      "views": 16120809,
       "url": "https://www.youtube.com/shorts/ZAIyLMDzr7A",
-      "age_days": 73,
-      "likes": 654911
+      "age_days": 75,
+      "likes": 664159
      },
      {
       "title": "Anti-Gravity Water Fountain For Cats #goodtoknow #vet #medicine #educational #funfacts #lifehacks",
-      "views": 12116787,
+      "views": 12164224,
       "url": "https://www.youtube.com/shorts/dKXyh-A32Kk",
-      "age_days": 93,
-      "likes": 252705
+      "age_days": 95,
+      "likes": 253701
      },
      {
       "title": "I Bought a Water Fountain for My Cats… Now They Won’t Stop Drinking Water! 😂🐱 #catfountain",
-      "views": 1166553,
+      "views": 1179879,
       "url": "https://www.youtube.com/shorts/LHKOi1z72RA",
-      "age_days": 44,
-      "likes": 33847
+      "age_days": 46,
+      "likes": 34072
      },
      {
       "title": "This little water fountain by @oneisall_official - no cords, super quiet, and they love it!",
-      "views": 389929,
+      "views": 390292,
       "url": "https://www.youtube.com/shorts/_RMsX31WeFw",
-      "age_days": 552,
-      "likes": 17712
+      "age_days": 554,
+      "likes": 17713
      },
      {
       "title": "Cat water fountain upgrade🐱 linked in bio on Amazon! #catwaterbowl #catwaterfountain #amazongadgets",
-      "views": 292353,
+      "views": 294269,
       "url": "https://www.youtube.com/shorts/NI9oZLyLSL0",
-      "age_days": 569,
-      "likes": 1465
+      "age_days": 571,
+      "likes": 1473
      }
     ],
     "status": "LIVE",
     "via": "pagina+api",
     "comparable": true,
-    "_measured_ts": 1798507213.5439239,
-    "_measured_at": "2026-12-29 01:20 UTC"
+    "_measured_ts": 1798671719.369864,
+    "_measured_at": "2026-12-30 23:01 UTC"
    },
    "youtube_status": "LIVE",
    "trends": {
@@ -126,16 +126,16 @@
     "crowding": "media",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 173K vistas (el mayor, 15.9M)",
+     "Shorts: los 10 más vistos tienen una mediana de 168K vistas (el mayor, 16.1M)",
      "Competencia media: 3 Shorts pasan el millón de vistas",
-     "Últimos 90 días: 24 Shorts nuevos, 5 ya pasan las 10K vistas",
+     "Últimos 90 días: 26 Shorts nuevos, 4 ya pasan las 10K vistas",
      "Google (EE. UU.): estable +10% en las últimas 4 semanas vs las 12 anteriores",
-     "Amazon (EE. UU.): los 10 que más venden suman al menos 109K compras al mes · precio típico $36.48"
+     "Amazon (EE. UU.): los 10 que más venden suman al menos 109K compras al mes · precio típico $36.48 · medido el 2026-12-29 01:20 UTC"
     ]
    },
-   "measured_at": "2026-12-29 01:20:22 UTC",
-   "trends_at": "2026-12-29 01:20:15 UTC",
-   "youtube_at": "2026-12-29 01:20 UTC",
+   "measured_at": "2026-12-30 23:01:59 UTC",
+   "trends_at": "2026-12-29 01:20 UTC",
+   "youtube_at": "2026-12-30 23:01 UTC",
    "demand": {
     "amazon": {
      "keyword": "cat water fountain",
@@ -170,7 +170,8 @@
      ],
      "status": "LIVE",
      "_measured_ts": 1798507222.0841246,
-     "_measured_at": "2026-12-29 01:20 UTC"
+     "_measured_at": "2026-12-29 01:20 UTC",
+     "_cached": true
     },
     "shopping": {
      "keyword": "cat water fountain",
@@ -186,64 +187,64 @@
       "cat water fountain ceramic"
      ],
      "status": "LIVE",
-     "_measured_ts": 1798507222.62121,
-     "_measured_at": "2026-12-29 01:20 UTC"
+     "_measured_ts": 1798671719.8932726,
+     "_measured_at": "2026-12-30 23:01 UTC"
     }
    }
   },
   "dog-paw-cleaner": {
    "youtube": {
     "keyword": "dog paw cleaner cup",
-    "shorts_found": 30,
-    "median_views_top10": 41887,
-    "max_views": 43947972,
-    "over_100k": 4,
+    "shorts_found": 29,
+    "median_views_top10": 300089,
+    "max_views": 43948452,
+    "over_100k": 5,
     "over_1m": 2,
-    "recent_90d": 27,
+    "recent_90d": 26,
     "recent_over_10k": 8,
     "likes_per_100_views": 0.91,
     "top": [
      {
       "title": "Dog paw Cleaner 🐾",
-      "views": 43947972,
+      "views": 43948452,
       "url": "https://www.youtube.com/shorts/OsTk6ZC1qyI",
-      "age_days": 317,
-      "likes": 410611
+      "age_days": 319,
+      "likes": 410595
      },
      {
       "title": "Automatic dog paw washer cup",
-      "views": 2672767,
+      "views": 2673215,
       "url": "https://www.youtube.com/shorts/Tv8VbPnTCd8",
-      "age_days": 54,
-      "likes": 19429
+      "age_days": 56,
+      "likes": 19428
      },
      {
-      "title": "When your dog finally lets you clean his paws #shorts",
-      "views": 948477,
-      "url": "https://www.youtube.com/shorts/fJqAQLkfD-0",
-      "age_days": 42,
-      "likes": 3948
+      "title": "An automatic paw cleaner 🙌🐾 #dog #dogs #paw #paws #clean",
+      "views": 719073,
+      "url": "https://www.youtube.com/shorts/j_aMdxdU0IA",
+      "age_days": 718,
+      "likes": 4927
      },
      {
       "title": "Muddy Paws Gone in 10 Seconds 🐾✨ Paw Cleaner Cup",
-      "views": 552995,
+      "views": 553230,
       "url": "https://www.youtube.com/shorts/uuMY522MI4w",
-      "age_days": 41,
-      "likes": 2755
+      "age_days": 43,
+      "likes": 2756
      },
      {
-      "title": "Muddy paws? 🐾 This paw cleaner cup for dogs #shorts",
-      "views": 50077,
-      "url": "https://www.youtube.com/shorts/w_7DDnZijRA",
-      "age_days": 79,
-      "likes": 423
+      "title": "This paw cleaner is a lifesaver🐶😍",
+      "views": 550007,
+      "url": "https://www.youtube.com/shorts/K3DltYUf2bA",
+      "age_days": 50,
+      "likes": 2434
      }
     ],
     "status": "LIVE",
     "via": "pagina+api",
     "comparable": true,
-    "_measured_ts": 1798507226.7748492,
-    "_measured_at": "2026-12-29 01:20 UTC"
+    "_measured_ts": 1798671724.163849,
+    "_measured_at": "2026-12-30 23:02 UTC"
    },
    "youtube_status": "LIVE",
    "trends": {
@@ -297,23 +298,23 @@
    ],
    "rising_at": "2026-12-29 01:20:29 UTC",
    "market": {
-    "score": 69,
-    "video_score": 71,
+    "score": 79,
+    "video_score": 92,
     "trend_score": 100,
     "buy_score": 40,
     "crowding": "media",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 42K vistas (el mayor, 43.9M)",
+     "Shorts: los 10 más vistos tienen una mediana de 300K vistas (el mayor, 43.9M)",
      "Competencia media: 2 Shorts pasan el millón de vistas",
-     "Últimos 90 días: 27 Shorts nuevos, 8 ya pasan las 10K vistas",
+     "Últimos 90 días: 26 Shorts nuevos, 8 ya pasan las 10K vistas",
      "Google (EE. UU.): sube +40% en las últimas 4 semanas vs las 12 anteriores",
-     "Amazon (EE. UU.): los 10 que más venden suman al menos 1K compras al mes · precio típico $16.49"
+     "Amazon (EE. UU.): los 10 que más venden suman al menos 1K compras al mes · precio típico $16.49 · medido el 2026-12-29 01:20 UTC"
     ]
    },
-   "measured_at": "2026-12-29 01:20:33 UTC",
-   "trends_at": "2026-12-29 01:20:28 UTC",
-   "youtube_at": "2026-12-29 01:20 UTC",
+   "measured_at": "2026-12-30 23:02:04 UTC",
+   "trends_at": "2026-12-29 01:20 UTC",
+   "youtube_at": "2026-12-30 23:02 UTC",
    "demand": {
     "amazon": {
      "keyword": "dog paw cleaner cup",
@@ -348,7 +349,8 @@
      ],
      "status": "LIVE",
      "_measured_ts": 1798507233.0932484,
-     "_measured_at": "2026-12-29 01:20 UTC"
+     "_measured_at": "2026-12-29 01:20 UTC",
+     "_cached": true
     },
     "shopping": {
      "keyword": "dog paw cleaner cup",
@@ -357,8 +359,8 @@
       "dog paw cleaner cup"
      ],
      "status": "LIVE",
-     "_measured_ts": 1798507233.6511004,
-     "_measured_at": "2026-12-29 01:20 UTC"
+     "_measured_ts": 1798671724.6995049,
+     "_measured_at": "2026-12-30 23:02 UTC"
     }
    }
   },
@@ -1101,56 +1103,56 @@
   "magnetic-window-cleaner": {
    "youtube": {
     "keyword": "magnetic window cleaner",
-    "shorts_found": 34,
-    "median_views_top10": 8170788,
-    "max_views": 149552591,
-    "over_100k": 13,
-    "over_1m": 6,
+    "shorts_found": 33,
+    "median_views_top10": 16872971,
+    "max_views": 149552680,
+    "over_100k": 12,
+    "over_1m": 7,
     "recent_90d": 19,
-    "recent_over_10k": 13,
-    "likes_per_100_views": 1.45,
+    "recent_over_10k": 12,
+    "likes_per_100_views": 1.37,
     "top": [
      {
       "title": "Magnetic Window Cleaner Brush for Double-Sided Glass Cleaning⬇️ @MaviGadgets",
-      "views": 149552591,
+      "views": 149552680,
       "url": "https://www.youtube.com/shorts/csaYZ223GSs",
-      "age_days": 1568,
-      "likes": 2985656
+      "age_days": 1570,
+      "likes": 2985640
      },
      {
       "title": "1️⃣ Clean both sides easily Double Side Magnetic Window Cleaner Brush Tool ( # 2121 )",
-      "views": 56151538,
+      "views": 58257482,
       "url": "https://www.youtube.com/shorts/TK9xrNzhCqM",
-      "age_days": 33,
-      "likes": 386485
+      "age_days": 35,
+      "likes": 400676
+     },
+     {
+      "title": "Product Link in Bio ( 136 ) 🚀 Magnetic Mini Fish Tank Cleaner",
+      "views": 48481807,
+      "url": "https://www.youtube.com/shorts/2oEi31GVukw",
+      "age_days": 1219,
+      "likes": 462675
      },
      {
       "title": "▶️ Clean both sides easily Double Side Magnetic Window Cleaner Brush Tool ( # 2121 )",
-      "views": 27900090,
+      "views": 27996681,
       "url": "https://www.youtube.com/shorts/KpW-e3zhSbg",
-      "age_days": 238,
-      "likes": 92321
+      "age_days": 240,
+      "likes": 92562
      },
      {
       "title": "Glass cleaning robot for Diwali #shorts",
-      "views": 18303973,
+      "views": 18570282,
       "url": "https://www.youtube.com/shorts/TRTir0mV0Po",
-      "age_days": 51,
-      "likes": 224363
-     },
-     {
-      "title": "Does this magnetic window cleaner really work?",
-      "views": 15175139,
-      "url": "https://www.youtube.com/shorts/-CW9PIm3XJI",
-      "age_days": 1531,
-      "likes": 189866
+      "age_days": 53,
+      "likes": 227502
      }
     ],
     "status": "LIVE",
     "via": "pagina+api",
     "comparable": true,
-    "_measured_ts": 1798507202.209028,
-    "_measured_at": "2026-12-29 01:20 UTC",
+    "_measured_ts": 1798671678.3639193,
+    "_measured_at": "2026-12-30 23:01 UTC",
     "_cached": true
    },
    "youtube_status": "LIVE",
@@ -1163,49 +1165,49 @@
     "crowding": "alta",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 8.2M vistas (el mayor, 149.6M)",
-     "Competencia alta: 6 Shorts pasan el millón de vistas",
-     "Últimos 90 días: 19 Shorts nuevos, 13 ya pasan las 10K vistas",
+     "Shorts: los 10 más vistos tienen una mediana de 16.9M vistas (el mayor, 149.6M)",
+     "Competencia alta: 7 Shorts pasan el millón de vistas",
+     "Últimos 90 días: 19 Shorts nuevos, 12 ya pasan las 10K vistas",
      "Google (EE. UU.): baja -19% en las últimas 4 semanas vs las 12 anteriores",
-     "Amazon (EE. UU.): los 10 que más venden suman al menos 1K compras al mes · precio típico $30.99 · medido el 2026-12-28 14:57 UTC"
+     "Amazon (EE. UU.): los 10 que más venden suman al menos 2K compras al mes · precio típico $29.99 · medido el 2026-12-30 13:16 UTC"
     ]
    },
-   "measured_at": "2026-12-29 01:20:33 UTC",
+   "measured_at": "2026-12-30 23:02:04 UTC",
    "trends": {
-    "momentum_pct": -18.9,
+    "momentum_pct": -19.2,
     "low_volume": false,
-    "peak_ratio": 0.21,
-    "mean_recent": 21.5
+    "peak_ratio": 0.23,
+    "mean_recent": 22.5
    },
    "trends_series": [
-    37,
-    32,
-    27,
-    26,
-    31,
-    29,
-    25,
-    23,
-    26,
+    39,
+    34,
     29,
     28,
-    25,
-    27,
-    26,
+    33,
     31,
     27,
+    25,
+    27,
     30,
     30,
-    23,
+    26,
+    28,
+    27,
+    32,
+    28,
+    32,
+    32,
     25,
-    25,
-    21,
+    26,
+    26,
     22,
-    25,
+    23,
+    27,
     21,
-    18
+    19
    ],
-   "trends_at": "2026-12-28 14:57 UTC",
+   "trends_at": "2026-12-30 13:16 UTC",
    "rising": [
     {
      "query": "easy off oven cleaner on car window",
@@ -1233,30 +1235,23 @@
     }
    ],
    "rising_at": "2026-11-10 22:37:01 UTC",
-   "youtube_at": "2026-12-29 01:20 UTC",
+   "youtube_at": "2026-12-30 23:01 UTC",
    "demand": {
     "amazon": {
      "keyword": "magnetic window cleaner",
      "listings": 48,
-     "matched": 32,
+     "matched": 31,
      "low_sample": false,
-     "units_month_top10": 1400,
+     "units_month_top10": 1500,
      "sellers_1k": 0,
-     "median_price": 30.99,
+     "median_price": 29.99,
      "top": [
       {
        "asin": "B0HLVNKP2G",
        "title": "Dual Magnetic Car Windshield Cleaner, Double Sided Window Cleaner for Car Windshields and Side Windows, Auto Glass Cleaning Tool for Interio",
        "units": 300,
-       "price": 14.33,
+       "price": 14.99,
        "url": "https://www.amazon.com/dp/B0HLVNKP2G"
-      },
-      {
-       "asin": "B0HP1VY7Z9",
-       "title": "Windshield Cleaner Tool, Magnetic Double-Sided Glass Cleaner",
-       "units": 200,
-       "price": 32.99,
-       "url": "https://www.amazon.com/dp/B0HP1VY7Z9"
       },
       {
        "asin": "B00F8FEGMK",
@@ -1264,11 +1259,18 @@
        "units": 200,
        "price": 43.98,
        "url": "https://www.amazon.com/dp/B00F8FEGMK"
+      },
+      {
+       "asin": "B0HMHRQJ9J",
+       "title": "Magnetic Windshield Cleaner, Dual Magnetic Car Windshield Cleaner, Extendable Handle with Reusable Microfiber Pads for Hard-to-Reach Auto Gl",
+       "units": 200,
+       "price": 16.99,
+       "url": "https://www.amazon.com/dp/B0HMHRQJ9J"
       }
      ],
      "status": "LIVE",
-     "_measured_ts": 1798469826.0710437,
-     "_measured_at": "2026-12-28 14:57 UTC",
+     "_measured_ts": 1798636592.2151942,
+     "_measured_at": "2026-12-30 13:16 UTC",
      "_cached": true
     },
     "shopping": {
@@ -1285,8 +1287,8 @@
       "magnetic window cleaner bunnings"
      ],
      "status": "LIVE",
-     "_measured_ts": 1798507202.7450469,
-     "_measured_at": "2026-12-29 01:20 UTC",
+     "_measured_ts": 1798671678.8867095,
+     "_measured_at": "2026-12-30 23:01 UTC",
      "_cached": true
     }
    }
@@ -4095,90 +4097,89 @@
   "magsafe-car-mount": {
    "youtube": {
     "keyword": "magnetic phone car mount",
-    "shorts_found": 33,
-    "median_views_top10": 1126938,
-    "max_views": 21198256,
-    "over_100k": 14,
-    "over_1m": 5,
+    "shorts_found": 32,
+    "median_views_top10": 569658,
+    "max_views": 7328038,
+    "over_100k": 11,
+    "over_1m": 3,
     "recent_90d": 16,
-    "recent_over_10k": 6,
-    "likes_per_100_views": 0.79,
+    "recent_over_10k": 5,
+    "likes_per_100_views": 0.59,
     "top": [
      {
-      "title": "Smart Auto-Clamp Car Holder with Fast Wireless Charging @MaviGadgets",
-      "views": 21198256,
-      "url": "https://www.youtube.com/shorts/F6G9shLJ5QE",
-      "age_days": 1389,
-      "likes": 174637
-     },
-     {
       "title": "Magnetic phone car mount magnet cell phone holder for dashboard| By Amazon ProBox",
-      "views": 7324399,
+      "views": 7328038,
       "url": "https://www.youtube.com/shorts/02-PNHwELa4",
-      "age_days": 1289,
-      "likes": 36005
-     },
-     {
-      "title": "Product Link in Comments ▶️ Metal Magnetic Secure Drive Car Phone Holder",
-      "views": 6555101,
-      "url": "https://www.youtube.com/shorts/ghnYxwHbxEs",
-      "age_days": 1361,
-      "likes": 67517
+      "age_days": 1291,
+      "likes": 36012
      },
      {
       "title": "iPhone Duo Weak Magnet Magsafe",
-      "views": 1862950,
+      "views": 1904681,
       "url": "https://www.youtube.com/shorts/9Y8PHkLq2mM",
-      "age_days": 41,
-      "likes": 18467
+      "age_days": 44,
+      "likes": 18807
      },
      {
       "title": "Portronics Hold X Magnetic Vacuum Suction Mobile Holder",
-      "views": 1339809,
+      "views": 1354345,
       "url": "https://www.youtube.com/shorts/_xdih3hEhj4",
-      "age_days": 443,
-      "likes": 4921
+      "age_days": 445,
+      "likes": 4954
+     },
+     {
+      "title": "Car Magsafe Mobile Holder",
+      "views": 915712,
+      "url": "https://www.youtube.com/shorts/SfXPLrJZow0",
+      "age_days": 682,
+      "likes": 10615
+     },
+     {
+      "title": "Flexible Magnetic Car Phone Holder | Detachable Mounting Design",
+      "views": 693919,
+      "url": "https://www.youtube.com/shorts/xzfFqKEZObo",
+      "age_days": 9,
+      "likes": 1823
      }
     ],
     "status": "LIVE",
     "via": "pagina+api",
     "comparable": true,
-    "_measured_ts": 1798469875.199845,
-    "_measured_at": "2026-12-28 14:57 UTC"
+    "_measured_ts": 1798671688.3597708,
+    "_measured_at": "2026-12-30 23:01 UTC"
    },
    "youtube_status": "LIVE",
    "trends_status": "LIVE",
    "market": {
-    "score": 71,
-    "video_score": 100,
+    "score": 81,
+    "video_score": 99,
     "trend_score": 65,
     "buy_score": 87,
-    "crowding": "alta",
+    "crowding": "media",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 1.1M vistas (el mayor, 21.2M)",
-     "Competencia alta: 5 Shorts pasan el millón de vistas",
-     "Últimos 90 días: 16 Shorts nuevos, 6 ya pasan las 10K vistas",
-     "Google (EE. UU.): estable -2% en las últimas 4 semanas vs las 12 anteriores",
-     "Amazon (EE. UU.): los 10 que más venden suman al menos 76K compras al mes · precio típico $16.45"
+     "Shorts: los 10 más vistos tienen una mediana de 570K vistas (el mayor, 7.3M)",
+     "Competencia media: 3 Shorts pasan el millón de vistas",
+     "Últimos 90 días: 16 Shorts nuevos, 5 ya pasan las 10K vistas",
+     "Google (EE. UU.): estable +2% en las últimas 4 semanas vs las 12 anteriores",
+     "Amazon (EE. UU.): los 10 que más venden suman al menos 76K compras al mes · precio típico $16.45 · medido el 2026-12-28 14:57 UTC"
     ]
    },
-   "measured_at": "2026-12-28 14:58:00 UTC",
+   "measured_at": "2026-12-30 23:01:44 UTC",
    "trends": {
-    "momentum_pct": -2.1,
+    "momentum_pct": 1.7,
     "low_volume": false,
     "peak_ratio": 0.2,
-    "mean_recent": 19.5
+    "mean_recent": 20.2
    },
    "trends_series": [
-    65,
-    36,
-    31,
-    21,
+    35,
+    32,
+    22,
     22,
     20,
-    23,
-    21,
+    24,
+    22,
     21,
     23,
     22,
@@ -4188,41 +4189,38 @@
     20,
     22,
     18,
-    20,
+    21,
     17,
-    18,
+    19,
     19,
     18,
-    19,
+    20,
     19,
     20,
-    20
+    21,
+    21
    ],
-   "trends_at": "2026-12-26 21:09 UTC",
+   "trends_at": "2026-12-30 23:01:30 UTC",
    "rising": [
     {
-     "query": "magnetic phone mount for car",
-     "growth": "+80%"
+     "query": "universal car phone mount",
+     "growth": "+120%"
     },
     {
-     "query": "magnetic car phone mount",
+     "query": "magnetic phone mount for car",
      "growth": "+70%"
     },
     {
-     "query": "phone mount in car",
-     "growth": "+60%"
+     "query": "magnetic car phone mount",
+     "growth": "+50%"
     },
     {
-     "query": "magnetic phone mount",
-     "growth": "+60%"
-    },
-    {
-     "query": "car vent phone mount",
-     "growth": "+40%"
+     "query": "suction phone mount",
+     "growth": "+50%"
     }
    ],
-   "rising_at": "2026-12-26 21:09:12 UTC",
-   "youtube_at": "2026-12-28 14:57 UTC",
+   "rising_at": "2026-12-30 23:01:41 UTC",
+   "youtube_at": "2026-12-30 23:01 UTC",
    "demand": {
     "amazon": {
      "keyword": "magnetic phone car mount",
@@ -4257,7 +4255,8 @@
      ],
      "status": "LIVE",
      "_measured_ts": 1798469879.5553913,
-     "_measured_at": "2026-12-28 14:57 UTC"
+     "_measured_at": "2026-12-28 14:57 UTC",
+     "_cached": true
     },
     "shopping": {
      "keyword": "magnetic phone car mount",
@@ -4268,8 +4267,8 @@
       "coolpow magnetic phone car mount"
      ],
      "status": "LIVE",
-     "_measured_ts": 1798469880.0878825,
-     "_measured_at": "2026-12-28 14:58 UTC"
+     "_measured_ts": 1798671704.0400295,
+     "_measured_at": "2026-12-30 23:01 UTC"
     }
    }
   },
@@ -5368,113 +5367,113 @@
   "camping-lantern": {
    "youtube": {
     "keyword": "rechargeable camping lantern",
-    "shorts_found": 35,
-    "median_views_top10": 83570,
-    "max_views": 1669377,
-    "over_100k": 4,
+    "shorts_found": 36,
+    "median_views_top10": 98583,
+    "max_views": 1708523,
+    "over_100k": 5,
     "over_1m": 2,
-    "recent_90d": 20,
-    "recent_over_10k": 2,
-    "likes_per_100_views": 1.52,
+    "recent_90d": 22,
+    "recent_over_10k": 5,
+    "likes_per_100_views": 1.54,
     "top": [
      {
       "title": "Best Portable Solar LED Camping Light & Waterproof Emergency Hanging Bulb! ☀️💡 #shorts #light",
-      "views": 1669377,
+      "views": 1708523,
       "url": "https://www.youtube.com/shorts/PppOaW4rI8Y",
-      "age_days": 121,
-      "likes": 9105
+      "age_days": 123,
+      "likes": 9291
      },
      {
       "title": "Emergency Candle Lantern UCO",
-      "views": 1125871,
+      "views": 1126857,
       "url": "https://www.youtube.com/shorts/KWu1i7rR0ug",
-      "age_days": 417,
-      "likes": 37393
+      "age_days": 420,
+      "likes": 37420
      },
      {
       "title": "Solar Powered Rechargeable Emergency LED Light Bulb, Portable Waterproof Hanging Camping Lantern",
-      "views": 271693,
+      "views": 275193,
       "url": "https://www.youtube.com/shorts/fM-LVRJ6fz8",
-      "age_days": 565,
-      "likes": 1804
+      "age_days": 567,
+      "likes": 1815
      },
      {
       "title": "🔋 Rechargeable Camping Light | Solar + USB Power #trending",
-      "views": 201200,
+      "views": 201292,
       "url": "https://www.youtube.com/shorts/4n4FqaF51s4",
-      "age_days": 81,
-      "likes": 1249
+      "age_days": 83,
+      "likes": 1250
      },
      {
-      "title": "Solar Rechargeable Led Camping Lantern Light | Camping Lantern #shorts",
-      "views": 92105,
-      "url": "https://www.youtube.com/shorts/Al7xj5KgraU",
-      "age_days": 882,
-      "likes": 659
+      "title": "Convinced My Boyfriend Our Camping Lantern Is Voice-Activated 💀⛺#shorts #couplecomedy  #funny #jinu",
+      "views": 104673,
+      "url": "https://www.youtube.com/shorts/4HSnddk6ODo",
+      "age_days": 0,
+      "likes": 2720
      }
     ],
     "status": "LIVE",
     "via": "pagina+api",
     "comparable": true,
-    "_measured_ts": 1798469883.1507578,
-    "_measured_at": "2026-12-28 14:58 UTC"
+    "_measured_ts": 1798671707.8280668,
+    "_measured_at": "2026-12-30 23:01 UTC"
    },
    "youtube_status": "LIVE",
    "trends": {
-    "momentum_pct": 0.4,
+    "momentum_pct": -14.6,
     "low_volume": false,
-    "peak_ratio": 0.22,
-    "mean_recent": 22.2
+    "peak_ratio": 0.19,
+    "mean_recent": 19.0
    },
    "trends_series": [
-    74,
-    42,
+    41,
     38,
     20,
-    23,
-    21,
     22,
     20,
-    20,
-    19,
-    27,
-    19,
-    16,
-    23,
-    19,
     21,
+    21,
+    22,
+    21,
+    21,
+    18,
     17,
+    25,
+    18,
+    22,
+    15,
     24,
-    22,
-    22,
-    24,
-    32,
-    28,
-    22,
+    23,
     21,
-    18
+    25,
+    30,
+    29,
+    21,
+    20,
+    18,
+    17
    ],
    "trends_status": "LIVE",
-   "trends_at": "2026-12-26 21:09 UTC",
+   "trends_at": "2026-12-30 23:01:49 UTC",
    "rising": [
     {
-     "query": "led lantern",
-     "growth": "+180%"
+     "query": "led camping lantern",
+     "growth": "+200%"
     },
     {
-     "query": "led camping lantern",
-     "growth": "+170%"
+     "query": "led lantern",
+     "growth": "+160%"
     },
     {
      "query": "kids camping lantern",
      "growth": "+140%"
     },
     {
-     "query": "rechargeable camping lantern",
-     "growth": "+120%"
+     "query": "rechargeable lantern",
+     "growth": "+130%"
     },
     {
-     "query": "rechargeable lantern",
+     "query": "camping lantern rechargeable",
      "growth": "+120%"
     },
     {
@@ -5482,24 +5481,24 @@
      "growth": "+70%"
     }
    ],
-   "rising_at": "2026-12-11 22:31:56 UTC",
+   "rising_at": "2026-12-30 23:01:51 UTC",
    "market": {
-    "score": 69,
-    "video_score": 78,
-    "trend_score": 65,
+    "score": 62,
+    "video_score": 80,
+    "trend_score": 40,
     "buy_score": 77,
     "crowding": "media",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 84K vistas (el mayor, 1.7M)",
+     "Shorts: los 10 más vistos tienen una mediana de 99K vistas (el mayor, 1.7M)",
      "Competencia media: 2 Shorts pasan el millón de vistas",
-     "Últimos 90 días: 20 Shorts nuevos, 2 ya pasan las 10K vistas",
-     "Google (EE. UU.): estable +0% en las últimas 4 semanas vs las 12 anteriores",
-     "Amazon (EE. UU.): los 10 que más venden suman al menos 31K compras al mes · precio típico $34.49"
+     "Últimos 90 días: 22 Shorts nuevos, 5 ya pasan las 10K vistas",
+     "Google (EE. UU.): baja -15% en las últimas 4 semanas vs las 12 anteriores",
+     "Amazon (EE. UU.): los 10 que más venden suman al menos 31K compras al mes · precio típico $34.49 · medido el 2026-12-28 14:58 UTC"
     ]
    },
-   "measured_at": "2026-12-28 14:58:06 UTC",
-   "youtube_at": "2026-12-28 14:58 UTC",
+   "measured_at": "2026-12-30 23:01:54 UTC",
+   "youtube_at": "2026-12-30 23:01 UTC",
    "demand": {
     "amazon": {
      "keyword": "rechargeable camping lantern",
@@ -5534,7 +5533,8 @@
      ],
      "status": "LIVE",
      "_measured_ts": 1798469885.5558796,
-     "_measured_at": "2026-12-28 14:58 UTC"
+     "_measured_at": "2026-12-28 14:58 UTC",
+     "_cached": true
     },
     "shopping": {
      "keyword": "rechargeable camping lantern",
@@ -5545,102 +5545,102 @@
       "brightest rechargeable camping lantern"
      ],
      "status": "LIVE",
-     "_measured_ts": 1798469886.0860348,
-     "_measured_at": "2026-12-28 14:58 UTC"
+     "_measured_ts": 1798671714.1452303,
+     "_measured_at": "2026-12-30 23:01 UTC"
     }
    }
   },
   "electric-lint-remover": {
    "youtube": {
     "keyword": "fabric shaver lint remover",
-    "shorts_found": 41,
-    "median_views_top10": 581539,
-    "max_views": 6656306,
-    "over_100k": 12,
+    "shorts_found": 39,
+    "median_views_top10": 585901,
+    "max_views": 6822002,
+    "over_100k": 13,
     "over_1m": 2,
     "recent_90d": 29,
-    "recent_over_10k": 13,
-    "likes_per_100_views": 2.23,
+    "recent_over_10k": 14,
+    "likes_per_100_views": 2.22,
     "top": [
      {
       "title": "Cheap Vs Expensive Lint Remover #shorts",
-      "views": 6656306,
+      "views": 6822002,
       "url": "https://www.youtube.com/shorts/QXPvnPcnS6o",
-      "age_days": 359,
-      "likes": 155830
+      "age_days": 361,
+      "likes": 158786
      },
      {
       "title": "Depilling Advice & Tools Recommendations",
-      "views": 5288431,
+      "views": 5291227,
       "url": "https://www.youtube.com/shorts/m0xqKXx3Ywg",
-      "age_days": 669,
-      "likes": 142955
+      "age_days": 671,
+      "likes": 142975
      },
      {
       "title": "This Affordable Lint Remover Keeps Your Winter Clothes Neat 🧶 Nova Lint Remover 🧥 #shorts",
-      "views": 786776,
+      "views": 824876,
       "url": "https://www.youtube.com/shorts/9S-v4AdUEDs",
-      "age_days": 19,
-      "likes": 5555
+      "age_days": 21,
+      "likes": 5794
      },
      {
       "title": "Clothes Lint Remover Gadget! #shorts #unboxing",
-      "views": 747173,
+      "views": 757370,
       "url": "https://www.youtube.com/shorts/BHXnzpKhlhs",
-      "age_days": 425
+      "age_days": 427
      },
      {
       "title": "This viral lint remover makes old clothes look new 😍 #viralproducts #productreview #amazonproducts",
-      "views": 601182,
+      "views": 603149,
       "url": "https://www.youtube.com/shorts/lLwN00JLxt4",
-      "age_days": 439,
-      "likes": 10800
+      "age_days": 441,
+      "likes": 10823
      }
     ],
     "status": "LIVE",
     "via": "pagina+api",
     "comparable": true,
-    "_measured_ts": 1798507190.3364177,
-    "_measured_at": "2026-12-29 01:19 UTC",
+    "_measured_ts": 1798671667.5264132,
+    "_measured_at": "2026-12-30 23:01 UTC",
     "_cached": true
    },
    "youtube_status": "LIVE",
    "trends": {
-    "momentum_pct": 30.8,
+    "momentum_pct": 32.9,
     "low_volume": false,
-    "peak_ratio": 0.25,
-    "mean_recent": 24.8
+    "peak_ratio": 0.24,
+    "mean_recent": 24.2
    },
    "trends_series": [
-    25,
-    19,
-    14,
-    12,
-    14,
-    12,
-    13,
-    17,
-    14,
-    13,
-    15,
-    14,
-    26,
-    15,
-    15,
-    20,
-    15,
-    20,
-    17,
-    20,
-    25,
-    25,
     23,
+    18,
+    14,
+    12,
+    13,
+    9,
+    14,
+    15,
+    13,
+    14,
+    15,
+    13,
+    24,
+    15,
+    14,
+    17,
+    16,
+    21,
+    17,
+    17,
+    25,
+    25,
+    25,
     19,
-    30,
-    27
+    27,
+    26
    ],
    "trends_status": "LIVE",
-   "trends_at": "2026-12-28 14:56 UTC",
+   "trends_at": "2026-12-30 13:16 UTC",
    "rising": [
     {
      "query": "portable lint remover",
@@ -5676,24 +5676,24 @@
     "crowding": "media",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 582K vistas (el mayor, 6.7M)",
+     "Shorts: los 10 más vistos tienen una mediana de 586K vistas (el mayor, 6.8M)",
      "Competencia media: 2 Shorts pasan el millón de vistas",
-     "Últimos 90 días: 29 Shorts nuevos, 13 ya pasan las 10K vistas",
-     "Google (EE. UU.): sube +31% en las últimas 4 semanas vs las 12 anteriores",
-     "Amazon (EE. UU.): los 10 que más venden suman al menos 183K compras al mes · precio típico $16.48 · medido el 2026-12-28 14:56 UTC"
+     "Últimos 90 días: 29 Shorts nuevos, 14 ya pasan las 10K vistas",
+     "Google (EE. UU.): sube +33% en las últimas 4 semanas vs las 12 anteriores",
+     "Amazon (EE. UU.): los 10 que más venden suman al menos 182K compras al mes · precio típico $16.99 · medido el 2026-12-30 13:16 UTC"
     ]
    },
-   "measured_at": "2026-12-29 01:20:33 UTC",
-   "youtube_at": "2026-12-29 01:19 UTC",
+   "measured_at": "2026-12-30 23:02:04 UTC",
+   "youtube_at": "2026-12-30 23:01 UTC",
    "demand": {
     "amazon": {
      "keyword": "fabric shaver lint remover",
      "listings": 48,
      "matched": 42,
      "low_sample": false,
-     "units_month_top10": 183000,
-     "sellers_1k": 26,
-     "median_price": 16.48,
+     "units_month_top10": 182000,
+     "sellers_1k": 27,
+     "median_price": 16.99,
      "top": [
       {
        "asin": "B01NAQD0KD",
@@ -5710,16 +5710,16 @@
        "url": "https://www.amazon.com/dp/B0CJRM936N"
       },
       {
-       "asin": "B0CBL9ZHBX",
-       "title": "Electrolux Rechargeable Fabric Shaver | 3-Speed Lint Remover for Clothes & Furniture | Eliminates Fuzz & Pilling | Electric Lint Shaver with",
+       "asin": "B0GVCCCBZF",
+       "title": "Fabric Shaver, Lint Remover Rechargeable,6-Blade Lint Shaver",
        "units": 10000,
-       "price": 35.99,
-       "url": "https://www.amazon.com/dp/B0CBL9ZHBX"
+       "price": 9.99,
+       "url": "https://www.amazon.com/dp/B0GVCCCBZF"
       }
      ],
      "status": "LIVE",
-     "_measured_ts": 1798469816.0345871,
-     "_measured_at": "2026-12-28 14:56 UTC",
+     "_measured_ts": 1798636580.1393585,
+     "_measured_at": "2026-12-30 13:16 UTC",
      "_cached": true
     },
     "shopping": {
@@ -5735,8 +5735,8 @@
       "singer compact fabric shaver and lint remover"
      ],
      "status": "LIVE",
-     "_measured_ts": 1798507190.880099,
-     "_measured_at": "2026-12-29 01:19 UTC",
+     "_measured_ts": 1798671668.0578525,
+     "_measured_at": "2026-12-30 23:01 UTC",
      "_cached": true
     }
    }
