@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29 22:55:37 UTC",
+ "updated_at": "2026-12-30 03:53:09 UTC",
  "ideas": {
   "cat-water-fountain": {
    "youtube": {
@@ -2040,56 +2040,56 @@
   "milk-frother": {
    "youtube": {
     "keyword": "electric milk frother",
-    "shorts_found": 38,
-    "median_views_top10": 1345958,
-    "max_views": 7198586,
-    "over_100k": 10,
+    "shorts_found": 39,
+    "median_views_top10": 1356565,
+    "max_views": 7198750,
+    "over_100k": 13,
     "over_1m": 7,
-    "recent_90d": 28,
+    "recent_90d": 23,
     "recent_over_10k": 5,
-    "likes_per_100_views": 2.23,
+    "likes_per_100_views": 2.02,
     "top": [
      {
       "title": "Best Useful Home Product - Milk Frother !! ✨✨#viral #gadgets  #telugu  #india  #shorts #instacuppa",
-      "views": 7198586,
+      "views": 7198750,
       "url": "https://www.youtube.com/shorts/iUm2Ms9woD0",
-      "age_days": 1053,
-      "likes": 187046
+      "age_days": 1055,
+      "likes": 187048
      },
      {
       "title": "Philips LatteGo 5400 - Latte Macchiatto Short",
-      "views": 1621460,
+      "views": 1632121,
       "url": "https://www.youtube.com/shorts/DhUTHKn4Tas",
-      "age_days": 1273,
-      "likes": 12723
+      "age_days": 1275,
+      "likes": 12760
      },
      {
       "title": "How to Use a Milk Frother Correctly ☕✨ #ashortaday",
-      "views": 1563782,
+      "views": 1564407,
       "url": "https://www.youtube.com/shorts/9JuDQLjwP1c",
-      "age_days": 168,
-      "likes": 40045
+      "age_days": 170,
+      "likes": 40047
      },
      {
-      "title": "Milk Frother Pass or Fail?🤔",
-      "views": 1471954,
-      "url": "https://www.youtube.com/shorts/7FRVg5dRgjo",
-      "age_days": 72,
-      "likes": 30166
+      "title": "Best useful Coffee Frother 😍 #kitchen #viral #coffee #reelitfeelit #best #explorepage #trending",
+      "views": 1501339,
+      "url": "https://www.youtube.com/shorts/ez3FEbglgVY",
+      "age_days": 189,
+      "likes": 12513
      },
      {
       "title": "Make your coffee cream or cold milk foam using a handheld milk frother",
-      "views": 1351988,
+      "views": 1359066,
       "url": "https://www.youtube.com/shorts/c2k2k92cjHg",
-      "age_days": 891,
-      "likes": 9473
+      "age_days": 893,
+      "likes": 9492
      }
     ],
     "status": "LIVE",
     "via": "pagina+api",
     "comparable": true,
-    "_measured_ts": 1798407527.874839,
-    "_measured_at": "2026-12-27 21:38 UTC"
+    "_measured_ts": 1798602758.3069398,
+    "_measured_at": "2026-12-30 03:52 UTC"
    },
    "youtube_status": "LIVE",
    "trends_status": "LIVE",
@@ -2101,49 +2101,49 @@
     "crowding": "alta",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 1.3M vistas (el mayor, 7.2M)",
+     "Shorts: los 10 más vistos tienen una mediana de 1.4M vistas (el mayor, 7.2M)",
      "Competencia alta: 7 Shorts pasan el millón de vistas",
-     "Últimos 90 días: 28 Shorts nuevos, 5 ya pasan las 10K vistas",
-     "Google (EE. UU.): sube +75% en las últimas 4 semanas vs las 12 anteriores",
-     "Amazon (EE. UU.): los 10 que más venden suman al menos 96K compras al mes · precio típico $37.98"
+     "Últimos 90 días: 23 Shorts nuevos, 5 ya pasan las 10K vistas",
+     "Google (EE. UU.): sube +64% en las últimas 4 semanas vs las 12 anteriores",
+     "Amazon (EE. UU.): los 10 que más venden suman al menos 96K compras al mes · precio típico $37.98 · medido el 2026-12-27 21:38 UTC"
     ]
    },
-   "measured_at": "2026-12-27 21:38:51 UTC",
+   "measured_at": "2026-12-30 03:52:45 UTC",
    "trends": {
-    "momentum_pct": 75.1,
+    "momentum_pct": 63.8,
     "low_volume": false,
-    "peak_ratio": 0.55,
-    "mean_recent": 55.0
+    "peak_ratio": 0.53,
+    "mean_recent": 53.2
    },
    "trends_series": [
-    79,
+    34,
+    30,
+    25,
+    23,
+    24,
+    23,
+    26,
+    24,
+    26,
+    27,
+    28,
+    23,
+    29,
+    28,
+    30,
+    30,
+    28,
+    27,
+    29,
     36,
-    31,
-    27,
-    24,
-    25,
-    24,
-    28,
-    25,
-    27,
-    28,
-    29,
-    24,
-    29,
-    29,
-    32,
-    31,
-    30,
-    30,
-    30,
-    38,
+    46,
+    56,
+    55,
     47,
-    59,
-    57,
-    49,
-    55
+    52,
+    59
    ],
-   "trends_at": "2026-12-24 22:16 UTC",
+   "trends_at": "2026-12-30 03:52:40 UTC",
    "rising": [
     {
      "query": "rechargeable milk frother",
@@ -2154,24 +2154,24 @@
      "growth": "+170%"
     },
     {
-     "query": "stainless steel milk frother",
-     "growth": "+130%"
-    },
-    {
      "query": "electric milk frother",
-     "growth": "+120%"
+     "growth": "+150%"
     },
     {
-     "query": "espresso machine with milk frother",
-     "growth": "+110%"
+     "query": "stainless steel milk frother",
+     "growth": "+140%"
     },
     {
      "query": "handheld milk frother",
      "growth": "+110%"
+    },
+    {
+     "query": "espresso machine with milk frother",
+     "growth": "+100%"
     }
    ],
-   "rising_at": "2026-12-24 22:16:34 UTC",
-   "youtube_at": "2026-12-27 21:38 UTC",
+   "rising_at": "2026-12-30 03:52:42 UTC",
+   "youtube_at": "2026-12-30 03:52 UTC",
    "demand": {
     "amazon": {
      "keyword": "electric milk frother",
@@ -2206,7 +2206,8 @@
      ],
      "status": "LIVE",
      "_measured_ts": 1798407530.7866154,
-     "_measured_at": "2026-12-27 21:38 UTC"
+     "_measured_at": "2026-12-27 21:38 UTC",
+     "_cached": true
     },
     "shopping": {
      "keyword": "electric milk frother",
@@ -2222,118 +2223,118 @@
       "electric milk frother 5-in-1 milk steamer"
      ],
      "status": "LIVE",
-     "_measured_ts": 1798407531.3105361,
-     "_measured_at": "2026-12-27 21:38 UTC"
+     "_measured_ts": 1798602765.4246225,
+     "_measured_at": "2026-12-30 03:52 UTC"
     }
    }
   },
   "red-light-wand": {
    "youtube": {
     "keyword": "red light therapy wand",
-    "shorts_found": 33,
-    "median_views_top10": 31218,
-    "max_views": 2385753,
-    "over_100k": 3,
+    "shorts_found": 29,
+    "median_views_top10": 39241,
+    "max_views": 2389658,
+    "over_100k": 4,
     "over_1m": 1,
-    "recent_90d": 11,
+    "recent_90d": 9,
     "recent_over_10k": 0,
-    "likes_per_100_views": 1.84,
+    "likes_per_100_views": 1.81,
     "top": [
      {
       "title": "How to use Red Light Therapy Mask for dark spots #skincare",
-      "views": 2385753,
+      "views": 2389658,
       "url": "https://www.youtube.com/shorts/YgmuhhUdubM",
-      "age_days": 299,
-      "likes": 50504
+      "age_days": 302,
+      "likes": 50558
      },
      {
       "title": "The Science Behind Red Light Therapy: How It Improves Skin and Boosts Cell Function",
-      "views": 638371,
+      "views": 641672,
       "url": "https://www.youtube.com/shorts/7kwDxs-dYJs",
-      "age_days": 877,
-      "likes": 7664
+      "age_days": 879,
+      "likes": 7680
+     },
+     {
+      "title": "Red Light Therapy At-Home #shorts",
+      "views": 206057,
+      "url": "https://www.youtube.com/shorts/z_H2t6cJBLk",
+      "age_days": 1294,
+      "likes": 2505
      },
      {
       "title": "This FDA Approved Red Light Therapy Changed My LIFE!",
-      "views": 154170,
+      "views": 155234,
       "url": "https://www.youtube.com/shorts/R5POhcY24AQ",
-      "age_days": 626,
-      "likes": 1749
+      "age_days": 629,
+      "likes": 1751
      },
      {
-      "title": "Better than retinol? Solawave test & review 2 week results",
-      "views": 82465,
-      "url": "https://www.youtube.com/shorts/kRtbiDYc0-M",
-      "age_days": 1604,
-      "likes": 1069
-     },
-     {
-      "title": "DOES IT WORK? ? Dr Shelby Review Usuie Red Light Therapy Wand",
-      "views": 31359,
-      "url": "https://www.youtube.com/shorts/f8wPCD_cPRg",
-      "age_days": 1527,
-      "likes": 249
+      "title": "Red Therapy Mask Buying Guide (from a Derm) #redlight #redlighttherapybenefits #derm #guide #ledmask",
+      "views": 47115,
+      "url": "https://www.youtube.com/shorts/wVooaimdrJk",
+      "age_days": 591,
+      "likes": 873
      }
     ],
     "status": "LIVE",
     "via": "pagina+api",
     "comparable": true,
-    "_measured_ts": 1798407534.2995934,
-    "_measured_at": "2026-12-27 21:38 UTC"
+    "_measured_ts": 1798602768.3027947,
+    "_measured_at": "2026-12-30 03:52 UTC"
    },
    "youtube_status": "LIVE",
    "trends_status": "LIVE",
    "market": {
-    "score": 76,
-    "video_score": 67,
+    "score": 78,
+    "video_score": 70,
     "trend_score": 100,
     "buy_score": 60,
     "crowding": "baja",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 31K vistas (el mayor, 2.4M)",
+     "Shorts: los 10 más vistos tienen una mediana de 39K vistas (el mayor, 2.4M)",
      "Competencia baja: casi nadie pasa el millón de vistas todavía",
-     "Últimos 90 días: 11 Shorts nuevos, 0 ya pasan las 10K vistas",
-     "Google (EE. UU.): sube +75% en las últimas 4 semanas vs las 12 anteriores",
-     "Amazon (EE. UU.): los 10 que más venden suman al menos 6K compras al mes · precio típico $99.99"
+     "Últimos 90 días: 9 Shorts nuevos, 0 ya pasan las 10K vistas",
+     "Google (EE. UU.): sube +60% en las últimas 4 semanas vs las 12 anteriores",
+     "Amazon (EE. UU.): los 10 que más venden suman al menos 6K compras al mes · precio típico $99.99 · medido el 2026-12-27 21:38 UTC"
     ]
    },
-   "measured_at": "2026-12-27 21:38:57 UTC",
+   "measured_at": "2026-12-30 03:52:54 UTC",
    "trends": {
-    "momentum_pct": 74.7,
+    "momentum_pct": 59.7,
     "low_volume": false,
-    "peak_ratio": 0.67,
-    "mean_recent": 67.2
+    "peak_ratio": 0.66,
+    "mean_recent": 65.8
    },
    "trends_series": [
-    83,
     52,
-    47,
-    43,
-    43,
+    49,
+    42,
+    46,
     39,
     38,
-    37,
-    35,
-    37,
-    37,
-    37,
-    34,
-    34,
     38,
-    39,
     36,
     35,
-    33,
-    39,
+    37,
+    34,
+    32,
+    37,
+    35,
+    40,
+    34,
+    35,
+    34,
+    40,
     49,
-    51,
-    74,
-    72,
-    58,
-    65
+    53,
+    71,
+    65,
+    60,
+    62,
+    76
    ],
-   "trends_at": "2026-12-24 22:16 UTC",
+   "trends_at": "2026-12-30 03:52:50 UTC",
    "rising": [
     {
      "query": "megelin red light therapy",
@@ -2345,23 +2346,23 @@
     },
     {
      "query": "red light therapy pad",
-     "growth": "+200%"
+     "growth": "+250%"
     },
     {
      "query": "red light therapy belt",
-     "growth": "+190%"
+     "growth": "+200%"
     },
     {
      "query": "full body red light therapy",
      "growth": "+180%"
     },
     {
-     "query": "red light therapy panel",
-     "growth": "+160%"
+     "query": "red light panel",
+     "growth": "+170%"
     }
    ],
-   "rising_at": "2026-12-24 22:16:45 UTC",
-   "youtube_at": "2026-12-27 21:38 UTC",
+   "rising_at": "2026-12-30 03:52:52 UTC",
+   "youtube_at": "2026-12-30 03:52 UTC",
    "demand": {
     "amazon": {
      "keyword": "red light therapy wand",
@@ -2396,7 +2397,8 @@
      ],
      "status": "LIVE",
      "_measured_ts": 1798407537.2164965,
-     "_measured_at": "2026-12-27 21:38 UTC"
+     "_measured_at": "2026-12-27 21:38 UTC",
+     "_cached": true
     },
     "shopping": {
      "keyword": "red light therapy wand",
@@ -2412,64 +2414,64 @@
       "red light therapy wands for face and neck"
      ],
      "status": "LIVE",
-     "_measured_ts": 1798407537.7368934,
-     "_measured_at": "2026-12-27 21:38 UTC"
+     "_measured_ts": 1798602774.7665823,
+     "_measured_at": "2026-12-30 03:52 UTC"
     }
    }
   },
   "scalp-massager": {
    "youtube": {
     "keyword": "electric scalp massager",
-    "shorts_found": 35,
-    "median_views_top10": 4034705,
-    "max_views": 79885000,
+    "shorts_found": 34,
+    "median_views_top10": 4853134,
+    "max_views": 80452852,
     "over_100k": 20,
-    "over_1m": 13,
-    "recent_90d": 16,
-    "recent_over_10k": 10,
-    "likes_per_100_views": 0.61,
+    "over_1m": 12,
+    "recent_90d": 17,
+    "recent_over_10k": 12,
+    "likes_per_100_views": 0.65,
     "top": [
      {
       "title": "Best Gift for Dad♥️",
-      "views": 79885000,
+      "views": 80452852,
       "url": "https://www.youtube.com/shorts/F5iKlb7BbZc",
-      "age_days": 153,
-      "likes": 491068
+      "age_days": 155,
+      "likes": 493834
      },
      {
       "title": "This Hair Massager Is Surprisingly Satisfying 😍✨ #Shorts",
-      "views": 29227875,
+      "views": 29254065,
       "url": "https://www.youtube.com/shorts/itEvK4cKG9s",
-      "age_days": 119,
-      "likes": 69453
+      "age_days": 121,
+      "likes": 69493
+     },
+     {
+      "title": "Hair Oil Applicator Comb | Scalp Massager & Oil Dispenser #shorts #viral",
+      "views": 9169750,
+      "url": "https://www.youtube.com/shorts/3PziC-cANCw",
+      "age_days": 81,
+      "likes": 121621
      },
      {
       "title": "Hair Scalp massager.                             #diyprojects #science #experiment #diy #electronic",
-      "views": 6359959,
+      "views": 6361138,
       "url": "https://www.youtube.com/shorts/mKSWVebA_xc",
-      "age_days": 697,
-      "likes": 146981
+      "age_days": 699,
+      "likes": 146987
      },
      {
       "title": "Head Massager 🧠✨ This Scalp Massage Is So Satisfying! #shorts",
-      "views": 5422881,
+      "views": 5427273,
       "url": "https://www.youtube.com/shorts/E1u2JtxYfUA",
-      "age_days": 84,
-      "likes": 13615
-     },
-     {
-      "title": "Grow your hair long in 30days | Scalp massager | Hair Growth #youtubeshorts #hairchaircut #scalpcare",
-      "views": 4274253,
-      "url": "https://www.youtube.com/shorts/Hcg1ZVzSwnI",
-      "age_days": 583,
-      "likes": 27509
+      "age_days": 86,
+      "likes": 13628
      }
     ],
     "status": "LIVE",
     "via": "pagina+api",
     "comparable": true,
-    "_measured_ts": 1798428793.896332,
-    "_measured_at": "2026-12-28 03:33 UTC"
+    "_measured_ts": 1798602779.333962,
+    "_measured_at": "2026-12-30 03:52 UTC"
    },
    "youtube_status": "LIVE",
    "trends_status": "LIVE",
@@ -2481,49 +2483,49 @@
     "crowding": "alta",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 4M vistas (el mayor, 79.9M)",
-     "Competencia alta: 13 Shorts pasan el millón de vistas",
-     "Últimos 90 días: 16 Shorts nuevos, 10 ya pasan las 10K vistas",
-     "Google (EE. UU.): sube +19% en las últimas 4 semanas vs las 12 anteriores",
+     "Shorts: los 10 más vistos tienen una mediana de 4.9M vistas (el mayor, 80.5M)",
+     "Competencia alta: 12 Shorts pasan el millón de vistas",
+     "Últimos 90 días: 17 Shorts nuevos, 12 ya pasan las 10K vistas",
+     "Google (EE. UU.): sube +23% en las últimas 4 semanas vs las 12 anteriores",
      "Amazon (EE. UU.): los 10 que más venden suman al menos 15K compras al mes · precio típico $32.99 · medido el 2026-12-26 12:01 UTC"
     ]
    },
-   "measured_at": "2026-12-28 03:33:14 UTC",
+   "measured_at": "2026-12-30 03:53:01 UTC",
    "trends": {
-    "momentum_pct": 19.4,
+    "momentum_pct": 23.2,
     "low_volume": false,
-    "peak_ratio": 0.3,
-    "mean_recent": 29.8
+    "peak_ratio": 0.31,
+    "mean_recent": 31.0
    },
    "trends_series": [
-    55,
     30,
     25,
-    19,
-    22,
+    20,
+    23,
     23,
     20,
-    21,
-    75,
+    18,
+    74,
+    19,
+    22,
+    44,
+    20,
+    25,
+    22,
+    22,
+    22,
     20,
     22,
-    45,
-    19,
-    25,
-    23,
-    23,
-    21,
-    21,
-    22,
-    25,
     24,
+    25,
     29,
     27,
-    28,
-    32,
-    32
+    29,
+    31,
+    31,
+    33
    ],
-   "trends_at": "2026-12-26 12:01 UTC",
+   "trends_at": "2026-12-30 03:53:01 UTC",
    "rising": [
     {
      "query": "hair scalp massager shampoo brush",
@@ -2551,7 +2553,7 @@
     }
    ],
    "rising_at": "2026-12-26 12:01:19 UTC",
-   "youtube_at": "2026-12-28 03:33 UTC",
+   "youtube_at": "2026-12-30 03:52 UTC",
    "demand": {
     "amazon": {
      "keyword": "electric scalp massager",
@@ -2603,8 +2605,8 @@
       "electric scalp massager brush"
      ],
      "status": "LIVE",
-     "_measured_ts": 1798428794.5253406,
-     "_measured_at": "2026-12-28 03:33 UTC"
+     "_measured_ts": 1798602781.6656594,
+     "_measured_at": "2026-12-30 03:53 UTC"
     }
    }
   },
@@ -4656,75 +4658,75 @@
   "sleep-headband": {
    "youtube": {
     "keyword": "sleep headphones headband",
-    "shorts_found": 32,
-    "median_views_top10": 1772,
-    "max_views": 824214,
-    "over_100k": 2,
+    "shorts_found": 35,
+    "median_views_top10": 10434,
+    "max_views": 824715,
+    "over_100k": 1,
     "over_1m": 0,
-    "recent_90d": 20,
+    "recent_90d": 24,
     "recent_over_10k": 0,
-    "likes_per_100_views": 5.78,
+    "likes_per_100_views": 6.04,
     "top": [
      {
       "title": "Angry Pinchu ft. Sleep Mask With Headphone #shorts #gadgets",
-      "views": 824214,
+      "views": 824715,
       "url": "https://www.youtube.com/shorts/6HWPiojd3D0",
-      "age_days": 1050,
-      "likes": 60678
-     },
-     {
-      "title": "MUSICOZY Sleep Headphones Review: The Ultimate Sleep Aid for Insomnia Relief #shorts #shortvideo",
-      "views": 103373,
-      "url": "https://www.youtube.com/shorts/Q0uAcTAPQO8",
-      "age_days": 1015,
-      "likes": 805
+      "age_days": 1052,
+      "likes": 60680
      },
      {
       "title": "Sleep & Train Like a Pro 🔥 2025 Bluetooth Headband Earphones Unboxed #techgadgets",
-      "views": 92470,
+      "views": 93001,
       "url": "https://www.youtube.com/shorts/qiOqRUph9oY",
-      "age_days": 586,
-      "likes": 495
+      "age_days": 588,
+      "likes": 497
      },
      {
       "title": "Headband Bluetooth Sleeping Headphones 🌐 #bluetooth #sleepmusic #shorts #headband #headphones",
-      "views": 49604,
+      "views": 49782,
       "url": "https://www.youtube.com/shorts/0OIeDrSR0oQ",
-      "age_days": 620,
-      "likes": 247
+      "age_days": 622,
+      "likes": 250
      },
      {
-      "title": "Can’t Sleep? 😴 This Bluetooth Sleep Headband Is Amazing! 🎧✨ #Shorts",
-      "views": 1927,
-      "url": "https://www.youtube.com/shorts/sRwSfXcUrkM",
-      "age_days": 120,
-      "likes": 15
+      "title": "MUSICOZY Sleep Headphones Bluetooth 5.2 Headband",
+      "views": 29019,
+      "url": "https://www.youtube.com/shorts/Frr2RWBx_h4",
+      "age_days": 865,
+      "likes": 165
+     },
+     {
+      "title": "Snoozeband Deluxe Sleep Headphones",
+      "views": 18934,
+      "url": "https://www.youtube.com/shorts/co81R2lVVSE",
+      "age_days": 1477,
+      "likes": 91
      }
     ],
     "status": "LIVE",
     "via": "pagina+api",
     "comparable": true,
-    "_measured_ts": 1798428798.190512,
-    "_measured_at": "2026-12-28 03:33 UTC"
+    "_measured_ts": 1798602785.2913525,
+    "_measured_at": "2026-12-30 03:53 UTC"
    },
    "youtube_status": "LIVE",
    "trends_status": "LIVE",
    "market": {
-    "score": 64,
-    "video_score": 36,
+    "score": 74,
+    "video_score": 55,
     "trend_score": 100,
     "buy_score": 76,
     "crowding": "baja",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 2K vistas (el mayor, 824K)",
+     "Shorts: los 10 más vistos tienen una mediana de 10K vistas (el mayor, 825K)",
      "Competencia baja: casi nadie pasa el millón de vistas todavía",
-     "Últimos 90 días: 20 Shorts nuevos, 0 ya pasan las 10K vistas",
+     "Últimos 90 días: 24 Shorts nuevos, 0 ya pasan las 10K vistas",
      "Google (EE. UU.): sube +27% en las últimas 4 semanas vs las 12 anteriores",
      "Amazon (EE. UU.): los 10 que más venden suman al menos 27K compras al mes · precio típico $19.99 · medido el 2026-12-26 12:01 UTC"
     ]
    },
-   "measured_at": "2026-12-28 03:33:24 UTC",
+   "measured_at": "2026-12-30 03:53:05 UTC",
    "trends": {
     "momentum_pct": 27.4,
     "low_volume": false,
@@ -4759,7 +4761,7 @@
     11,
     10
    ],
-   "trends_at": "2026-12-28 03:33:20 UTC",
+   "trends_at": "2026-12-28 03:33 UTC",
    "rising": [
     {
      "query": "beats studio pro wireless headphones",
@@ -4787,7 +4789,7 @@
     }
    ],
    "rising_at": "2026-12-28 03:33:23 UTC",
-   "youtube_at": "2026-12-28 03:33 UTC",
+   "youtube_at": "2026-12-30 03:53 UTC",
    "demand": {
     "amazon": {
      "keyword": "sleep headphones headband",
@@ -4835,8 +4837,8 @@
       "perytong wireless bluetooth sleep headphones headband"
      ],
      "status": "LIVE",
-     "_measured_ts": 1798428804.543791,
-     "_measured_at": "2026-12-28 03:33 UTC"
+     "_measured_ts": 1798602785.8146935,
+     "_measured_at": "2026-12-30 03:53 UTC"
     }
    }
   },
@@ -5016,21 +5018,21 @@
    "youtube_status": "LIVE",
    "trends_status": "LIVE",
    "market": {
-    "score": 91,
-    "video_score": 95,
+    "score": 93,
+    "video_score": 87,
     "trend_score": 100,
     "buy_score": 94,
-    "crowding": "media",
+    "crowding": "baja",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 389K vistas (el mayor, 4.6M)",
-     "Competencia media: 2 Shorts pasan el millón de vistas",
-     "Últimos 90 días: 10 Shorts nuevos, 3 ya pasan las 10K vistas",
+     "Shorts: los 10 más vistos tienen una mediana de 184K vistas (el mayor, 1.6M)",
+     "Competencia baja: casi nadie pasa el millón de vistas todavía",
+     "Últimos 90 días: 3 Shorts nuevos, 2 ya pasan las 10K vistas",
      "Google (EE. UU.): sube +67% en las últimas 4 semanas vs las 12 anteriores",
      "Amazon (EE. UU.): los 10 que más venden suman al menos 140K compras al mes · precio típico $20.49 · medido el 2026-12-24 22:17 UTC"
     ]
    },
-   "measured_at": "2026-12-28 03:33:32 UTC",
+   "measured_at": "2026-12-30 03:53:09 UTC",
    "trends": {
     "momentum_pct": 66.7,
     "low_volume": false,
@@ -5065,7 +5067,7 @@
     22,
     27
    ],
-   "trends_at": "2026-12-28 03:33:30 UTC",
+   "trends_at": "2026-12-28 03:33 UTC",
    "rising": [
     {
      "query": "bravokids lcd writing tablet",
@@ -5091,57 +5093,57 @@
    "rising_at": "2026-12-28 03:33:31 UTC",
    "youtube": {
     "keyword": "lcd writing tablet kids",
-    "shorts_found": 19,
-    "median_views_top10": 388584,
-    "max_views": 4617170,
-    "over_100k": 8,
-    "over_1m": 2,
-    "recent_90d": 10,
-    "recent_over_10k": 3,
-    "likes_per_100_views": 0.59,
+    "shorts_found": 11,
+    "median_views_top10": 184499,
+    "max_views": 1584191,
+    "over_100k": 7,
+    "over_1m": 1,
+    "recent_90d": 3,
+    "recent_over_10k": 2,
+    "likes_per_100_views": 0.7,
     "top": [
      {
-      "title": "LCD Writing Tablet #forkids #writingtablet #art #shorts #alphabet #abcd #tutorial #short #drawing",
-      "views": 4617170,
-      "url": "https://www.youtube.com/shorts/qKMsAji6yKw",
-      "age_days": 925,
-      "likes": 22225
-     },
-     {
       "title": "LCD Panel Writing 🖍️Tablet Unboxing Testing 🔥",
-      "views": 1575895,
+      "views": 1584191,
       "url": "https://www.youtube.com/shorts/P2AG63NeqAA",
-      "age_days": 516,
-      "likes": 6023
+      "age_days": 518,
+      "likes": 6045
      },
      {
       "title": "Amazing LCD Writing Tablet📳🤩✨ #funny #sprunki",
-      "views": 769707,
+      "views": 770198,
       "url": "https://www.youtube.com/shorts/ozY7DJzogYQ",
-      "age_days": 488,
+      "age_days": 491,
       "likes": 11157
      },
      {
       "title": "Amazing Mini Keychain Drawing Board 🤩🎨✨ #shorts #stationery",
-      "views": 559034,
+      "views": 585771,
       "url": "https://www.youtube.com/shorts/Yf5pjV3xbdc",
-      "age_days": 9
+      "age_days": 11
      },
      {
-      "title": "Rihana Got a Surprise Gift! 😍🎁 | LCD Writing Tablet Drawing Challenge #shorts",
-      "views": 388871,
-      "url": "https://www.youtube.com/shorts/dytrQ-XzYS0",
-      "age_days": 30,
-      "likes": 3541
+      "title": "Unboxing LCD Writing Tablet 🤪",
+      "views": 389475,
+      "url": "https://www.youtube.com/shorts/lHyJrk6kgF8",
+      "age_days": 503,
+      "likes": 1726
+     },
+     {
+      "title": "portronics ruffpad 15 | ruffpad 16 lite",
+      "views": 214776,
+      "url": "https://www.youtube.com/shorts/knLpXMUWVXc",
+      "age_days": 533,
+      "likes": 785
      }
     ],
     "status": "LIVE",
     "via": "pagina+api",
     "comparable": true,
-    "_measured_ts": 1798428808.1259623,
-    "_measured_at": "2026-12-28 03:33 UTC"
+    "_measured_ts": 1798602789.4008908,
+    "_measured_at": "2026-12-30 03:53 UTC"
    },
-   "youtube_at": "2026-12-28 03:33 UTC",
+   "youtube_at": "2026-12-30 03:53 UTC",
    "demand": {
     "amazon": {
      "keyword": "lcd writing tablet kids",
@@ -5192,145 +5194,145 @@
       "kids' lcd writing & drawing tablet"
      ],
      "status": "LIVE",
-     "_measured_ts": 1798428812.2699614,
-     "_measured_at": "2026-12-28 03:33 UTC"
+     "_measured_ts": 1798602789.927696,
+     "_measured_at": "2026-12-30 03:53 UTC"
     }
    }
   },
   "solar-garden-lights": {
    "youtube": {
     "keyword": "solar garden lights",
-    "shorts_found": 34,
-    "median_views_top10": 2259329,
-    "max_views": 8072241,
-    "over_100k": 22,
-    "over_1m": 10,
-    "recent_90d": 19,
-    "recent_over_10k": 15,
-    "likes_per_100_views": 0.78,
+    "shorts_found": 33,
+    "median_views_top10": 1950994,
+    "max_views": 8072418,
+    "over_100k": 20,
+    "over_1m": 9,
+    "recent_90d": 15,
+    "recent_over_10k": 13,
+    "likes_per_100_views": 0.79,
     "top": [
      {
       "title": "Outdoor Solar Light #gadgets #products #youtubeshorts #shorts",
-      "views": 8072241,
+      "views": 8072418,
       "url": "https://www.youtube.com/shorts/Ik5zGy5NBMM",
-      "age_days": 1166,
-      "likes": 57451
+      "age_days": 1168,
+      "likes": 57450
      },
      {
       "title": "No Electricity Bill! 😱 | Outdoor Solar Light",
-      "views": 7376686,
+      "views": 7457017,
       "url": "https://www.youtube.com/shorts/AwMC7LAEDfY",
-      "age_days": 147,
-      "likes": 45531
+      "age_days": 149,
+      "likes": 46089
      },
      {
       "title": "Best solar lights for balcony and terrace garden 🪴 #sustainability #solarenergy",
-      "views": 2620773,
+      "views": 2677834,
       "url": "https://www.youtube.com/shorts/3z1jL4xTRDc",
-      "age_days": 180,
-      "likes": 26121
+      "age_days": 182,
+      "likes": 26639
      },
      {
       "title": "🔥 100W Solar Flood Light | Super Bright Lighting ☀️💡 No Electricity Bill #shorts  #shortsfeed",
-      "views": 2400356,
+      "views": 2434212,
       "url": "https://www.youtube.com/shorts/Mehf1jhIbLc",
-      "age_days": 114,
-      "likes": 16278
+      "age_days": 116,
+      "likes": 16513
      },
      {
-      "title": "Solar Outdoor Light ☀️#SolarOutdoorLight #SolarLight #Gadgets #VIRALREELS",
-      "views": 2338881,
-      "url": "https://www.youtube.com/shorts/XGYDZOjXmWs",
-      "age_days": 65,
-      "likes": 17588
+      "title": "Waterproof LED Solar light,Wall Garden,Pathway, Backyard #solarlight #outdoorlighting #light #decor",
+      "views": 2183212,
+      "url": "https://www.youtube.com/shorts/nqGMMa9l92I",
+      "age_days": 550,
+      "likes": 14502
      }
     ],
     "status": "LIVE",
     "via": "pagina+api",
     "comparable": true,
-    "_measured_ts": 1798407486.7048814,
-    "_measured_at": "2026-12-27 21:38 UTC",
+    "_measured_ts": 1798584878.328786,
+    "_measured_at": "2026-12-29 22:54 UTC",
     "_cached": true
    },
    "youtube_status": "LIVE",
    "trends_status": "LIVE",
    "market": {
-    "score": 63,
+    "score": 62,
     "video_score": 100,
     "trend_score": 40,
-    "buy_score": 84,
+    "buy_score": 83,
     "crowding": "alta",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 2.3M vistas (el mayor, 8.1M)",
-     "Competencia alta: 10 Shorts pasan el millón de vistas",
-     "Últimos 90 días: 19 Shorts nuevos, 15 ya pasan las 10K vistas",
-     "Google (EE. UU.): baja -10% en las últimas 4 semanas vs las 12 anteriores",
-     "Amazon (EE. UU.): los 10 que más venden suman al menos 59K compras al mes · precio típico $26.48 · medido el 2026-12-27 02:59 UTC"
+     "Shorts: los 10 más vistos tienen una mediana de 2M vistas (el mayor, 8.1M)",
+     "Competencia alta: 9 Shorts pasan el millón de vistas",
+     "Últimos 90 días: 15 Shorts nuevos, 13 ya pasan las 10K vistas",
+     "Google (EE. UU.): baja -15% en las últimas 4 semanas vs las 12 anteriores",
+     "Amazon (EE. UU.): los 10 que más venden suman al menos 54K compras al mes · precio típico $27.49 · medido el 2026-12-29 14:04 UTC"
     ]
    },
-   "measured_at": "2026-12-28 03:33:32 UTC",
+   "measured_at": "2026-12-30 03:53:09 UTC",
    "trends": {
-    "momentum_pct": -10.2,
+    "momentum_pct": -14.9,
     "low_volume": false,
-    "peak_ratio": 0.38,
-    "mean_recent": 37.5
+    "peak_ratio": 0.37,
+    "mean_recent": 37.2
    },
    "trends_series": [
-    52,
-    43,
+    51,
+    44,
+    39,
     40,
-    39,
-    39,
-    38,
-    37,
-    38,
-    38,
-    38,
-    39,
-    38,
     40,
-    37,
     42,
+    40,
+    40,
     38,
-    36,
+    39,
+    39,
+    39,
+    42,
+    45,
+    43,
+    39,
+    45,
     41,
     43,
     47,
-    49,
     51,
-    50,
-    43,
-    33,
-    24
+    51,
+    49,
+    44,
+    31,
+    25
    ],
-   "trends_at": "2026-12-27 12:13 UTC",
+   "trends_at": "2026-12-29 14:04 UTC",
    "rising": [],
    "rising_at": "2026-11-10 13:51:37 UTC",
-   "youtube_at": "2026-12-27 21:38 UTC",
+   "youtube_at": "2026-12-29 22:54 UTC",
    "demand": {
     "amazon": {
      "keyword": "solar garden lights",
      "listings": 48,
      "matched": 30,
      "low_sample": false,
-     "units_month_top10": 59000,
-     "sellers_1k": 21,
-     "median_price": 26.48,
+     "units_month_top10": 54000,
+     "sellers_1k": 19,
+     "median_price": 27.49,
      "top": [
-      {
-       "asin": "B0CPHZL35M",
-       "title": "GIGALUMI 2 Pack Solar Firework Lights Outdoor, Christmas Garden Decorations",
-       "units": 10000,
-       "price": 15.99,
-       "url": "https://www.amazon.com/dp/B0CPHZL35M"
-      },
       {
        "asin": "B0DT95J4QC",
        "title": "HMCITY 120 LED Outdoor Solar Lights with Motion Sensor and 3 Lighting Modes, IP65 Waterproof Wide Solar Wall Lights Ideal for Garden Patio Y",
        "units": 10000,
        "price": 19.98,
        "url": "https://www.amazon.com/dp/B0DT95J4QC"
+      },
+      {
+       "asin": "B0CPHZL35M",
+       "title": "GIGALUMI 2 Pack Solar Firework Lights Outdoor, Christmas Garden Decorations",
+       "units": 10000,
+       "price": 15.99,
+       "url": "https://www.amazon.com/dp/B0CPHZL35M"
       },
       {
        "asin": "B091ZFL4X5",
@@ -5341,8 +5343,8 @@
       }
      ],
      "status": "LIVE",
-     "_measured_ts": 1798340391.2937264,
-     "_measured_at": "2026-12-27 02:59 UTC",
+     "_measured_ts": 1798553092.3242486,
+     "_measured_at": "2026-12-29 14:04 UTC",
      "_cached": true
     },
     "shopping": {
@@ -5359,8 +5361,8 @@
       "solar garden lights home depot"
      ],
      "status": "LIVE",
-     "_measured_ts": 1798407487.2259514,
-     "_measured_at": "2026-12-27 21:38 UTC",
+     "_measured_ts": 1798584878.8590155,
+     "_measured_at": "2026-12-29 22:54 UTC",
      "_cached": true
     }
    }

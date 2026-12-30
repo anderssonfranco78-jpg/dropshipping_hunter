@@ -1,8 +1,8 @@
 ---
 title: "Dossier Oficial de Productos Ganadores Validados"
 source: "dropshipping_hunter"
-date: "2026-12-29"
-generated_at: "2026-12-29T22:55:58.001552+00:00"
+date: "2026-12-30"
+generated_at: "2026-12-30T03:53:10.392281+00:00"
 evaluation_engine_version: "1.0.0"
 audit_standard: "Antigravity 7 Golden Rules"
 scoring_threshold_approval: 80
@@ -38,7 +38,7 @@ products:
 # DOSSIER OFICIAL: PRODUCTOS GANADORES VALIDADOS (2026)
 
 > **Estándar de Evaluación**: Filtro de Acero de las 7 Reglas de Oro de Antigravity  
-> **Fecha de Generación**: 2026-12-29 | **Entorno**: 100% Programático & Headless  
+> **Fecha de Generación**: 2026-12-30 | **Entorno**: 100% Programático & Headless  
 > **Candidatos Analizados**: 9 | **Ganadores Aprobados**: 5  
 > **Markup Promedio**: 3.46x | **Margen Neto Promedio**: 65.1%
 
