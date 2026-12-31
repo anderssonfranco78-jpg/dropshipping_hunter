@@ -33,7 +33,7 @@
       "trends": "CACHED",
       "youtube": "CACHED",
       "amazon": "CACHED",
-      "shopping": "LIVE",
+      "shopping": "CACHED",
       "reddit": "UNAVAILABLE",
       "meta": "UNAVAILABLE",
       "tiktok": "UNAVAILABLE",
@@ -266,7 +266,8 @@
       ],
       "status": "LIVE",
       "_measured_ts": 1798671644.7844684,
-      "_measured_at": "2026-12-30 23:00 UTC"
+      "_measured_at": "2026-12-30 23:00 UTC",
+      "_cached": true
     },
     "reddit": null,
     "meta_ads": null
@@ -303,9 +304,9 @@
     },
     "data_status": {
       "trends": "CACHED",
-      "youtube": "LIVE",
+      "youtube": "CACHED",
       "amazon": "CACHED",
-      "shopping": "LIVE",
+      "shopping": "CACHED",
       "reddit": "UNAVAILABLE",
       "meta": "UNAVAILABLE",
       "tiktok": "UNAVAILABLE",
@@ -491,7 +492,8 @@
       "via": "pagina+api",
       "comparable": true,
       "_measured_ts": 1798671649.019058,
-      "_measured_at": "2026-12-30 23:00 UTC"
+      "_measured_at": "2026-12-30 23:00 UTC",
+      "_cached": true
     },
     "amazon": {
       "keyword": "ultrasonic tooth cleaner",
@@ -544,7 +546,8 @@
       ],
       "status": "LIVE",
       "_measured_ts": 1798671649.5630722,
-      "_measured_at": "2026-12-30 23:00 UTC"
+      "_measured_at": "2026-12-30 23:00 UTC",
+      "_cached": true
     },
     "reddit": null,
     "meta_ads": null
@@ -585,9 +588,9 @@
     },
     "data_status": {
       "trends": "CACHED",
-      "youtube": "LIVE",
+      "youtube": "CACHED",
       "amazon": "CACHED",
-      "shopping": "LIVE",
+      "shopping": "CACHED",
       "reddit": "UNAVAILABLE",
       "meta": "UNAVAILABLE",
       "tiktok": "UNAVAILABLE",
@@ -773,7 +776,8 @@
       "via": "pagina+api",
       "comparable": true,
       "_measured_ts": 1798671654.0856347,
-      "_measured_at": "2026-12-30 23:00 UTC"
+      "_measured_at": "2026-12-30 23:00 UTC",
+      "_cached": true
     },
     "amazon": {
       "keyword": "lumbar traction belt",
@@ -806,7 +810,8 @@
       ],
       "status": "LIVE",
       "_measured_ts": 1798671654.61578,
-      "_measured_at": "2026-12-30 23:00 UTC"
+      "_measured_at": "2026-12-30 23:00 UTC",
+      "_cached": true
     },
     "reddit": null,
     "meta_ads": null
@@ -843,9 +848,9 @@
     },
     "data_status": {
       "trends": "CACHED",
-      "youtube": "LIVE",
+      "youtube": "CACHED",
       "amazon": "CACHED",
-      "shopping": "LIVE",
+      "shopping": "CACHED",
       "reddit": "UNAVAILABLE",
       "meta": "UNAVAILABLE",
       "tiktok": "UNAVAILABLE",
@@ -1031,7 +1036,8 @@
       "via": "pagina+api",
       "comparable": true,
       "_measured_ts": 1798671658.3948038,
-      "_measured_at": "2026-12-30 23:00 UTC"
+      "_measured_at": "2026-12-30 23:00 UTC",
+      "_cached": true
     },
     "amazon": {
       "keyword": "turbo jet fan",
@@ -1070,7 +1076,8 @@
       ],
       "status": "LIVE",
       "_measured_ts": 1798671658.9320993,
-      "_measured_at": "2026-12-30 23:00 UTC"
+      "_measured_at": "2026-12-30 23:00 UTC",
+      "_cached": true
     },
     "reddit": null,
     "meta_ads": null
@@ -1107,9 +1114,9 @@
     },
     "data_status": {
       "trends": "CACHED",
-      "youtube": "LIVE",
+      "youtube": "CACHED",
       "amazon": "CACHED",
-      "shopping": "LIVE",
+      "shopping": "CACHED",
       "reddit": "UNAVAILABLE",
       "meta": "UNAVAILABLE",
       "tiktok": "UNAVAILABLE",
@@ -1295,7 +1302,8 @@
       "via": "pagina+api",
       "comparable": true,
       "_measured_ts": 1798671663.1489856,
-      "_measured_at": "2026-12-30 23:01 UTC"
+      "_measured_at": "2026-12-30 23:01 UTC",
+      "_cached": true
     },
     "amazon": {
       "keyword": "baby nail trimmer electric",
@@ -1344,7 +1352,8 @@
       ],
       "status": "LIVE",
       "_measured_ts": 1798671663.6832027,
-      "_measured_at": "2026-12-30 23:01 UTC"
+      "_measured_at": "2026-12-30 23:01 UTC",
+      "_cached": true
     },
     "reddit": null,
     "meta_ads": null
@@ -1381,9 +1390,9 @@
     },
     "data_status": {
       "trends": "CACHED",
-      "youtube": "LIVE",
+      "youtube": "CACHED",
       "amazon": "CACHED",
-      "shopping": "LIVE",
+      "shopping": "CACHED",
       "reddit": "UNAVAILABLE",
       "meta": "UNAVAILABLE",
       "tiktok": "UNAVAILABLE",
@@ -1568,7 +1577,8 @@
       "via": "pagina+api",
       "comparable": true,
       "_measured_ts": 1798671667.5264132,
-      "_measured_at": "2026-12-30 23:01 UTC"
+      "_measured_at": "2026-12-30 23:01 UTC",
+      "_cached": true
     },
     "amazon": {
       "keyword": "fabric shaver lint remover",
@@ -1620,7 +1630,8 @@
       ],
       "status": "LIVE",
       "_measured_ts": 1798671668.0578525,
-      "_measured_at": "2026-12-30 23:01 UTC"
+      "_measured_at": "2026-12-30 23:01 UTC",
+      "_cached": true
     },
     "reddit": null,
     "meta_ads": null
@@ -1657,9 +1668,9 @@
     },
     "data_status": {
       "trends": "CACHED",
-      "youtube": "LIVE",
+      "youtube": "CACHED",
       "amazon": "CACHED",
-      "shopping": "LIVE",
+      "shopping": "CACHED",
       "reddit": "UNAVAILABLE",
       "meta": "UNAVAILABLE",
       "tiktok": "UNAVAILABLE",
@@ -1845,7 +1856,8 @@
       "via": "pagina+api",
       "comparable": true,
       "_measured_ts": 1798671673.100989,
-      "_measured_at": "2026-12-30 23:01 UTC"
+      "_measured_at": "2026-12-30 23:01 UTC",
+      "_cached": true
     },
     "amazon": {
       "keyword": "solar garden lights",
@@ -1898,7 +1910,8 @@
       ],
       "status": "LIVE",
       "_measured_ts": 1798671673.6238344,
-      "_measured_at": "2026-12-30 23:01 UTC"
+      "_measured_at": "2026-12-30 23:01 UTC",
+      "_cached": true
     },
     "reddit": null,
     "meta_ads": null
@@ -1935,9 +1948,9 @@
     },
     "data_status": {
       "trends": "CACHED",
-      "youtube": "LIVE",
+      "youtube": "CACHED",
       "amazon": "CACHED",
-      "shopping": "LIVE",
+      "shopping": "CACHED",
       "reddit": "UNAVAILABLE",
       "meta": "UNAVAILABLE",
       "tiktok": "UNAVAILABLE",
@@ -2123,7 +2136,8 @@
       "via": "pagina+api",
       "comparable": true,
       "_measured_ts": 1798671678.3639193,
-      "_measured_at": "2026-12-30 23:01 UTC"
+      "_measured_at": "2026-12-30 23:01 UTC",
+      "_cached": true
     },
     "amazon": {
       "keyword": "magnetic window cleaner",
@@ -2176,7 +2190,8 @@
       ],
       "status": "LIVE",
       "_measured_ts": 1798671678.8867095,
-      "_measured_at": "2026-12-30 23:01 UTC"
+      "_measured_at": "2026-12-30 23:01 UTC",
+      "_cached": true
     },
     "reddit": null,
     "meta_ads": null
@@ -2213,9 +2228,9 @@
     },
     "data_status": {
       "trends": "CACHED",
-      "youtube": "LIVE",
+      "youtube": "CACHED",
       "amazon": "CACHED",
-      "shopping": "LIVE",
+      "shopping": "CACHED",
       "reddit": "UNAVAILABLE",
       "meta": "UNAVAILABLE",
       "tiktok": "UNAVAILABLE",
@@ -2401,7 +2416,8 @@
       "via": "pagina+api",
       "comparable": true,
       "_measured_ts": 1798671684.035132,
-      "_measured_at": "2026-12-30 23:01 UTC"
+      "_measured_at": "2026-12-30 23:01 UTC",
+      "_cached": true
     },
     "amazon": {
       "keyword": "vegetable chopper",
@@ -2454,7 +2470,8 @@
       ],
       "status": "LIVE",
       "_measured_ts": 1798671684.5581865,
-      "_measured_at": "2026-12-30 23:01 UTC"
+      "_measured_at": "2026-12-30 23:01 UTC",
+      "_cached": true
     },
     "reddit": null,
     "meta_ads": null
