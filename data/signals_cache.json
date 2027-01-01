@@ -492,10 +492,10 @@
  "amazon|ice roller face": {
   "keyword": "ice roller face",
   "listings": 48,
-  "matched": 40,
+  "matched": 38,
   "low_sample": false,
-  "units_month_top10": 67000,
-  "sellers_1k": 16,
+  "units_month_top10": 68000,
+  "sellers_1k": 15,
   "median_price": 9.99,
   "top": [
    {
@@ -509,7 +509,7 @@
     "asin": "B0CP39FLF2",
     "title": "Ice Roller for Face & Eyes,Cooling Facial Massager for Puffiness",
     "units": 10000,
-    "price": 7.98,
+    "price": 7.58,
     "url": "https://www.amazon.com/dp/B0CP39FLF2"
    },
    {
@@ -521,8 +521,8 @@
    }
   ],
   "status": "LIVE",
-  "_measured_ts": 1798689558.5080352,
-  "_measured_at": "2026-12-31 03:59 UTC"
+  "_measured_ts": 1798841407.9227083,
+  "_measured_at": "2027-01-01 22:10 UTC"
  },
  "amazon|lcd writing tablet kids": {
   "keyword": "lcd writing tablet kids",
@@ -828,11 +828,11 @@
  "amazon|portable blender": {
   "keyword": "portable blender",
   "listings": 16,
-  "matched": 11,
+  "matched": 10,
   "low_sample": false,
-  "units_month_top10": 34900,
-  "sellers_1k": 9,
-  "median_price": 64.47,
+  "units_month_top10": 31900,
+  "sellers_1k": 7,
+  "median_price": 63.0,
   "top": [
    {
     "asin": "B0C2FF4JD1",
@@ -844,21 +844,21 @@
    {
     "asin": "B0DB6KW9SQ",
     "title": "Ninja Blast Max Portable Blender, Twist & Go, 22oz, Grey, BC251GY",
-    "units": 8000,
+    "units": 6000,
     "price": 99.99,
     "url": "https://www.amazon.com/dp/B0DB6KW9SQ"
    },
    {
     "asin": "B0DB8ZN253",
     "title": "Ninja Blast Max Portable Blender, Twist & Go, 22oz, Navy, BC251NV",
-    "units": 6000,
-    "price": 99.99,
+    "units": 5000,
+    "price": 94.99,
     "url": "https://www.amazon.com/dp/B0DB8ZN253"
    }
   ],
   "status": "LIVE",
-  "_measured_ts": 1798689550.3491888,
-  "_measured_at": "2026-12-31 03:59 UTC"
+  "_measured_ts": 1798841398.4011009,
+  "_measured_at": "2027-01-01 22:09 UTC"
  },
  "amazon|posture corrector": {
   "keyword": "posture corrector",
@@ -968,25 +968,25 @@
  "amazon|shower head filter": {
   "keyword": "shower head filter",
   "listings": 48,
-  "matched": 31,
+  "matched": 30,
   "low_sample": false,
-  "units_month_top10": 70000,
+  "units_month_top10": 68000,
   "sellers_1k": 27,
-  "median_price": 35.99,
+  "median_price": 35.08,
   "top": [
-   {
-    "asin": "B01MUBU0YC",
-    "title": "Aquabliss SF100 Shower Filter for Shower Head, Chrome",
-    "units": 10000,
-    "price": 36.99,
-    "url": "https://www.amazon.com/dp/B01MUBU0YC"
-   },
    {
     "asin": "B07Q4MYZNC",
     "title": "FEELSO Shower Head with Shower Filter, Filtered Shower Head for Hard Water",
     "units": 10000,
     "price": 18.78,
     "url": "https://www.amazon.com/dp/B07Q4MYZNC"
+   },
+   {
+    "asin": "B01MUBU0YC",
+    "title": "Cobbe High Pressure Filtered Shower Head with Filters for Hard Water Combo",
+    "units": 10000,
+    "price": 27.53,
+    "url": "https://www.amazon.com/dp/B01MUBU0YC"
    },
    {
     "asin": "B0H392GY5R",
@@ -997,8 +997,8 @@
    }
   ],
   "status": "LIVE",
-  "_measured_ts": 1798689542.5862787,
-  "_measured_at": "2026-12-31 03:59 UTC"
+  "_measured_ts": 1798841386.4469624,
+  "_measured_at": "2027-01-01 22:09 UTC"
  },
  "amazon|sleep headphones headband": {
   "keyword": "sleep headphones headband",
@@ -1260,8 +1260,8 @@
    "olababy rechargeable electric baby nail trimmer"
   ],
   "status": "LIVE",
-  "_measured_ts": 1798757638.551596,
-  "_measured_at": "2026-12-31 22:53 UTC"
+  "_measured_ts": 1798841355.11215,
+  "_measured_at": "2027-01-01 22:09 UTC"
  },
  "shopping|car seat gap filler": {
   "keyword": "car seat gap filler",
@@ -1405,8 +1405,8 @@
    "singer compact fabric shaver and lint remover"
   ],
   "status": "LIVE",
-  "_measured_ts": 1798757642.3310032,
-  "_measured_at": "2026-12-31 22:54 UTC"
+  "_measured_ts": 1798841359.5813386,
+  "_measured_at": "2027-01-01 22:09 UTC"
  },
  "shopping|foot massager machine": {
   "keyword": "foot massager machine",
@@ -1467,8 +1467,8 @@
    "ice face roller kmart"
   ],
   "status": "LIVE",
-  "_measured_ts": 1798689559.0680265,
-  "_measured_at": "2026-12-31 03:59 UTC"
+  "_measured_ts": 1798841408.512376,
+  "_measured_at": "2027-01-01 22:10 UTC"
  },
  "shopping|lcd writing tablet kids": {
   "keyword": "lcd writing tablet kids",
@@ -1494,8 +1494,8 @@
    "lumbar traction belt price"
   ],
   "status": "LIVE",
-  "_measured_ts": 1798757630.7748792,
-  "_measured_at": "2026-12-31 22:53 UTC"
+  "_measured_ts": 1798841347.195907,
+  "_measured_at": "2027-01-01 22:09 UTC"
  },
  "shopping|magnetic phone car mount": {
   "keyword": "magnetic phone car mount",
@@ -1540,8 +1540,8 @@
    "magnetic window cleaner bunnings"
   ],
   "status": "LIVE",
-  "_measured_ts": 1798757649.9114861,
-  "_measured_at": "2026-12-31 22:54 UTC"
+  "_measured_ts": 1798841367.6127398,
+  "_measured_at": "2027-01-01 22:09 UTC"
  },
  "shopping|mini massage gun": {
   "keyword": "mini massage gun",
@@ -1617,8 +1617,8 @@
    "portable blender 10 oz mini personal blender cuisinart"
   ],
   "status": "LIVE",
-  "_measured_ts": 1798689550.9069433,
-  "_measured_at": "2026-12-31 03:59 UTC"
+  "_measured_ts": 1798841398.9841042,
+  "_measured_at": "2027-01-01 22:09 UTC"
  },
  "shopping|posture corrector": {
   "keyword": "posture corrector",
@@ -1680,8 +1680,8 @@
    "shower head filter near me"
   ],
   "status": "LIVE",
-  "_measured_ts": 1798689543.1923842,
-  "_measured_at": "2026-12-31 03:59 UTC"
+  "_measured_ts": 1798841387.0381193,
+  "_measured_at": "2027-01-01 22:09 UTC"
  },
  "shopping|sleep headphones headband": {
   "keyword": "sleep headphones headband",
@@ -1710,8 +1710,8 @@
    "solar garden lights home depot"
   ],
   "status": "LIVE",
-  "_measured_ts": 1798757646.4866288,
-  "_measured_at": "2026-12-31 22:54 UTC"
+  "_measured_ts": 1798841363.8212652,
+  "_measured_at": "2027-01-01 22:09 UTC"
  },
  "shopping|steamy cat brush": {
   "keyword": "steamy cat brush",
@@ -1720,8 +1720,8 @@
    "generic+steamy+cat+grooming+brush"
   ],
   "status": "LIVE",
-  "_measured_ts": 1798757622.8937209,
-  "_measured_at": "2026-12-31 22:53 UTC"
+  "_measured_ts": 1798841337.7442718,
+  "_measured_at": "2027-01-01 22:08 UTC"
  },
  "shopping|sunset lamp": {
   "keyword": "sunset lamp",
@@ -1754,8 +1754,8 @@
    "mini turbo jet fan motor"
   ],
   "status": "LIVE",
-  "_measured_ts": 1798757635.1808155,
-  "_measured_at": "2026-12-31 22:53 UTC"
+  "_measured_ts": 1798841351.2863803,
+  "_measured_at": "2027-01-01 22:09 UTC"
  },
  "shopping|ultrasonic tooth cleaner": {
   "keyword": "ultrasonic tooth cleaner",
@@ -1771,8 +1771,8 @@
    "ultrasonic tooth cleaner uk"
   ],
   "status": "LIVE",
-  "_measured_ts": 1798757626.702894,
-  "_measured_at": "2026-12-31 22:53 UTC"
+  "_measured_ts": 1798841342.692914,
+  "_measured_at": "2027-01-01 22:09 UTC"
  },
  "shopping|vegetable chopper": {
   "keyword": "vegetable chopper",
@@ -1788,8 +1788,8 @@
    "vegetable chopper costco"
   ],
   "status": "LIVE",
-  "_measured_ts": 1798757653.74879,
-  "_measured_at": "2026-12-31 22:54 UTC"
+  "_measured_ts": 1798841371.651127,
+  "_measured_at": "2027-01-01 22:09 UTC"
  },
  "youtube|automatic laser cat toy": {
   "keyword": "automatic laser cat toy",
@@ -1846,56 +1846,51 @@
  },
  "youtube|baby nail trimmer electric": {
   "keyword": "baby nail trimmer electric",
-  "shorts_found": 35,
-  "median_views_top10": 1747836,
-  "max_views": 10799114,
-  "over_100k": 16,
+  "shorts_found": 36,
+  "median_views_top10": 1700000,
+  "max_views": 10000000,
+  "over_100k": 17,
   "over_1m": 9,
-  "recent_90d": 12,
-  "recent_over_10k": 5,
-  "likes_per_100_views": 2.75,
+  "recent_90d": 14,
+  "recent_over_10k": 6,
+  "likes_per_100_views": null,
   "top": [
    {
     "title": "Rs.20 Vs Rs.2000 Electric Nail Cutter #shorts #gadgets",
-    "views": 10799114,
+    "views": 10000000,
     "url": "https://www.youtube.com/shorts/8cPe_psZRiw",
-    "age_days": 1121,
-    "likes": 538878
+    "age_days": 1095
    },
    {
     "title": "The best tool to trim baby's nails #shorts #baby",
-    "views": 7101325,
+    "views": 7100000,
     "url": "https://www.youtube.com/shorts/LYZp2gFloWw",
-    "age_days": 1836,
-    "likes": 223134
+    "age_days": 1825
+   },
+   {
+    "title": "Baby Nail Trimmer That Made Life Easier 👶✨",
+    "views": 3200000,
+    "url": "https://www.youtube.com/shorts/tMd94sgbRzU",
+    "age_days": 180
    },
    {
     "title": "How Can You Trim Your Baby's Nails Safely? Try Baby Nail Trimmer Electric!#Shorts",
-    "views": 2823612,
+    "views": 2800000,
     "url": "https://www.youtube.com/shorts/sKgphzfiJ00",
-    "age_days": 796,
-    "likes": 18388
-   },
-   {
-    "title": "Baby Nail Cutter | Best Product Baby | Baby stuff #shorts #viral",
-    "views": 2354879,
-    "url": "https://www.youtube.com/shorts/BSrKZKBtFWI",
-    "age_days": 1755,
-    "likes": 14195
+    "age_days": 730
    },
    {
     "title": "Baby Nail Trimmer Kit: Gentle Care Designed for Delicate Newborn Nails #Baby",
-    "views": 2016620,
+    "views": 2000000,
     "url": "https://www.youtube.com/shorts/ds9mrTv-JQk",
-    "age_days": 167,
-    "likes": 6095
+    "age_days": 150
    }
   ],
   "status": "LIVE",
-  "via": "pagina+api",
+  "via": "pagina",
   "comparable": true,
-  "_measured_ts": 1798757638.0193963,
-  "_measured_at": "2026-12-31 22:53 UTC"
+  "_measured_ts": 1798841354.5257843,
+  "_measured_at": "2027-01-01 22:09 UTC"
  },
  "youtube|car seat gap filler": {
   "keyword": "car seat gap filler",
@@ -2322,55 +2317,51 @@
  },
  "youtube|fabric shaver lint remover": {
   "keyword": "fabric shaver lint remover",
-  "shorts_found": 36,
-  "median_views_top10": 587950,
-  "max_views": 6857725,
+  "shorts_found": 40,
+  "median_views_top10": 589000,
+  "max_views": 6800000,
   "over_100k": 12,
   "over_1m": 2,
-  "recent_90d": 27,
-  "recent_over_10k": 12,
-  "likes_per_100_views": 2.24,
+  "recent_90d": 31,
+  "recent_over_10k": 13,
+  "likes_per_100_views": null,
   "top": [
    {
     "title": "Cheap Vs Expensive Lint Remover #shorts",
-    "views": 6857725,
+    "views": 6800000,
     "url": "https://www.youtube.com/shorts/QXPvnPcnS6o",
-    "age_days": 362,
-    "likes": 159552
+    "age_days": 330
    },
    {
     "title": "Depilling Advice & Tools Recommendations",
-    "views": 5292418,
+    "views": 5200000,
     "url": "https://www.youtube.com/shorts/m0xqKXx3Ywg",
-    "age_days": 672,
-    "likes": 142986
+    "age_days": 365
    },
    {
     "title": "This Affordable Lint Remover Keeps Your Winter Clothes Neat 🧶 Nova Lint Remover 🧥 #shorts",
-    "views": 835270,
+    "views": 846000,
     "url": "https://www.youtube.com/shorts/9S-v4AdUEDs",
-    "age_days": 22,
-    "likes": 5866
+    "age_days": 21
    },
    {
     "title": "Clothes Lint Remover Gadget! #shorts #unboxing",
-    "views": 761772,
+    "views": 766000,
     "url": "https://www.youtube.com/shorts/BHXnzpKhlhs",
-    "age_days": 428
+    "age_days": 365
    },
    {
     "title": "This viral lint remover makes old clothes look new 😍 #viralproducts #productreview #amazonproducts",
-    "views": 604123,
+    "views": 604000,
     "url": "https://www.youtube.com/shorts/lLwN00JLxt4",
-    "age_days": 442,
-    "likes": 10829
+    "age_days": 365
    }
   ],
   "status": "LIVE",
-  "via": "pagina+api",
+  "via": "pagina",
   "comparable": true,
-  "_measured_ts": 1798757641.796398,
-  "_measured_at": "2026-12-31 22:54 UTC"
+  "_measured_ts": 1798841358.9949117,
+  "_measured_at": "2027-01-01 22:09 UTC"
  },
  "youtube|foot massager machine": {
   "keyword": "foot massager machine",
@@ -2532,53 +2523,51 @@
  },
  "youtube|ice roller face": {
   "keyword": "ice roller face",
-  "shorts_found": 36,
-  "median_views_top10": 1364722,
-  "max_views": 17333158,
-  "over_100k": 12,
-  "over_1m": 7,
-  "recent_90d": 12,
-  "recent_over_10k": 1,
-  "likes_per_100_views": 1.46,
+  "shorts_found": 38,
+  "median_views_top10": 1950000,
+  "max_views": 40000000,
+  "over_100k": 10,
+  "over_1m": 6,
+  "recent_90d": 16,
+  "recent_over_10k": 2,
+  "likes_per_100_views": null,
   "top": [
    {
+    "title": "Benefits of Chiaseeds icing for your skin👀👇",
+    "views": 40000000,
+    "url": "https://www.youtube.com/shorts/ZuElRVDbdlQ",
+    "age_days": 240
+   },
+   {
     "title": "Best skincare hacks for bright & glowing skin✨*Ice Rollers*#skincare #homeremedies #glowingskin#tips",
-    "views": 17333158,
+    "views": 17000000,
     "url": "https://www.youtube.com/shorts/nX6DXcLlDKY",
-    "age_days": 286,
-    "likes": 142126
+    "age_days": 270
    },
    {
     "title": "Ice Roller #meesho #unboxing #unboxingvideo #iceroller #meeshounboxing",
-    "views": 14202920,
+    "views": 14000000,
     "url": "https://www.youtube.com/shorts/dlVI2DIn3cg",
-    "age_days": 624
+    "age_days": 365
    },
    {
     "title": "77/-rs Meesho Ice Roller 😱🤯🧊🍓 #short #shorts #viral #viralshort #makeuphacks #meesho #iceroller #ice",
-    "views": 3865911,
+    "views": 3800000,
     "url": "https://www.youtube.com/shorts/vxQ3QJJgF30",
-    "age_days": 1229,
-    "likes": 167150
+    "age_days": 1095
    },
    {
     "title": "Ice roller✨💗 #skincare #brightskin #iceroller #beauty #homeremedies #skincareroutine  #shorts",
-    "views": 2685286,
+    "views": 2600000,
     "url": "https://www.youtube.com/shorts/2bSCfEv3_F8",
-    "age_days": 204
-   },
-   {
-    "title": "DIY Ice Roller | Madhuri Dixit’s Skincare Tips #youtubeshorts #ashortaday #beautytips#trendingshorts",
-    "views": 1388545,
-    "url": "https://www.youtube.com/shorts/PqwhagzXoiU",
-    "age_days": 933
+    "age_days": 180
    }
   ],
   "status": "LIVE",
-  "via": "pagina+api",
+  "via": "pagina",
   "comparable": true,
-  "_measured_ts": 1798689554.597051,
-  "_measured_at": "2026-12-31 03:59 UTC"
+  "_measured_ts": 1798841402.6681497,
+  "_measured_at": "2027-01-01 22:10 UTC"
  },
  "youtube|lcd writing tablet kids": {
   "keyword": "lcd writing tablet kids",
@@ -2634,56 +2623,51 @@
  },
  "youtube|lumbar traction belt": {
   "keyword": "lumbar traction belt",
-  "shorts_found": 31,
-  "median_views_top10": 39359,
-  "max_views": 79101973,
-  "over_100k": 4,
-  "over_1m": 2,
-  "recent_90d": 11,
+  "shorts_found": 32,
+  "median_views_top10": 28000,
+  "max_views": 79000000,
+  "over_100k": 3,
+  "over_1m": 1,
+  "recent_90d": 16,
   "recent_over_10k": 1,
-  "likes_per_100_views": 0.76,
+  "likes_per_100_views": null,
   "top": [
    {
     "title": "Back and Spine Pain Relief With Lumber Traction at #yogapeae",
-    "views": 79101973,
+    "views": 79000000,
     "url": "https://www.youtube.com/shorts/VsfXV5vUhUk",
-    "age_days": 1320,
-    "likes": 455990
-   },
-   {
-    "title": "Stop living with neck stiffness: Try this decompression move #chiropractic #relief #shorts",
-    "views": 11678834,
-    "url": "https://www.youtube.com/shorts/bhLS0E7wY7w",
-    "age_days": 1189,
-    "likes": 239043
+    "age_days": 1095
    },
    {
     "title": "Cervical Traction Therapy | Quick Relief for Neck Pain & Cervical Spondylosis #shorts",
-    "views": 136968,
+    "views": 137000,
     "url": "https://www.youtube.com/shorts/7HQDLEzhXMg",
-    "age_days": 477,
-    "likes": 739
+    "age_days": 365
    },
    {
     "title": "Spine and back traction using Lamber Belt at #yogapeacesansthan",
-    "views": 135948,
+    "views": 136000,
     "url": "https://www.youtube.com/shorts/bdHrn9_9vj4",
-    "age_days": 1293,
-    "likes": 576
+    "age_days": 1095
    },
    {
     "title": "Manual lumbar traction for lower back pain with Mulligan belt #shortsyoutube #backpain #jaipur",
-    "views": 43151,
+    "views": 43000,
     "url": "https://www.youtube.com/shorts/aXKJ9QbdTMg",
-    "age_days": 828,
-    "likes": 260
+    "age_days": 730
+   },
+   {
+    "title": "Air in. Belt firms up. Lower back gets support. #backsupportbelt #lowerback",
+    "views": 36000,
+    "url": "https://www.youtube.com/shorts/G_R3liD3DSU",
+    "age_days": 2
    }
   ],
   "status": "LIVE",
-  "via": "pagina+api",
+  "via": "pagina",
   "comparable": true,
-  "_measured_ts": 1798757630.2458959,
-  "_measured_at": "2026-12-31 22:53 UTC"
+  "_measured_ts": 1798841346.611846,
+  "_measured_at": "2027-01-01 22:09 UTC"
  },
  "youtube|magnetic phone car mount": {
   "keyword": "magnetic phone car mount",
@@ -2793,56 +2777,51 @@
  },
  "youtube|magnetic window cleaner": {
   "keyword": "magnetic window cleaner",
-  "shorts_found": 35,
-  "median_views_top10": 16928856,
-  "max_views": 149552757,
-  "over_100k": 12,
-  "over_1m": 7,
-  "recent_90d": 20,
-  "recent_over_10k": 11,
-  "likes_per_100_views": 1.14,
+  "shorts_found": 39,
+  "median_views_top10": 25500000,
+  "max_views": 149000000,
+  "over_100k": 14,
+  "over_1m": 9,
+  "recent_90d": 24,
+  "recent_over_10k": 14,
+  "likes_per_100_views": null,
   "top": [
    {
     "title": "Magnetic Window Cleaner Brush for Double-Sided Glass Cleaning⬇️ @MaviGadgets",
-    "views": 149552757,
+    "views": 149000000,
     "url": "https://www.youtube.com/shorts/csaYZ223GSs",
-    "age_days": 1571,
-    "likes": 2985513
+    "age_days": 1460
    },
    {
     "title": "Clean both sides easily Double Side Magnetic Window Cleaner Brush Tool ( #2121 ) 1️⃣",
-    "views": 94150631,
+    "views": 94000000,
     "url": "https://www.youtube.com/shorts/NdZk6SIIEnk",
-    "age_days": 376,
-    "likes": 245686
-   },
-   {
-    "title": "1️⃣ Clean both sides easily Double Side Magnetic Window Cleaner Brush Tool ( # 2121 )",
-    "views": 58571493,
-    "url": "https://www.youtube.com/shorts/TK9xrNzhCqM",
-    "age_days": 36,
-    "likes": 403030
+    "age_days": 365
    },
    {
     "title": "▶️ Clean both sides easily Double Side Magnetic Window Cleaner Brush Tool ( # 2121 )",
-    "views": 28020677,
-    "url": "https://www.youtube.com/shorts/KpW-e3zhSbg",
-    "age_days": 241,
-    "likes": 92607
+    "views": 89000000,
+    "url": "https://www.youtube.com/shorts/d0d-PeCaGTY",
+    "age_days": 210
    },
    {
-    "title": "Glass cleaning robot for Diwali #shorts",
-    "views": 18681835,
-    "url": "https://www.youtube.com/shorts/TRTir0mV0Po",
-    "age_days": 54,
-    "likes": 228673
+    "title": "1️⃣ Clean both sides easily Double Side Magnetic Window Cleaner Brush Tool ( # 2121 )",
+    "views": 59000000,
+    "url": "https://www.youtube.com/shorts/TK9xrNzhCqM",
+    "age_days": 30
+   },
+   {
+    "title": "▶️ Clean both sides easily Double Side Magnetic Window Cleaner Brush Tool ( # 2121 )",
+    "views": 28000000,
+    "url": "https://www.youtube.com/shorts/KpW-e3zhSbg",
+    "age_days": 210
    }
   ],
   "status": "LIVE",
-  "via": "pagina+api",
+  "via": "pagina",
   "comparable": true,
-  "_measured_ts": 1798757649.38752,
-  "_measured_at": "2026-12-31 22:54 UTC"
+  "_measured_ts": 1798841367.0352063,
+  "_measured_at": "2027-01-01 22:09 UTC"
  },
  "youtube|mini massage gun": {
   "keyword": "mini massage gun",
@@ -3058,56 +3037,51 @@
  },
  "youtube|portable blender": {
   "keyword": "portable blender",
-  "shorts_found": 37,
-  "median_views_top10": 4006038,
-  "max_views": 587374446,
-  "over_100k": 21,
-  "over_1m": 12,
-  "recent_90d": 21,
-  "recent_over_10k": 14,
-  "likes_per_100_views": 0.62,
+  "shorts_found": 40,
+  "median_views_top10": 3150000,
+  "max_views": 587000000,
+  "over_100k": 22,
+  "over_1m": 10,
+  "recent_90d": 29,
+  "recent_over_10k": 20,
+  "likes_per_100_views": null,
   "top": [
    {
     "title": "Orange in portable Blender",
-    "views": 587374446,
+    "views": 587000000,
     "url": "https://www.youtube.com/shorts/r6R7VzXvxNo",
-    "age_days": 571,
-    "likes": 2956986
+    "age_days": 365
    },
    {
     "title": "Portable Blender Juicer ASMR !!",
-    "views": 55046502,
+    "views": 55000000,
     "url": "https://www.youtube.com/shorts/0elXyyaCEE8",
-    "age_days": 704,
-    "likes": 983884
-   },
-   {
-    "title": "🤯 This Tiny Portable Blender 😍 Is a Game Changer! 🥤 #Shorts",
-    "views": 6143396,
-    "url": "https://www.youtube.com/shorts/CUzGCCeXeuc",
-    "age_days": 81,
-    "likes": 57617
-   },
-   {
-    "title": "Notun USB Rechargeable Juice Blender 2Ta New Unboxing & Grapes Juice Making Testing 🍇😅",
-    "views": 5330153,
-    "url": "https://www.youtube.com/shorts/I7iw4hk5AHo",
-    "age_days": 90,
-    "likes": 23632
+    "age_days": 365
    },
    {
     "title": "Soap 🧼 Grated In Portable Blender #shorts #trendingshorts",
-    "views": 4641741,
+    "views": 4700000,
     "url": "https://www.youtube.com/shorts/-kqevZYDnd0",
-    "age_days": 7,
-    "likes": 23703
+    "age_days": 9
+   },
+   {
+    "title": "Cadbury Dairy Milk Chocolate 🍫 Smoothie in Portable Blender #shorts #trending #asmr",
+    "views": 3600000,
+    "url": "https://www.youtube.com/shorts/4VU-G1XsJEw",
+    "age_days": 90
+   },
+   {
+    "title": "Healthy Orange 🍊 Juice in Portable Blender #shorts #trendingshorts",
+    "views": 3500000,
+    "url": "https://www.youtube.com/shorts/FlEfReoHYfU",
+    "age_days": 21
    }
   ],
   "status": "LIVE",
-  "via": "pagina+api",
+  "via": "pagina",
   "comparable": true,
-  "_measured_ts": 1798689546.9692218,
-  "_measured_at": "2026-12-31 03:59 UTC"
+  "_measured_ts": 1798841390.2112777,
+  "_measured_at": "2027-01-01 22:09 UTC"
  },
  "youtube|posture corrector": {
   "keyword": "posture corrector",
@@ -3270,55 +3244,51 @@
  },
  "youtube|shower head filter": {
   "keyword": "shower head filter",
-  "shorts_found": 35,
-  "median_views_top10": 122752,
-  "max_views": 1870046,
-  "over_100k": 6,
-  "over_1m": 2,
+  "shorts_found": 33,
+  "median_views_top10": 22650,
+  "max_views": 1800000,
+  "over_100k": 3,
+  "over_1m": 1,
   "recent_90d": 22,
-  "recent_over_10k": 2,
-  "likes_per_100_views": 3.24,
+  "recent_over_10k": 1,
+  "likes_per_100_views": null,
   "top": [
    {
     "title": "Come replace my shower head filter that I used for a year 🚿 #acne #bacne #shorts",
-    "views": 1870046,
+    "views": 1800000,
     "url": "https://www.youtube.com/shorts/J8W5ItzbGBc",
-    "age_days": 1118,
-    "likes": 88189
-   },
-   {
-    "title": "Replacing my showerhead filter! #shorts #amazonfinds #asmrsounds",
-    "views": 1713022,
-    "url": "https://www.youtube.com/shorts/gAJo4YHWVL0",
-    "age_days": 1444,
-    "likes": 42539
+    "age_days": 1095
    },
    {
     "title": "WaterScience Shower And Tap Filter For Hard Water #shorts",
-    "views": 966558,
+    "views": 969000,
     "url": "https://www.youtube.com/shorts/qwAh8mQhDL0",
-    "age_days": 802
+    "age_days": 730
    },
    {
-    "title": "3 months of using my Jolie filtered shower head and I definitely see the difference in my hair",
-    "views": 249651,
-    "url": "https://www.youtube.com/shorts/yu9DGlba1Xw",
-    "age_days": 1553,
-    "likes": 1146
+    "title": "Should your shower have a water filter too?",
+    "views": 220000,
+    "url": "https://www.youtube.com/shorts/bPkMK6Gr6sw",
+    "age_days": 120
    },
    {
-    "title": "Do shower head filters really work? Let's find out!",
-    "views": 134370,
-    "url": "https://www.youtube.com/shorts/Zrf_TaKhfgo",
-    "age_days": 928,
-    "likes": 642
+    "title": "5 Luxurious mode shower 🛀 shower filter for hard water 🤗 #shorts #tamil #productreview #shower",
+    "views": 64000,
+    "url": "https://www.youtube.com/shorts/Sqmd7yFL9hw",
+    "age_days": 365
+   },
+   {
+    "title": "No plumber needed? 🚿😱 Shower filter setup at home #shorts #homefinds #bathroomfinds",
+    "views": 38000,
+    "url": "https://www.youtube.com/shorts/oJuAUwIwW7k",
+    "age_days": 3
    }
   ],
   "status": "LIVE",
-  "via": "pagina+api",
+  "via": "pagina",
   "comparable": true,
-  "_measured_ts": 1798689539.5188742,
-  "_measured_at": "2026-12-31 03:58 UTC"
+  "_measured_ts": 1798841375.2005484,
+  "_measured_at": "2027-01-01 22:09 UTC"
  },
  "youtube|sleep headphones headband": {
   "keyword": "sleep headphones headband",
@@ -3375,56 +3345,51 @@
  },
  "youtube|solar garden lights": {
   "keyword": "solar garden lights",
-  "shorts_found": 32,
-  "median_views_top10": 1965989,
-  "max_views": 8072552,
-  "over_100k": 19,
-  "over_1m": 7,
-  "recent_90d": 15,
-  "recent_over_10k": 15,
-  "likes_per_100_views": 0.82,
+  "shorts_found": 37,
+  "median_views_top10": 2250000,
+  "max_views": 8000000,
+  "over_100k": 24,
+  "over_1m": 9,
+  "recent_90d": 23,
+  "recent_over_10k": 20,
+  "likes_per_100_views": null,
   "top": [
    {
     "title": "Outdoor Solar Light #gadgets #products #youtubeshorts #shorts",
-    "views": 8072552,
+    "views": 8000000,
     "url": "https://www.youtube.com/shorts/Ik5zGy5NBMM",
-    "age_days": 1170,
-    "likes": 57446
+    "age_days": 1095
    },
    {
     "title": "No Electricity Bill! 😱 | Outdoor Solar Light",
-    "views": 7568333,
+    "views": 7500000,
     "url": "https://www.youtube.com/shorts/AwMC7LAEDfY",
-    "age_days": 151,
-    "likes": 46728
+    "age_days": 120
+   },
+   {
+    "title": "Solar Zip Tie Light | Easy Outdoor Decoration #SolarZipTieLight #SolarLights #OutdoorDecor #shorts",
+    "views": 5300000,
+    "url": "https://www.youtube.com/shorts/A3rFXcLU2L0",
+    "age_days": 120
    },
    {
     "title": "Best solar lights for balcony and terrace garden 🪴 #sustainability #solarenergy",
-    "views": 2704389,
+    "views": 2700000,
     "url": "https://www.youtube.com/shorts/3z1jL4xTRDc",
-    "age_days": 184,
-    "likes": 26817
+    "age_days": 180
    },
    {
     "title": "🔥 100W Solar Flood Light | Super Bright Lighting ☀️💡 No Electricity Bill #shorts  #shortsfeed",
-    "views": 2469526,
+    "views": 2400000,
     "url": "https://www.youtube.com/shorts/Mehf1jhIbLc",
-    "age_days": 118,
-    "likes": 16803
-   },
-   {
-    "title": "Waterproof LED Solar light,Wall Garden,Pathway, Backyard #solarlight #outdoorlighting #light #decor",
-    "views": 2186433,
-    "url": "https://www.youtube.com/shorts/nqGMMa9l92I",
-    "age_days": 552,
-    "likes": 14512
+    "age_days": 90
    }
   ],
   "status": "LIVE",
-  "via": "pagina+api",
+  "via": "pagina",
   "comparable": true,
-  "_measured_ts": 1798757645.9623268,
-  "_measured_at": "2026-12-31 22:54 UTC"
+  "_measured_ts": 1798841363.2408996,
+  "_measured_at": "2027-01-01 22:09 UTC"
  },
  "youtube|steamy cat brush": {
   "keyword": "steamy cat brush",
@@ -3534,161 +3499,146 @@
  },
  "youtube|turbo jet fan": {
   "keyword": "turbo jet fan",
-  "shorts_found": 34,
-  "median_views_top10": 437084,
-  "max_views": 80604857,
-  "over_100k": 8,
-  "over_1m": 4,
-  "recent_90d": 9,
+  "shorts_found": 33,
+  "median_views_top10": 933000,
+  "max_views": 80000000,
+  "over_100k": 10,
+  "over_1m": 5,
+  "recent_90d": 7,
   "recent_over_10k": 3,
-  "likes_per_100_views": 0.5,
+  "likes_per_100_views": null,
   "top": [
    {
     "title": "Metal Jet Fan from Electric Turbochargers | The H Lab #shorts",
-    "views": 80604857,
+    "views": 80000000,
     "url": "https://www.youtube.com/shorts/XnfuuZndsSA",
-    "age_days": 751,
-    "likes": 341136
+    "age_days": 730
+   },
+   {
+    "title": "How a Fan Becomes a Jet Engine #shorts",
+    "views": 6800000,
+    "url": "https://www.youtube.com/shorts/-u3uyR8zrjk",
+    "age_days": 30
    },
    {
     "title": "This Turbo Jet Fan From Amazon is🔥",
-    "views": 2966644,
+    "views": 2900000,
     "url": "https://www.youtube.com/shorts/mlWwPS1daBM",
-    "age_days": 729,
-    "likes": 66563
+    "age_days": 730
    },
    {
     "title": "Crazy Powerful Turbo Jet Fan! 🔥",
-    "views": 2426757,
+    "views": 2400000,
     "url": "https://www.youtube.com/shorts/D6LcDtfEMfI",
-    "age_days": 912,
-    "likes": 20454
+    "age_days": 730
    },
    {
     "title": "Mini Turbo Jet Fan Powerful Blower | Air Blower #shorts #airblower",
-    "views": 1072973,
+    "views": 1000000,
     "url": "https://www.youtube.com/shorts/LEDdRGg_HU4",
-    "age_days": 1170,
-    "likes": 8931
-   },
-   {
-    "title": "Powerful Blower with High Speed Duct Fan Mini Turbo Jet Fan 110,000 RPM Turbo Violent Fan High",
-    "views": 514400,
-    "url": "https://www.youtube.com/shorts/lLonKPofln0",
-    "age_days": 1111,
-    "likes": 1762
+    "age_days": 1095
    }
   ],
   "status": "LIVE",
-  "via": "pagina+api",
+  "via": "pagina",
   "comparable": true,
-  "_measured_ts": 1798757634.6495943,
-  "_measured_at": "2026-12-31 22:53 UTC"
+  "_measured_ts": 1798841350.6948624,
+  "_measured_at": "2027-01-01 22:09 UTC"
  },
  "youtube|ultrasonic tooth cleaner": {
   "keyword": "ultrasonic tooth cleaner",
-  "shorts_found": 37,
-  "median_views_top10": 1779914,
-  "max_views": 323408828,
-  "over_100k": 12,
-  "over_1m": 7,
-  "recent_90d": 18,
-  "recent_over_10k": 2,
-  "likes_per_100_views": 2.11,
+  "shorts_found": 34,
+  "median_views_top10": 334000,
+  "max_views": 323000000,
+  "over_100k": 7,
+  "over_1m": 4,
+  "recent_90d": 20,
+  "recent_over_10k": 3,
+  "likes_per_100_views": null,
   "top": [
    {
     "title": "▶️ How to clean your teeth like a dentist at home ( 295 ) @MaviGadgets  ✨ Tooth Cleaning Kit",
-    "views": 323408828,
+    "views": 323000000,
     "url": "https://www.youtube.com/shorts/HQSN4cABFzY",
-    "age_days": 1450,
-    "likes": 3165374
+    "age_days": 1095
    },
    {
     "title": "Toothbrush from France 🇫🇷  #shorts",
-    "views": 162136455,
+    "views": 162000000,
     "url": "https://www.youtube.com/shorts/L_8uNmiLW70",
-    "age_days": 2127,
-    "likes": 6439383
-   },
-   {
-    "title": "Deep Cleaning Teeth Wipe! #shorts",
-    "views": 25711810,
-    "url": "https://www.youtube.com/shorts/VGoIoW8Nq68",
-    "age_days": 1862,
-    "likes": 1323245
-   },
-   {
-    "title": "Smile Therapy- Ultrasonic Tooth Cleaner",
-    "views": 3142448,
-    "url": "https://www.youtube.com/shorts/MKD6ZfFwqyk",
-    "age_days": 834,
-    "likes": 3457
+    "age_days": 1825
    },
    {
     "title": "Water Flossing at home like the dentist. ✨ #oralhygienetips #waterflosser #asmr #amazonfinds",
-    "views": 1993083,
+    "views": 1900000,
     "url": "https://www.youtube.com/shorts/c1rqK9gjYv0",
-    "age_days": 1018,
-    "likes": 7361
+    "age_days": 730
+   },
+   {
+    "title": "Scaling teeth to remove tartar and calculus #shorts",
+    "views": 1400000,
+    "url": "https://www.youtube.com/shorts/1RWeozzKyos",
+    "age_days": 365
+   },
+   {
+    "title": "Tartar and plaque removal tool. I especially like the light on this thing.",
+    "views": 444000,
+    "url": "https://www.youtube.com/shorts/5KHvWi9pgZE",
+    "age_days": 365
    }
   ],
   "status": "LIVE",
-  "via": "pagina+api",
+  "via": "pagina",
   "comparable": true,
-  "_measured_ts": 1798757626.1420019,
-  "_measured_at": "2026-12-31 22:53 UTC"
+  "_measured_ts": 1798841342.0760546,
+  "_measured_at": "2027-01-01 22:09 UTC"
  },
  "youtube|vegetable chopper": {
   "keyword": "vegetable chopper",
-  "shorts_found": 37,
-  "median_views_top10": 976772,
-  "max_views": 49393907,
-  "over_100k": 12,
-  "over_1m": 5,
-  "recent_90d": 28,
-  "recent_over_10k": 7,
-  "likes_per_100_views": 1.41,
+  "shorts_found": 32,
+  "median_views_top10": 172000,
+  "max_views": 3000000,
+  "over_100k": 7,
+  "over_1m": 2,
+  "recent_90d": 29,
+  "recent_over_10k": 10,
+  "likes_per_100_views": null,
   "top": [
    {
-    "title": "Viral Vegetable Slicer Test 🥕",
-    "views": 49393907,
-    "url": "https://www.youtube.com/shorts/s7W-fLzgfaA",
-    "age_days": 117,
-    "likes": 804404
-   },
-   {
     "title": "Handpress Vegetable Chopper || Viral chopper Review #shortsfeed #shorts #viral",
-    "views": 3077795,
+    "views": 3000000,
     "url": "https://www.youtube.com/shorts/DCMlBk3hUps",
-    "age_days": 937,
-    "likes": 9104
-   },
-   {
-    "title": "Premium Manual Pull Food Chopper | Multi-Function Kitchen Chopper #shorts",
-    "views": 2519880,
-    "url": "https://www.youtube.com/shorts/DFJ_lX16p5w",
-    "age_days": 118,
-    "likes": 14099
-   },
-   {
-    "title": "This veggie chopper is a game changer for your kitchen.",
-    "views": 1559499,
-    "url": "https://www.youtube.com/shorts/8yZju_vk_CY",
-    "age_days": 1514,
-    "likes": 7700
+    "age_days": 730
    },
    {
     "title": "Multipurpose Vegetable Chopper 🤩 #vegetables #chopper #vegetable #cutter #shorts",
-    "views": 1202694,
+    "views": 1200000,
     "url": "https://www.youtube.com/shorts/QqgiTDk9jfQ",
-    "age_days": 45,
-    "likes": 8385
+    "age_days": 30
+   },
+   {
+    "title": "Premium Manual Pull Food Chopper | Multi-Function Kitchen Chopper #shorts",
+    "views": 675000,
+    "url": "https://www.youtube.com/shorts/tM990IaLH8c",
+    "age_days": 120
+   },
+   {
+    "title": "1 Hand Press Vegetable Chopper Vs $19 12 in 1 Nicer Dicer Unboxing",
+    "views": 323000,
+    "url": "https://www.youtube.com/shorts/VZbCKBMkznc",
+    "age_days": 5
+   },
+   {
+    "title": "Pull Chopper#shortsvideoviral #shortsvideo #vegetablecutter #vegetablechopper #foodchopper",
+    "views": 186000,
+    "url": "https://www.youtube.com/shorts/Y9qPwXAN7XM",
+    "age_days": 1095
    }
   ],
   "status": "LIVE",
-  "via": "pagina+api",
+  "via": "pagina",
   "comparable": true,
-  "_measured_ts": 1798757653.2235825,
-  "_measured_at": "2026-12-31 22:54 UTC"
+  "_measured_ts": 1798841371.0711088,
+  "_measured_at": "2027-01-01 22:09 UTC"
  }
 }
