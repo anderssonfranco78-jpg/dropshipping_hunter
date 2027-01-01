@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31 22:54:49 UTC",
+ "updated_at": "2027-01-01 04:15:04 UTC",
  "ideas": {
   "cat-water-fountain": {
    "youtube": {
@@ -2985,74 +2985,74 @@
    "youtube": {
     "keyword": "neck stretcher cervical traction",
     "shorts_found": 30,
-    "median_views_top10": 221544,
-    "max_views": 11677907,
-    "over_100k": 9,
+    "median_views_top10": 178161,
+    "max_views": 11679103,
+    "over_100k": 8,
     "over_1m": 2,
-    "recent_90d": 11,
+    "recent_90d": 8,
     "recent_over_10k": 3,
-    "likes_per_100_views": 1.37,
+    "likes_per_100_views": 1.39,
     "top": [
      {
       "title": "Stop living with neck stiffness: Try this decompression move #chiropractic #relief #shorts",
-      "views": 11677907,
+      "views": 11679103,
       "url": "https://www.youtube.com/shorts/bhLS0E7wY7w",
-      "age_days": 1188,
-      "likes": 239045
+      "age_days": 1190,
+      "likes": 239044
      },
      {
       "title": "Cervical Traction in Action – Easing Neck Pressure One Click at a Time 🪑💆",
-      "views": 5962132,
+      "views": 5962600,
       "url": "https://www.youtube.com/shorts/5PARbwZXGOI",
-      "age_days": 176,
+      "age_days": 177,
       "likes": 6765
      },
      {
-      "title": "Ever Seen This Neck-Stretching Machine?",
-      "views": 574030,
-      "url": "https://www.youtube.com/shorts/2hrRnffV2c4",
-      "age_days": 586,
-      "likes": 4622
-     },
-     {
       "title": "Most Satisfying Neck Stretch 😱 #shorts",
-      "views": 418921,
+      "views": 418997,
       "url": "https://www.youtube.com/shorts/NZ9iampU0Fs",
-      "age_days": 1743,
-      "likes": 8439
+      "age_days": 1745,
+      "likes": 8440
      },
      {
       "title": "Wait for the Last One… Neck Traction Reactions 😮 #shorts",
-      "views": 258713,
+      "views": 261370,
       "url": "https://www.youtube.com/shorts/gApgi2MvgbQ",
-      "age_days": 23,
-      "likes": 3498
+      "age_days": 25,
+      "likes": 3538
+     },
+     {
+      "title": "Would You Try Neck Traction? | Spinal Therapy  #shorts #neckpain #chiropractic #tractiontherapy",
+      "views": 184597,
+      "url": "https://www.youtube.com/shorts/WrwRGREJfMo",
+      "age_days": 51,
+      "likes": 1638
      }
     ],
     "status": "LIVE",
     "via": "pagina+api",
     "comparable": true,
-    "_measured_ts": 1798636600.1599505,
-    "_measured_at": "2026-12-30 13:16 UTC"
+    "_measured_ts": 1798776874.0073786,
+    "_measured_at": "2027-01-01 04:14 UTC"
    },
    "youtube_status": "LIVE",
    "trends_status": "LIVE",
    "market": {
-    "score": 72,
-    "video_score": 89,
+    "score": 70,
+    "video_score": 86,
     "trend_score": 65,
     "buy_score": 66,
     "crowding": "media",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 222K vistas (el mayor, 11.7M)",
+     "Shorts: los 10 más vistos tienen una mediana de 178K vistas (el mayor, 11.7M)",
      "Competencia media: 2 Shorts pasan el millón de vistas",
-     "Últimos 90 días: 11 Shorts nuevos, 3 ya pasan las 10K vistas",
+     "Últimos 90 días: 8 Shorts nuevos, 3 ya pasan las 10K vistas",
      "Google (EE. UU.): estable -4% en las últimas 4 semanas vs las 12 anteriores",
      "Amazon (EE. UU.): los 10 que más venden suman al menos 11K compras al mes · precio típico $29.99"
     ]
    },
-   "measured_at": "2026-12-30 13:16:46 UTC",
+   "measured_at": "2027-01-01 04:14:37 UTC",
    "trends": {
     "momentum_pct": -4.3,
     "low_volume": false,
@@ -3087,7 +3087,7 @@
     14,
     24
    ],
-   "trends_at": "2026-12-30 13:16:42 UTC",
+   "trends_at": "2026-12-30 13:16 UTC",
    "rising": [
     {
      "query": "mediness neck stretcher",
@@ -3115,15 +3115,15 @@
     }
    ],
    "rising_at": "2026-12-30 13:16:43 UTC",
-   "youtube_at": "2026-12-30 13:16 UTC",
+   "youtube_at": "2027-01-01 04:14 UTC",
    "demand": {
     "amazon": {
      "keyword": "neck stretcher cervical traction",
      "listings": 48,
-     "matched": 32,
+     "matched": 30,
      "low_sample": false,
-     "units_month_top10": 11400,
-     "sellers_1k": 8,
+     "units_month_top10": 11100,
+     "sellers_1k": 7,
      "median_price": 29.99,
      "top": [
       {
@@ -3149,8 +3149,8 @@
       }
      ],
      "status": "LIVE",
-     "_measured_ts": 1798636606.3969946,
-     "_measured_at": "2026-12-30 13:16 UTC"
+     "_measured_ts": 1798776876.499886,
+     "_measured_at": "2027-01-01 04:14 UTC"
     },
     "shopping": {
      "keyword": "neck stretcher cervical traction",
@@ -3161,64 +3161,64 @@
       "neck stretcher red light therapy cervical traction"
      ],
      "status": "LIVE",
-     "_measured_ts": 1798636606.9803386,
-     "_measured_at": "2026-12-30 13:16 UTC"
+     "_measured_ts": 1798776877.0563376,
+     "_measured_at": "2027-01-01 04:14 UTC"
     }
    }
   },
   "foot-massager": {
    "youtube": {
     "keyword": "foot massager machine",
-    "shorts_found": 35,
-    "median_views_top10": 6651707,
-    "max_views": 146497261,
-    "over_100k": 18,
-    "over_1m": 9,
+    "shorts_found": 31,
+    "median_views_top10": 2182285,
+    "max_views": 146607392,
+    "over_100k": 11,
+    "over_1m": 7,
     "recent_90d": 9,
     "recent_over_10k": 3,
-    "likes_per_100_views": 0.52,
+    "likes_per_100_views": 0.54,
     "top": [
      {
       "title": "Larger Shower Foot Scrubber Mat Non-Slip Suction Cup Exfoliating Massage Cleaner! 🦶🛀",
-      "views": 146497261,
+      "views": 146607392,
       "url": "https://www.youtube.com/shorts/MZmDSftP_SM",
-      "age_days": 106,
-      "likes": 515924
-     },
-     {
-      "title": "Best Gift for Dad♥️",
-      "views": 80553794,
-      "url": "https://www.youtube.com/shorts/F5iKlb7BbZc",
-      "age_days": 156,
-      "likes": 494387
-     },
-     {
-      "title": "This Hair Massager Is Surprisingly Satisfying 😍✨ #Shorts",
-      "views": 29259126,
-      "url": "https://www.youtube.com/shorts/itEvK4cKG9s",
-      "age_days": 121,
-      "likes": 69502
+      "age_days": 107,
+      "likes": 516079
      },
      {
       "title": "No Parlour, No Problem – Bring the Foot Spa Home! 🫧⋆｡",
-      "views": 24731208,
+      "views": 24732329,
       "url": "https://www.youtube.com/shorts/fNexsE9qYGI",
-      "age_days": 620,
-      "likes": 340548
+      "age_days": 622,
+      "likes": 340500
      },
      {
       "title": "🫪Snake inside leg massager🤔 #shorts #meeshofinds #amazonfinds #homefinds",
-      "views": 9918170,
+      "views": 10040679,
       "url": "https://www.youtube.com/shorts/ZvoIBEQOXRM",
-      "age_days": 67,
-      "likes": 54630
+      "age_days": 68,
+      "likes": 55156
+     },
+     {
+      "title": "Have A Great Relaxing Foot Massage With Satisfying ASMR Sound #shorts #footmassage",
+      "views": 3387237,
+      "url": "https://www.youtube.com/shorts/odGY2wlBFm8",
+      "age_days": 1325,
+      "likes": 40500
+     },
+     {
+      "title": "Ronaldo use pandra Leg compression massager( Tamil shorts ❤️)",
+      "views": 2330087,
+      "url": "https://www.youtube.com/shorts/Hdpvs3o6VO0",
+      "age_days": 473,
+      "likes": 55861
      }
     ],
     "status": "LIVE",
     "via": "pagina+api",
     "comparable": true,
-    "_measured_ts": 1798636610.5658753,
-    "_measured_at": "2026-12-30 13:16 UTC"
+    "_measured_ts": 1798776880.237122,
+    "_measured_at": "2027-01-01 04:14 UTC"
    },
    "youtube_status": "LIVE",
    "trends_status": "LIVE",
@@ -3226,18 +3226,18 @@
     "score": 80,
     "video_score": 100,
     "trend_score": 100,
-    "buy_score": 77,
+    "buy_score": 73,
     "crowding": "alta",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 6.7M vistas (el mayor, 146.5M)",
-     "Competencia alta: 9 Shorts pasan el millón de vistas",
+     "Shorts: los 10 más vistos tienen una mediana de 2.2M vistas (el mayor, 146.6M)",
+     "Competencia alta: 7 Shorts pasan el millón de vistas",
      "Últimos 90 días: 9 Shorts nuevos, 3 ya pasan las 10K vistas",
      "Google (EE. UU.): sube +168% en las últimas 4 semanas vs las 12 anteriores",
-     "Amazon (EE. UU.): los 10 que más venden suman al menos 31K compras al mes · precio típico $69.98"
+     "Amazon (EE. UU.): los 10 que más venden suman al menos 22K compras al mes · precio típico $69.98"
     ]
    },
-   "measured_at": "2026-12-30 13:16:58 UTC",
+   "measured_at": "2027-01-01 04:14:43 UTC",
    "trends": {
     "momentum_pct": 167.8,
     "low_volume": false,
@@ -3272,7 +3272,7 @@
     80,
     100
    ],
-   "trends_at": "2026-12-30 13:16:52 UTC",
+   "trends_at": "2026-12-30 13:16 UTC",
    "rising": [
     {
      "query": "ornexis foot massager",
@@ -3300,21 +3300,21 @@
     }
    ],
    "rising_at": "2026-12-30 13:16:54 UTC",
-   "youtube_at": "2026-12-30 13:16 UTC",
+   "youtube_at": "2027-01-01 04:14 UTC",
    "demand": {
     "amazon": {
      "keyword": "foot massager machine",
      "listings": 48,
-     "matched": 3,
+     "matched": 4,
      "low_sample": false,
-     "units_month_top10": 31000,
+     "units_month_top10": 21600,
      "sellers_1k": 3,
      "median_price": 69.98,
      "top": [
       {
        "asin": "B0H6LJ7KMF",
        "title": "Medcursor Foot Massager Machine with Heat, 2026 Deep Kneading & Rolling, Shiatsu Foot Massager for Pain Relief, Tired Feet & Plantar Fasciit",
-       "units": 20000,
+       "units": 10000,
        "price": 69.99,
        "url": "https://www.amazon.com/dp/B0H6LJ7KMF"
       },
@@ -3334,8 +3334,8 @@
       }
      ],
      "status": "LIVE",
-     "_measured_ts": 1798636617.9406502,
-     "_measured_at": "2026-12-30 13:16 UTC"
+     "_measured_ts": 1798776883.2719274,
+     "_measured_at": "2027-01-01 04:14 UTC"
     },
     "shopping": {
      "keyword": "foot massager machine",
@@ -3351,123 +3351,119 @@
       "foot massager machine near me"
      ],
      "status": "LIVE",
-     "_measured_ts": 1798636618.4926138,
-     "_measured_at": "2026-12-30 13:16 UTC"
+     "_measured_ts": 1798776883.7958682,
+     "_measured_at": "2027-01-01 04:14 UTC"
     }
    }
   },
   "heated-eye-massager": {
    "youtube": {
     "keyword": "heated eye massager",
-    "shorts_found": 35,
-    "median_views_top10": 10695,
-    "max_views": 172111,
-    "over_100k": 2,
+    "shorts_found": 31,
+    "median_views_top10": 8831,
+    "max_views": 119455,
+    "over_100k": 1,
     "over_1m": 0,
     "recent_90d": 24,
     "recent_over_10k": 2,
-    "likes_per_100_views": 1.51,
+    "likes_per_100_views": 0.91,
     "top": [
      {
-      "title": "The Best Eye Massager?",
-      "views": 172111,
-      "url": "https://www.youtube.com/shorts/DBtiyUcxgw4",
-      "age_days": 151,
-      "likes": 3717
-     },
-     {
       "title": "Eye Massager 😳 Relax Tired Eyes in Minutes Gadget #shorts #amazonelevate #amazongreatindianfestival",
-      "views": 119312,
+      "views": 119455,
       "url": "https://www.youtube.com/shorts/8G32SeWXYQg",
-      "age_days": 84,
+      "age_days": 85,
       "likes": 1524
      },
      {
       "title": "This Eye Massager does wonders for your self-care routine!",
-      "views": 48430,
+      "views": 48713,
       "url": "https://www.youtube.com/shorts/oz0hXuyg1dc",
-      "age_days": 749,
-      "likes": 197
+      "age_days": 751,
+      "likes": 198
      },
      {
       "title": "BAGS BE GONE WITH THE STYLPRO HEATED EYE MASSAGER🤍 #shorts",
-      "views": 30876,
+      "views": 30912,
       "url": "https://www.youtube.com/shorts/glNxtxq6TJE",
-      "age_days": 924,
+      "age_days": 925,
       "likes": 146
      },
      {
       "title": "RENPHO Eyeris Masc vs Eyeris 3 - Two Best Eye Massagers  #migrainerelief",
-      "views": 10768,
+      "views": 11072,
       "url": "https://www.youtube.com/shorts/VyKF7hWbwlw",
-      "age_days": 129,
-      "likes": 33
+      "age_days": 131,
+      "likes": 35
+     },
+     {
+      "title": "A Heated Eye Massager With Music | Headache and Migraine Relief Massager | Product Finds",
+      "views": 10771,
+      "url": "https://www.youtube.com/shorts/h0ugeAatz3s",
+      "age_days": 68,
+      "likes": 82
      }
     ],
     "status": "LIVE",
     "via": "pagina+api",
     "comparable": true,
-    "_measured_ts": 1798636622.9996586,
-    "_measured_at": "2026-12-30 13:17 UTC"
+    "_measured_ts": 1798776887.4796915,
+    "_measured_at": "2027-01-01 04:14 UTC"
    },
    "youtube_status": "LIVE",
    "trends_status": "LIVE",
    "market": {
     "score": 76,
-    "video_score": 56,
+    "video_score": 54,
     "trend_score": 100,
     "buy_score": 88,
     "crowding": "baja",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 11K vistas (el mayor, 172K)",
+     "Shorts: los 10 más vistos tienen una mediana de 9K vistas (el mayor, 119K)",
      "Competencia baja: casi nadie pasa el millón de vistas todavía",
      "Últimos 90 días: 24 Shorts nuevos, 2 ya pasan las 10K vistas",
-     "Google (EE. UU.): sube +184% en las últimas 4 semanas vs las 12 anteriores",
+     "Google (EE. UU.): sube +183% en las últimas 4 semanas vs las 12 anteriores",
      "Amazon (EE. UU.): los 10 que más venden suman al menos 85K compras al mes · precio típico $59.99"
     ]
    },
-   "measured_at": "2026-12-30 13:17:06 UTC",
+   "measured_at": "2027-01-01 04:14:55 UTC",
    "trends": {
-    "momentum_pct": 183.9,
+    "momentum_pct": 183.3,
     "low_volume": false,
-    "peak_ratio": 0.48,
-    "mean_recent": 48.5
+    "peak_ratio": 0.51,
+    "mean_recent": 51.0
    },
    "trends_series": [
+    25,
     23,
-    22,
-    16,
-    14,
-    11,
-    18,
+    17,
     15,
-    13,
-    9,
-    14,
     12,
+    17,
+    15,
     14,
+    13,
+    14,
+    13,
     16,
-    14,
-    14,
+    18,
+    16,
+    16,
     14,
     14,
     18,
     15,
-    20,
-    24,
-    30,
-    34,
-    39,
-    50,
-    71
+    23,
+    25,
+    28,
+    33,
+    42,
+    56,
+    73
    ],
-   "trends_at": "2026-12-28 14:57 UTC",
+   "trends_at": "2027-01-01 04:14:49 UTC",
    "rising": [
-    {
-     "query": "renpho eyeris 3 eye massager with heat and cooling",
-     "growth": "Breakout"
-    },
     {
      "query": "phillips eye massager",
      "growth": "Breakout"
@@ -3477,28 +3473,32 @@
      "growth": "Breakout"
     },
     {
-     "query": "homedics essential percussion massager",
+     "query": "theraface depuffing wand heat & cold eye massager",
      "growth": "Breakout"
     },
     {
-     "query": "back massager",
-     "growth": "+300%"
+     "query": "heated eye mask massager",
+     "growth": "+250%"
     },
     {
-     "query": "neck massager",
-     "growth": "+250%"
+     "query": "renpho eye massager with heat",
+     "growth": "+190%"
+    },
+    {
+     "query": "red light eye massager",
+     "growth": "+170%"
     }
    ],
-   "rising_at": "2026-12-28 14:57:18 UTC",
-   "youtube_at": "2026-12-30 13:17 UTC",
+   "rising_at": "2027-01-01 04:14:51 UTC",
+   "youtube_at": "2027-01-01 04:14 UTC",
    "demand": {
     "amazon": {
      "keyword": "heated eye massager",
      "listings": 48,
-     "matched": 42,
+     "matched": 45,
      "low_sample": false,
      "units_month_top10": 85000,
-     "sellers_1k": 20,
+     "sellers_1k": 21,
      "median_price": 59.99,
      "top": [
       {
@@ -3524,8 +3524,8 @@
       }
      ],
      "status": "LIVE",
-     "_measured_ts": 1798636625.8065164,
-     "_measured_at": "2026-12-30 13:17 UTC"
+     "_measured_ts": 1798776895.3392189,
+     "_measured_at": "2027-01-01 04:14 UTC"
     },
     "shopping": {
      "keyword": "heated eye massager",
@@ -3535,8 +3535,8 @@
       "heated massage eye mask"
      ],
      "status": "LIVE",
-     "_measured_ts": 1798636626.335225,
-     "_measured_at": "2026-12-30 13:17 UTC"
+     "_measured_ts": 1798776895.8680973,
+     "_measured_at": "2027-01-01 04:14 UTC"
     }
    }
   },
@@ -3544,55 +3544,55 @@
    "youtube": {
     "keyword": "mini massage gun",
     "shorts_found": 42,
-    "median_views_top10": 1499277,
-    "max_views": 4936227,
+    "median_views_top10": 1507271,
+    "max_views": 4942045,
     "over_100k": 12,
     "over_1m": 8,
     "recent_90d": 24,
     "recent_over_10k": 1,
-    "likes_per_100_views": 0.91,
+    "likes_per_100_views": 0.89,
     "top": [
      {
       "title": "UltraGun - A Powerful Massage Gun | UltraCare PRO",
-      "views": 4936227,
+      "views": 4942045,
       "url": "https://www.youtube.com/shorts/-iTaF26yQ_Q",
-      "age_days": 1160,
-      "likes": 28649
+      "age_days": 1161,
+      "likes": 28660
      },
      {
       "title": "cheapest massage gun, full body massage gun, face massage machine, best massager #massager",
-      "views": 4071807,
+      "views": 4081760,
       "url": "https://www.youtube.com/shorts/9mBTlNNy6KU",
-      "age_days": 715,
-      "likes": 14108
+      "age_days": 717,
+      "likes": 14126
      },
      {
       "title": "The Vibration of this will blow your mind 🤯Massage gun | Honest product reviews episode 13 #shorts",
-      "views": 3598345,
+      "views": 3600730,
       "url": "https://www.youtube.com/shorts/8sXb_onx338",
-      "age_days": 595,
-      "likes": 105276
+      "age_days": 597,
+      "likes": 105279
      },
      {
       "title": "Heated Head Massage Gun by Best Chiropractor in Beverly Hills for Neck Pain Headaches",
-      "views": 2023325,
+      "views": 2024688,
       "url": "https://www.youtube.com/shorts/XVOGyyrYirs",
-      "age_days": 1119,
-      "likes": 17701
+      "age_days": 1121,
+      "likes": 17705
      },
      {
       "title": "Using a Mini Massage Gun for Foot and Ankle Rehab",
-      "views": 1744305,
+      "views": 1751792,
       "url": "https://www.youtube.com/shorts/WLWkx2V__kU",
-      "age_days": 1448,
-      "likes": 5487
+      "age_days": 1450,
+      "likes": 5498
      }
     ],
     "status": "LIVE",
     "via": "pagina+api",
     "comparable": true,
-    "_measured_ts": 1798636629.070494,
-    "_measured_at": "2026-12-30 13:17 UTC"
+    "_measured_ts": 1798776899.5081615,
+    "_measured_at": "2027-01-01 04:14 UTC"
    },
    "youtube_status": "LIVE",
    "trends_status": "LIVE",
@@ -3600,7 +3600,7 @@
     "score": 82,
     "video_score": 100,
     "trend_score": 100,
-    "buy_score": 86,
+    "buy_score": 85,
     "crowding": "alta",
     "partial": false,
     "reasons": [
@@ -3608,45 +3608,45 @@
      "Competencia alta: 8 Shorts pasan el millón de vistas",
      "Últimos 90 días: 24 Shorts nuevos, 1 ya pasan las 10K vistas",
      "Google (EE. UU.): sube +74% en las últimas 4 semanas vs las 12 anteriores",
-     "Amazon (EE. UU.): los 10 que más venden suman al menos 70K compras al mes · precio típico $45.99"
+     "Amazon (EE. UU.): los 10 que más venden suman al menos 61K compras al mes · precio típico $45.99"
     ]
    },
-   "measured_at": "2026-12-30 13:17:13 UTC",
+   "measured_at": "2027-01-01 04:15:04 UTC",
    "trends": {
-    "momentum_pct": 73.5,
+    "momentum_pct": 73.7,
     "low_volume": false,
-    "peak_ratio": 0.72,
-    "mean_recent": 72.0
+    "peak_ratio": 0.71,
+    "mean_recent": 71.5
    },
    "trends_series": [
-    48,
-    47,
+    49,
+    46,
     42,
     41,
     42,
     41,
-    41,
+    42,
     55,
-    40,
-    40,
-    44,
-    36,
-    37,
-    38,
-    38,
-    40,
-    36,
-    37,
+    41,
     39,
+    43,
+    36,
+    36,
+    38,
+    38,
+    39,
+    35,
+    36,
+    40,
     42,
     52,
     59,
     63,
-    61,
-    76,
-    88
+    62,
+    74,
+    87
    ],
-   "trends_at": "2026-12-28 14:57 UTC",
+   "trends_at": "2027-01-01 04:15:01 UTC",
    "rising": [
     {
      "query": "nht massage gun",
@@ -3674,24 +3674,17 @@
     }
    ],
    "rising_at": "2026-12-28 14:57:31 UTC",
-   "youtube_at": "2026-12-30 13:17 UTC",
+   "youtube_at": "2027-01-01 04:14 UTC",
    "demand": {
     "amazon": {
      "keyword": "mini massage gun",
      "listings": 48,
-     "matched": 35,
+     "matched": 33,
      "low_sample": false,
-     "units_month_top10": 70000,
+     "units_month_top10": 61000,
      "sellers_1k": 18,
      "median_price": 45.99,
      "top": [
-      {
-       "asin": "B0D1NZGMXS",
-       "title": "Massage Gun Deep Tissue Mini Muscle Massager for Pain Relief, Blue",
-       "units": 10000,
-       "price": 19.69,
-       "url": "https://www.amazon.com/dp/B0D1NZGMXS"
-      },
       {
        "asin": "B0D7CLCJKW",
        "title": "RENPHO Mini Thermal Massage Gun with Heat, FSA Eligible HSA, Gift for Men",
@@ -3700,16 +3693,23 @@
        "url": "https://www.amazon.com/dp/B0D7CLCJKW"
       },
       {
+       "asin": "B0D1NZGMXS",
+       "title": "Massage Gun Deep Tissue Mini Muscle Massager for Pain Relief, Blue",
+       "units": 10000,
+       "price": 19.69,
+       "url": "https://www.amazon.com/dp/B0D1NZGMXS"
+      },
+      {
        "asin": "B0DV7JN7ZD",
        "title": "Theragun Therabody Mini 3rd Gen Massage Gun | Travel Essential, Black",
-       "units": 10000,
+       "units": 9000,
        "price": 179.99,
        "url": "https://www.amazon.com/dp/B0DV7JN7ZD"
       }
      ],
      "status": "LIVE",
-     "_measured_ts": 1798636632.9463012,
-     "_measured_at": "2026-12-30 13:17 UTC"
+     "_measured_ts": 1798776903.836672,
+     "_measured_at": "2027-01-01 04:15 UTC"
     },
     "shopping": {
      "keyword": "mini massage gun",
@@ -3725,8 +3725,8 @@
       "mini massage gun price"
      ],
      "status": "LIVE",
-     "_measured_ts": 1798636633.4677706,
-     "_measured_at": "2026-12-30 13:17 UTC"
+     "_measured_ts": 1798776904.3585982,
+     "_measured_at": "2027-01-01 04:15 UTC"
     }
    }
   },
@@ -5012,141 +5012,133 @@
    "youtube_status": "LIVE",
    "trends_status": "LIVE",
    "market": {
-    "score": 93,
-    "video_score": 87,
+    "score": 92,
+    "video_score": 97,
     "trend_score": 100,
-    "buy_score": 94,
-    "crowding": "baja",
+    "buy_score": 90,
+    "crowding": "media",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 184K vistas (el mayor, 1.6M)",
-     "Competencia baja: casi nadie pasa el millón de vistas todavía",
-     "Últimos 90 días: 3 Shorts nuevos, 2 ya pasan las 10K vistas",
-     "Google (EE. UU.): sube +67% en las últimas 4 semanas vs las 12 anteriores",
-     "Amazon (EE. UU.): los 10 que más venden suman al menos 140K compras al mes · precio típico $20.49 · medido el 2026-12-24 22:17 UTC"
+     "Shorts: los 10 más vistos tienen una mediana de 498K vistas (el mayor, 4.7M)",
+     "Competencia media: 2 Shorts pasan el millón de vistas",
+     "Últimos 90 días: 10 Shorts nuevos, 4 ya pasan las 10K vistas",
+     "Google (EE. UU.): sube +75% en las últimas 4 semanas vs las 12 anteriores",
+     "Amazon (EE. UU.): los 10 que más venden suman al menos 101K compras al mes · precio típico $19.49"
     ]
    },
-   "measured_at": "2026-12-30 03:53:09 UTC",
+   "measured_at": "2027-01-01 04:14:30 UTC",
    "trends": {
-    "momentum_pct": 66.7,
+    "momentum_pct": 75.3,
     "low_volume": false,
-    "peak_ratio": 0.25,
-    "mean_recent": 25.0
+    "peak_ratio": 0.28,
+    "mean_recent": 27.8
    },
    "trends_series": [
-    26,
-    18,
+    27,
+    22,
     23,
     0,
     15,
-    14,
-    0,
-    18,
-    14,
-    18,
-    13,
-    21,
-    0,
-    20,
-    18,
+    22,
     11,
-    10,
+    13,
+    11,
     19,
-    16,
+    14,
+    11,
+    0,
     15,
-    17,
+    21,
+    14,
+    13,
     20,
+    18,
+    19,
+    19,
+    26,
     23,
     28,
-    22,
+    33,
     27
    ],
-   "trends_at": "2026-12-28 03:33 UTC",
+   "trends_at": "2027-01-01 04:14:25 UTC",
    "rising": [
     {
-     "query": "bravokids lcd writing tablet",
-     "growth": "+200%"
-    },
-    {
      "query": "richgv lcd writing tablet",
-     "growth": "+130%"
-    },
-    {
-     "query": "mafiti lcd writing tablet",
-     "growth": "+90%"
-    },
-    {
-     "query": "8.5 inch lcd writing tablet",
-     "growth": "+70%"
+     "growth": "+300%"
     },
     {
      "query": "8.5 lcd writing tablet",
-     "growth": "+40%"
+     "growth": "+70%"
+    },
+    {
+     "query": "kokodi lcd writing tablet",
+     "growth": "+60%"
     }
    ],
-   "rising_at": "2026-12-28 03:33:31 UTC",
+   "rising_at": "2027-01-01 04:14:27 UTC",
    "youtube": {
     "keyword": "lcd writing tablet kids",
-    "shorts_found": 11,
-    "median_views_top10": 184499,
-    "max_views": 1584191,
+    "shorts_found": 19,
+    "median_views_top10": 498266,
+    "max_views": 4696186,
     "over_100k": 7,
-    "over_1m": 1,
-    "recent_90d": 3,
-    "recent_over_10k": 2,
-    "likes_per_100_views": 0.7,
+    "over_1m": 2,
+    "recent_90d": 10,
+    "recent_over_10k": 4,
+    "likes_per_100_views": 0.58,
     "top": [
      {
+      "title": "LCD Writing Tablet #forkids #writingtablet #art #shorts #alphabet #abcd #tutorial #short #drawing",
+      "views": 4696186,
+      "url": "https://www.youtube.com/shorts/qKMsAji6yKw",
+      "age_days": 929,
+      "likes": 22653
+     },
+     {
       "title": "LCD Panel Writing 🖍️Tablet Unboxing Testing 🔥",
-      "views": 1584191,
+      "views": 1592323,
       "url": "https://www.youtube.com/shorts/P2AG63NeqAA",
-      "age_days": 518,
-      "likes": 6045
+      "age_days": 520,
+      "likes": 6068
      },
      {
       "title": "Amazing LCD Writing Tablet📳🤩✨ #funny #sprunki",
-      "views": 770198,
+      "views": 770600,
       "url": "https://www.youtube.com/shorts/ozY7DJzogYQ",
-      "age_days": 491,
-      "likes": 11157
+      "age_days": 493,
+      "likes": 11153
+     },
+     {
+      "title": "Rihana Got a Surprise Gift! 😍🎁 | LCD Writing Tablet Drawing Challenge #shorts",
+      "views": 617810,
+      "url": "https://www.youtube.com/shorts/dytrQ-XzYS0",
+      "age_days": 34,
+      "likes": 5096
      },
      {
       "title": "Amazing Mini Keychain Drawing Board 🤩🎨✨ #shorts #stationery",
-      "views": 585771,
+      "views": 605970,
       "url": "https://www.youtube.com/shorts/Yf5pjV3xbdc",
-      "age_days": 11
-     },
-     {
-      "title": "Unboxing LCD Writing Tablet 🤪",
-      "views": 389475,
-      "url": "https://www.youtube.com/shorts/lHyJrk6kgF8",
-      "age_days": 503,
-      "likes": 1726
-     },
-     {
-      "title": "portronics ruffpad 15 | ruffpad 16 lite",
-      "views": 214776,
-      "url": "https://www.youtube.com/shorts/knLpXMUWVXc",
-      "age_days": 533,
-      "likes": 785
+      "age_days": 13
      }
     ],
     "status": "LIVE",
     "via": "pagina+api",
     "comparable": true,
-    "_measured_ts": 1798602789.4008908,
-    "_measured_at": "2026-12-30 03:53 UTC"
+    "_measured_ts": 1798776863.454588,
+    "_measured_at": "2027-01-01 04:14 UTC"
    },
-   "youtube_at": "2026-12-30 03:53 UTC",
+   "youtube_at": "2027-01-01 04:14 UTC",
    "demand": {
     "amazon": {
      "keyword": "lcd writing tablet kids",
      "listings": 48,
-     "matched": 42,
+     "matched": 40,
      "low_sample": false,
-     "units_month_top10": 140000,
-     "sellers_1k": 24,
-     "median_price": 20.49,
+     "units_month_top10": 101000,
+     "sellers_1k": 23,
+     "median_price": 19.49,
      "top": [
       {
        "asin": "B0CGV5K97C",
@@ -5156,24 +5148,23 @@
        "url": "https://www.amazon.com/dp/B0CGV5K97C"
       },
       {
-       "asin": "B083BCTLP5",
-       "title": "Unicorn Toys LCD Writing Tablet for Girls Kids, Colorful Toddler Toys Drawing Board, Educational Kid Toy Doodle Pad Toys for 3 4 5 6-12 Year",
-       "units": 20000,
-       "price": 14.98,
-       "url": "https://www.amazon.com/dp/B083BCTLP5"
+       "asin": "B0D46FMQTJ",
+       "title": "4 Pack LCD Writing Tablet for Kids, 8.5 Inch Colorful Doodle Board Drawing Tablet, Educational Learning Toys Birthday Gifts for Boys Girls A",
+       "units": 10000,
+       "price": 8.99,
+       "url": "https://www.amazon.com/dp/B0D46FMQTJ"
       },
       {
        "asin": "B0C5DD53RG",
        "title": "TECJOE 4 Pack LCD Writing Tablet for Kids, 8.5 Inch Colorful Doodle Board",
-       "units": 20000,
+       "units": 10000,
        "price": 9.99,
        "url": "https://www.amazon.com/dp/B0C5DD53RG"
       }
      ],
      "status": "LIVE",
-     "_measured_ts": 1798150633.948401,
-     "_measured_at": "2026-12-24 22:17 UTC",
-     "_cached": true
+     "_measured_ts": 1798776869.9082062,
+     "_measured_at": "2027-01-01 04:14 UTC"
     },
     "shopping": {
      "keyword": "lcd writing tablet kids",
@@ -5188,64 +5179,64 @@
       "kids' lcd writing & drawing tablet"
      ],
      "status": "LIVE",
-     "_measured_ts": 1798602789.927696,
-     "_measured_at": "2026-12-30 03:53 UTC"
+     "_measured_ts": 1798776870.4725912,
+     "_measured_at": "2027-01-01 04:14 UTC"
     }
    }
   },
   "solar-garden-lights": {
    "youtube": {
     "keyword": "solar garden lights",
-    "shorts_found": 33,
-    "median_views_top10": 1950994,
-    "max_views": 8072418,
-    "over_100k": 20,
-    "over_1m": 9,
+    "shorts_found": 32,
+    "median_views_top10": 1965989,
+    "max_views": 8072552,
+    "over_100k": 19,
+    "over_1m": 7,
     "recent_90d": 15,
-    "recent_over_10k": 13,
-    "likes_per_100_views": 0.79,
+    "recent_over_10k": 15,
+    "likes_per_100_views": 0.82,
     "top": [
      {
       "title": "Outdoor Solar Light #gadgets #products #youtubeshorts #shorts",
-      "views": 8072418,
+      "views": 8072552,
       "url": "https://www.youtube.com/shorts/Ik5zGy5NBMM",
-      "age_days": 1168,
-      "likes": 57450
+      "age_days": 1170,
+      "likes": 57446
      },
      {
       "title": "No Electricity Bill! 😱 | Outdoor Solar Light",
-      "views": 7457017,
+      "views": 7568333,
       "url": "https://www.youtube.com/shorts/AwMC7LAEDfY",
-      "age_days": 149,
-      "likes": 46089
+      "age_days": 151,
+      "likes": 46728
      },
      {
       "title": "Best solar lights for balcony and terrace garden 🪴 #sustainability #solarenergy",
-      "views": 2677834,
+      "views": 2704389,
       "url": "https://www.youtube.com/shorts/3z1jL4xTRDc",
-      "age_days": 182,
-      "likes": 26639
+      "age_days": 184,
+      "likes": 26817
      },
      {
       "title": "🔥 100W Solar Flood Light | Super Bright Lighting ☀️💡 No Electricity Bill #shorts  #shortsfeed",
-      "views": 2434212,
+      "views": 2469526,
       "url": "https://www.youtube.com/shorts/Mehf1jhIbLc",
-      "age_days": 116,
-      "likes": 16513
+      "age_days": 118,
+      "likes": 16803
      },
      {
       "title": "Waterproof LED Solar light,Wall Garden,Pathway, Backyard #solarlight #outdoorlighting #light #decor",
-      "views": 2183212,
+      "views": 2186433,
       "url": "https://www.youtube.com/shorts/nqGMMa9l92I",
-      "age_days": 550,
-      "likes": 14502
+      "age_days": 552,
+      "likes": 14512
      }
     ],
     "status": "LIVE",
     "via": "pagina+api",
     "comparable": true,
-    "_measured_ts": 1798584878.328786,
-    "_measured_at": "2026-12-29 22:54 UTC",
+    "_measured_ts": 1798757645.9623268,
+    "_measured_at": "2026-12-31 22:54 UTC",
     "_cached": true
    },
    "youtube_status": "LIVE",
@@ -5259,66 +5250,66 @@
     "partial": false,
     "reasons": [
      "Shorts: los 10 más vistos tienen una mediana de 2M vistas (el mayor, 8.1M)",
-     "Competencia alta: 9 Shorts pasan el millón de vistas",
-     "Últimos 90 días: 15 Shorts nuevos, 13 ya pasan las 10K vistas",
-     "Google (EE. UU.): baja -15% en las últimas 4 semanas vs las 12 anteriores",
-     "Amazon (EE. UU.): los 10 que más venden suman al menos 54K compras al mes · precio típico $27.49 · medido el 2026-12-29 14:04 UTC"
+     "Competencia alta: 7 Shorts pasan el millón de vistas",
+     "Últimos 90 días: 15 Shorts nuevos, 15 ya pasan las 10K vistas",
+     "Google (EE. UU.): baja -14% en las últimas 4 semanas vs las 12 anteriores",
+     "Amazon (EE. UU.): los 10 que más venden suman al menos 54K compras al mes · precio típico $23.99 · medido el 2026-12-31 13:34 UTC"
     ]
    },
-   "measured_at": "2026-12-30 03:53:09 UTC",
+   "measured_at": "2027-01-01 04:14:30 UTC",
    "trends": {
-    "momentum_pct": -14.9,
+    "momentum_pct": -13.7,
     "low_volume": false,
     "peak_ratio": 0.37,
-    "mean_recent": 37.2
+    "mean_recent": 36.8
    },
    "trends_series": [
     51,
+    43,
     44,
     39,
-    40,
-    40,
+    36,
     42,
-    40,
-    40,
+    39,
+    37,
     38,
-    39,
-    39,
+    38,
+    40,
     39,
     42,
-    45,
+    38,
     43,
-    39,
-    45,
+    38,
+    38,
     41,
-    43,
-    47,
-    51,
-    51,
+    42,
+    48,
+    49,
+    53,
     49,
     44,
-    31,
-    25
+    30,
+    24
    ],
-   "trends_at": "2026-12-29 14:04 UTC",
+   "trends_at": "2026-12-31 13:34 UTC",
    "rising": [],
    "rising_at": "2026-11-10 13:51:37 UTC",
-   "youtube_at": "2026-12-29 22:54 UTC",
+   "youtube_at": "2026-12-31 22:54 UTC",
    "demand": {
     "amazon": {
      "keyword": "solar garden lights",
      "listings": 48,
-     "matched": 30,
+     "matched": 31,
      "low_sample": false,
      "units_month_top10": 54000,
-     "sellers_1k": 19,
-     "median_price": 27.49,
+     "sellers_1k": 24,
+     "median_price": 23.99,
      "top": [
       {
        "asin": "B0DT95J4QC",
        "title": "HMCITY 120 LED Outdoor Solar Lights with Motion Sensor and 3 Lighting Modes, IP65 Waterproof Wide Solar Wall Lights Ideal for Garden Patio Y",
        "units": 10000,
-       "price": 19.98,
+       "price": 19.99,
        "url": "https://www.amazon.com/dp/B0DT95J4QC"
       },
       {
@@ -5337,8 +5328,8 @@
       }
      ],
      "status": "LIVE",
-     "_measured_ts": 1798553092.3242486,
-     "_measured_at": "2026-12-29 14:04 UTC",
+     "_measured_ts": 1798724049.2028584,
+     "_measured_at": "2026-12-31 13:34 UTC",
      "_cached": true
     },
     "shopping": {
@@ -5355,8 +5346,8 @@
       "solar garden lights home depot"
      ],
      "status": "LIVE",
-     "_measured_ts": 1798584878.8590155,
-     "_measured_at": "2026-12-29 22:54 UTC",
+     "_measured_ts": 1798757646.4866288,
+     "_measured_at": "2026-12-31 22:54 UTC",
      "_cached": true
     }
    }

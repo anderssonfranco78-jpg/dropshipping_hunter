@@ -387,16 +387,16 @@
  "amazon|foot massager machine": {
   "keyword": "foot massager machine",
   "listings": 48,
-  "matched": 3,
+  "matched": 4,
   "low_sample": false,
-  "units_month_top10": 31000,
+  "units_month_top10": 21600,
   "sellers_1k": 3,
   "median_price": 69.98,
   "top": [
    {
     "asin": "B0H6LJ7KMF",
     "title": "Medcursor Foot Massager Machine with Heat, 2026 Deep Kneading & Rolling, Shiatsu Foot Massager for Pain Relief, Tired Feet & Plantar Fasciit",
-    "units": 20000,
+    "units": 10000,
     "price": 69.99,
     "url": "https://www.amazon.com/dp/B0H6LJ7KMF"
    },
@@ -416,8 +416,8 @@
    }
   ],
   "status": "LIVE",
-  "_measured_ts": 1798636617.9406502,
-  "_measured_at": "2026-12-30 13:16 UTC"
+  "_measured_ts": 1798776883.2719274,
+  "_measured_at": "2027-01-01 04:14 UTC"
  },
  "amazon|galaxy projector": {
   "keyword": "galaxy projector",
@@ -457,10 +457,10 @@
  "amazon|heated eye massager": {
   "keyword": "heated eye massager",
   "listings": 48,
-  "matched": 42,
+  "matched": 45,
   "low_sample": false,
   "units_month_top10": 85000,
-  "sellers_1k": 20,
+  "sellers_1k": 21,
   "median_price": 59.99,
   "top": [
    {
@@ -486,8 +486,8 @@
    }
   ],
   "status": "LIVE",
-  "_measured_ts": 1798636625.8065164,
-  "_measured_at": "2026-12-30 13:17 UTC"
+  "_measured_ts": 1798776895.3392189,
+  "_measured_at": "2027-01-01 04:14 UTC"
  },
  "amazon|ice roller face": {
   "keyword": "ice roller face",
@@ -523,6 +523,41 @@
   "status": "LIVE",
   "_measured_ts": 1798689558.5080352,
   "_measured_at": "2026-12-31 03:59 UTC"
+ },
+ "amazon|lcd writing tablet kids": {
+  "keyword": "lcd writing tablet kids",
+  "listings": 48,
+  "matched": 40,
+  "low_sample": false,
+  "units_month_top10": 101000,
+  "sellers_1k": 23,
+  "median_price": 19.49,
+  "top": [
+   {
+    "asin": "B0CGV5K97C",
+    "title": "LCD Writing Tablet for Kids, Colorful Toddlers Toys Drawing Board, Educational Kid Toys, Doodle Pad Dinosaur Toy for 3 4 5 6 7 8 Year Old Bo",
+    "units": 30000,
+    "price": 6.99,
+    "url": "https://www.amazon.com/dp/B0CGV5K97C"
+   },
+   {
+    "asin": "B0D46FMQTJ",
+    "title": "4 Pack LCD Writing Tablet for Kids, 8.5 Inch Colorful Doodle Board Drawing Tablet, Educational Learning Toys Birthday Gifts for Boys Girls A",
+    "units": 10000,
+    "price": 8.99,
+    "url": "https://www.amazon.com/dp/B0D46FMQTJ"
+   },
+   {
+    "asin": "B0C5DD53RG",
+    "title": "TECJOE 4 Pack LCD Writing Tablet for Kids, 8.5 Inch Colorful Doodle Board",
+    "units": 10000,
+    "price": 9.99,
+    "url": "https://www.amazon.com/dp/B0C5DD53RG"
+   }
+  ],
+  "status": "LIVE",
+  "_measured_ts": 1798776869.9082062,
+  "_measured_at": "2027-01-01 04:14 UTC"
  },
  "amazon|lumbar traction belt": {
   "keyword": "lumbar traction belt",
@@ -653,19 +688,12 @@
  "amazon|mini massage gun": {
   "keyword": "mini massage gun",
   "listings": 48,
-  "matched": 35,
+  "matched": 33,
   "low_sample": false,
-  "units_month_top10": 70000,
+  "units_month_top10": 61000,
   "sellers_1k": 18,
   "median_price": 45.99,
   "top": [
-   {
-    "asin": "B0D1NZGMXS",
-    "title": "Massage Gun Deep Tissue Mini Muscle Massager for Pain Relief, Blue",
-    "units": 10000,
-    "price": 19.69,
-    "url": "https://www.amazon.com/dp/B0D1NZGMXS"
-   },
    {
     "asin": "B0D7CLCJKW",
     "title": "RENPHO Mini Thermal Massage Gun with Heat, FSA Eligible HSA, Gift for Men",
@@ -674,24 +702,31 @@
     "url": "https://www.amazon.com/dp/B0D7CLCJKW"
    },
    {
+    "asin": "B0D1NZGMXS",
+    "title": "Massage Gun Deep Tissue Mini Muscle Massager for Pain Relief, Blue",
+    "units": 10000,
+    "price": 19.69,
+    "url": "https://www.amazon.com/dp/B0D1NZGMXS"
+   },
+   {
     "asin": "B0DV7JN7ZD",
     "title": "Theragun Therabody Mini 3rd Gen Massage Gun | Travel Essential, Black",
-    "units": 10000,
+    "units": 9000,
     "price": 179.99,
     "url": "https://www.amazon.com/dp/B0DV7JN7ZD"
    }
   ],
   "status": "LIVE",
-  "_measured_ts": 1798636632.9463012,
-  "_measured_at": "2026-12-30 13:17 UTC"
+  "_measured_ts": 1798776903.836672,
+  "_measured_at": "2027-01-01 04:15 UTC"
  },
  "amazon|neck stretcher cervical traction": {
   "keyword": "neck stretcher cervical traction",
   "listings": 48,
-  "matched": 32,
+  "matched": 30,
   "low_sample": false,
-  "units_month_top10": 11400,
-  "sellers_1k": 8,
+  "units_month_top10": 11100,
+  "sellers_1k": 7,
   "median_price": 29.99,
   "top": [
    {
@@ -717,8 +752,8 @@
    }
   ],
   "status": "LIVE",
-  "_measured_ts": 1798636606.3969946,
-  "_measured_at": "2026-12-30 13:16 UTC"
+  "_measured_ts": 1798776876.499886,
+  "_measured_at": "2027-01-01 04:14 UTC"
  },
  "amazon|oil sprayer for cooking": {
   "keyword": "oil sprayer for cooking",
@@ -1387,8 +1422,8 @@
    "foot massager machine near me"
   ],
   "status": "LIVE",
-  "_measured_ts": 1798636618.4926138,
-  "_measured_at": "2026-12-30 13:16 UTC"
+  "_measured_ts": 1798776883.7958682,
+  "_measured_at": "2027-01-01 04:14 UTC"
  },
  "shopping|galaxy projector": {
   "keyword": "galaxy projector",
@@ -1415,8 +1450,8 @@
    "heated massage eye mask"
   ],
   "status": "LIVE",
-  "_measured_ts": 1798636626.335225,
-  "_measured_at": "2026-12-30 13:17 UTC"
+  "_measured_ts": 1798776895.8680973,
+  "_measured_at": "2027-01-01 04:14 UTC"
  },
  "shopping|ice roller face": {
   "keyword": "ice roller face",
@@ -1448,8 +1483,8 @@
    "kids' lcd writing & drawing tablet"
   ],
   "status": "LIVE",
-  "_measured_ts": 1798602789.927696,
-  "_measured_at": "2026-12-30 03:53 UTC"
+  "_measured_ts": 1798776870.4725912,
+  "_measured_at": "2027-01-01 04:14 UTC"
  },
  "shopping|lumbar traction belt": {
   "keyword": "lumbar traction belt",
@@ -1522,8 +1557,8 @@
    "mini massage gun price"
   ],
   "status": "LIVE",
-  "_measured_ts": 1798636633.4677706,
-  "_measured_at": "2026-12-30 13:17 UTC"
+  "_measured_ts": 1798776904.3585982,
+  "_measured_at": "2027-01-01 04:15 UTC"
  },
  "shopping|neck stretcher cervical traction": {
   "keyword": "neck stretcher cervical traction",
@@ -1534,8 +1569,8 @@
    "neck stretcher red light therapy cervical traction"
   ],
   "status": "LIVE",
-  "_measured_ts": 1798636606.9803386,
-  "_measured_at": "2026-12-30 13:16 UTC"
+  "_measured_ts": 1798776877.0563376,
+  "_measured_at": "2027-01-01 04:14 UTC"
  },
  "shopping|oil sprayer for cooking": {
   "keyword": "oil sprayer for cooking",
@@ -2340,56 +2375,56 @@
  },
  "youtube|foot massager machine": {
   "keyword": "foot massager machine",
-  "shorts_found": 35,
-  "median_views_top10": 6651707,
-  "max_views": 146497261,
-  "over_100k": 18,
-  "over_1m": 9,
+  "shorts_found": 31,
+  "median_views_top10": 2182285,
+  "max_views": 146607392,
+  "over_100k": 11,
+  "over_1m": 7,
   "recent_90d": 9,
   "recent_over_10k": 3,
-  "likes_per_100_views": 0.52,
+  "likes_per_100_views": 0.54,
   "top": [
    {
     "title": "Larger Shower Foot Scrubber Mat Non-Slip Suction Cup Exfoliating Massage Cleaner! 🦶🛀",
-    "views": 146497261,
+    "views": 146607392,
     "url": "https://www.youtube.com/shorts/MZmDSftP_SM",
-    "age_days": 106,
-    "likes": 515924
-   },
-   {
-    "title": "Best Gift for Dad♥️",
-    "views": 80553794,
-    "url": "https://www.youtube.com/shorts/F5iKlb7BbZc",
-    "age_days": 156,
-    "likes": 494387
-   },
-   {
-    "title": "This Hair Massager Is Surprisingly Satisfying 😍✨ #Shorts",
-    "views": 29259126,
-    "url": "https://www.youtube.com/shorts/itEvK4cKG9s",
-    "age_days": 121,
-    "likes": 69502
+    "age_days": 107,
+    "likes": 516079
    },
    {
     "title": "No Parlour, No Problem – Bring the Foot Spa Home! 🫧⋆｡",
-    "views": 24731208,
+    "views": 24732329,
     "url": "https://www.youtube.com/shorts/fNexsE9qYGI",
-    "age_days": 620,
-    "likes": 340548
+    "age_days": 622,
+    "likes": 340500
    },
    {
     "title": "🫪Snake inside leg massager🤔 #shorts #meeshofinds #amazonfinds #homefinds",
-    "views": 9918170,
+    "views": 10040679,
     "url": "https://www.youtube.com/shorts/ZvoIBEQOXRM",
-    "age_days": 67,
-    "likes": 54630
+    "age_days": 68,
+    "likes": 55156
+   },
+   {
+    "title": "Have A Great Relaxing Foot Massage With Satisfying ASMR Sound #shorts #footmassage",
+    "views": 3387237,
+    "url": "https://www.youtube.com/shorts/odGY2wlBFm8",
+    "age_days": 1325,
+    "likes": 40500
+   },
+   {
+    "title": "Ronaldo use pandra Leg compression massager( Tamil shorts ❤️)",
+    "views": 2330087,
+    "url": "https://www.youtube.com/shorts/Hdpvs3o6VO0",
+    "age_days": 473,
+    "likes": 55861
    }
   ],
   "status": "LIVE",
   "via": "pagina+api",
   "comparable": true,
-  "_measured_ts": 1798636610.5658753,
-  "_measured_at": "2026-12-30 13:16 UTC"
+  "_measured_ts": 1798776880.237122,
+  "_measured_at": "2027-01-01 04:14 UTC"
  },
  "youtube|galaxy projector": {
   "keyword": "galaxy projector",
@@ -2445,56 +2480,56 @@
  },
  "youtube|heated eye massager": {
   "keyword": "heated eye massager",
-  "shorts_found": 35,
-  "median_views_top10": 10695,
-  "max_views": 172111,
-  "over_100k": 2,
+  "shorts_found": 31,
+  "median_views_top10": 8831,
+  "max_views": 119455,
+  "over_100k": 1,
   "over_1m": 0,
   "recent_90d": 24,
   "recent_over_10k": 2,
-  "likes_per_100_views": 1.51,
+  "likes_per_100_views": 0.91,
   "top": [
    {
-    "title": "The Best Eye Massager?",
-    "views": 172111,
-    "url": "https://www.youtube.com/shorts/DBtiyUcxgw4",
-    "age_days": 151,
-    "likes": 3717
-   },
-   {
     "title": "Eye Massager 😳 Relax Tired Eyes in Minutes Gadget #shorts #amazonelevate #amazongreatindianfestival",
-    "views": 119312,
+    "views": 119455,
     "url": "https://www.youtube.com/shorts/8G32SeWXYQg",
-    "age_days": 84,
+    "age_days": 85,
     "likes": 1524
    },
    {
     "title": "This Eye Massager does wonders for your self-care routine!",
-    "views": 48430,
+    "views": 48713,
     "url": "https://www.youtube.com/shorts/oz0hXuyg1dc",
-    "age_days": 749,
-    "likes": 197
+    "age_days": 751,
+    "likes": 198
    },
    {
     "title": "BAGS BE GONE WITH THE STYLPRO HEATED EYE MASSAGER🤍 #shorts",
-    "views": 30876,
+    "views": 30912,
     "url": "https://www.youtube.com/shorts/glNxtxq6TJE",
-    "age_days": 924,
+    "age_days": 925,
     "likes": 146
    },
    {
     "title": "RENPHO Eyeris Masc vs Eyeris 3 - Two Best Eye Massagers  #migrainerelief",
-    "views": 10768,
+    "views": 11072,
     "url": "https://www.youtube.com/shorts/VyKF7hWbwlw",
-    "age_days": 129,
-    "likes": 33
+    "age_days": 131,
+    "likes": 35
+   },
+   {
+    "title": "A Heated Eye Massager With Music | Headache and Migraine Relief Massager | Product Finds",
+    "views": 10771,
+    "url": "https://www.youtube.com/shorts/h0ugeAatz3s",
+    "age_days": 68,
+    "likes": 82
    }
   ],
   "status": "LIVE",
   "via": "pagina+api",
   "comparable": true,
-  "_measured_ts": 1798636622.9996586,
-  "_measured_at": "2026-12-30 13:17 UTC"
+  "_measured_ts": 1798776887.4796915,
+  "_measured_at": "2027-01-01 04:14 UTC"
  },
  "youtube|ice roller face": {
   "keyword": "ice roller face",
@@ -2548,55 +2583,55 @@
  },
  "youtube|lcd writing tablet kids": {
   "keyword": "lcd writing tablet kids",
-  "shorts_found": 11,
-  "median_views_top10": 184499,
-  "max_views": 1584191,
+  "shorts_found": 19,
+  "median_views_top10": 498266,
+  "max_views": 4696186,
   "over_100k": 7,
-  "over_1m": 1,
-  "recent_90d": 3,
-  "recent_over_10k": 2,
-  "likes_per_100_views": 0.7,
+  "over_1m": 2,
+  "recent_90d": 10,
+  "recent_over_10k": 4,
+  "likes_per_100_views": 0.58,
   "top": [
    {
+    "title": "LCD Writing Tablet #forkids #writingtablet #art #shorts #alphabet #abcd #tutorial #short #drawing",
+    "views": 4696186,
+    "url": "https://www.youtube.com/shorts/qKMsAji6yKw",
+    "age_days": 929,
+    "likes": 22653
+   },
+   {
     "title": "LCD Panel Writing 🖍️Tablet Unboxing Testing 🔥",
-    "views": 1584191,
+    "views": 1592323,
     "url": "https://www.youtube.com/shorts/P2AG63NeqAA",
-    "age_days": 518,
-    "likes": 6045
+    "age_days": 520,
+    "likes": 6068
    },
    {
     "title": "Amazing LCD Writing Tablet📳🤩✨ #funny #sprunki",
-    "views": 770198,
+    "views": 770600,
     "url": "https://www.youtube.com/shorts/ozY7DJzogYQ",
-    "age_days": 491,
-    "likes": 11157
+    "age_days": 493,
+    "likes": 11153
+   },
+   {
+    "title": "Rihana Got a Surprise Gift! 😍🎁 | LCD Writing Tablet Drawing Challenge #shorts",
+    "views": 617810,
+    "url": "https://www.youtube.com/shorts/dytrQ-XzYS0",
+    "age_days": 34,
+    "likes": 5096
    },
    {
     "title": "Amazing Mini Keychain Drawing Board 🤩🎨✨ #shorts #stationery",
-    "views": 585771,
+    "views": 605970,
     "url": "https://www.youtube.com/shorts/Yf5pjV3xbdc",
-    "age_days": 11
-   },
-   {
-    "title": "Unboxing LCD Writing Tablet 🤪",
-    "views": 389475,
-    "url": "https://www.youtube.com/shorts/lHyJrk6kgF8",
-    "age_days": 503,
-    "likes": 1726
-   },
-   {
-    "title": "portronics ruffpad 15 | ruffpad 16 lite",
-    "views": 214776,
-    "url": "https://www.youtube.com/shorts/knLpXMUWVXc",
-    "age_days": 533,
-    "likes": 785
+    "age_days": 13
    }
   ],
   "status": "LIVE",
   "via": "pagina+api",
   "comparable": true,
-  "_measured_ts": 1798602789.4008908,
-  "_measured_at": "2026-12-30 03:53 UTC"
+  "_measured_ts": 1798776863.454588,
+  "_measured_at": "2027-01-01 04:14 UTC"
  },
  "youtube|lumbar traction belt": {
   "keyword": "lumbar traction belt",
@@ -2813,108 +2848,108 @@
  "youtube|mini massage gun": {
   "keyword": "mini massage gun",
   "shorts_found": 42,
-  "median_views_top10": 1499277,
-  "max_views": 4936227,
+  "median_views_top10": 1507271,
+  "max_views": 4942045,
   "over_100k": 12,
   "over_1m": 8,
   "recent_90d": 24,
   "recent_over_10k": 1,
-  "likes_per_100_views": 0.91,
+  "likes_per_100_views": 0.89,
   "top": [
    {
     "title": "UltraGun - A Powerful Massage Gun | UltraCare PRO",
-    "views": 4936227,
+    "views": 4942045,
     "url": "https://www.youtube.com/shorts/-iTaF26yQ_Q",
-    "age_days": 1160,
-    "likes": 28649
+    "age_days": 1161,
+    "likes": 28660
    },
    {
     "title": "cheapest massage gun, full body massage gun, face massage machine, best massager #massager",
-    "views": 4071807,
+    "views": 4081760,
     "url": "https://www.youtube.com/shorts/9mBTlNNy6KU",
-    "age_days": 715,
-    "likes": 14108
+    "age_days": 717,
+    "likes": 14126
    },
    {
     "title": "The Vibration of this will blow your mind 🤯Massage gun | Honest product reviews episode 13 #shorts",
-    "views": 3598345,
+    "views": 3600730,
     "url": "https://www.youtube.com/shorts/8sXb_onx338",
-    "age_days": 595,
-    "likes": 105276
+    "age_days": 597,
+    "likes": 105279
    },
    {
     "title": "Heated Head Massage Gun by Best Chiropractor in Beverly Hills for Neck Pain Headaches",
-    "views": 2023325,
+    "views": 2024688,
     "url": "https://www.youtube.com/shorts/XVOGyyrYirs",
-    "age_days": 1119,
-    "likes": 17701
+    "age_days": 1121,
+    "likes": 17705
    },
    {
     "title": "Using a Mini Massage Gun for Foot and Ankle Rehab",
-    "views": 1744305,
+    "views": 1751792,
     "url": "https://www.youtube.com/shorts/WLWkx2V__kU",
-    "age_days": 1448,
-    "likes": 5487
+    "age_days": 1450,
+    "likes": 5498
    }
   ],
   "status": "LIVE",
   "via": "pagina+api",
   "comparable": true,
-  "_measured_ts": 1798636629.070494,
-  "_measured_at": "2026-12-30 13:17 UTC"
+  "_measured_ts": 1798776899.5081615,
+  "_measured_at": "2027-01-01 04:14 UTC"
  },
  "youtube|neck stretcher cervical traction": {
   "keyword": "neck stretcher cervical traction",
   "shorts_found": 30,
-  "median_views_top10": 221544,
-  "max_views": 11677907,
-  "over_100k": 9,
+  "median_views_top10": 178161,
+  "max_views": 11679103,
+  "over_100k": 8,
   "over_1m": 2,
-  "recent_90d": 11,
+  "recent_90d": 8,
   "recent_over_10k": 3,
-  "likes_per_100_views": 1.37,
+  "likes_per_100_views": 1.39,
   "top": [
    {
     "title": "Stop living with neck stiffness: Try this decompression move #chiropractic #relief #shorts",
-    "views": 11677907,
+    "views": 11679103,
     "url": "https://www.youtube.com/shorts/bhLS0E7wY7w",
-    "age_days": 1188,
-    "likes": 239045
+    "age_days": 1190,
+    "likes": 239044
    },
    {
     "title": "Cervical Traction in Action – Easing Neck Pressure One Click at a Time 🪑💆",
-    "views": 5962132,
+    "views": 5962600,
     "url": "https://www.youtube.com/shorts/5PARbwZXGOI",
-    "age_days": 176,
+    "age_days": 177,
     "likes": 6765
    },
    {
-    "title": "Ever Seen This Neck-Stretching Machine?",
-    "views": 574030,
-    "url": "https://www.youtube.com/shorts/2hrRnffV2c4",
-    "age_days": 586,
-    "likes": 4622
-   },
-   {
     "title": "Most Satisfying Neck Stretch 😱 #shorts",
-    "views": 418921,
+    "views": 418997,
     "url": "https://www.youtube.com/shorts/NZ9iampU0Fs",
-    "age_days": 1743,
-    "likes": 8439
+    "age_days": 1745,
+    "likes": 8440
    },
    {
     "title": "Wait for the Last One… Neck Traction Reactions 😮 #shorts",
-    "views": 258713,
+    "views": 261370,
     "url": "https://www.youtube.com/shorts/gApgi2MvgbQ",
-    "age_days": 23,
-    "likes": 3498
+    "age_days": 25,
+    "likes": 3538
+   },
+   {
+    "title": "Would You Try Neck Traction? | Spinal Therapy  #shorts #neckpain #chiropractic #tractiontherapy",
+    "views": 184597,
+    "url": "https://www.youtube.com/shorts/WrwRGREJfMo",
+    "age_days": 51,
+    "likes": 1638
    }
   ],
   "status": "LIVE",
   "via": "pagina+api",
   "comparable": true,
-  "_measured_ts": 1798636600.1599505,
-  "_measured_at": "2026-12-30 13:16 UTC"
+  "_measured_ts": 1798776874.0073786,
+  "_measured_at": "2027-01-01 04:14 UTC"
  },
  "youtube|oil sprayer for cooking": {
   "keyword": "oil sprayer for cooking",
