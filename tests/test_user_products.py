@@ -143,14 +143,21 @@ class TestLoadUserProducts(unittest.TestCase):
         )
 
     def test_shipped_steamfur_pro_dsers_verified_values(self):
-        cands, errors = load_user_products(PROJECT / "data" / "user_products.json", today=date(2026, 12, 9))
+        # Valida invariantes del registro vivo en data/user_products.json para no romper
+        # el Cloud Bot cuando el operador actualiza precios/fechas re-verificados en DSers/Shopify.
+        raw = json.loads((PROJECT / "data" / "user_products.json").read_text(encoding="utf-8"))
+        raw_steam = next(p for p in raw["products"] if p["id"] == "steamfur-pro")
+        verified = date.fromisoformat(raw_steam["verified_date"])
+        cands, errors = load_user_products(PROJECT / "data" / "user_products.json", today=verified)
         self.assertEqual(errors, [])
         steam = next(c for c in cands if c.candidate_id == "steamfur-pro")
-        self.assertEqual((steam.supplier_cost, steam.shipping_cost, steam.suggested_price), (3.45, 1.99, 29.99))
-        self.assertEqual(steam.supplier_variant, "Default Title -> DSers Color: green")
+        self.assertGreater(steam.supplier_cost, 0)
+        self.assertGreaterEqual(steam.shipping_cost, 0)
+        self.assertGreater(steam.suggested_price, steam.supplier_cost + steam.shipping_cost)
+        self.assertIn("DSers", steam.supplier_variant)
         self.assertGreaterEqual(steam.supplier_stock, 100)
         self.assertEqual(steam.stock_status, STOCK_OK)
-        self.assertEqual(steam.stock_verified_date, "2026-12-09")
+        self.assertEqual(steam.stock_verified_date, raw_steam["verified_date"])
         self.assertTrue(steam.in_store)
         self.assertEqual((steam.shipping_days_min, steam.shipping_days_max), (8, 14))
         self.assertEqual(steam.shipping_carrier, "AliExpress Choice / USPS (10-19 Days / 8-14 Business Days)")
