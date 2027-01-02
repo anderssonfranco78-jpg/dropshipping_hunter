@@ -2,7 +2,7 @@
 title: "Dossier Oficial de Productos Ganadores Validados"
 source: "dropshipping_hunter"
 date: "2027-01-02"
-generated_at: "2027-01-02T06:34:26.675076+00:00"
+generated_at: "2027-01-02T12:44:06.268880+00:00"
 evaluation_engine_version: "1.0.0"
 audit_standard: "Antigravity 7 Golden Rules"
 scoring_threshold_approval: 80

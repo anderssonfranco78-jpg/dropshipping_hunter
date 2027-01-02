@@ -657,44 +657,44 @@
   }
  },
  "beauty": {
-  "ts": 1798812161.351011,
-  "at": "2027-01-01 14:02 UTC",
+  "ts": 1798893842.2671845,
+  "at": "2027-01-02 12:44 UTC",
   "items": [
    {
-    "asin": "B09V7Z4TJG",
+    "asin": "B074PVTPBW",
     "rank": 1,
+    "title": "Hero Cosmetics Mighty Patch Original Nighttime Acne Pimple Patches, 36 Ct | #1 Hydrocolloid Acne Patches, Shrinking Zits & Wh",
+    "price": 11.97
+   },
+   {
+    "asin": "B09V7Z4TJG",
+    "rank": 2,
     "title": "medicube Toner Pads Zero Pore Pad 2.0 for Exfoliation and Pore Care | Dual-Textured Facial Pad with 4.5% AHA Lactic Acid, 0.4",
     "price": 18.9
    },
    {
     "asin": "B08KT2Z93D",
-    "rank": 2,
+    "rank": 3,
     "title": "eos Shea Better Body Lotion- Vanilla Cashmere,  24-Hour Moisture, 16 fl oz | Natural Shea Butter & Oil, Whipped Vanilla & Car",
     "price": 9.97
-   },
-   {
-    "asin": "B074PVTPBW",
-    "rank": 3,
-    "title": "Hero Cosmetics Mighty Patch Original Nighttime Acne Pimple Patches, 36 Ct | #1 Hydrocolloid Acne Patches, Shrinking Zits & Wh",
-    "price": 11.97
    },
    {
     "asin": "B0G1VBDXYF",
     "rank": 4,
     "title": "Luxe Color Changing Foundation for Mature Skin, Color Matching, Medium | Color Matching, Adapts to Your Skin Tone, Lightweigh",
-    "price": 29.99
-   },
-   {
-    "asin": "B08H3JPH74",
-    "rank": 5,
-    "title": "Maybelline Lash Sensational Sky High Mascara, Volumizing, Blackest Black | Lengthening, Defining, Curling, Multiplying, Build",
-    "price": 10.82
+    "price": 29.89
    },
    {
     "asin": "B07PBXXNCY",
-    "rank": 6,
+    "rank": 5,
     "title": "Clean Skin Club Clean Towels XL®, 100% USDA Biobased Face Towel, Disposable Face Towelette, Eczema Association Accepted, Make",
     "price": 17.95
+   },
+   {
+    "asin": "B08H3JPH74",
+    "rank": 6,
+    "title": "Maybelline Lash Sensational Sky High Mascara, Volumizing, Blackest Black | Lengthening, Defining, Curling, Multiplying, Build",
+    "price": 10.82
    },
    {
     "asin": "B09541P9WH",
@@ -712,19 +712,19 @@
     "asin": "B09542G9ZN",
     "rank": 9,
     "title": "Amazon Essentials 100% Cotton Rounds, 100 Count (Previously Amazon Basics)",
-    "price": 2.96
-   },
-   {
-    "asin": "B00U2VQZDS",
-    "rank": 10,
-    "title": "Neutrogena Makeup Remover Wipes, 2 Pack of 25 Ct | Daily Ultra-Soft Face Cleansing Towelettes, Gently Remove Oil & Waterproof",
-    "price": 9.97
+    "price": 3.23
    },
    {
     "asin": "B0GD6R7CFJ",
-    "rank": 11,
+    "rank": 10,
     "title": "BIODANCE Hydrogel Eye Patches for Under Eye, Collagen Peptide (60 Count) | Under Eye Patches for Wrinkles, Smile Line Patches",
     "price": 23.0
+   },
+   {
+    "asin": "B00U2VQZDS",
+    "rank": 11,
+    "title": "Neutrogena Makeup Remover Wipes, 2 Pack of 25 Ct | Daily Ultra-Soft Face Cleansing Towelettes, Gently Remove Oil & Waterproof",
+    "price": 9.97
    },
    {
     "asin": "B01N9SPQHQ",
@@ -736,7 +736,7 @@
     "asin": "B00NU9MJYS",
     "rank": 13,
     "title": "MRS. MEYER'S CLEAN DAY Liquid Hand Soap, Lemon Verbena, 12.5 fl oz, 3 Pack | Moisturizing Liquid Hand Soap, Softens and Clean",
-    "price": 15.87
+    "price": 15.27
    },
    {
     "asin": "B00F1U0YB4",
@@ -757,28 +757,28 @@
     "price": 13.5
    },
    {
-    "asin": "B0DGTMR754",
+    "asin": "B081KL2QYJ",
     "rank": 17,
+    "title": "PanOxyl Acne Foaming Wash, 10% Benzoyl Peroxide, For Face & Body, 5.5 oz | Maximum Strength, Antibacterial Daily Cleanser, Tr",
+    "price": 9.89
+   },
+   {
+    "asin": "B0DGTMR754",
+    "rank": 18,
     "title": "medicube Jelly Gel Mask with Salmon DNA PDRN Pink Collagen, Plump & Hydrate | Overnight Face Mask for Glass Glow Skin - Hydra",
     "price": 19.0
    },
    {
     "asin": "B0DPHQRLJC",
-    "rank": 18,
+    "rank": 19,
     "title": "eos Cashmere Body Wash- Vanilla Cashmere, Creamy Gel with Shea Butter, 16 fl oz",
     "price": 9.98
    },
    {
     "asin": "B07GB3NVN1",
-    "rank": 19,
+    "rank": 20,
     "title": "Native Aluminum-Free Deodorant for Women & Men, Coconut & Vanilla, 2.65oz | Contains Naturally Derived Ingredients | 100-Hour",
     "price": 13.97
-   },
-   {
-    "asin": "B081KL2QYJ",
-    "rank": 20,
-    "title": "PanOxyl Acne Foaming Wash, 10% Benzoyl Peroxide, For Face & Body, 5.5 oz | Maximum Strength, Antibacterial Daily Cleanser, Tr",
-    "price": 9.89
    },
    {
     "asin": "B0DG1DQ2S7",
@@ -829,19 +829,19 @@
     "price": 23.95
    },
    {
-    "asin": "B0CMYR1CNK",
+    "asin": "B07RL88DD2",
     "rank": 29,
-    "title": "e.l.f. Cream Glide Lip Liner, Highly-Pigmented Pencil For Shaping & Sculpting Lips, Semi-Matte Finish, Vegan & Cruelty-Free",
-    "price": 2.0
+    "title": "CeraVe Hydrating Cleanser with Hyaluronic Acid, Gentle Face Cleanser,19oz | Daily Face Wash & Makeup Remover with Glycerin, S",
+    "price": 16.97
    },
    {
-    "asin": "B0FKGJYFC8",
+    "asin": "B0054LHI5A",
     "rank": 30,
-    "title": "Dr.Althea 345 Relief Cream, 1.69 Fl Oz (Ver.2 - Pack of 1) | Instant Hydration, Blemish & Post-Acne Vegan Face Moisturizer fo",
-    "price": 27.0
+    "title": "Burt's Bees 100% Natural Moisturizing Lip Balm (Original Beeswax) | Moisturizing Lip Balm with Peppermint Oil, Tint-Free, Mat",
+    "price": 9.99
    }
   ],
-  "prev_at": "2026-12-31 13:35 UTC",
+  "prev_at": "2027-01-01 14:02 UTC",
   "prev": {
    "B09V7Z4TJG": 1,
    "B08KT2Z93D": 2,
@@ -852,27 +852,27 @@
    "B09541P9WH": 7,
    "B0B2RM68G2": 8,
    "B09542G9ZN": 9,
-   "B0GD6R7CFJ": 10,
-   "B00U2VQZDS": 11,
+   "B00U2VQZDS": 10,
+   "B0GD6R7CFJ": 11,
    "B01N9SPQHQ": 12,
    "B00NU9MJYS": 13,
    "B00F1U0YB4": 14,
    "B00AINMFAC": 15,
-   "B0DGTMR754": 16,
-   "B071914GGL": 17,
+   "B071914GGL": 16,
+   "B0DGTMR754": 17,
    "B0DPHQRLJC": 18,
    "B07GB3NVN1": 19,
    "B081KL2QYJ": 20,
    "B0DG1DQ2S7": 21,
-   "B08BW46XXK": 22,
-   "B0GHMZXX8Y": 23,
+   "B0GHMZXX8Y": 22,
+   "B08BW46XXK": 23,
    "B00T0C9XRK": 24,
    "B0014CZ16Q": 25,
-   "B0DYTQ5GYQ": 26,
-   "B00TTD9BRC": 27,
-   "B0FKGJYFC8": 28,
-   "B014E2D6BY": 29,
-   "B0054LHI5A": 30
+   "B00TTD9BRC": 26,
+   "B0DYTQ5GYQ": 27,
+   "B014E2D6BY": 28,
+   "B0CMYR1CNK": 29,
+   "B0FKGJYFC8": 30
   }
  },
  "automotive": {

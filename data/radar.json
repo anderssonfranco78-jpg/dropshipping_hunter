@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-02 06:34:06 UTC",
+ "updated_at": "2027-01-02 12:44:02 UTC",
  "ideas": {
   "cat-water-fountain": {
    "youtube": {
@@ -2020,56 +2020,56 @@
   "milk-frother": {
    "youtube": {
     "keyword": "electric milk frother",
-    "shorts_found": 34,
-    "median_views_top10": 1366313,
-    "max_views": 7198916,
-    "over_100k": 11,
-    "over_1m": 7,
-    "recent_90d": 19,
-    "recent_over_10k": 2,
-    "likes_per_100_views": 2.05,
+    "shorts_found": 35,
+    "median_views_top10": 1327789,
+    "max_views": 7199072,
+    "over_100k": 9,
+    "over_1m": 6,
+    "recent_90d": 23,
+    "recent_over_10k": 3,
+    "likes_per_100_views": 2.21,
     "top": [
      {
       "title": "Best Useful Home Product - Milk Frother !! ✨✨#viral #gadgets  #telugu  #india  #shorts #instacuppa",
-      "views": 7198916,
+      "views": 7199072,
       "url": "https://www.youtube.com/shorts/iUm2Ms9woD0",
-      "age_days": 1057,
-      "likes": 187024
+      "age_days": 1058,
+      "likes": 187023
      },
      {
       "title": "Philips LatteGo 5400 - Latte Macchiatto Short",
-      "views": 1640455,
+      "views": 1646835,
       "url": "https://www.youtube.com/shorts/DhUTHKn4Tas",
-      "age_days": 1277,
-      "likes": 12780
+      "age_days": 1278,
+      "likes": 12804
      },
      {
       "title": "How to Use a Milk Frother Correctly ☕✨ #ashortaday",
-      "views": 1565020,
+      "views": 1565351,
       "url": "https://www.youtube.com/shorts/9JuDQLjwP1c",
-      "age_days": 172,
-      "likes": 40050
-     },
-     {
-      "title": "Best useful Coffee Frother 😍 #kitchen #viral #coffee #reelitfeelit #best #explorepage #trending",
-      "views": 1523367,
-      "url": "https://www.youtube.com/shorts/ez3FEbglgVY",
-      "age_days": 191,
-      "likes": 12659
+      "age_days": 174,
+      "likes": 40051
      },
      {
       "title": "$10 vs $38 Frother",
-      "views": 1367898,
+      "views": 1374577,
       "url": "https://www.youtube.com/shorts/BcIK82_nfkg",
-      "age_days": 132,
-      "likes": 71758
+      "age_days": 133,
+      "likes": 71870
+     },
+     {
+      "title": "Make your coffee cream or cold milk foam using a handheld milk frother",
+      "views": 1369487,
+      "url": "https://www.youtube.com/shorts/c2k2k92cjHg",
+      "age_days": 897,
+      "likes": 9534
      }
     ],
     "status": "LIVE",
     "via": "pagina+api",
     "comparable": true,
-    "_measured_ts": 1798757668.2524934,
-    "_measured_at": "2026-12-31 22:54 UTC"
+    "_measured_ts": 1798893825.6630485,
+    "_measured_at": "2027-01-02 12:43 UTC"
    },
    "youtube_status": "LIVE",
    "trends_status": "LIVE",
@@ -2077,53 +2077,53 @@
     "score": 83,
     "video_score": 100,
     "trend_score": 100,
-    "buy_score": 90,
+    "buy_score": 89,
     "crowding": "alta",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 1.4M vistas (el mayor, 7.2M)",
-     "Competencia alta: 7 Shorts pasan el millón de vistas",
-     "Últimos 90 días: 19 Shorts nuevos, 2 ya pasan las 10K vistas",
-     "Google (EE. UU.): sube +64% en las últimas 4 semanas vs las 12 anteriores",
-     "Amazon (EE. UU.): los 10 que más venden suman al menos 96K compras al mes · precio típico $37.98 · medido el 2026-12-27 21:38 UTC"
+     "Shorts: los 10 más vistos tienen una mediana de 1.3M vistas (el mayor, 7.2M)",
+     "Competencia alta: 6 Shorts pasan el millón de vistas",
+     "Últimos 90 días: 23 Shorts nuevos, 3 ya pasan las 10K vistas",
+     "Google (EE. UU.): sube +67% en las últimas 4 semanas vs las 12 anteriores",
+     "Amazon (EE. UU.): los 10 que más venden suman al menos 93K compras al mes · precio típico $37.48"
     ]
    },
-   "measured_at": "2026-12-31 22:54:31 UTC",
+   "measured_at": "2027-01-02 12:43:53 UTC",
    "trends": {
-    "momentum_pct": 63.8,
+    "momentum_pct": 67.1,
     "low_volume": false,
-    "peak_ratio": 0.53,
-    "mean_recent": 53.2
+    "peak_ratio": 0.6,
+    "mean_recent": 59.8
    },
    "trends_series": [
-    34,
-    30,
+    37,
+    33,
+    28,
+    26,
+    27,
     25,
-    23,
-    24,
-    23,
-    26,
-    24,
-    26,
-    27,
-    28,
-    23,
     29,
-    28,
-    30,
-    30,
-    28,
     27,
     29,
-    36,
-    46,
-    56,
-    55,
-    47,
-    52,
-    59
+    30,
+    31,
+    25,
+    31,
+    31,
+    34,
+    32,
+    30,
+    31,
+    32,
+    40,
+    49,
+    63,
+    61,
+    51,
+    60,
+    67
    ],
-   "trends_at": "2026-12-30 03:52 UTC",
+   "trends_at": "2027-01-02 12:43:47 UTC",
    "rising": [
     {
      "query": "rechargeable milk frother",
@@ -2131,18 +2131,18 @@
     },
     {
      "query": "zulay kitchen milk frother",
-     "growth": "+170%"
+     "growth": "+180%"
+    },
+    {
+     "query": "stainless steel milk frother",
+     "growth": "+150%"
     },
     {
      "query": "electric milk frother",
      "growth": "+150%"
     },
     {
-     "query": "stainless steel milk frother",
-     "growth": "+140%"
-    },
-    {
-     "query": "handheld milk frother",
+     "query": "milk frother handheld",
      "growth": "+110%"
     },
     {
@@ -2150,17 +2150,17 @@
      "growth": "+100%"
     }
    ],
-   "rising_at": "2026-12-30 03:52:42 UTC",
-   "youtube_at": "2026-12-31 22:54 UTC",
+   "rising_at": "2027-01-02 12:43:49 UTC",
+   "youtube_at": "2027-01-02 12:43 UTC",
    "demand": {
     "amazon": {
      "keyword": "electric milk frother",
      "listings": 48,
-     "matched": 28,
+     "matched": 32,
      "low_sample": false,
-     "units_month_top10": 96000,
-     "sellers_1k": 17,
-     "median_price": 37.98,
+     "units_month_top10": 93000,
+     "sellers_1k": 19,
+     "median_price": 37.48,
      "top": [
       {
        "asin": "B0F1WB2PVS",
@@ -2173,21 +2173,20 @@
        "asin": "B0DPG6SNV1",
        "title": "CIRCLE JOY Rechargeable Milk Frother Handheld, Dual Coil Whisk Head Electric Coffee Frother, Portable Hand Frother Wand Drink Mixer for Matc",
        "units": 20000,
-       "price": 8.99,
+       "price": 7.64,
        "url": "https://www.amazon.com/dp/B0DPG6SNV1"
       },
       {
-       "asin": "B0GTYWMWXH",
-       "title": "CIRCLE JOY Rechargeable Milk Frother Handheld with Stand, Dual Spring Whisk Head Electric Coffee Frother Foam Maker, Portable Drink Mixer fo",
-       "units": 20000,
-       "price": 9.99,
-       "url": "https://www.amazon.com/dp/B0GTYWMWXH"
+       "asin": "B0GTYM97MB",
+       "title": "CIRCLE JOY Rechargeable Milk Frother Handheld with Stand, Dual Spring Whisk Electric Foam Maker, Detachable Hand Frother Wand Drink Mixer fo",
+       "units": 10000,
+       "price": 8.99,
+       "url": "https://www.amazon.com/dp/B0GTYM97MB"
       }
      ],
      "status": "LIVE",
-     "_measured_ts": 1798407530.7866154,
-     "_measured_at": "2026-12-27 21:38 UTC",
-     "_cached": true
+     "_measured_ts": 1798893832.4828398,
+     "_measured_at": "2027-01-02 12:43 UTC"
     },
     "shopping": {
      "keyword": "electric milk frother",
@@ -2203,8 +2202,8 @@
       "electric milk frother 5-in-1 milk steamer"
      ],
      "status": "LIVE",
-     "_measured_ts": 1798757671.6790478,
-     "_measured_at": "2026-12-31 22:54 UTC"
+     "_measured_ts": 1798893833.0121748,
+     "_measured_at": "2027-01-02 12:43 UTC"
     }
    }
   },
@@ -2212,55 +2211,55 @@
    "youtube": {
     "keyword": "red light therapy wand",
     "shorts_found": 31,
-    "median_views_top10": 40062,
-    "max_views": 643621,
-    "over_100k": 3,
-    "over_1m": 0,
+    "median_views_top10": 40672,
+    "max_views": 2395677,
+    "over_100k": 4,
+    "over_1m": 1,
     "recent_90d": 9,
     "recent_over_10k": 0,
-    "likes_per_100_views": 1.2,
+    "likes_per_100_views": 1.81,
     "top": [
      {
+      "title": "How to use Red Light Therapy Mask for dark spots #skincare",
+      "views": 2395677,
+      "url": "https://www.youtube.com/shorts/YgmuhhUdubM",
+      "age_days": 305,
+      "likes": 50630
+     },
+     {
       "title": "The Science Behind Red Light Therapy: How It Improves Skin and Boosts Cell Function",
-      "views": 643621,
+      "views": 645414,
       "url": "https://www.youtube.com/shorts/7kwDxs-dYJs",
-      "age_days": 881,
-      "likes": 7689
+      "age_days": 883,
+      "likes": 7698
      },
      {
       "title": "Red Light Therapy At-Home #shorts",
-      "views": 206098,
+      "views": 206141,
       "url": "https://www.youtube.com/shorts/z_H2t6cJBLk",
-      "age_days": 1296,
+      "age_days": 1297,
       "likes": 2504
      },
      {
       "title": "This FDA Approved Red Light Therapy Changed My LIFE!",
-      "views": 155927,
+      "views": 156614,
       "url": "https://www.youtube.com/shorts/R5POhcY24AQ",
-      "age_days": 631,
-      "likes": 1754
-     },
-     {
-      "title": "Better than retinol? Solawave test & review 2 week results",
-      "views": 82538,
-      "url": "https://www.youtube.com/shorts/kRtbiDYc0-M",
-      "age_days": 1608,
-      "likes": 1070
+      "age_days": 632,
+      "likes": 1757
      },
      {
       "title": "Red Therapy Mask Buying Guide (from a Derm) #redlight #redlighttherapybenefits #derm #guide #ledmask",
-      "views": 48263,
+      "views": 49214,
       "url": "https://www.youtube.com/shorts/wVooaimdrJk",
-      "age_days": 593,
-      "likes": 884
+      "age_days": 594,
+      "likes": 903
      }
     ],
     "status": "LIVE",
     "via": "pagina+api",
     "comparable": true,
-    "_measured_ts": 1798757674.8751037,
-    "_measured_at": "2026-12-31 22:54 UTC"
+    "_measured_ts": 1798893837.1116211,
+    "_measured_at": "2027-01-02 12:43 UTC"
    },
    "youtube_status": "LIVE",
    "trends_status": "LIVE",
@@ -2268,53 +2267,53 @@
     "score": 78,
     "video_score": 70,
     "trend_score": 100,
-    "buy_score": 60,
+    "buy_score": 62,
     "crowding": "baja",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 40K vistas (el mayor, 644K)",
+     "Shorts: los 10 más vistos tienen una mediana de 41K vistas (el mayor, 2.4M)",
      "Competencia baja: casi nadie pasa el millón de vistas todavía",
      "Últimos 90 días: 9 Shorts nuevos, 0 ya pasan las 10K vistas",
-     "Google (EE. UU.): sube +60% en las últimas 4 semanas vs las 12 anteriores",
-     "Amazon (EE. UU.): los 10 que más venden suman al menos 6K compras al mes · precio típico $99.99 · medido el 2026-12-27 21:38 UTC"
+     "Google (EE. UU.): sube +62% en las últimas 4 semanas vs las 12 anteriores",
+     "Amazon (EE. UU.): los 10 que más venden suman al menos 8K compras al mes · precio típico $94.99"
     ]
    },
-   "measured_at": "2026-12-31 22:54:35 UTC",
+   "measured_at": "2027-01-02 12:44:02 UTC",
    "trends": {
-    "momentum_pct": 59.7,
+    "momentum_pct": 61.7,
     "low_volume": false,
     "peak_ratio": 0.66,
     "mean_recent": 65.8
    },
    "trends_series": [
     52,
-    49,
+    47,
+    41,
     42,
-    46,
-    39,
     38,
-    38,
-    36,
-    35,
     37,
-    34,
+    37,
     32,
+    35,
+    35,
+    36,
+    32,
+    34,
+    34,
+    39,
     37,
     35,
-    40,
-    34,
-    35,
-    34,
-    40,
-    49,
-    53,
+    33,
+    38,
+    47,
+    52,
     71,
-    65,
-    60,
-    62,
-    76
+    66,
+    58,
+    64,
+    75
    ],
-   "trends_at": "2026-12-30 03:52 UTC",
+   "trends_at": "2027-01-02 12:43:58 UTC",
    "rising": [
     {
      "query": "megelin red light therapy",
@@ -2342,43 +2341,42 @@
     }
    ],
    "rising_at": "2026-12-30 03:52:52 UTC",
-   "youtube_at": "2026-12-31 22:54 UTC",
+   "youtube_at": "2027-01-02 12:43 UTC",
    "demand": {
     "amazon": {
      "keyword": "red light therapy wand",
      "listings": 48,
      "matched": 18,
      "low_sample": false,
-     "units_month_top10": 6250,
-     "sellers_1k": 2,
-     "median_price": 99.99,
+     "units_month_top10": 7500,
+     "sellers_1k": 3,
+     "median_price": 94.99,
      "top": [
       {
-       "asin": "B0BZ1488WR",
-       "title": "Solawave 4-in-1 Red Light Therapy Wand for Face & Neck (Rose Gold)",
-       "units": 2000,
-       "price": 149.88,
-       "url": "https://www.amazon.com/dp/B0BZ1488WR"
+       "asin": "B0CR3PBQ25",
+       "title": "Solawave 4-in-1 Red Light Therapy Wand for Face & Neck (Rose Gold) | FDA-Cleared for Face Wrinkles. Red Light, Galvanic Current, Warmth & Ma",
+       "units": 3000,
+       "price": 139.0,
+       "url": "https://www.amazon.com/dp/B0CR3PBQ25"
       },
       {
        "asin": "B09SDLW73K",
-       "title": "Cold Sore Red Light Therapy Wand with Blue and Infrared Wavelengths | 5 Effective LEDs, High Irradiance Light Therapy Device for Mouth, Lips",
+       "title": "Lifepro Lumicure Red Light Therapy Torch - Red Light Therapy Wand Handheld",
        "units": 1000,
        "price": 99.99,
        "url": "https://www.amazon.com/dp/B09SDLW73K"
       },
       {
-       "asin": "B0D22Y4MWH",
-       "title": "4-in-1 Light-Therapy-Wand,Red Light Therapy for Face and Neck - Microcurrent Facial Device for Anti-Aging - Face & Eye Massager Skincare (2 ",
-       "units": 800,
-       "price": 24.99,
-       "url": "https://www.amazon.com/dp/B0D22Y4MWH"
+       "asin": "B0BZ1488WR",
+       "title": "Solawave 4-in-1 Red Light Therapy Wand for Face & Neck (Rose Gold)",
+       "units": 1000,
+       "price": 149.88,
+       "url": "https://www.amazon.com/dp/B0BZ1488WR"
       }
      ],
      "status": "LIVE",
-     "_measured_ts": 1798407537.2164965,
-     "_measured_at": "2026-12-27 21:38 UTC",
-     "_cached": true
+     "_measured_ts": 1798893841.7330332,
+     "_measured_at": "2027-01-02 12:44 UTC"
     },
     "shopping": {
      "keyword": "red light therapy wand",
@@ -2394,8 +2392,8 @@
       "red light therapy wands for face and neck"
      ],
      "status": "LIVE",
-     "_measured_ts": 1798757675.3991394,
-     "_measured_at": "2026-12-31 22:54 UTC"
+     "_measured_ts": 1798893842.2627804,
+     "_measured_at": "2027-01-02 12:44 UTC"
     }
    }
   },
@@ -4254,75 +4252,75 @@
   "magnetic-power-bank": {
    "youtube": {
     "keyword": "magnetic power bank",
-    "shorts_found": 32,
-    "median_views_top10": 150855,
-    "max_views": 746744,
-    "over_100k": 6,
-    "over_1m": 0,
-    "recent_90d": 14,
-    "recent_over_10k": 0,
-    "likes_per_100_views": 0.83,
+    "shorts_found": 38,
+    "median_views_top10": 1550328,
+    "max_views": 3520800,
+    "over_100k": 17,
+    "over_1m": 6,
+    "recent_90d": 16,
+    "recent_over_10k": 5,
+    "likes_per_100_views": 1.59,
     "top": [
      {
-      "title": "This magnetic power bank changed how I charge forever#magneticpowerbank #magsafecharger #wireless",
-      "views": 746744,
-      "url": "https://www.youtube.com/shorts/18OYm7Qf2Js",
-      "age_days": 429,
-      "likes": 3433
+      "title": "Cheapest Magsafe PowerBank 🧲 Ambrane Wireless Battery Pack #apple #magsafe #powerbank #ambrane",
+      "views": 3520800,
+      "url": "https://www.youtube.com/shorts/6Lp4Qqe4sEY",
+      "age_days": 1476,
+      "likes": 29274
      },
      {
-      "title": "The slimmest MagSafe power bank of 2025 🔋 #LISEN",
-      "views": 276304,
-      "url": "https://www.youtube.com/shorts/kDCHxxJhV9E",
-      "age_days": 570,
-      "likes": 999
+      "title": "BEST POWERBANK For Apple Eco-system #shorts",
+      "views": 2559846,
+      "url": "https://www.youtube.com/shorts/b5nogLMrhc0",
+      "age_days": 355,
+      "likes": 72900
      },
      {
-      "title": "Ultra-thin wireless magnetic Power Bank Unboxing! #shorts",
-      "views": 186277,
-      "url": "https://www.youtube.com/shorts/y_1XoEK_XKQ",
-      "age_days": 1578,
-      "likes": 5140
+      "title": "Charging a Phone Case Sounds Insane 😅#phonecase #powerbank #wirelesscharging #phonehacks",
+      "views": 2232840,
+      "url": "https://www.youtube.com/shorts/7eyStRkOxAk",
+      "age_days": 66,
+      "likes": 29386
      },
      {
-      "title": "The Best All-in-One Charger? Xiaomi 33W Magnetic Power Bank 10000mAh #xiaomi #shorts  #powerbank",
-      "views": 181156,
-      "url": "https://www.youtube.com/shorts/s4UKPCiEutw",
-      "age_days": 506,
-      "likes": 750
+      "title": "MKBHD Reviews Anker Power Bank!  #magsafecharger #portablebattery #unboxing",
+      "views": 1971590,
+      "url": "https://www.youtube.com/shorts/5KVFZg_943w",
+      "age_days": 1047,
+      "likes": 21254
      },
      {
-      "title": "MagSafe Battery Bank! Anker 622 #shorts #tech #iphone #cooltech",
-      "views": 167695,
-      "url": "https://www.youtube.com/shorts/dUgzpv81-kQ",
-      "age_days": 1174,
-      "likes": 2263
+      "title": "The World’s Fastest and Coolest Wireless Power Bank?? ANKER Maggo 2 Pro #Anker #ad #wirelesscharger",
+      "views": 1655005,
+      "url": "https://www.youtube.com/shorts/zkara1jdi4Q",
+      "age_days": 29,
+      "likes": 57895
      }
     ],
     "status": "LIVE",
     "via": "pagina+api",
     "comparable": true,
-    "_measured_ts": 1798724097.897126,
-    "_measured_at": "2026-12-31 13:34 UTC"
+    "_measured_ts": 1798893801.7706573,
+    "_measured_at": "2027-01-02 12:43 UTC"
    },
    "youtube_status": "LIVE",
    "trends_status": "LIVE",
    "market": {
-    "score": 85,
-    "video_score": 84,
+    "score": 78,
+    "video_score": 100,
     "trend_score": 85,
     "buy_score": 88,
-    "crowding": "baja",
+    "crowding": "alta",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 151K vistas (el mayor, 747K)",
-     "Competencia baja: casi nadie pasa el millón de vistas todavía",
-     "Últimos 90 días: 14 Shorts nuevos, 0 ya pasan las 10K vistas",
+     "Shorts: los 10 más vistos tienen una mediana de 1.6M vistas (el mayor, 3.5M)",
+     "Competencia alta: 6 Shorts pasan el millón de vistas",
+     "Últimos 90 días: 16 Shorts nuevos, 5 ya pasan las 10K vistas",
      "Google (EE. UU.): sube +12% en las últimas 4 semanas vs las 12 anteriores",
-     "Amazon (EE. UU.): los 10 que más venden suman al menos 82K compras al mes · precio típico $35.99"
+     "Amazon (EE. UU.): los 10 que más venden suman al menos 84K compras al mes · precio típico $39.99"
     ]
    },
-   "measured_at": "2026-12-31 13:35:06 UTC",
+   "measured_at": "2027-01-02 12:43:25 UTC",
    "trends": {
     "momentum_pct": 12.2,
     "low_volume": false,
@@ -4357,7 +4355,7 @@
     13,
     14
    ],
-   "trends_at": "2026-12-31 13:34:59 UTC",
+   "trends_at": "2026-12-31 13:34 UTC",
    "rising": [
     {
      "query": "xiaomi ultrathin magnetic power bank",
@@ -4385,16 +4383,16 @@
     }
    ],
    "rising_at": "2026-12-31 13:35:02 UTC",
-   "youtube_at": "2026-12-31 13:34 UTC",
+   "youtube_at": "2027-01-02 12:43 UTC",
    "demand": {
     "amazon": {
      "keyword": "magnetic power bank",
      "listings": 16,
-     "matched": 14,
+     "matched": 13,
      "low_sample": false,
-     "units_month_top10": 82000,
+     "units_month_top10": 84000,
      "sellers_1k": 13,
-     "median_price": 35.99,
+     "median_price": 39.99,
      "top": [
       {
        "asin": "B0HMKPPM6V",
@@ -4419,8 +4417,8 @@
       }
      ],
      "status": "LIVE",
-     "_measured_ts": 1798724105.583641,
-     "_measured_at": "2026-12-31 13:35 UTC"
+     "_measured_ts": 1798893804.4967935,
+     "_measured_at": "2027-01-02 12:43 UTC"
     },
     "shopping": {
      "keyword": "magnetic power bank",
@@ -4436,8 +4434,8 @@
       "magnetic power bank for samsung"
      ],
      "status": "LIVE",
-     "_measured_ts": 1798724106.112903,
-     "_measured_at": "2026-12-31 13:35 UTC"
+     "_measured_ts": 1798893805.1249514,
+     "_measured_at": "2027-01-02 12:43 UTC"
     }
    }
   },
@@ -4445,73 +4443,73 @@
    "youtube": {
     "keyword": "galaxy projector",
     "shorts_found": 33,
-    "median_views_top10": 106619,
-    "max_views": 12807624,
-    "over_100k": 5,
-    "over_1m": 2,
-    "recent_90d": 28,
+    "median_views_top10": 168451,
+    "max_views": 71166112,
+    "over_100k": 7,
+    "over_1m": 4,
+    "recent_90d": 27,
     "recent_over_10k": 4,
-    "likes_per_100_views": 1.19,
+    "likes_per_100_views": 1.22,
     "top": [
      {
+      "title": "If you're afraid of the dark, you need this🥹✨🌌 #starprojector #relaxing #galaxy #night #cozyroom",
+      "views": 71166112,
+      "url": "https://www.youtube.com/shorts/anuiTHUyNmw",
+      "age_days": 166,
+      "likes": 831784
+     },
+     {
       "title": "Every ADHD girl need this 🥹✨🌌 #starprojector #relaxing #galaxy #cozyroom #night",
-      "views": 12807624,
+      "views": 12808065,
       "url": "https://www.youtube.com/shorts/lviS-hwlQMc",
-      "age_days": 149,
-      "likes": 93890
+      "age_days": 150,
+      "likes": 93888
      },
      {
       "title": "Galaxy Projector 🌌✨",
-      "views": 10942666,
+      "views": 10973604,
       "url": "https://www.youtube.com/shorts/gYBHT0DxwFQ",
-      "age_days": 82,
-      "likes": 188471
+      "age_days": 83,
+      "likes": 188925
+     },
+     {
+      "title": "⭐ Product Link in Comments ⭐360 Galaxy Night Light Projector⁠ #gift #shorts #viral",
+      "views": 3382503,
+      "url": "https://www.youtube.com/shorts/H8vxFGcPVfI",
+      "age_days": 1432,
+      "likes": 88995
      },
      {
       "title": "Wait Until You See This? #projector #lamp #shorts #trending",
-      "views": 169173,
+      "views": 170067,
       "url": "https://www.youtube.com/shorts/9EfDnOYrvTI",
-      "age_days": 105
-     },
-     {
-      "title": "Galaxy Projector - My room is a vibe #shorts",
-      "views": 166836,
-      "url": "https://www.youtube.com/shorts/YtiLv617-Mc",
-      "age_days": 1505,
-      "likes": 3030
-     },
-     {
-      "title": "Starry Galaxy projector light🌈🏆 #shorts #starlight #ledlight #light #starprojector #amazon #sale",
-      "views": 159090,
-      "url": "https://www.youtube.com/shorts/cH4TwhdJcm4",
-      "age_days": 1322,
-      "likes": 1102
+      "age_days": 106
      }
     ],
     "status": "LIVE",
     "via": "pagina+api",
     "comparable": true,
-    "_measured_ts": 1798757657.3536224,
-    "_measured_at": "2026-12-31 22:54 UTC"
+    "_measured_ts": 1798893819.0536418,
+    "_measured_at": "2027-01-02 12:43 UTC"
    },
    "youtube_status": "LIVE",
    "trends_status": "LIVE",
    "market": {
-    "score": 84,
-    "video_score": 81,
+    "score": 76,
+    "video_score": 86,
     "trend_score": 100,
-    "buy_score": 92,
-    "crowding": "media",
+    "buy_score": 91,
+    "crowding": "alta",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 107K vistas (el mayor, 12.8M)",
-     "Competencia media: 2 Shorts pasan el millón de vistas",
-     "Últimos 90 días: 28 Shorts nuevos, 4 ya pasan las 10K vistas",
+     "Shorts: los 10 más vistos tienen una mediana de 168K vistas (el mayor, 71.2M)",
+     "Competencia alta: 4 Shorts pasan el millón de vistas",
+     "Últimos 90 días: 27 Shorts nuevos, 4 ya pasan las 10K vistas",
      "Google (EE. UU.): sube +40% en las últimas 4 semanas vs las 12 anteriores",
-     "Amazon (EE. UU.): los 10 que más venden suman al menos 118K compras al mes · precio típico $29.99 · medido el 2026-12-29 22:55 UTC"
+     "Amazon (EE. UU.): los 10 que más venden suman al menos 105K compras al mes · precio típico $34.99"
     ]
    },
-   "measured_at": "2026-12-31 22:54:24 UTC",
+   "measured_at": "2027-01-02 12:43:42 UTC",
    "trends": {
     "momentum_pct": 40.5,
     "low_volume": false,
@@ -4546,7 +4544,7 @@
     31,
     31
    ],
-   "trends_at": "2026-12-31 22:54:18 UTC",
+   "trends_at": "2026-12-31 22:54 UTC",
    "rising": [
     {
      "query": "galaxy s26 ultra",
@@ -4574,21 +4572,21 @@
     }
    ],
    "rising_at": "2026-12-31 22:54:21 UTC",
-   "youtube_at": "2026-12-31 22:54 UTC",
+   "youtube_at": "2027-01-02 12:43 UTC",
    "demand": {
     "amazon": {
      "keyword": "galaxy projector",
      "listings": 48,
      "matched": 43,
      "low_sample": false,
-     "units_month_top10": 118000,
-     "sellers_1k": 30,
-     "median_price": 29.99,
+     "units_month_top10": 105000,
+     "sellers_1k": 29,
+     "median_price": 34.99,
      "top": [
       {
        "asin": "B09FL6YR9L",
        "title": "Star Projector Galaxy Night Light - Astronaut Space Projector, Starry Nebula Ceiling LED Lamp with Timer and Remote, Kids Room Decor Aesthet",
-       "units": 30000,
+       "units": 20000,
        "price": 34.99,
        "url": "https://www.amazon.com/dp/B09FL6YR9L"
       },
@@ -4608,9 +4606,8 @@
       }
      ],
      "status": "LIVE",
-     "_measured_ts": 1798584937.0080724,
-     "_measured_at": "2026-12-29 22:55 UTC",
-     "_cached": true
+     "_measured_ts": 1798893821.7594368,
+     "_measured_at": "2027-01-02 12:43 UTC"
     },
     "shopping": {
      "keyword": "galaxy projector",
@@ -4626,8 +4623,8 @@
       "galaxy projector for bedroom"
      ],
      "status": "LIVE",
-     "_measured_ts": 1798757664.392615,
-     "_measured_at": "2026-12-31 22:54 UTC"
+     "_measured_ts": 1798893822.2899432,
+     "_measured_at": "2027-01-02 12:43 UTC"
     }
    }
   },
@@ -4817,56 +4814,51 @@
   "baby-nail-trimmer": {
    "youtube": {
     "keyword": "baby nail trimmer electric",
-    "shorts_found": 35,
-    "median_views_top10": 1747836,
-    "max_views": 10799114,
-    "over_100k": 16,
+    "shorts_found": 36,
+    "median_views_top10": 1700000,
+    "max_views": 10000000,
+    "over_100k": 17,
     "over_1m": 9,
-    "recent_90d": 12,
-    "recent_over_10k": 5,
-    "likes_per_100_views": 2.75,
+    "recent_90d": 14,
+    "recent_over_10k": 6,
+    "likes_per_100_views": null,
     "top": [
      {
       "title": "Rs.20 Vs Rs.2000 Electric Nail Cutter #shorts #gadgets",
-      "views": 10799114,
+      "views": 10000000,
       "url": "https://www.youtube.com/shorts/8cPe_psZRiw",
-      "age_days": 1121,
-      "likes": 538878
+      "age_days": 1095
      },
      {
       "title": "The best tool to trim baby's nails #shorts #baby",
-      "views": 7101325,
+      "views": 7100000,
       "url": "https://www.youtube.com/shorts/LYZp2gFloWw",
-      "age_days": 1836,
-      "likes": 223134
+      "age_days": 1825
+     },
+     {
+      "title": "Baby Nail Trimmer That Made Life Easier 👶✨",
+      "views": 3200000,
+      "url": "https://www.youtube.com/shorts/tMd94sgbRzU",
+      "age_days": 180
      },
      {
       "title": "How Can You Trim Your Baby's Nails Safely? Try Baby Nail Trimmer Electric!#Shorts",
-      "views": 2823612,
+      "views": 2800000,
       "url": "https://www.youtube.com/shorts/sKgphzfiJ00",
-      "age_days": 796,
-      "likes": 18388
-     },
-     {
-      "title": "Baby Nail Cutter | Best Product Baby | Baby stuff #shorts #viral",
-      "views": 2354879,
-      "url": "https://www.youtube.com/shorts/BSrKZKBtFWI",
-      "age_days": 1755,
-      "likes": 14195
+      "age_days": 730
      },
      {
       "title": "Baby Nail Trimmer Kit: Gentle Care Designed for Delicate Newborn Nails #Baby",
-      "views": 2016620,
+      "views": 2000000,
       "url": "https://www.youtube.com/shorts/ds9mrTv-JQk",
-      "age_days": 167,
-      "likes": 6095
+      "age_days": 150
      }
     ],
     "status": "LIVE",
-    "via": "pagina+api",
+    "via": "pagina",
     "comparable": true,
-    "_measured_ts": 1798757638.0193963,
-    "_measured_at": "2026-12-31 22:53 UTC",
+    "_measured_ts": 1798841354.5257843,
+    "_measured_at": "2027-01-01 22:09 UTC",
     "_cached": true
    },
    "youtube_status": "LIVE",
@@ -4875,53 +4867,53 @@
     "score": 81,
     "video_score": 100,
     "trend_score": null,
-    "buy_score": 79,
+    "buy_score": 80,
     "crowding": "alta",
     "partial": true,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 1.7M vistas (el mayor, 10.8M)",
+     "Shorts: los 10 más vistos tienen una mediana de 1.7M vistas (el mayor, 10M)",
      "Competencia alta: 9 Shorts pasan el millón de vistas",
-     "Últimos 90 días: 12 Shorts nuevos, 5 ya pasan las 10K vistas",
+     "Últimos 90 días: 14 Shorts nuevos, 6 ya pasan las 10K vistas",
      "Google: casi no se busca por nombre (normal en gadgets que se descubren en video)",
-     "Amazon (EE. UU.): los 10 que más venden suman al menos 36K compras al mes · precio típico $16.99 · medido el 2026-12-31 13:33 UTC"
+     "Amazon (EE. UU.): los 10 que más venden suman al menos 39K compras al mes · precio típico $16.99 · medido el 2027-01-02 12:42 UTC"
     ]
    },
-   "measured_at": "2026-12-31 22:54:24 UTC",
+   "measured_at": "2027-01-02 12:43:42 UTC",
    "trends": {
-    "momentum_pct": 13.4,
+    "momentum_pct": -18.5,
     "low_volume": true,
-    "peak_ratio": 0.08,
-    "mean_recent": 7.8
+    "peak_ratio": 0.06,
+    "mean_recent": 6.2
    },
    "trends_series": [
     15,
-    21,
-    19,
-    0,
-    21,
-    0,
-    21,
-    22,
-    13,
-    14,
-    0,
-    0,
-    0,
-    0,
-    0,
-    13,
-    0,
-    0,
-    16,
     18,
-    19,
-    16,
-    15,
     0,
-    5,
+    0,
+    24,
+    0,
+    16,
+    12,
+    12,
+    16,
+    16,
+    0,
+    0,
+    0,
+    0,
+    12,
+    0,
+    0,
+    13,
+    16,
+    16,
+    19,
+    13,
+    0,
+    1,
     11
    ],
-   "trends_at": "2026-12-31 13:33 UTC",
+   "trends_at": "2027-01-02 12:42 UTC",
    "rising": [
     {
      "query": "nail snail baby nail trimmer",
@@ -4933,30 +4925,30 @@
     }
    ],
    "rising_at": "2026-11-06 22:28:20 UTC",
-   "youtube_at": "2026-12-31 22:53 UTC",
+   "youtube_at": "2027-01-01 22:09 UTC",
    "demand": {
     "amazon": {
      "keyword": "baby nail trimmer electric",
      "listings": 48,
-     "matched": 38,
+     "matched": 37,
      "low_sample": false,
-     "units_month_top10": 36000,
+     "units_month_top10": 39000,
      "sellers_1k": 12,
      "median_price": 16.99,
      "top": [
       {
        "asin": "B0CL4G33BX",
        "title": "Momcozy Baby Nail File Electric, Gentle Night Light Baby Nail Trimmer",
-       "units": 8000,
+       "units": 9000,
        "price": 19.99,
        "url": "https://www.amazon.com/dp/B0CL4G33BX"
       },
       {
-       "asin": "B07FMQDB3M",
-       "title": "Baby Nail Trimmer Electric Nail File Baby Nail Clippers, 20 in 1 Safe Nail Filer Grinder Kit for Newborn Infant Toddler Kids or Adults Toes ",
-       "units": 8000,
-       "price": 9.99,
-       "url": "https://www.amazon.com/dp/B07FMQDB3M"
+       "asin": "B0HPFQ3QPS",
+       "title": "Momcozy Baby Nail File Electric, Gentle Night Light Baby Nail Trimmer | Lowest 3500RPM Safe Baby Nail File,7 Grinding Pads Replacement, Suit",
+       "units": 9000,
+       "price": 21.99,
+       "url": "https://www.amazon.com/dp/B0HPFQ3QPS"
       },
       {
        "asin": "B0BV4SXTFZ",
@@ -4967,8 +4959,8 @@
       }
      ],
      "status": "LIVE",
-     "_measured_ts": 1798724036.652077,
-     "_measured_at": "2026-12-31 13:33 UTC",
+     "_measured_ts": 1798893774.4428613,
+     "_measured_at": "2027-01-02 12:42 UTC",
      "_cached": true
     },
     "shopping": {
@@ -4981,8 +4973,8 @@
       "olababy rechargeable electric baby nail trimmer"
      ],
      "status": "LIVE",
-     "_measured_ts": 1798757638.551596,
-     "_measured_at": "2026-12-31 22:53 UTC",
+     "_measured_ts": 1798841355.11215,
+     "_measured_at": "2027-01-01 22:09 UTC",
      "_cached": true
     }
    }
@@ -5706,154 +5698,154 @@
   "sunset-lamp": {
    "youtube_status": "LIVE",
    "trends": {
-    "momentum_pct": 34.7,
+    "momentum_pct": 37.0,
     "low_volume": false,
-    "peak_ratio": 0.39,
-    "mean_recent": 38.5
+    "peak_ratio": 0.38,
+    "mean_recent": 38.2
    },
    "trends_series": [
     36,
     26,
-    27,
-    23,
-    26,
     28,
+    24,
+    27,
+    29,
     36,
-    41,
-    40,
-    30,
+    42,
     37,
+    31,
+    34,
     27,
     21,
-    19,
-    23,
+    20,
+    24,
+    24,
+    24,
     26,
-    27,
-    25,
-    30,
-    34,
-    36,
-    38,
-    42,
+    29,
+    35,
+    32,
+    39,
     39,
     38,
+    41,
     35
    ],
    "trends_status": "LIVE",
-   "trends_at": "2026-12-29 22:55 UTC",
+   "trends_at": "2027-01-02 12:43:30 UTC",
    "rising": [
+    {
+     "query": "what time is sunset in la",
+     "growth": "Breakout"
+    },
+    {
+     "query": "best places to watch sunset",
+     "growth": "Breakout"
+    },
     {
      "query": "bauhaus sunset pendant lamp",
      "growth": "Breakout"
     },
     {
      "query": "urban shop sunset lamp",
-     "growth": "+450%"
+     "growth": "+500%"
     },
     {
      "query": "led sunset lamp",
      "growth": "+200%"
     },
     {
-     "query": "room 2 room sunset lamp",
-     "growth": "+200%"
-    },
-    {
      "query": "sunset wall lamp",
      "growth": "+150%"
-    },
-    {
-     "query": "sunset projector lamp",
-     "growth": "+130%"
     }
    ],
-   "rising_at": "2026-12-22 22:34:36 UTC",
+   "rising_at": "2027-01-02 12:43:32 UTC",
    "market": {
-    "score": 87,
-    "video_score": 93,
+    "score": 89,
+    "video_score": 96,
     "trend_score": 100,
-    "buy_score": 77,
+    "buy_score": 78,
     "crowding": "media",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 320K vistas (el mayor, 1.1M)",
+     "Shorts: los 10 más vistos tienen una mediana de 428K vistas (el mayor, 2.2M)",
      "Competencia media: 2 Shorts pasan el millón de vistas",
-     "Últimos 90 días: 12 Shorts nuevos, 0 ya pasan las 10K vistas",
-     "Google (EE. UU.): sube +35% en las últimas 4 semanas vs las 12 anteriores",
-     "Amazon (EE. UU.): los 10 que más venden suman al menos 31K compras al mes · precio típico $16.98"
+     "Últimos 90 días: 29 Shorts nuevos, 0 ya pasan las 10K vistas",
+     "Google (EE. UU.): sube +37% en las últimas 4 semanas vs las 12 anteriores",
+     "Amazon (EE. UU.): los 10 que más venden suman al menos 34K compras al mes · precio típico $16.48"
     ]
    },
-   "measured_at": "2026-12-31 13:35:13 UTC",
+   "measured_at": "2027-01-02 12:43:35 UTC",
    "youtube": {
     "keyword": "sunset lamp",
-    "shorts_found": 31,
-    "median_views_top10": 319637,
-    "max_views": 1080475,
-    "over_100k": 12,
+    "shorts_found": 38,
+    "median_views_top10": 427969,
+    "max_views": 2215400,
+    "over_100k": 7,
     "over_1m": 2,
-    "recent_90d": 12,
+    "recent_90d": 29,
     "recent_over_10k": 0,
-    "likes_per_100_views": 2.55,
+    "likes_per_100_views": 2.14,
     "top": [
      {
-      "title": "Amazon finds - sunset lamp",
-      "views": 1080475,
-      "url": "https://www.youtube.com/shorts/0tOLg5smoZ8",
-      "age_days": 1364,
-      "likes": 39694
+      "title": "Finally bought the viral sunset lamp🥹❤️#millionviews #sunset #trending #pov",
+      "views": 2215400,
+      "url": "https://www.youtube.com/shorts/AhKU8LYRljU",
+      "age_days": 615,
+      "likes": 52700
      },
      {
       "title": "Viral Sunset Lamp ✨ #viral #sunsetlamp #meesho #ashortaday #sgorts",
-      "views": 1009971,
+      "views": 1010807,
       "url": "https://www.youtube.com/shorts/hkXUawTNjTo",
-      "age_days": 530,
-      "likes": 18302
+      "age_days": 532,
+      "likes": 18305
+     },
+     {
+      "title": "aesthetic 😭🤌🏻 #shorts #sunsetlamp",
+      "views": 823975,
+      "url": "https://www.youtube.com/shorts/gtmhtOjbFBg",
+      "age_days": 339,
+      "likes": 22809
      },
      {
       "title": "Viral Sunset Lamp | Amazon Finds | Unboxing #amazon #amazonfinds #sunsetlamp #shorts",
-      "views": 562349,
+      "views": 563530,
       "url": "https://www.youtube.com/shorts/2UeqENAoNQw",
-      "age_days": 1406,
-      "likes": 11346
+      "age_days": 1408,
+      "likes": 11357
      },
      {
       "title": "Sunset Lamp!☀️ | Meesho Finds | #sunsetlamp #meesho #aesthetic #sunset #viralvideo #shorts #foryou",
-      "views": 509357,
+      "views": 510282,
       "url": "https://www.youtube.com/shorts/KrKBaNSRGEU",
-      "age_days": 822,
-      "likes": 8874
-     },
-     {
-      "title": "✨ Sunset Lamp ✨Golden hour. Anywhere, anytime.",
-      "views": 393704,
-      "url": "https://www.youtube.com/shorts/zXWI3We2Y54",
-      "age_days": 1953,
-      "likes": 11437
+      "age_days": 824,
+      "likes": 8882
      }
     ],
     "status": "LIVE",
     "via": "pagina+api",
     "comparable": true,
-    "_measured_ts": 1798724109.6254084,
-    "_measured_at": "2026-12-31 13:35 UTC"
+    "_measured_ts": 1798893808.3784337,
+    "_measured_at": "2027-01-02 12:43 UTC"
    },
-   "youtube_at": "2026-12-31 13:35 UTC",
+   "youtube_at": "2027-01-02 12:43 UTC",
    "demand": {
     "amazon": {
      "keyword": "sunset lamp",
      "listings": 48,
-     "matched": 35,
+     "matched": 34,
      "low_sample": false,
-     "units_month_top10": 31000,
-     "sellers_1k": 16,
-     "median_price": 16.98,
+     "units_month_top10": 34000,
+     "sellers_1k": 17,
+     "median_price": 16.48,
      "top": [
       {
-       "asin": "B0BRN3SF9V",
-       "title": "Sunset Lamp Projector Multicolor Changing LED Projection Lamps",
-       "units": 6000,
-       "price": 16.99,
-       "url": "https://www.amazon.com/dp/B0BRN3SF9V"
+       "asin": "B0D2K99LL6",
+       "title": "Sunset Lamp Projection, Sunset Night Light Rainbow Projector 180° 16 Color Changing 4 Modes, Vlog, Photography, Decorative, Party Decor, Gif",
+       "units": 8000,
+       "price": 14.99,
+       "url": "https://www.amazon.com/dp/B0D2K99LL6"
       },
       {
        "asin": "B0FNWFRQMQ",
@@ -5871,8 +5863,8 @@
       }
      ],
      "status": "LIVE",
-     "_measured_ts": 1798724113.3567626,
-     "_measured_at": "2026-12-31 13:35 UTC"
+     "_measured_ts": 1798893815.1887548,
+     "_measured_at": "2027-01-02 12:43 UTC"
     },
     "shopping": {
      "keyword": "sunset lamp",
@@ -5888,8 +5880,8 @@
       "sunset lamp five below"
      ],
      "status": "LIVE",
-     "_measured_ts": 1798724113.8851311,
-     "_measured_at": "2026-12-31 13:35 UTC"
+     "_measured_ts": 1798893815.7586076,
+     "_measured_at": "2027-01-02 12:43 UTC"
     }
    }
   }
