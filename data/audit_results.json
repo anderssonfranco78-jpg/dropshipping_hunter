@@ -3,13 +3,13 @@
     "stressed": {
       "srp": 32.99,
       "landed_cost": 5.41,
-      "gateway_fee": 1.15,
+      "gateway_fee": 0.99,
       "breakage_buffer": 0.81,
       "chargeback_reserve": 0.33,
       "gross_profit": 27.58,
       "gross_margin_pct": 83.6,
-      "stressed_profit": 25.29,
-      "stressed_margin_pct": 76.66,
+      "stressed_profit": 25.45,
+      "stressed_margin_pct": 77.14,
       "below_floor": false
     },
     "tier_reasons": [],
@@ -47,7 +47,7 @@
         "trends": "CACHED",
         "youtube": "CACHED",
         "amazon": "CACHED",
-        "shopping": "LIVE",
+        "shopping": "CACHED",
         "reddit": "UNAVAILABLE",
         "meta": "UNAVAILABLE",
         "tiktok": "UNAVAILABLE",
@@ -280,7 +280,8 @@
         ],
         "status": "LIVE",
         "_measured_ts": 1798841337.7442718,
-        "_measured_at": "2027-01-01 22:08 UTC"
+        "_measured_at": "2027-01-01 22:08 UTC",
+        "_cached": true
       },
       "reddit": null,
       "meta_ads": null
@@ -289,10 +290,10 @@
       "landed_cost": 5.41,
       "srp": 32.99,
       "markup_multiplier": 6.1,
-      "processor_fee": 1.15,
+      "processor_fee": 0.99,
       "reserve_buffer": 0.33,
-      "net_profit": 26.1,
-      "net_margin_pct": 79.11
+      "net_profit": 26.26,
+      "net_margin_pct": 79.6
     },
     "rule_scores": {
       "1": {
@@ -361,13 +362,13 @@
     "stressed": {
       "srp": 44.99,
       "landed_cost": 16.84,
-      "gateway_fee": 1.57,
+      "gateway_fee": 1.35,
       "breakage_buffer": 2.53,
       "chargeback_reserve": 0.45,
       "gross_profit": 28.15,
       "gross_margin_pct": 62.57,
-      "stressed_profit": 23.6,
-      "stressed_margin_pct": 52.46,
+      "stressed_profit": 23.82,
+      "stressed_margin_pct": 52.95,
       "below_floor": false
     },
     "tier_reasons": [],
@@ -403,9 +404,9 @@
       },
       "data_status": {
         "trends": "CACHED",
-        "youtube": "LIVE",
+        "youtube": "CACHED",
         "amazon": "CACHED",
-        "shopping": "LIVE",
+        "shopping": "CACHED",
         "reddit": "UNAVAILABLE",
         "meta": "UNAVAILABLE",
         "tiktok": "UNAVAILABLE",
@@ -586,7 +587,8 @@
         "via": "pagina",
         "comparable": true,
         "_measured_ts": 1798841342.0760546,
-        "_measured_at": "2027-01-01 22:09 UTC"
+        "_measured_at": "2027-01-01 22:09 UTC",
+        "_cached": true
       },
       "amazon": {
         "keyword": "ultrasonic tooth cleaner",
@@ -639,7 +641,8 @@
         ],
         "status": "LIVE",
         "_measured_ts": 1798841342.692914,
-        "_measured_at": "2027-01-01 22:09 UTC"
+        "_measured_at": "2027-01-01 22:09 UTC",
+        "_cached": true
       },
       "reddit": null,
       "meta_ads": null
@@ -648,10 +651,10 @@
       "landed_cost": 16.84,
       "srp": 44.99,
       "markup_multiplier": 2.67,
-      "processor_fee": 1.57,
+      "processor_fee": 1.35,
       "reserve_buffer": 0.45,
-      "net_profit": 26.13,
-      "net_margin_pct": 58.08
+      "net_profit": 26.35,
+      "net_margin_pct": 58.57
     },
     "rule_scores": {
       "1": {
@@ -720,13 +723,13 @@
     "stressed": {
       "srp": 39.99,
       "landed_cost": 12.47,
-      "gateway_fee": 1.4,
+      "gateway_fee": 1.2,
       "breakage_buffer": 1.87,
       "chargeback_reserve": 0.4,
       "gross_profit": 27.52,
       "gross_margin_pct": 68.82,
-      "stressed_profit": 23.85,
-      "stressed_margin_pct": 59.64,
+      "stressed_profit": 24.05,
+      "stressed_margin_pct": 60.14,
       "below_floor": false
     },
     "tier_reasons": [],
@@ -762,9 +765,9 @@
       },
       "data_status": {
         "trends": "CACHED",
-        "youtube": "LIVE",
+        "youtube": "CACHED",
         "amazon": "CACHED",
-        "shopping": "LIVE",
+        "shopping": "CACHED",
         "reddit": "UNAVAILABLE",
         "meta": "UNAVAILABLE",
         "tiktok": "UNAVAILABLE",
@@ -945,7 +948,8 @@
         "via": "pagina",
         "comparable": true,
         "_measured_ts": 1798841363.2408996,
-        "_measured_at": "2027-01-01 22:09 UTC"
+        "_measured_at": "2027-01-01 22:09 UTC",
+        "_cached": true
       },
       "amazon": {
         "keyword": "solar garden lights",
@@ -998,7 +1002,8 @@
         ],
         "status": "LIVE",
         "_measured_ts": 1798841363.8212652,
-        "_measured_at": "2027-01-01 22:09 UTC"
+        "_measured_at": "2027-01-01 22:09 UTC",
+        "_cached": true
       },
       "reddit": null,
       "meta_ads": null
@@ -1007,10 +1012,10 @@
       "landed_cost": 12.47,
       "srp": 39.99,
       "markup_multiplier": 3.21,
-      "processor_fee": 1.4,
+      "processor_fee": 1.2,
       "reserve_buffer": 0.4,
-      "net_profit": 25.72,
-      "net_margin_pct": 64.32
+      "net_profit": 25.92,
+      "net_margin_pct": 64.82
     },
     "rule_scores": {
       "1": {
@@ -1079,13 +1084,13 @@
     "stressed": {
       "srp": 59.99,
       "landed_cost": 14.68,
-      "gateway_fee": 2.1,
+      "gateway_fee": 1.8,
       "breakage_buffer": 2.2,
       "chargeback_reserve": 0.6,
       "gross_profit": 45.31,
       "gross_margin_pct": 75.53,
-      "stressed_profit": 40.41,
-      "stressed_margin_pct": 67.36,
+      "stressed_profit": 40.71,
+      "stressed_margin_pct": 67.86,
       "below_floor": false
     },
     "tier_reasons": [
@@ -1123,9 +1128,9 @@
       },
       "data_status": {
         "trends": "CACHED",
-        "youtube": "LIVE",
+        "youtube": "CACHED",
         "amazon": "CACHED",
-        "shopping": "LIVE",
+        "shopping": "CACHED",
         "reddit": "UNAVAILABLE",
         "meta": "UNAVAILABLE",
         "tiktok": "UNAVAILABLE",
@@ -1306,7 +1311,8 @@
         "via": "pagina",
         "comparable": true,
         "_measured_ts": 1798841350.6948624,
-        "_measured_at": "2027-01-01 22:09 UTC"
+        "_measured_at": "2027-01-01 22:09 UTC",
+        "_cached": true
       },
       "amazon": {
         "keyword": "turbo jet fan",
@@ -1352,7 +1358,8 @@
         ],
         "status": "LIVE",
         "_measured_ts": 1798841351.2863803,
-        "_measured_at": "2027-01-01 22:09 UTC"
+        "_measured_at": "2027-01-01 22:09 UTC",
+        "_cached": true
       },
       "reddit": null,
       "meta_ads": null
@@ -1361,10 +1368,10 @@
       "landed_cost": 14.68,
       "srp": 59.99,
       "markup_multiplier": 4.09,
-      "processor_fee": 2.1,
+      "processor_fee": 1.8,
       "reserve_buffer": 0.6,
-      "net_profit": 42.61,
-      "net_margin_pct": 71.03
+      "net_profit": 42.91,
+      "net_margin_pct": 71.53
     },
     "rule_scores": {
       "1": {
@@ -1435,13 +1442,13 @@
     "stressed": {
       "srp": 39.99,
       "landed_cost": 7.38,
-      "gateway_fee": 1.4,
+      "gateway_fee": 1.2,
       "breakage_buffer": 1.11,
       "chargeback_reserve": 0.4,
       "gross_profit": 32.61,
       "gross_margin_pct": 81.55,
-      "stressed_profit": 29.7,
-      "stressed_margin_pct": 74.27,
+      "stressed_profit": 29.9,
+      "stressed_margin_pct": 74.77,
       "below_floor": false
     },
     "tier_reasons": [
@@ -1479,9 +1486,9 @@
       },
       "data_status": {
         "trends": "CACHED",
-        "youtube": "LIVE",
+        "youtube": "CACHED",
         "amazon": "CACHED",
-        "shopping": "LIVE",
+        "shopping": "CACHED",
         "reddit": "UNAVAILABLE",
         "meta": "UNAVAILABLE",
         "tiktok": "UNAVAILABLE",
@@ -1662,7 +1669,8 @@
         "via": "pagina",
         "comparable": true,
         "_measured_ts": 1798841358.9949117,
-        "_measured_at": "2027-01-01 22:09 UTC"
+        "_measured_at": "2027-01-01 22:09 UTC",
+        "_cached": true
       },
       "amazon": {
         "keyword": "fabric shaver lint remover",
@@ -1714,7 +1722,8 @@
         ],
         "status": "LIVE",
         "_measured_ts": 1798841359.5813386,
-        "_measured_at": "2027-01-01 22:09 UTC"
+        "_measured_at": "2027-01-01 22:09 UTC",
+        "_cached": true
       },
       "reddit": null,
       "meta_ads": null
@@ -1723,10 +1732,10 @@
       "landed_cost": 7.38,
       "srp": 39.99,
       "markup_multiplier": 5.42,
-      "processor_fee": 1.4,
+      "processor_fee": 1.2,
       "reserve_buffer": 0.4,
-      "net_profit": 30.81,
-      "net_margin_pct": 77.04
+      "net_profit": 31.01,
+      "net_margin_pct": 77.54
     },
     "rule_scores": {
       "1": {
@@ -1797,13 +1806,13 @@
     "stressed": {
       "srp": 39.99,
       "landed_cost": 8.14,
-      "gateway_fee": 1.4,
+      "gateway_fee": 1.2,
       "breakage_buffer": 1.22,
       "chargeback_reserve": 0.4,
       "gross_profit": 31.85,
       "gross_margin_pct": 79.64,
-      "stressed_profit": 28.83,
-      "stressed_margin_pct": 72.09,
+      "stressed_profit": 29.03,
+      "stressed_margin_pct": 72.59,
       "below_floor": false
     },
     "tier_reasons": [
@@ -1841,9 +1850,9 @@
       },
       "data_status": {
         "trends": "CACHED",
-        "youtube": "LIVE",
+        "youtube": "CACHED",
         "amazon": "CACHED",
-        "shopping": "LIVE",
+        "shopping": "CACHED",
         "reddit": "UNAVAILABLE",
         "meta": "UNAVAILABLE",
         "tiktok": "UNAVAILABLE",
@@ -2024,7 +2033,8 @@
         "via": "pagina",
         "comparable": true,
         "_measured_ts": 1798841354.5257843,
-        "_measured_at": "2027-01-01 22:09 UTC"
+        "_measured_at": "2027-01-01 22:09 UTC",
+        "_cached": true
       },
       "amazon": {
         "keyword": "baby nail trimmer electric",
@@ -2073,7 +2083,8 @@
         ],
         "status": "LIVE",
         "_measured_ts": 1798841355.11215,
-        "_measured_at": "2027-01-01 22:09 UTC"
+        "_measured_at": "2027-01-01 22:09 UTC",
+        "_cached": true
       },
       "reddit": null,
       "meta_ads": null
@@ -2082,10 +2093,10 @@
       "landed_cost": 8.14,
       "srp": 39.99,
       "markup_multiplier": 4.91,
-      "processor_fee": 1.4,
+      "processor_fee": 1.2,
       "reserve_buffer": 0.4,
-      "net_profit": 30.05,
-      "net_margin_pct": 75.14
+      "net_profit": 30.25,
+      "net_margin_pct": 75.64
     },
     "rule_scores": {
       "1": {
@@ -2156,13 +2167,13 @@
     "stressed": {
       "srp": 69.99,
       "landed_cost": 33.29,
-      "gateway_fee": 2.45,
+      "gateway_fee": 2.1,
       "breakage_buffer": 4.99,
       "chargeback_reserve": 0.7,
       "gross_profit": 36.7,
       "gross_margin_pct": 52.44,
-      "stressed_profit": 28.56,
-      "stressed_margin_pct": 40.81,
+      "stressed_profit": 28.91,
+      "stressed_margin_pct": 41.31,
       "below_floor": true
     },
     "tier_reasons": [],
@@ -2202,9 +2213,9 @@
       },
       "data_status": {
         "trends": "CACHED",
-        "youtube": "LIVE",
+        "youtube": "CACHED",
         "amazon": "CACHED",
-        "shopping": "LIVE",
+        "shopping": "CACHED",
         "reddit": "UNAVAILABLE",
         "meta": "UNAVAILABLE",
         "tiktok": "UNAVAILABLE",
@@ -2385,7 +2396,8 @@
         "via": "pagina",
         "comparable": true,
         "_measured_ts": 1798841346.611846,
-        "_measured_at": "2027-01-01 22:09 UTC"
+        "_measured_at": "2027-01-01 22:09 UTC",
+        "_cached": true
       },
       "amazon": {
         "keyword": "lumbar traction belt",
@@ -2418,7 +2430,8 @@
         ],
         "status": "LIVE",
         "_measured_ts": 1798841347.195907,
-        "_measured_at": "2027-01-01 22:09 UTC"
+        "_measured_at": "2027-01-01 22:09 UTC",
+        "_cached": true
       },
       "reddit": null,
       "meta_ads": null
@@ -2427,10 +2440,10 @@
       "landed_cost": 33.29,
       "srp": 69.99,
       "markup_multiplier": 2.1,
-      "processor_fee": 2.45,
+      "processor_fee": 2.1,
       "reserve_buffer": 0.7,
-      "net_profit": 33.55,
-      "net_margin_pct": 47.94
+      "net_profit": 33.9,
+      "net_margin_pct": 48.44
     },
     "rule_scores": {
       "1": {
@@ -2501,13 +2514,13 @@
     "stressed": {
       "srp": 49.99,
       "landed_cost": 22.13,
-      "gateway_fee": 1.75,
+      "gateway_fee": 1.5,
       "breakage_buffer": 3.32,
       "chargeback_reserve": 0.5,
       "gross_profit": 27.86,
       "gross_margin_pct": 55.73,
-      "stressed_profit": 22.29,
-      "stressed_margin_pct": 44.59,
+      "stressed_profit": 22.54,
+      "stressed_margin_pct": 45.09,
       "below_floor": true
     },
     "tier_reasons": [],
@@ -2543,9 +2556,9 @@
       },
       "data_status": {
         "trends": "CACHED",
-        "youtube": "LIVE",
+        "youtube": "CACHED",
         "amazon": "CACHED",
-        "shopping": "LIVE",
+        "shopping": "CACHED",
         "reddit": "UNAVAILABLE",
         "meta": "UNAVAILABLE",
         "tiktok": "UNAVAILABLE",
@@ -2726,7 +2739,8 @@
         "via": "pagina",
         "comparable": true,
         "_measured_ts": 1798841367.0352063,
-        "_measured_at": "2027-01-01 22:09 UTC"
+        "_measured_at": "2027-01-01 22:09 UTC",
+        "_cached": true
       },
       "amazon": {
         "keyword": "magnetic window cleaner",
@@ -2779,7 +2793,8 @@
         ],
         "status": "LIVE",
         "_measured_ts": 1798841367.6127398,
-        "_measured_at": "2027-01-01 22:09 UTC"
+        "_measured_at": "2027-01-01 22:09 UTC",
+        "_cached": true
       },
       "reddit": null,
       "meta_ads": null
@@ -2788,10 +2803,10 @@
       "landed_cost": 22.13,
       "srp": 49.99,
       "markup_multiplier": 2.26,
-      "processor_fee": 1.75,
+      "processor_fee": 1.5,
       "reserve_buffer": 0.5,
-      "net_profit": 25.61,
-      "net_margin_pct": 51.23
+      "net_profit": 25.86,
+      "net_margin_pct": 51.73
     },
     "rule_scores": {
       "1": {
@@ -2862,13 +2877,13 @@
     "stressed": {
       "srp": 49.99,
       "landed_cost": 23.92,
-      "gateway_fee": 1.75,
+      "gateway_fee": 1.5,
       "breakage_buffer": 3.59,
       "chargeback_reserve": 0.5,
       "gross_profit": 26.07,
       "gross_margin_pct": 52.15,
-      "stressed_profit": 20.23,
-      "stressed_margin_pct": 40.47,
+      "stressed_profit": 20.48,
+      "stressed_margin_pct": 40.97,
       "below_floor": true
     },
     "tier_reasons": [],
@@ -2904,9 +2919,9 @@
       },
       "data_status": {
         "trends": "CACHED",
-        "youtube": "LIVE",
+        "youtube": "CACHED",
         "amazon": "CACHED",
-        "shopping": "LIVE",
+        "shopping": "CACHED",
         "reddit": "UNAVAILABLE",
         "meta": "UNAVAILABLE",
         "tiktok": "UNAVAILABLE",
@@ -3087,7 +3102,8 @@
         "via": "pagina",
         "comparable": true,
         "_measured_ts": 1798841371.0711088,
-        "_measured_at": "2027-01-01 22:09 UTC"
+        "_measured_at": "2027-01-01 22:09 UTC",
+        "_cached": true
       },
       "amazon": {
         "keyword": "vegetable chopper",
@@ -3140,7 +3156,8 @@
         ],
         "status": "LIVE",
         "_measured_ts": 1798841371.651127,
-        "_measured_at": "2027-01-01 22:09 UTC"
+        "_measured_at": "2027-01-01 22:09 UTC",
+        "_cached": true
       },
       "reddit": null,
       "meta_ads": null
@@ -3149,10 +3166,10 @@
       "landed_cost": 23.92,
       "srp": 49.99,
       "markup_multiplier": 2.09,
-      "processor_fee": 1.75,
+      "processor_fee": 1.5,
       "reserve_buffer": 0.5,
-      "net_profit": 23.82,
-      "net_margin_pct": 47.65
+      "net_profit": 24.07,
+      "net_margin_pct": 48.15
     },
     "rule_scores": {
       "1": {

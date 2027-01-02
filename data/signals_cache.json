@@ -4,9 +4,9 @@
   "listings": 48,
   "matched": 24,
   "low_sample": false,
-  "units_month_top10": 42500,
-  "sellers_1k": 5,
-  "median_price": 27.99,
+  "units_month_top10": 42600,
+  "sellers_1k": 6,
+  "median_price": 25.99,
   "top": [
    {
     "asin": "B0C7GMX4FT",
@@ -26,13 +26,13 @@
     "asin": "B0C7GKY7GN",
     "title": "YVE LIFE Interactive Cat Toys Laser for Indoor Cats,Automatic Kitten Toys",
     "units": 3000,
-    "price": 25.0,
+    "price": 22.99,
     "url": "https://www.amazon.com/dp/B0C7GKY7GN"
    }
   ],
   "status": "LIVE",
-  "_measured_ts": 1798724085.4981484,
-  "_measured_at": "2026-12-31 13:34 UTC"
+  "_measured_ts": 1798871637.882064,
+  "_measured_at": "2027-01-02 06:33 UTC"
  },
  "amazon|baby nail trimmer electric": {
   "keyword": "baby nail trimmer electric",
@@ -177,10 +177,10 @@
  "amazon|dog lick mat": {
   "keyword": "dog lick mat",
   "listings": 48,
-  "matched": 42,
+  "matched": 44,
   "low_sample": false,
   "units_month_top10": 26000,
-  "sellers_1k": 14,
+  "sellers_1k": 12,
   "median_price": 9.99,
   "top": [
    {
@@ -192,22 +192,22 @@
    },
    {
     "asin": "B0DK6VVQJ3",
-    "title": "2 Pack Lick Mat for Dogs, Cats & Puppies with Suction CupsLick Mat for Dogs",
-    "units": 6000,
+    "title": "Stainless Steel Lick Mat for Dogs & Cats - Dishwasher Safe, Suction Cups | Chew-Proof Metal Licking Pad & Slow Feeder for Peanut Butter, Wet",
+    "units": 5000,
     "price": 6.19,
     "url": "https://www.amazon.com/dp/B0DK6VVQJ3"
    },
    {
     "asin": "B0CD1XDR76",
     "title": "LUKITO 3PCS Lick Mat for Dogs and Cats, Licking Mat with Suction Cups for Anxiety Relief, Cat Peanut Butter Lick Pad for Boredom Reducer, Do",
-    "units": 2000,
+    "units": 3000,
     "price": 8.99,
     "url": "https://www.amazon.com/dp/B0CD1XDR76"
    }
   ],
   "status": "LIVE",
-  "_measured_ts": 1798689571.14271,
-  "_measured_at": "2026-12-31 03:59 UTC"
+  "_measured_ts": 1798871599.8925812,
+  "_measured_at": "2027-01-02 06:33 UTC"
  },
  "amazon|dog paw cleaner cup": {
   "keyword": "dog paw cleaner cup",
@@ -319,14 +319,14 @@
   "listings": 48,
   "matched": 45,
   "low_sample": false,
-  "units_month_top10": 58000,
-  "sellers_1k": 19,
+  "units_month_top10": 68000,
+  "sellers_1k": 16,
   "median_price": 35.99,
   "top": [
    {
     "asin": "B0C1NJDTTX",
     "title": "Electric Spin Scrubber, Cordless Cleaning Brush for Bathroom,Home",
-    "units": 20000,
+    "units": 30000,
     "price": 35.99,
     "url": "https://www.amazon.com/dp/B0C1NJDTTX"
    },
@@ -346,8 +346,8 @@
    }
   ],
   "status": "LIVE",
-  "_measured_ts": 1798724070.5522194,
-  "_measured_at": "2026-12-31 13:34 UTC"
+  "_measured_ts": 1798871621.2614012,
+  "_measured_at": "2027-01-02 06:33 UTC"
  },
  "amazon|fabric shaver lint remover": {
   "keyword": "fabric shaver lint remover",
@@ -758,12 +758,19 @@
  "amazon|oil sprayer for cooking": {
   "keyword": "oil sprayer for cooking",
   "listings": 48,
-  "matched": 44,
+  "matched": 42,
   "low_sample": false,
-  "units_month_top10": 102000,
-  "sellers_1k": 21,
-  "median_price": 13.93,
+  "units_month_top10": 115000,
+  "sellers_1k": 19,
+  "median_price": 13.68,
   "top": [
+   {
+    "asin": "B0CP4XY9QC",
+    "title": "YARRAMATE 16 oz 2-in-1 Glass Olive Oil Sprayer for Cooking, Black",
+    "units": 30000,
+    "price": 7.99,
+    "url": "https://www.amazon.com/dp/B0CP4XY9QC"
+   },
    {
     "asin": "B0CJF94M8J",
     "title": "TrendPlain 16oz Olive Oil Sprayer for Cooking, Silicone Pad, Black | Olive Oil Dispenser Bottle, Oil Dispenser For Kitchen Appliances, Home ",
@@ -772,23 +779,16 @@
     "url": "https://www.amazon.com/dp/B0CJF94M8J"
    },
    {
-    "asin": "B0CP4XY9QC",
-    "title": "YARRAMATE 16 oz 2-in-1 Glass Olive Oil Sprayer for Cooking, Black",
-    "units": 20000,
-    "price": 9.99,
-    "url": "https://www.amazon.com/dp/B0CP4XY9QC"
-   },
-   {
-    "asin": "B0BLHJSPHW",
-    "title": "FLAIROSOL OLIVIA. The Original Advanced Oil Sprayer for Cooking, Salads, BBQs and More, Continuous Spray with Portion Control, Trusted by Ch",
-    "units": 9000,
-    "price": 18.69,
-    "url": "https://www.amazon.com/dp/B0BLHJSPHW"
+    "asin": "B0FQL2ZFVF",
+    "title": "FineDine 16 oz Glass Olive Oil Sprayer for Cooking, Oil Dispenser, Black",
+    "units": 10000,
+    "price": 7.99,
+    "url": "https://www.amazon.com/dp/B0FQL2ZFVF"
    }
   ],
   "status": "LIVE",
-  "_measured_ts": 1798724093.5624316,
-  "_measured_at": "2026-12-31 13:34 UTC"
+  "_measured_ts": 1798871646.4509938,
+  "_measured_at": "2027-01-02 06:34 UTC"
  },
  "amazon|pet hair remover roller": {
   "keyword": "pet hair remover roller",
@@ -796,8 +796,8 @@
   "matched": 25,
   "low_sample": false,
   "units_month_top10": 119000,
-  "sellers_1k": 17,
-  "median_price": 16.99,
+  "sellers_1k": 16,
+  "median_price": 15.99,
   "top": [
    {
     "asin": "B07R5S96P2",
@@ -807,23 +807,23 @@
     "url": "https://www.amazon.com/dp/B07R5S96P2"
    },
    {
+    "asin": "B09YN468KG",
+    "title": "BLACK+DECKER Pet Hair Remover, Roller, Remove Dog Hair and Cat Hair Easily (HMSCT0001)",
+    "units": 10000,
+    "price": 15.88,
+    "url": "https://www.amazon.com/dp/B09YN468KG"
+   },
+   {
     "asin": "B00BAGTNAQ",
     "title": "ChomChom Roller Pet Hair Remover – Original Size Reusable Lint Roller for Cat & Dog Hair on Furniture, Couch, Carpet, Car, Rugs & Bedding – ",
     "units": 10000,
     "price": 24.99,
     "url": "https://www.amazon.com/dp/B00BAGTNAQ"
-   },
-   {
-    "asin": "B0C2FMZMHP",
-    "title": "ChomChom Roller Pet Hair Remover – Original Size Reusable Lint Roller for Cat & Dog Hair on Furniture, Couch, Carpet, Car, Rugs & Bedding – ",
-    "units": 10000,
-    "price": 24.99,
-    "url": "https://www.amazon.com/dp/B0C2FMZMHP"
    }
   ],
   "status": "LIVE",
-  "_measured_ts": 1798689579.3945732,
-  "_measured_at": "2026-12-31 03:59 UTC"
+  "_measured_ts": 1798871610.5041873,
+  "_measured_at": "2027-01-02 06:33 UTC"
  },
  "amazon|portable blender": {
   "keyword": "portable blender",
@@ -863,16 +863,16 @@
  "amazon|posture corrector": {
   "keyword": "posture corrector",
   "listings": 48,
-  "matched": 44,
+  "matched": 41,
   "low_sample": false,
-  "units_month_top10": 31000,
-  "sellers_1k": 10,
+  "units_month_top10": 39900,
+  "sellers_1k": 9,
   "median_price": 26.98,
   "top": [
    {
     "asin": "B07ZQPKTVV",
     "title": "ComfyBrace Posture Corrector for Men and Women, Back Brace Straightener",
-    "units": 10000,
+    "units": 20000,
     "price": 26.97,
     "url": "https://www.amazon.com/dp/B07ZQPKTVV"
    },
@@ -892,8 +892,8 @@
    }
   ],
   "status": "LIVE",
-  "_measured_ts": 1798724078.3196917,
-  "_measured_at": "2026-12-31 13:34 UTC"
+  "_measured_ts": 1798871629.3900578,
+  "_measured_at": "2027-01-02 06:33 UTC"
  },
  "amazon|rechargeable camping lantern": {
   "keyword": "rechargeable camping lantern",
@@ -1247,8 +1247,8 @@
    "auto laser cat toy"
   ],
   "status": "LIVE",
-  "_measured_ts": 1798724086.0341692,
-  "_measured_at": "2026-12-31 13:34 UTC"
+  "_measured_ts": 1798871638.412909,
+  "_measured_at": "2027-01-02 06:33 UTC"
  },
  "shopping|baby nail trimmer electric": {
   "keyword": "baby nail trimmer electric",
@@ -1328,8 +1328,8 @@
    "small dog lick mat"
   ],
   "status": "LIVE",
-  "_measured_ts": 1798689571.6809683,
-  "_measured_at": "2026-12-31 03:59 UTC"
+  "_measured_ts": 1798871600.4634688,
+  "_measured_at": "2027-01-02 06:33 UTC"
  },
  "shopping|dog paw cleaner cup": {
   "keyword": "dog paw cleaner cup",
@@ -1389,8 +1389,8 @@
    "electric spin scrubber brush"
   ],
   "status": "LIVE",
-  "_measured_ts": 1798724071.1637797,
-  "_measured_at": "2026-12-31 13:34 UTC"
+  "_measured_ts": 1798871621.785987,
+  "_measured_at": "2027-01-02 06:33 UTC"
  },
  "shopping|fabric shaver lint remover": {
   "keyword": "fabric shaver lint remover",
@@ -1586,8 +1586,8 @@
    "avocado oil spray for cooking"
   ],
   "status": "LIVE",
-  "_measured_ts": 1798724094.1021671,
-  "_measured_at": "2026-12-31 13:34 UTC"
+  "_measured_ts": 1798871646.9847827,
+  "_measured_at": "2027-01-02 06:34 UTC"
  },
  "shopping|pet hair remover roller": {
   "keyword": "pet hair remover roller",
@@ -1600,8 +1600,8 @@
    "lint roller pet hair remover"
   ],
   "status": "LIVE",
-  "_measured_ts": 1798689579.9322717,
-  "_measured_at": "2026-12-31 03:59 UTC"
+  "_measured_ts": 1798871611.0540302,
+  "_measured_at": "2027-01-02 06:33 UTC"
  },
  "shopping|portable blender": {
   "keyword": "portable blender",
@@ -1634,8 +1634,8 @@
    "posture corrector brace"
   ],
   "status": "LIVE",
-  "_measured_ts": 1798724078.8756406,
-  "_measured_at": "2026-12-31 13:34 UTC"
+  "_measured_ts": 1798871629.9158769,
+  "_measured_at": "2027-01-02 06:33 UTC"
  },
  "shopping|rechargeable camping lantern": {
   "keyword": "rechargeable camping lantern",
@@ -1793,56 +1793,56 @@
  },
  "youtube|automatic laser cat toy": {
   "keyword": "automatic laser cat toy",
-  "shorts_found": 30,
-  "median_views_top10": 48828,
-  "max_views": 30576822,
-  "over_100k": 4,
-  "over_1m": 1,
-  "recent_90d": 25,
-  "recent_over_10k": 7,
-  "likes_per_100_views": 0.37,
+  "shorts_found": 29,
+  "median_views_top10": 586544,
+  "max_views": 31292504,
+  "over_100k": 7,
+  "over_1m": 4,
+  "recent_90d": 28,
+  "recent_over_10k": 10,
+  "likes_per_100_views": 0.36,
   "top": [
    {
     "title": "The best cat toy | interactive cat laser toy 😹🐭",
-    "views": 30576822,
+    "views": 31292504,
     "url": "https://www.youtube.com/shorts/HDtMFiuLKmY",
-    "age_days": 37,
-    "likes": 109170
-   },
-   {
-    "title": "Comment \"ADD\" for the ultimate indoor cat laser toy! #Shorts #Cats #Pets #Gadgets",
-    "views": 914672,
-    "url": "https://www.youtube.com/shorts/j4p9Icsn18Y",
-    "age_days": 36,
-    "likes": 4404
+    "age_days": 38,
+    "likes": 110567
    },
    {
     "title": "The best cat toy | interactive cat laser toy 😹🐭",
-    "views": 255056,
-    "url": "https://www.youtube.com/shorts/JYYnj8VQJLQ",
+    "views": 11586240,
+    "url": "https://www.youtube.com/shorts/0_EF_HP5HTU",
     "age_days": 37,
-    "likes": 1206
+    "likes": 32722
    },
    {
-    "title": "Cat Laser Mouse Projector Toy 🐭🔴 Cats Go Crazy for This! #shorts",
-    "views": 100829,
-    "url": "https://www.youtube.com/shorts/dXi8Oi6uL-U",
-    "age_days": 33,
-    "likes": 837
+    "title": "Link in bio 😹🐭 interactive cat toy, cat projector, cat laser toy, indoor cat toys, toys for bor",
+    "views": 1323623,
+    "url": "https://www.youtube.com/shorts/1MWkdsCOq2U",
+    "age_days": 18,
+    "likes": 4961
    },
    {
-    "title": "YVE LIFE 4th Gen Motion Activated Laser Cat Toy, USB Rechargeable Christmas Gift",
-    "views": 69834,
-    "url": "https://www.youtube.com/shorts/gSBVWRxFpxk",
-    "age_days": 23,
-    "likes": 505
+    "title": "Comment \"CAT\" for more info 🐱👇#cattoy #catmom #indoorcat #catorange #usa",
+    "views": 1025765,
+    "url": "https://www.youtube.com/shorts/3daYakI01CI",
+    "age_days": 43,
+    "likes": 13386
+   },
+   {
+    "title": "Comment \"ADD\" for the ultimate indoor cat laser toy! #Shorts #Cats #Pets #Gadgets",
+    "views": 916178,
+    "url": "https://www.youtube.com/shorts/j4p9Icsn18Y",
+    "age_days": 38,
+    "likes": 4411
    }
   ],
   "status": "LIVE",
   "via": "pagina+api",
   "comparable": true,
-  "_measured_ts": 1798724082.9022408,
-  "_measured_at": "2026-12-31 13:34 UTC"
+  "_measured_ts": 1798871633.0525122,
+  "_measured_at": "2027-01-02 06:33 UTC"
  },
  "youtube|baby nail trimmer electric": {
   "keyword": "baby nail trimmer electric",
@@ -2052,56 +2052,56 @@
  },
  "youtube|dog lick mat": {
   "keyword": "dog lick mat",
-  "shorts_found": 33,
-  "median_views_top10": 27878,
-  "max_views": 1321812,
+  "shorts_found": 30,
+  "median_views_top10": 11112,
+  "max_views": 1322823,
   "over_100k": 2,
   "over_1m": 1,
   "recent_90d": 27,
   "recent_over_10k": 2,
-  "likes_per_100_views": 3.3,
+  "likes_per_100_views": 3.26,
   "top": [
    {
     "title": "Cat Lickmat Enrichment #catasmr #catenrichment",
-    "views": 1321812,
+    "views": 1322823,
     "url": "https://www.youtube.com/shorts/gjOMcoYGlkc",
-    "age_days": 700,
-    "likes": 48296
+    "age_days": 702,
+    "likes": 48310
    },
    {
     "title": "*ASMR* PUPPY LICK MAT! #asmr #restock #dog #petproducts #amazonstorefront",
-    "views": 448897,
+    "views": 449265,
     "url": "https://www.youtube.com/shorts/MYuszDwVx7A",
-    "age_days": 862,
-    "likes": 11353
-   },
-   {
-    "title": "Healthy lick mats for rescue dogs 🥛🥩🦮🥹 #shorts #dog",
-    "views": 72793,
-    "url": "https://www.youtube.com/shorts/0ObRdWf1Rzo",
-    "age_days": 154,
-    "likes": 3118
+    "age_days": 864,
+    "likes": 11356
    },
    {
     "title": "Dog Licking Mat keeps your dog calm and busy #Shorts",
-    "views": 37286,
+    "views": 37288,
     "url": "https://www.youtube.com/shorts/NYxIgP9dzV0",
-    "age_days": 22,
+    "age_days": 24,
     "likes": 127
    },
    {
-    "title": "Bath time, but he didn't even notice 😂 #frenchbulldog #shorts",
-    "views": 36167,
-    "url": "https://www.youtube.com/shorts/YKBjotX5Mvo",
+    "title": "Why Dogs Need Licking Mats? #shorts",
+    "views": 31660,
+    "url": "https://www.youtube.com/shorts/ZknbbtJD4aY",
     "age_days": 1,
-    "likes": 186
+    "likes": 247
+   },
+   {
+    "title": "Perfect lick mat for any dog! #shorts #dachshund #lickmat #enrichment #dogenrichment #dogs",
+    "views": 19591,
+    "url": "https://www.youtube.com/shorts/MBO-h6SpZtM",
+    "age_days": 1250,
+    "likes": 913
    }
   ],
   "status": "LIVE",
   "via": "pagina+api",
   "comparable": true,
-  "_measured_ts": 1798689563.1217432,
-  "_measured_at": "2026-12-31 03:59 UTC"
+  "_measured_ts": 1798871596.6564176,
+  "_measured_at": "2027-01-02 06:33 UTC"
  },
  "youtube|dog paw cleaner cup": {
   "keyword": "dog paw cleaner cup",
@@ -2264,56 +2264,56 @@
  },
  "youtube|electric spin scrubber": {
   "keyword": "electric spin scrubber",
-  "shorts_found": 33,
-  "median_views_top10": 16993,
-  "max_views": 2200564,
-  "over_100k": 3,
+  "shorts_found": 41,
+  "median_views_top10": 315834,
+  "max_views": 2201336,
+  "over_100k": 6,
   "over_1m": 2,
-  "recent_90d": 26,
-  "recent_over_10k": 0,
-  "likes_per_100_views": 0.57,
+  "recent_90d": 34,
+  "recent_over_10k": 4,
+  "likes_per_100_views": 0.62,
   "top": [
    {
     "title": "Multi-Functional 5-in-1 Electric Spin Scrubber | Magic Power Cleaning Tool for Home 🧼✨",
-    "views": 2200564,
+    "views": 2201336,
     "url": "https://www.youtube.com/shorts/1gudMQbGsv0",
-    "age_days": 522,
-    "likes": 7605
+    "age_days": 523,
+    "likes": 7608
    },
    {
     "title": "New RYOBI USB Power Scrubber 🫧",
-    "views": 2142355,
+    "views": 2143501,
     "url": "https://www.youtube.com/shorts/es5ssAzZbnY",
-    "age_days": 1286,
+    "age_days": 1288,
     "likes": 15848
    },
    {
+    "title": "Home Cleaning Hacks | Easy Home Cleaning Tools | Agaro Spin Scrubber 🥳 #homefinds #finds #flipkart",
+    "views": 960833,
+    "url": "https://www.youtube.com/shorts/_tBx4F-4DBg",
+    "age_days": 613,
+    "likes": 5961
+   },
+   {
     "title": "Electric Spin Scrubber AMAZON FINDS",
-    "views": 425824,
+    "views": 426736,
     "url": "https://www.youtube.com/shorts/1wNm9y-8-7A",
-    "age_days": 1450,
-    "likes": 3446
+    "age_days": 1452,
+    "likes": 3450
    },
    {
-    "title": "Introducing the Power Spin Scrubber #shorts #youtubeshorts",
-    "views": 21854,
-    "url": "https://www.youtube.com/shorts/qvs_leEF_dg",
-    "age_days": 944,
-    "likes": 110
-   },
-   {
-    "title": "Best Power Spin Brush! 🤩 #shorts",
-    "views": 18612,
-    "url": "https://www.youtube.com/shorts/JgLj2YoZO30",
-    "age_days": 838,
-    "likes": 438
+    "title": "Minivlog #620 | No matter how much I have, it's never enough 🫣 | #shorts #agaro #agarolifestyle #...",
+    "views": 417696,
+    "url": "https://www.youtube.com/shorts/XW4IbaCi6kg",
+    "age_days": 85,
+    "likes": 6539
    }
   ],
   "status": "LIVE",
   "via": "pagina+api",
   "comparable": true,
-  "_measured_ts": 1798724066.778136,
-  "_measured_at": "2026-12-31 13:34 UTC"
+  "_measured_ts": 1798871613.7766156,
+  "_measured_at": "2027-01-02 06:33 UTC"
  },
  "youtube|fabric shaver lint remover": {
   "keyword": "fabric shaver lint remover",
@@ -2931,109 +2931,109 @@
  },
  "youtube|oil sprayer for cooking": {
   "keyword": "oil sprayer for cooking",
-  "shorts_found": 33,
-  "median_views_top10": 407638,
-  "max_views": 13598484,
-  "over_100k": 12,
+  "shorts_found": 34,
+  "median_views_top10": 554706,
+  "max_views": 13600398,
+  "over_100k": 15,
   "over_1m": 4,
-  "recent_90d": 18,
-  "recent_over_10k": 7,
-  "likes_per_100_views": 1.08,
+  "recent_90d": 16,
+  "recent_over_10k": 12,
+  "likes_per_100_views": 1.23,
   "top": [
    {
     "title": "\"Say Goodbye to Messy Bottles, This Oil Dispensers That Streamline Your Cooking Process\"",
-    "views": 13598484,
+    "views": 13600398,
     "url": "https://www.youtube.com/shorts/6ZWK26oY0ho",
-    "age_days": 776,
-    "likes": 187198
+    "age_days": 778,
+    "likes": 187209
    },
    {
     "title": "2-in-1 Oil Sprayer….#kitchen #reelitfeelit #reelkrofeeelkro #reelkrofeel #explore #viral #home",
-    "views": 2079137,
+    "views": 2084836,
     "url": "https://www.youtube.com/shorts/3-uzfOhrffg",
-    "age_days": 26,
-    "likes": 11091
+    "age_days": 27,
+    "likes": 11126
    },
    {
     "title": "olive oil spray & dispenser online shopping finds 🛍️🛒 #oildispenser #oliveoil #utilityproducts",
-    "views": 1765562,
+    "views": 1765958,
     "url": "https://www.youtube.com/shorts/UgXlrSlRKNY",
-    "age_days": 560,
+    "age_days": 561,
     "likes": 7669
    },
    {
     "title": "2-in-1 Oil Sprayer से तेल डालना हुआ आसान | Kitchen Gadget",
-    "views": 1678172,
+    "views": 1693080,
     "url": "https://www.youtube.com/shorts/mszxstuCoAI",
-    "age_days": 90,
-    "likes": 8312
+    "age_days": 91,
+    "likes": 8364
    },
    {
-    "title": "Oil spray bottle for cooking review|Glass oil dispenser bottle",
-    "views": 419264,
-    "url": "https://www.youtube.com/shorts/XvX2uNsDo_E",
-    "age_days": 569,
-    "likes": 1666
+    "title": "Oil Spray for Cooking - WoW",
+    "views": 688261,
+    "url": "https://www.youtube.com/shorts/Cnna0NjGFmM",
+    "age_days": 1516,
+    "likes": 31707
    }
   ],
   "status": "LIVE",
   "via": "pagina+api",
   "comparable": true,
-  "_measured_ts": 1798724090.1975925,
-  "_measured_at": "2026-12-31 13:34 UTC"
+  "_measured_ts": 1798871642.1185138,
+  "_measured_at": "2027-01-02 06:34 UTC"
  },
  "youtube|pet hair remover roller": {
   "keyword": "pet hair remover roller",
-  "shorts_found": 31,
-  "median_views_top10": 229635,
-  "max_views": 389923203,
-  "over_100k": 7,
-  "over_1m": 1,
-  "recent_90d": 24,
-  "recent_over_10k": 1,
-  "likes_per_100_views": 1.17,
+  "shorts_found": 28,
+  "median_views_top10": 122652,
+  "max_views": 753413,
+  "over_100k": 5,
+  "over_1m": 0,
+  "recent_90d": 22,
+  "recent_over_10k": 0,
+  "likes_per_100_views": 1.4,
   "top": [
    {
-    "title": "This is the best and fastest way to remove pet hair! I use this everywhere #cleaning #petbrush #cat",
-    "views": 389923203,
-    "url": "https://www.youtube.com/shorts/sdNKcmKzcko",
-    "age_days": 540,
-    "likes": 4539990
-   },
-   {
     "title": "Pet Hair Remover for Clothes🐈shasha hair dress la iruntha ithulathan remove pannuven #cat #shorts",
-    "views": 753342,
+    "views": 753413,
     "url": "https://www.youtube.com/shorts/6Yvbksv0fa8",
-    "age_days": 444,
+    "age_days": 446,
     "likes": 9847
    },
    {
     "title": "ShaSha unnalathan itha vangiruken!Pet hair remover lint roller for clothes furniture sofa #shorts",
-    "views": 369122,
+    "views": 369315,
     "url": "https://www.youtube.com/shorts/fXNOkCJU4uI",
-    "age_days": 135,
-    "likes": 5193
+    "age_days": 137,
+    "likes": 5192
    },
    {
     "title": "IKEA Lint Roller #ikea #cleanreview",
-    "views": 348197,
+    "views": 350309,
     "url": "https://www.youtube.com/shorts/LvVW2dKQ1XQ",
-    "age_days": 876,
-    "likes": 2509
+    "age_days": 878,
+    "likes": 2516
    },
    {
     "title": "The holy grail laundry hack for removing pet hair from indigopetco #laundry #pethairremoval",
-    "views": 265999,
+    "views": 266663,
     "url": "https://www.youtube.com/shorts/51Clw6n2Cd0",
-    "age_days": 1337,
-    "likes": 2708
+    "age_days": 1339,
+    "likes": 2713
+   },
+   {
+    "title": "Testing the world’s most popular fur removing product! #bestpetsupplies #amazonfinds",
+    "views": 193728,
+    "url": "https://www.youtube.com/shorts/7nCh3gGMlcg",
+    "age_days": 1326,
+    "likes": 7389
    }
   ],
   "status": "LIVE",
   "via": "pagina+api",
   "comparable": true,
-  "_measured_ts": 1798689575.441959,
-  "_measured_at": "2026-12-31 03:59 UTC"
+  "_measured_ts": 1798871603.6648629,
+  "_measured_at": "2027-01-02 06:33 UTC"
  },
  "youtube|portable blender": {
   "keyword": "portable blender",
@@ -3085,56 +3085,56 @@
  },
  "youtube|posture corrector": {
   "keyword": "posture corrector",
-  "shorts_found": 41,
-  "median_views_top10": 5424028,
-  "max_views": 90069184,
-  "over_100k": 24,
-  "over_1m": 14,
-  "recent_90d": 13,
-  "recent_over_10k": 3,
-  "likes_per_100_views": 2.82,
+  "shorts_found": 30,
+  "median_views_top10": 1204882,
+  "max_views": 90071661,
+  "over_100k": 11,
+  "over_1m": 6,
+  "recent_90d": 17,
+  "recent_over_10k": 4,
+  "likes_per_100_views": 2.9,
   "top": [
    {
     "title": "Posture corrector",
-    "views": 90069184,
+    "views": 90071661,
     "url": "https://www.youtube.com/shorts/U4__0IRP31s",
-    "age_days": 1099,
-    "likes": 3733829
+    "age_days": 1101,
+    "likes": 3733805
    },
    {
     "title": "Cross Back Adjustable Supportive Bra Posture Corrector ( # 2565  ) 1️⃣",
-    "views": 74371118,
+    "views": 74375407,
     "url": "https://www.youtube.com/shorts/XLZooRAuxIQ",
-    "age_days": 489,
-    "likes": 299933
+    "age_days": 491,
+    "likes": 299942
    },
    {
     "title": "Posture Hack #shorts",
-    "views": 36230292,
+    "views": 36230690,
     "url": "https://www.youtube.com/shorts/1rVdbHYz3C0",
-    "age_days": 1527,
-    "likes": 2028129
-   },
-   {
-    "title": "Scoliosis Back Brace 💪🦴 #shorts",
-    "views": 7305802,
-    "url": "https://www.youtube.com/shorts/hsYOi_SZAWc",
-    "age_days": 429,
-    "likes": 98969
+    "age_days": 1529,
+    "likes": 2028091
    },
    {
     "title": "Posture correcting chair from Amazon | amazon finds | shorts #amazonfinds #shorts",
-    "views": 7074332,
+    "views": 7075613,
     "url": "https://www.youtube.com/shorts/DgkfwCUCyz0",
-    "age_days": 724,
-    "likes": 48391
+    "age_days": 726,
+    "likes": 48392
+   },
+   {
+    "title": "Get good Posture corrector belt at reasonable price🙌🏻 #posturebelt #posturecorrection",
+    "views": 1407009,
+    "url": "https://www.youtube.com/shorts/1NrYwKuvUZQ",
+    "age_days": 463,
+    "likes": 3769
    }
   ],
   "status": "LIVE",
   "via": "pagina+api",
   "comparable": true,
-  "_measured_ts": 1798724075.3572974,
-  "_measured_at": "2026-12-31 13:34 UTC"
+  "_measured_ts": 1798871624.79446,
+  "_measured_at": "2027-01-02 06:33 UTC"
  },
  "youtube|rechargeable camping lantern": {
   "keyword": "rechargeable camping lantern",

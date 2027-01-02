@@ -1,7 +1,7 @@
 {
  "pet-supplies": {
-  "ts": 1798776904.3648136,
-  "at": "2027-01-01 04:15 UTC",
+  "ts": 1798871646.9898965,
+  "at": "2027-01-02 06:34 UTC",
   "items": [
    {
     "asin": "B00MW8G62E",
@@ -58,28 +58,28 @@
     "price": 9.99
    },
    {
-    "asin": "B09BBL8T4Z",
-    "rank": 10,
-    "title": "Best Pet Supplies Interactive Squeaky Dog Toy - Crinkle Duck, Blue | Stuffing Free Body, Soft, Squeaks & Crinkles, No Mess, P",
-    "price": 5.99
-   },
-   {
     "asin": "B07C22NTL4",
-    "rank": 11,
+    "rank": 10,
     "title": "HoneyCare All-Absorb A26 Male Dog Wrap, 50 Count, Small",
     "price": 17.7
    },
    {
-    "asin": "B07S2TDDCK",
-    "rank": 12,
-    "title": "Greenies Pill Pockets Large Size Dog Treats, Peanut Butter, 15.8 oz | Vet-Recommended, Masks Pill Smell & Taste, moldable Tex",
-    "price": 19.96
+    "asin": "B09BBL8T4Z",
+    "rank": 11,
+    "title": "Best Pet Supplies Interactive Squeaky Dog Toy - Crinkle Duck, Blue | Stuffing Free Body, Soft, Squeaks & Crinkles, No Mess, P",
+    "price": 5.99
    },
    {
     "asin": "B09K8YYVWV",
-    "rank": 13,
+    "rank": 12,
     "title": "Blue Buffalo Life Protection Formula Chicken Adult Dry Dog Food, 5 lb | Real Chicken #1 Ingredient, Supports Immunity with An",
     "price": 14.97
+   },
+   {
+    "asin": "B07S2TDDCK",
+    "rank": 13,
+    "title": "Greenies Pill Pockets Large Size Dog Treats, Peanut Butter, 15.8 oz | Vet-Recommended, Masks Pill Smell & Taste, moldable Tex",
+    "price": 19.96
    },
    {
     "asin": "B00NABTC8M",
@@ -94,22 +94,22 @@
     "price": 48.98
    },
    {
-    "asin": "B001QCKS4O",
-    "rank": 16,
-    "title": "PRO PLAN Purina Complete Essentials Chicken & Rice Dry Dog Food, 35 lb Bag | Shredded Blend Crunchy Kibble with Tender Pieces",
-    "price": 74.48
-   },
-   {
     "asin": "B0018CLXTG",
-    "rank": 17,
+    "rank": 16,
     "title": "Milk-Bone Original Biscuits Large Dog Treats, 10 Lb.",
     "price": 14.98
    },
    {
     "asin": "B001650NNW",
-    "rank": 18,
+    "rank": 17,
     "title": "Purina Pro Plan Veterinary Supplements FortiFlora Dog Probiotic Supplement | FortiFlora Probiotic Supplement with strain of p",
     "price": 30.99
+   },
+   {
+    "asin": "B001QCKS4O",
+    "rank": 18,
+    "title": "PRO PLAN Purina Complete Essentials Chicken & Rice Dry Dog Food, 35 lb Bag | Shredded Blend Crunchy Kibble with Tender Pieces",
+    "price": 74.48
    },
    {
     "asin": "B003P9XG68",
@@ -118,34 +118,34 @@
     "price": 4.98
    },
    {
-    "asin": "B000R4H2MI",
-    "rank": 20,
-    "title": "Purina ONE Tender Selects Dry Cat Food, Salmon, 7 lb Bag | Real salmon is the #1 ingredient made with carrots, peas, vitamins",
-    "price": 17.46
-   },
-   {
     "asin": "B07NJLMDNQ",
-    "rank": 21,
+    "rank": 20,
     "title": "Pedigree Dentastix Large Breed Dental Dog Treats, Fresh, 36 Count | Triple Action Dental Care, Reduces Tartar buildup, Cleans",
     "price": 14.98
    },
    {
     "asin": "B006W6YHYQ",
-    "rank": 22,
+    "rank": 21,
     "title": "Greenies Teenie Original Natural Dental Dog Treats, Chicken, 130 Count | Veterinarian-Recommended, Supports Oral Health & fre",
     "price": 39.96
    },
    {
-    "asin": "B01EY9KQ2Y",
-    "rank": 23,
-    "title": "PRO PLAN Purina Sensitive Skin & Stomach Dry Dog Food, Salmon, 30 lb Bag | Real Salmon & Rice Formula, with prebiotic Fiber,",
-    "price": 77.48
+    "asin": "B000R4H2MI",
+    "rank": 22,
+    "title": "Purina ONE Tender Selects Dry Cat Food, Salmon, 7 lb Bag | Real salmon is the #1 ingredient made with carrots, peas, vitamins",
+    "price": 17.46
    },
    {
     "asin": "B072DTFZHL",
-    "rank": 24,
+    "rank": 23,
     "title": "Sheba Perfect Portions Cuts Wet Cat Food, Multipack, 2.6 oz, 24 ct | Chicken, Salmon & Turkey cuts in gravy, grain-free, prot",
     "price": 25.16
+   },
+   {
+    "asin": "B01EY9KQ2Y",
+    "rank": 24,
+    "title": "PRO PLAN Purina Sensitive Skin & Stomach Dry Dog Food, Salmon, 30 lb Bag | Real Salmon & Rice Formula, with prebiotic Fiber,",
+    "price": 77.48
    },
    {
     "asin": "B07CX9STN3",
@@ -154,37 +154,37 @@
     "price": 32.76
    },
    {
-    "asin": "B0C15N2QB5",
+    "asin": "B0DC91H3JK",
     "rank": 26,
+    "title": "Amazon Echo Show 11 (newest model), Vibrant Full-HD 11\" display with more viewing area and spatial audio, Designed for Alexa+",
+    "price": 249.99
+   },
+   {
+    "asin": "B0C15N2QB5",
+    "rank": 27,
     "title": "WOOF Pupsicle Peanut Butter & Beef Refill Pops Dog Treats, Large, 7 Count | For large Pupsicles, peanut butter & beef flavor,",
     "price": 14.99
    },
    {
     "asin": "B001STX13U",
-    "rank": 27,
+    "rank": 28,
     "title": "Purina Fancy Feast Grilled Seafood Wet Cat Food, 3 oz Cans, 24-Pack | Variety Pack, crafted with real seafood in savory gravy",
     "price": 22.86
    },
    {
     "asin": "B003ULL1NQ",
-    "rank": 28,
+    "rank": 29,
     "title": "Nutramax Cosequin Joint Supplement for Dogs, Chewable Tablets, 132ct | Glucosamine + Chondroitin for Dogs with MSM, Supports",
     "price": 34.91
    },
    {
     "asin": "B006HKA6II",
-    "rank": 29,
+    "rank": 30,
     "title": "Milk-Bone Soft & Chewy Dog Treats, 25 Oz. Canister | Made with real beef & filet mignon, tender dog treats, easy to chew, for",
     "price": 14.48
-   },
-   {
-    "asin": "B0DC91H3JK",
-    "rank": 30,
-    "title": "Amazon Echo Show 11 (newest model), Vibrant Full-HD 11\" display with more viewing area and spatial audio, Designed for Alexa+",
-    "price": 154.99
    }
   ],
-  "prev_at": "2026-12-31 03:59 UTC",
+  "prev_at": "2027-01-01 04:15 UTC",
   "prev": {
    "B00MW8G62E": 1,
    "B0009X29WK": 2,
@@ -195,32 +195,32 @@
    "B089LLHMQL": 7,
    "B00BSYR7K8": 8,
    "B07NHL31CC": 9,
-   "B07C22NTL4": 10,
-   "B09BBL8T4Z": 11,
-   "B09K8YYVWV": 12,
-   "B07S2TDDCK": 13,
+   "B09BBL8T4Z": 10,
+   "B07C22NTL4": 11,
+   "B07S2TDDCK": 12,
+   "B09K8YYVWV": 13,
    "B00NABTC8M": 14,
    "B009IOCCD2": 15,
    "B001QCKS4O": 16,
-   "B001650NNW": 17,
-   "B000R4H2MI": 18,
+   "B0018CLXTG": 17,
+   "B001650NNW": 18,
    "B003P9XG68": 19,
-   "B0018CLXTG": 20,
-   "B006W6YHYQ": 21,
-   "B072DTFZHL": 22,
-   "B07NJLMDNQ": 23,
-   "B01EY9KQ2Y": 24,
+   "B000R4H2MI": 20,
+   "B07NJLMDNQ": 21,
+   "B006W6YHYQ": 22,
+   "B01EY9KQ2Y": 23,
+   "B072DTFZHL": 24,
    "B07CX9STN3": 25,
    "B0C15N2QB5": 26,
    "B001STX13U": 27,
    "B003ULL1NQ": 28,
    "B006HKA6II": 29,
-   "B0114BNXQ6": 30
+   "B0DC91H3JK": 30
   }
  },
  "home-garden": {
-  "ts": 1798776904.3648136,
-  "at": "2027-01-01 04:15 UTC",
+  "ts": 1798871646.9898965,
+  "at": "2027-01-02 06:34 UTC",
   "items": [
    {
     "asin": "B0DKJKQFDB",
@@ -229,22 +229,22 @@
     "price": 9.99
    },
    {
-    "asin": "B00FXNABPI",
+    "asin": "B00FXNAAW2",
     "rank": 2,
-    "title": "Amazon Basics Slim Velvet Non-Slip Suit Clothes Hangers, 30-Pack | Space Saving, Closet Organization, Black/Silver",
-    "price": 14.23
-   },
-   {
-    "asin": "B0BQR2BQYZ",
-    "rank": 3,
-    "title": "upsimples 11x14 Picture Frame, Wall Decor Photo Frames, Black 1 Pack | 11 x 14 Frame, 8x10 Frame with Mat for Gallery Wall, F",
-    "price": 6.29
+    "title": "Amazon Basics Slim Velvet Non-Slip Space Saving Suit Clothes Hangers, Closet Organizer, Black, 50-Pack",
+    "price": 19.99
    },
    {
     "asin": "B0CP9Z56SW",
-    "rank": 4,
+    "rank": 3,
     "title": "STANLEY Quencher H2.0 Flow State Tumbler, 40 oz, Rose Quartz 2.0 | Handle and Straw | 3-Position Lid | Cup Holder Compatible",
-    "price": null
+    "price": 44.95
+   },
+   {
+    "asin": "B0BQR2BQYZ",
+    "rank": 4,
+    "title": "upsimples 11x14 Picture Frame, Wall Decor Photo Frames, Black 1 Pack | 11 x 14 Frame, 8x10 Frame with Mat for Gallery Wall, F",
+    "price": 6.29
    },
    {
     "asin": "B00Q7OAW1U",
@@ -259,40 +259,40 @@
     "price": 24.99
    },
    {
-    "asin": "B0C2C9NHZW",
-    "rank": 7,
-    "title": "Levoit Top Fill Humidifiers for Bedroom, 2.5L Tank for Large Room, 25dB | Easy to Fill & Clean, Quiet Cool Mist Air Humidifie",
-    "price": 29.76
-   },
-   {
     "asin": "B0H4WB5B3G",
-    "rank": 8,
+    "rank": 7,
     "title": "HydroJug Traveler 40oz, Insulated Water Bottle with Handle, Freshly Pick'd | Ceramic-lined, triple wall insulated, flip straw",
-    "price": 26.99
-   },
-   {
-    "asin": "B0DLNKN7Q1",
-    "rank": 9,
-    "title": "ZATAYE 2 Pack Black Foil Curtain Backdrop Birthday Party Decorations | Black, Metallic Foil, 3.28 x 7.05 FT, Tinsel Backdrop,",
-    "price": 5.98
-   },
-   {
-    "asin": "B08QRFZ6TH",
-    "rank": 10,
-    "title": "Barossa Design Oeko-tex Certified Shower Curtain Liner Standard Size, Clear | Waterproof PEVA, Rustproof Grommets, 3 Bottom M",
-    "price": 8.95
+    "price": 44.99
    },
    {
     "asin": "B0BZYCJK89",
-    "rank": 11,
+    "rank": 8,
     "title": "Owala FreeSip Stainless Steel Water Bottle 24 oz Denim | 2-in-1 Sip or Swig Spout | Leakproof when Locked | Cup Holder Friend",
     "price": 29.99
    },
    {
+    "asin": "B08QRFZ6TH",
+    "rank": 9,
+    "title": "Barossa Design Oeko-tex Certified Shower Curtain Liner Standard Size, Clear | Waterproof PEVA, Rustproof Grommets, 3 Bottom M",
+    "price": 8.94
+   },
+   {
     "asin": "B01KKNFTPC",
-    "rank": 12,
+    "rank": 10,
     "title": "ZOBER Christmas Tree Storage Bag for Artificial Trees, Red | 7.5 Ft Christmas Tree Bag, Waterproof Woven Material, Reinforced",
     "price": 9.99
+   },
+   {
+    "asin": "B08CRPWQHB",
+    "rank": 11,
+    "title": "BigFoot Clear Shower Curtain - 72x72 Odorless Plastic with Magnets, Washable Long Bathroom Curtain - Premium PEVA Waterproof",
+    "price": 9.98
+   },
+   {
+    "asin": "B0DLNKN7Q1",
+    "rank": 12,
+    "title": "ZATAYE 2 Pack Black Foil Curtain Backdrop Birthday Party Decorations | Black, Metallic Foil, 3.28 x 7.05 FT, Tinsel Backdrop,",
+    "price": 5.98
    },
    {
     "asin": "B0C1NNYJGB",
@@ -301,40 +301,40 @@
     "price": 29.99
    },
    {
-    "asin": "B08CRPWQHB",
-    "rank": 14,
-    "title": "BigFoot Clear Shower Curtain - 72x72 Odorless Plastic with Magnets, Washable Long Bathroom Curtain - Premium PEVA Waterproof",
-    "price": 9.98
-   },
-   {
     "asin": "B0DF472VMZ",
-    "rank": 15,
+    "rank": 14,
     "title": "Owala SmoothSip Slider Insulated Travel Coffee Cup 12 oz Vanilla Bean | Stainless Steel | 100% Leakproof Lid | Cup Holder Fri",
     "price": 24.99
    },
    {
     "asin": "B0113UZJE2",
-    "rank": 16,
+    "rank": 15,
     "title": "Etekcity Food Kitchen Scale, Digital Grams and Ounces, 11lb | Tare Function, Ideal for Baking, Weight Loss, Keto, Meal prep,",
     "price": 9.99
    },
    {
-    "asin": "B0C6FCKQML",
+    "asin": "B0C2C9NHZW",
+    "rank": 16,
+    "title": "Levoit Top Fill Humidifiers for Bedroom, 2.5L Tank for Large Room, 25dB | Easy to Fill & Clean, Quiet Cool Mist Air Humidifie",
+    "price": 29.76
+   },
+   {
+    "asin": "B0DC91H3JK",
     "rank": 17,
-    "title": "DREO Space Heater, Portable Electric Heaters for Indoor Use with Thermostat | 2026 Upgraded, 34dB Quiet, 12H Timer, 5 Mode, R",
-    "price": 35.12
+    "title": "Amazon Echo Show 11 (newest model), Vibrant Full-HD 11\" display with more viewing area and spatial audio, Designed for Alexa+",
+    "price": 249.99
    },
    {
     "asin": "B0BFC7WQ6R",
     "rank": 18,
     "title": "Amazon Echo Spot, Great for nightstands, offices and kitchens, Smart alarm clock, Designed for Alexa+, Black",
-    "price": 44.99
+    "price": 109.99
    },
    {
-    "asin": "B0BWR49R77",
+    "asin": "B0C6FCKQML",
     "rank": 19,
-    "title": "2 Pack Silver Foil Curtain Party Streamers Metallic Tinsel Foil Fringe Photo Booth Backdrop for Birthday Wedding Engagement B",
-    "price": 5.97
+    "title": "DREO Space Heater, Portable Electric Heaters for Indoor Use with Thermostat | 2026 Upgraded, 34dB Quiet, 12H Timer, 5 Mode, R",
+    "price": 35.12
    },
    {
     "asin": "B0CTJGJL2T",
@@ -343,28 +343,28 @@
     "price": 16.99
    },
    {
-    "asin": "B0DC91H3JK",
-    "rank": 21,
-    "title": "Amazon Echo Show 11 (newest model), Vibrant Full-HD 11\" display with more viewing area and spatial audio, Designed for Alexa+",
-    "price": 154.99
-   },
-   {
     "asin": "B07D5DN269",
-    "rank": 22,
+    "rank": 21,
     "title": "Niagara Sleep Solution Queen Ultra Soft Mattress Topper — Back Pain Relief | Rayon Derived from Bamboo, 20\" Deep Pocket, Brea",
     "price": 36.98
    },
    {
     "asin": "B082314NFL",
-    "rank": 23,
+    "rank": 22,
     "title": "Zulay Kitchen Milk Frother Handheld, Coffee Frother Drink Mixer Wand, Black | Electric Whisk, Coffee Mixer, Durable Foam Make",
     "price": 7.99
    },
    {
-    "asin": "B0CRDF56S7",
+    "asin": "B088BZTYFP",
+    "rank": 23,
+    "title": "Amazon Basics 16x20x1 Air Filter 6-Pack, MERV 8 AC Furnace Filters, Allergen Control , Removes Dust, Lint and Pollen, Electro",
+    "price": 27.82
+   },
+   {
+    "asin": "B0CFGYFCYL",
     "rank": 24,
-    "title": "2027 Happy New Year Party Decorations Set, Black Gold Happy New Year Banner, 2027 banner Porch Sign, Foil Number Balloons, La",
-    "price": 9.99
+    "title": "OLANLY Bathroom Rugs 30x20, Extra Soft Absorbent Chenille Bath Rugs | Grey, Quick-Drying Rubber Backing, Machine Washable Bat",
+    "price": 9.49
    },
    {
     "asin": "B0016HF5GK",
@@ -373,37 +373,37 @@
     "price": null
    },
    {
-    "asin": "B0CFGYFCYL",
+    "asin": "B00NX0WXQI",
     "rank": 26,
-    "title": "OLANLY Bathroom Rugs 30x20, Extra Soft Absorbent Chenille Bath Rugs | Grey, Quick-Drying Rubber Backing, Machine Washable Bat",
-    "price": 9.49
+    "title": "Queen Sheets Set, 4 Pieces 16\" Deep Pocket Hotel Luxury Bed Sheets, Grey | Hotel Luxury Sheets Set, Comfy & Breathable, Soft",
+    "price": 16.99
    },
    {
-    "asin": "B088BZTYFP",
+    "asin": "B0C4Z6SKCS",
     "rank": 27,
-    "title": "Amazon Basics 16x20x1 Air Filter 6-Pack, MERV 8 AC Furnace Filters, Allergen Control , Removes Dust, Lint and Pollen, Electro",
-    "price": 29.93
+    "title": "Amazon Basics Basket Coffee Filters for 8-12 Cup Coffee Makers, White, 200 Count, Packaging May Vary",
+    "price": 2.43
    },
    {
     "asin": "B07V6M4MSN",
     "rank": 28,
     "title": "Amazon Basics Ceramic Space Heater, Portable Indoor Heating Solution, With Overheat and Tip-Over Protection, Thermostat, Non-",
-    "price": 19.04
+    "price": 22.99
    },
    {
-    "asin": "B00NX0WXQI",
+    "asin": "B0BD84SZ8J",
     "rank": 29,
-    "title": "Queen Sheets Set, 4 Pieces 16\" Deep Pocket Hotel Luxury Bed Sheets, Grey | Hotel Luxury Sheets Set, Comfy & Breathable, Soft",
-    "price": 16.99
+    "title": "BALEINE 7.5 ft Extra Large Christmas Tree Storage Bag With Reinforced Handles and Dual Zippers for Wide Opening (Green)",
+    "price": 14.99
    },
    {
-    "asin": "B01LAXZ44M",
+    "asin": "B0725WFLMB",
     "rank": 30,
-    "title": "Famoby 2027 Happy New Year Decorations Kit, Happy New Year Banner, 2027 Foil Balloons, Photo Booth Props, New Year Eve Backdr",
-    "price": 9.99
+    "title": "Bedsure Satin Pillowcases Queen Set of 2, Similar to Silk Pillow Cases Grey | Silky Pillowcase for Hair and Skin, Decorative",
+    "price": 7.99
    }
   ],
-  "prev_at": "2026-12-31 03:59 UTC",
+  "prev_at": "2027-01-01 04:15 UTC",
   "prev": {
    "B0DKJKQFDB": 1,
    "B00FXNABPI": 2,
@@ -411,47 +411,47 @@
    "B0CP9Z56SW": 4,
    "B00Q7OAW1U": 5,
    "B01M16WBW1": 6,
-   "B0DLNKN7Q1": 7,
-   "B0C2C9NHZW": 8,
-   "B0H4WB5B3G": 9,
+   "B0C2C9NHZW": 7,
+   "B0H4WB5B3G": 8,
+   "B0DLNKN7Q1": 9,
    "B08QRFZ6TH": 10,
-   "B0CRDF56S7": 11,
+   "B0BZYCJK89": 11,
    "B01KKNFTPC": 12,
-   "B01LAXZ44M": 13,
-   "B0C1NNYJGB": 14,
-   "B0BZYCJK89": 15,
-   "B08CRPWQHB": 16,
-   "B00Q98YPBM": 17,
-   "B0GWCGDW49": 18,
+   "B0C1NNYJGB": 13,
+   "B08CRPWQHB": 14,
+   "B0DF472VMZ": 15,
+   "B0113UZJE2": 16,
+   "B0C6FCKQML": 17,
+   "B0BFC7WQ6R": 18,
    "B0BWR49R77": 19,
-   "B0DF49ML4P": 20,
-   "B0113UZJE2": 21,
-   "B0C6FCKQML": 22,
-   "B01BXZ1O0K": 23,
-   "B082314NFL": 24,
-   "B0BFC7WQ6R": 25,
-   "B07D5DN269": 26,
-   "B0016HF5GK": 27,
-   "B07TFS2QCY": 28,
-   "B09MLJSPYG": 29,
-   "B0CFGYFCYL": 30
+   "B0CTJGJL2T": 20,
+   "B0DC91H3JK": 21,
+   "B07D5DN269": 22,
+   "B082314NFL": 23,
+   "B0CRDF56S7": 24,
+   "B0016HF5GK": 25,
+   "B0CFGYFCYL": 26,
+   "B088BZTYFP": 27,
+   "B07V6M4MSN": 28,
+   "B00NX0WXQI": 29,
+   "B01LAXZ44M": 30
   }
  },
  "kitchen": {
-  "ts": 1798776904.3648136,
-  "at": "2027-01-01 04:15 UTC",
+  "ts": 1798871646.9898965,
+  "at": "2027-01-02 06:34 UTC",
   "items": [
    {
     "asin": "B0CP9Z56SW",
     "rank": 1,
     "title": "STANLEY Quencher H2.0 Flow State Tumbler, 40 oz, Rose Quartz 2.0 | Handle and Straw | 3-Position Lid | Cup Holder Compatible",
-    "price": null
+    "price": 44.95
    },
    {
     "asin": "B0H4WB5B3G",
     "rank": 2,
     "title": "HydroJug Traveler 40oz, Insulated Water Bottle with Handle, Freshly Pick'd | Ceramic-lined, triple wall insulated, flip straw",
-    "price": 26.99
+    "price": 44.99
    },
    {
     "asin": "B0BZYCJK89",
@@ -475,7 +475,7 @@
     "asin": "B06X9NQ8GX",
     "rank": 6,
     "title": "Amazon Basics Digital Kitchen Scale with LCD Display, Tare Function, Multiple Units, Weighs up to 11 Pounds, Batteries Includ",
-    "price": 8.6
+    "price": 8.99
    },
    {
     "asin": "B0GVM8N2CK",
@@ -490,170 +490,170 @@
     "price": 14.76
    },
    {
-    "asin": "B0GWCGDW49",
-    "rank": 9,
-    "title": "Astercook Cooking Spoon, 2 Pack, Nonstick Safe Silicone Spoonula Spatula | Long Wooden Handles, Heat Resistant, BPA-Free, Bui",
-    "price": 14.99
-   },
-   {
     "asin": "B0CYJBB2JQ",
-    "rank": 10,
+    "rank": 9,
     "title": "bella Fits-anywhere™ 2-Slice Slim Toaster, Long Slot & Extra Wide, Oatmilk | Extra-wide 10\" slot fits thick artisan bread or",
     "price": 24.98
    },
    {
     "asin": "B07PZF3QS3",
-    "rank": 11,
+    "rank": 10,
     "title": "KitchenAid All Purpose Kitchen Shears with Protective Sheath Durable Stainless Steel Scissors, Dishwasher Safe, Soft Grip Com",
     "price": 6.99
    },
    {
-    "asin": "B003OAJGJO",
-    "rank": 12,
-    "title": "Crock-Pot Oval Manual Slow Cooker, Stainless Steel, 7-Quart | 7-Quart Capacity, Serves 8+ People, High/Low Cook Settings, War",
-    "price": 44.99
-   },
-   {
-    "asin": "B0CPLVLFK2",
-    "rank": 13,
-    "title": "Turelar Immersion Blender Handheld Corded, 1100W 5 in 1 Hand Blender Set | Trigger Variable Speed, Emulsion Stick Mixer with",
-    "price": 35.99
-   },
-   {
-    "asin": "B09NQGXJ5C",
-    "rank": 14,
-    "title": "Amazon Basics Parchment Paper, 90 Sq Ft Roll, Packaging May Vary",
-    "price": 5.74
-   },
-   {
     "asin": "B0D3ZBFMW6",
-    "rank": 15,
+    "rank": 11,
     "title": "Chef Preserve Compact Vacuum Sealer for Food (Vacuum Sealer Machine + 30 Reusable Vacuum Bags) Powerful Handheld Vacuum Seale",
     "price": 81.0
    },
    {
+    "asin": "B09NQGXJ5C",
+    "rank": 12,
+    "title": "Amazon Basics Parchment Paper, 90 Sq Ft Roll, Packaging May Vary",
+    "price": 5.74
+   },
+   {
+    "asin": "B003OAJGJO",
+    "rank": 13,
+    "title": "Crock-Pot Oval Manual Slow Cooker, Stainless Steel, 7-Quart | 7-Quart Capacity, Serves 8+ People, High/Low Cook Settings, War",
+    "price": 44.99
+   },
+   {
+    "asin": "B0GN9MV9MS",
+    "rank": 14,
+    "title": "HydroJug Ease2o 24oz Insulated Water Bottle, Straw & Chug Lid, Brown Leopard",
+    "price": 34.99
+   },
+   {
     "asin": "B0H1YJ7D42",
-    "rank": 16,
+    "rank": 15,
     "title": "STANLEY Quencher ProTour Flipstraw Tumbler, 30 oz, Honeydew Garden | Built-In Straw & Handle | Cupholder Compatible for Trave",
     "price": 24.0
    },
    {
     "asin": "B07PFYT8MC",
-    "rank": 17,
+    "rank": 16,
     "title": "Reynolds Kitchens Unbleached Parchment Paper Roll, 45sq ft | Chlorine-Free, Nonstick Baking Parchment Paper, Microwave and Ov",
-    "price": 3.39
+    "price": 3.59
    },
    {
-    "asin": "B0GN9MV9MS",
-    "rank": 18,
-    "title": "HydroJug Ease2o 24oz Insulated Water Bottle, Straw & Chug Lid, Brown Leopard",
-    "price": 20.99
+    "asin": "B0GWCGDW49",
+    "rank": 17,
+    "title": "Astercook Cooking Spoon, 2 Pack, Nonstick Safe Silicone Spoonula Spatula | Long Wooden Handles, Heat Resistant, BPA-Free, Bui",
+    "price": 14.99
    },
    {
     "asin": "B0CHGFG64S",
-    "rank": 19,
+    "rank": 18,
     "title": "ChefAide 5 Pieces Silicone Spatulas Set, Heat Resistant Rubber Spatula | Food Grade Silicone, Heat Resistant Up to 600°F, Upg",
     "price": 8.99
    },
    {
-    "asin": "B0B2P1126K",
-    "rank": 20,
-    "title": "Cheesecloth Table Runner Valentines Day Red Boho Wedding Party Home Decor | Burgundy Rustic Gauze 10FT 120in Cheese Cloth She",
-    "price": 6.99
-   },
-   {
-    "asin": "B0DSZXRDL7",
-    "rank": 21,
-    "title": "Artoid Mode Beige Gold Gauze Table Runner 120 Inch 10FT, Glitter Metallic Foil Sheer Dining Wedding Anniversary Holiday Birth",
-    "price": 7.99
-   },
-   {
-    "asin": "B07WMQP4SF",
-    "rank": 22,
-    "title": "Homaxy 100% Cotton Waffle Weave Kitchen Dish Cloths 6-Pack, Dark Grey | 12 x 12 Inches, Ultra Soft Absorbent Dish Towels, Qui",
-    "price": 9.99
-   },
-   {
-    "asin": "B0CP4XY9QC",
-    "rank": 23,
-    "title": "YARRAMATE 16 oz 2-in-1 Glass Olive Oil Sprayer for Cooking, Black | Food-grade dispenser bottle, 470 ml, spray and pour, port",
-    "price": 9.99
-   },
-   {
     "asin": "B0CJF94M8J",
-    "rank": 24,
+    "rank": 19,
     "title": "TrendPlain 16oz Olive Oil Sprayer for Cooking, Silicone Pad, Black | Olive Oil Dispenser Bottle, Oil Dispenser For Kitchen Ap",
     "price": 8.99
    },
    {
-    "asin": "B07YP1TB6P",
-    "rank": 25,
-    "title": "KitchenAid Classic Multifunction Can Opener, Empire Red | Opens Cans of Any Size, 420 J2 Stainless Steel Cutting Wheel, Overs",
-    "price": 15.0
+    "asin": "B07WMQP4SF",
+    "rank": 20,
+    "title": "Homaxy 100% Cotton Waffle Weave Kitchen Dish Cloths 6-Pack, Dark Grey | 12 x 12 Inches, Ultra Soft Absorbent Dish Towels, Qui",
+    "price": 8.99
+   },
+   {
+    "asin": "B0B2P1126K",
+    "rank": 21,
+    "title": "Cheesecloth Table Runner Valentines Day Red Boho Wedding Party Home Decor | Burgundy Rustic Gauze 10FT 120in Cheese Cloth She",
+    "price": 6.99
    },
    {
     "asin": "B0C3QZ7SNF",
-    "rank": 26,
+    "rank": 22,
     "title": "Cisily Sponge Holder for Kitchen Sink, Sink Organizer with Brush Holder (Black, 9.25in)",
     "price": 13.99
    },
    {
     "asin": "B00006JSUA",
-    "rank": 27,
+    "rank": 23,
     "title": "Lodge Pre-Seasoned Cast Iron Skillet, PFAS-Free, 10.25 Inches | Non-Toxic & Naturally Non-Stick Cast Iron Pan, Compatible wit",
     "price": 23.38
    },
    {
-    "asin": "B0764HS4SL",
-    "rank": 28,
-    "title": "Fullstar Pro Original Vegetable Chopper & Spiralizer, All-in-1 Kitchen Tool | Multi-Blade Veggie Chopper, 5-Cup Container Oni",
-    "price": 29.99
+    "asin": "B0FK1MWXCW",
+    "rank": 24,
+    "title": "Owala FreeSip Sway Stainless Steel Water Bottle 40 oz Black Cherry | 2-in-1 Sip or Swig Spout | Leakproof | Cup Holder Friend",
+    "price": 44.99
+   },
+   {
+    "asin": "B0CP4XY9QC",
+    "rank": 25,
+    "title": "YARRAMATE 16 oz 2-in-1 Glass Olive Oil Sprayer for Cooking, Black | Food-grade dispenser bottle, 470 ml, spray and pour, port",
+    "price": 7.99
    },
    {
     "asin": "B079M8FPTW",
-    "rank": 29,
+    "rank": 26,
     "title": "Rubbermaid Brilliance Tritan Plastic Food Storage Containers BPA Free Airtight Lids Ideal for Lunch Meal Prep & Leftovers Set",
     "price": 27.6
    },
    {
-    "asin": "B0FK1MWXCW",
+    "asin": "B0764HS4SL",
+    "rank": 27,
+    "title": "Fullstar Pro Original Vegetable Chopper & Spiralizer, All-in-1 Kitchen Tool | Multi-Blade Veggie Chopper, 5-Cup Container Oni",
+    "price": 24.99
+   },
+   {
+    "asin": "B0FH6YL3XC",
+    "rank": 28,
+    "title": "Astercook Bamboo Cutting Boards for Kitchen | Reversible boards with wood storage stand, juice grooves and easy-grip handles",
+    "price": 24.99
+   },
+   {
+    "asin": "B07YP1TB6P",
+    "rank": 29,
+    "title": "KitchenAid Classic Multifunction Can Opener, Empire Red | Opens Cans of Any Size, 420 J2 Stainless Steel Cutting Wheel, Overs",
+    "price": 15.0
+   },
+   {
+    "asin": "B0G67239QQ",
     "rank": 30,
-    "title": "Owala FreeSip Sway Stainless Steel Water Bottle 40 oz Black Cherry | 2-in-1 Sip or Swig Spout | Leakproof | Cup Holder Friend",
-    "price": 44.99
+    "title": "YETI Rambler 20 oz Stainless Steel Vacuum Insulated Tumbler w/MagSlider Lid",
+    "price": 28.0
    }
   ],
-  "prev_at": "2026-12-31 03:59 UTC",
+  "prev_at": "2027-01-01 04:15 UTC",
   "prev": {
    "B0CP9Z56SW": 1,
    "B0H4WB5B3G": 2,
    "B0BZYCJK89": 3,
-   "B0GWCGDW49": 4,
-   "B0DF49ML4P": 5,
-   "B0113UZJE2": 6,
+   "B0DF472VMZ": 4,
+   "B0113UZJE2": 5,
+   "B06X9NQ8GX": 6,
    "B0GVM8N2CK": 7,
-   "B06X9NQ8GX": 8,
-   "B00S93EQUK": 9,
-   "B07PZF3QS3": 10,
-   "B0CYJBB2JQ": 11,
+   "B00S93EQUK": 8,
+   "B0GWCGDW49": 9,
+   "B0CYJBB2JQ": 10,
+   "B07PZF3QS3": 11,
    "B003OAJGJO": 12,
    "B0CPLVLFK2": 13,
-   "B0DSZXRDL7": 14,
-   "B09NQGXJ5C": 15,
-   "B0D3ZBFMW6": 16,
-   "B0B6PLG6G2": 17,
-   "B07PFYT8MC": 18,
+   "B09NQGXJ5C": 14,
+   "B0D3ZBFMW6": 15,
+   "B0H1YJ7D42": 16,
+   "B07PFYT8MC": 17,
+   "B0GN9MV9MS": 18,
    "B0CHGFG64S": 19,
-   "B0H1YJ7D42": 20,
-   "B0GN9MV9MS": 21,
+   "B0B2P1126K": 20,
+   "B0DSZXRDL7": 21,
    "B07WMQP4SF": 22,
-   "B0B2P1126K": 23,
-   "B0DXF81J64": 24,
-   "B0CP4XY9QC": 25,
-   "B07YP1TB6P": 26,
-   "B0CFQFMC4F": 27,
-   "B0C3QZ7SNF": 28,
-   "B0CJF94M8J": 29,
-   "B00006JSUA": 30
+   "B0CP4XY9QC": 23,
+   "B0CJF94M8J": 24,
+   "B07YP1TB6P": 25,
+   "B0C3QZ7SNF": 26,
+   "B00006JSUA": 27,
+   "B0764HS4SL": 28,
+   "B079M8FPTW": 29,
+   "B0FK1MWXCW": 30
   }
  },
  "beauty": {
@@ -876,8 +876,8 @@
   }
  },
  "automotive": {
-  "ts": 1798776904.3648136,
-  "at": "2027-01-01 04:15 UTC",
+  "ts": 1798871646.9898965,
+  "at": "2027-01-02 06:34 UTC",
   "items": [
    {
     "asin": "B0C1HJV7BJ",
@@ -889,7 +889,7 @@
     "asin": "B009FUF6DM",
     "rank": 2,
     "title": "Amazon Basics Microfiber Cleaning Cloths, Ultra Absorbent, Lint Free, Streak Free, Non-Abrasive, Reusable and Washable, 16\" x",
-    "price": 9.98
+    "price": 9.99
    },
    {
     "asin": "B081T7N948",
@@ -916,28 +916,28 @@
     "price": 33.97
    },
    {
-    "asin": "B00J00X5YO",
+    "asin": "B00I4E91GI",
     "rank": 7,
-    "title": "Mobil 1 Advanced Fuel Economy Full Synthetic Motor Oil 0W-20, 5 Quart | Enhanced Fuel Economy | 10,000-Mile Protection | Trip",
-    "price": 35.97
+    "title": "Mobil 1 Advanced Full Synthetic Motor Oil 5W-30, 5 Quart | 10,000-Mile Protection | Triple Action Formula | Friction Reductio",
+    "price": 31.98
    },
    {
-    "asin": "B07V37GVY9",
+    "asin": "B0D9H8R8VQ",
     "rank": 8,
-    "title": "AstroAI 27\" 2-in-1 Detachable Snow Brush & Ice Scrapers for Car Windshield | Snow Removers with No-Scratch Bristles, Ergonomi",
-    "price": 13.99
-   },
-   {
-    "asin": "B0FPQ8KGWH",
-    "rank": 9,
-    "title": "2PCS Cabin Air Filter with Activated Carbon for Tesla Model 3 (2017-2026), Model Y (2020-2026), OE# 1107681-00-A, CF12774, XC",
-    "price": 15.99
+    "title": "CARORY Cabin Air Filter w/Activated Carbon for Toyota Camry, Corolla, RAV4, Highlander, Lexus RX350, NX300, GX460, Subaru Leg",
+    "price": 7.99
    },
    {
     "asin": "B015TKUPIC",
-    "rank": 10,
+    "rank": 9,
     "title": "NOCO Boost GB40 12V 1000A UltraSafe Portable Lithium Jump Starter | Spark-Proof & Reverse Polarity Protection, For Car, Truck",
     "price": 99.95
+   },
+   {
+    "asin": "B07V37GVY9",
+    "rank": 10,
+    "title": "AstroAI 27\" 2-in-1 Detachable Snow Brush & Ice Scrapers for Car Windshield | Snow Removers with No-Scratch Bristles, Ergonomi",
+    "price": 12.99
    },
    {
     "asin": "B0DXW2FP8Y",
@@ -949,43 +949,43 @@
     "asin": "B0CS3B7MD8",
     "rank": 12,
     "title": "AstroAI L7 Tire Inflator Portable Air Compressor,150 PSI Cordless Bike Pump | For Car Tires, Bikes, Motorcycles and Balls; Au",
-    "price": 26.99
+    "price": 25.99
+   },
+   {
+    "asin": "B07W46BX31",
+    "rank": 13,
+    "title": "NOCO GENIUS1 1A 6/12V Smart Battery Charger, Trickle Charger & Maintainer | Overcharge Protection, Desulfator, Temperature Co",
+    "price": 29.95
    },
    {
     "asin": "B00AM1Z67O",
-    "rank": 13,
+    "rank": 14,
     "title": "Valvoline MaxLife High Mileage 5W-30 Synthetic Blend Motor Oil 5 Quart | #1 High Mileage Motor Oil Brand, helps protect aging",
     "price": 26.97
    },
    {
     "asin": "B0BXMNC25J",
-    "rank": 14,
+    "rank": 15,
     "title": "Febreze Car Air Freshener, Odor-Fighting Automotive Vent Clip, Scented Car Accessories, Long Lasting for Strong Odors, Unstop",
     "price": 12.88
    },
    {
-    "asin": "B07W46BX31",
-    "rank": 15,
-    "title": "NOCO GENIUS1 1A 6/12V Smart Battery Charger, Trickle Charger & Maintainer | Overcharge Protection, Desulfator, Temperature Co",
-    "price": 29.95
+    "asin": "B07SGQJ6C9",
+    "rank": 16,
+    "title": "XINDELL Windshield Cleaner Tool – Car Interior Window Cleaning Kit with Extendable Handle & 6 Microfiber Pads, Auto Wiper Ins",
+    "price": 16.99
    },
    {
     "asin": "B08C7K99WW",
-    "rank": 16,
-    "title": "AstroAI 21\" Extra-Long Windshield Cleaner Tool & Car Interior Detailing Kit | Extendable Handle, 4 Reusable Microfiber Pads,",
-    "price": 15.99
-   },
-   {
-    "asin": "B07SGQJ6C9",
     "rank": 17,
-    "title": "XINDELL Windshield Cleaner Tool – Car Interior Window Cleaning Kit with Extendable Handle & 6 Microfiber Pads, Auto Wiper Ins",
-    "price": 16.99
+    "title": "AstroAI 21\" Extra-Long Windshield Cleaner Tool & Car Interior Detailing Kit | Extendable Handle, 4 Reusable Microfiber Pads,",
+    "price": 14.99
    },
    {
     "asin": "B084CVBJDF",
     "rank": 18,
     "title": "Rain-X 820149 Weatherbeater Front Windshield Wiper Blade, 22\" (Pack of 2) | Conventional Blade, Smooth Streak-Free Wipe, Pre-",
-    "price": 27.4
+    "price": 27.42
    },
    {
     "asin": "B084RQKLV8",
@@ -994,10 +994,10 @@
     "price": 17.95
    },
    {
-    "asin": "B06X9L4WBQ",
+    "asin": "B0F4KKQKL9",
     "rank": 20,
-    "title": "CKAuto Tire Valve Stem Caps, Aluminum Black, 4 pcs/Pack | Corrosion Resistant, Universal Stem Covers for Cars Trucks Motorcyc",
-    "price": 5.39
+    "title": "2 Pack Universal Car Seat Hooks for Headrest，Back Seat Car Organizer Storage Hook, Purse and Grocery Bag Holder, Double-Hook",
+    "price": 2.76
    },
    {
     "asin": "B0CWQ8QMKT",
@@ -1006,22 +1006,22 @@
     "price": 6.99
    },
    {
-    "asin": "B0GHY6D5B2",
+    "asin": "B0C1HG7DJ3",
     "rank": 22,
+    "title": "Drift Wood Car Air Freshener Refill, 3 Pack, Teak - No Clip Included | The Original Wood Air Freshener, Car Odor Eliminator,",
+    "price": 25.49
+   },
+   {
+    "asin": "B06X9L4WBQ",
+    "rank": 23,
+    "title": "CKAuto Tire Valve Stem Caps, Aluminum Black, 4 pcs/Pack | Corrosion Resistant, Universal Stem Covers for Cars Trucks Motorcyc",
+    "price": 5.99
+   },
+   {
+    "asin": "B0GHY6D5B2",
+    "rank": 24,
     "title": "Miracase for MagSafe Car Mount [3800gf Strong Magnet & 90+LBS Suction Base] Magnetic Phone Holders for Your Car, 360° Adjusta",
     "price": 19.78
-   },
-   {
-    "asin": "B0C1HG7DJ3",
-    "rank": 23,
-    "title": "Drift Wood Car Air Freshener Refill, 3 Pack, Teak - No Clip Included | The Original Wood Air Freshener, Car Odor Eliminator,",
-    "price": 25.99
-   },
-   {
-    "asin": "B01G5EA74I",
-    "rank": 24,
-    "title": "ANCEL AD310 Classic Enhanced Universal OBD II Scanner Car Engine Fault Code Reader CAN Diagnostic Scan Tool, Read and Clear E",
-    "price": 26.99
    },
    {
     "asin": "B000JJHNAW",
@@ -1030,28 +1030,28 @@
     "price": 11.39
    },
    {
-    "asin": "B07WSNDYDT",
+    "asin": "B01G5EA74I",
     "rank": 26,
+    "title": "ANCEL AD310 Classic Enhanced Universal OBD II Scanner Car Engine Fault Code Reader CAN Diagnostic Scan Tool, Read and Clear E",
+    "price": 26.99
+   },
+   {
+    "asin": "B07WSNDYDT",
+    "rank": 27,
     "title": "SAITAG Balaclava Ski Mask, Winter Warm Fleece, Cold Weather for Men Women | Soft Warm Fleece, Breathable Mesh, Movable Face C",
     "price": 11.99
    },
    {
-    "asin": "B0BZZDPPRX",
-    "rank": 27,
-    "title": "All-Purpose Stainless Steel Shower Squeegee for Glass Doors, 10 Inch Silver | Streak Free Squeegee for Shower Glass with 2 Ad",
-    "price": 12.99
+    "asin": "B07C7K5PHQ",
+    "rank": 28,
+    "title": "Swiss Safe 2-in-1 348 Pcs Large First Aid Kit for Camping, Travel & Car",
+    "price": 39.99
    },
    {
     "asin": "B07QR4Q42L",
-    "rank": 28,
+    "rank": 29,
     "title": "AstroAI AIRUN H Tire Inflator Portable Air Compressor, 12V DC Tire Inflator, Auto Shut-Off with Digital Pressure Gauge & LED",
     "price": 27.19
-   },
-   {
-    "asin": "B0F4KKQKL9",
-    "rank": 29,
-    "title": "2 Pack Universal Car Seat Hooks for Headrest，Back Seat Car Organizer Storage Hook, Purse and Grocery Bag Holder, Double-Hook",
-    "price": 1.38
    },
    {
     "asin": "B01J8DLGU2",
@@ -1060,43 +1060,43 @@
     "price": 6.99
    }
   ],
-  "prev_at": "2026-12-31 03:59 UTC",
+  "prev_at": "2027-01-01 04:15 UTC",
   "prev": {
    "B0C1HJV7BJ": 1,
    "B009FUF6DM": 2,
-   "B08BRJHJF9": 3,
-   "B081T7N948": 4,
+   "B081T7N948": 3,
+   "B08BRJHJF9": 4,
    "B0C1Y8Z6VT": 5,
    "B00GZKC6EW": 6,
-   "B00I4E91GI": 7,
-   "B0FPQ8KGWH": 8,
-   "B015TKUPIC": 9,
-   "B0CS3B7MD8": 10,
+   "B00J00X5YO": 7,
+   "B07V37GVY9": 8,
+   "B0FPQ8KGWH": 9,
+   "B015TKUPIC": 10,
    "B0DXW2FP8Y": 11,
-   "B0BXMNC25J": 12,
-   "B07V37GVY9": 13,
-   "B07W46BX31": 14,
-   "B00AM1Z67O": 15,
+   "B0CS3B7MD8": 12,
+   "B00AM1Z67O": 13,
+   "B0BXMNC25J": 14,
+   "B07W46BX31": 15,
    "B08C7K99WW": 16,
    "B07SGQJ6C9": 17,
-   "B07WSNDYDT": 18,
-   "B084CVBJDF": 19,
-   "B0BZZDPPRX": 20,
-   "B084RQKLV8": 21,
-   "B06X9L4WBQ": 22,
-   "B0GHY6D5B2": 23,
+   "B084CVBJDF": 18,
+   "B084RQKLV8": 19,
+   "B06X9L4WBQ": 20,
+   "B0CWQ8QMKT": 21,
+   "B0GHY6D5B2": 22,
+   "B0C1HG7DJ3": 23,
    "B01G5EA74I": 24,
-   "B0C1HG7DJ3": 25,
-   "B000JJHNAW": 26,
-   "B0CWQ8QMKT": 27,
-   "B0F4KKQKL9": 28,
-   "B0GJKXBCGT": 29,
-   "B07QR4Q42L": 30
+   "B000JJHNAW": 25,
+   "B07WSNDYDT": 26,
+   "B0BZZDPPRX": 27,
+   "B07QR4Q42L": 28,
+   "B0F4KKQKL9": 29,
+   "B01J8DLGU2": 30
   }
  },
  "baby-products": {
-  "ts": 1798776904.3648136,
-  "at": "2027-01-01 04:15 UTC",
+  "ts": 1798871646.9898965,
+  "at": "2027-01-02 06:34 UTC",
   "items": [
    {
     "asin": "B07SRBR7HW",
@@ -1120,25 +1120,25 @@
     "asin": "B01C3H4ZTY",
     "rank": 4,
     "title": "Pampers Sensitive Baby Wipes, Unscented, Fragrance Free, Clinically Proven, Water Based, Hypoallergenic, Multi-Use, Hand Wipe",
-    "price": 16.34
+    "price": 14.99
+   },
+   {
+    "asin": "B0824XNJSW",
+    "rank": 5,
+    "title": "Goodbaby No-Touch Thermometer for Adults and Kid, Accurate Baby Thermometer | 1s Fast Reading, Fever Alarm, Silent Mode, 35-R",
+    "price": 19.99
    },
    {
     "asin": "B086LKQDJG",
-    "rank": 5,
+    "rank": 6,
     "title": "The Honest Company Multi-Use Baby Wipes, Pattern Play, 720 Count | Baby Wipes, 720 Ct. Hypoallergenic, Fragrance-Free, Plant-",
     "price": 40.36
    },
    {
     "asin": "B008KJEYLO",
-    "rank": 6,
+    "rank": 7,
     "title": "WaterWipes Sensitive+ Newborn & Baby Wipes, 3-in-1 Cleans, Cares, Protects, 99.9% Water, Unscented & Hypoallergenic, 720 Coun",
     "price": 44.97
-   },
-   {
-    "asin": "B0824XNJSW",
-    "rank": 7,
-    "title": "Goodbaby No-Touch Thermometer for Adults and Kid, Accurate Baby Thermometer | 1s Fast Reading, Fever Alarm, Silent Mode, 35-R",
-    "price": 19.99
    },
    {
     "asin": "B0DKYWMHDX",
@@ -1147,10 +1147,10 @@
     "price": 56.99
    },
    {
-    "asin": "B0DLZMH2WF",
+    "asin": "B07M6FL57T",
     "rank": 9,
-    "title": "Huggies Little Snugglers Hypoallergenic Baby Diapers, Size 2, 186 Count | Blowout Protection, Up to 100% Leakproof Protection",
-    "price": 44.19
+    "title": "Huggies Little Snugglers Hypoallergenic Baby Diapers, Newborn, 31 Count | Blowout Protection, Up to 100% Leakproof Protection",
+    "price": 9.44
    },
    {
     "asin": "B08PX2V7PG",
@@ -1162,12 +1162,12 @@
     "asin": "B00ZQXT4EY",
     "rank": 11,
     "title": "Desitin Maximum Strength Diaper Rash Paste, 40% Zinc Oxide, 4.8 oz | Helps Treat, Relieve & Prevent Diaper Rash, 40% Zinc Oxi",
-    "price": 7.68
+    "price": 7.55
    },
    {
-    "asin": "B078WBDSBF",
+    "asin": "B08SNLW94K",
     "rank": 12,
-    "title": "Easy Ups Girls & Boys Potty Training Pants, Size 6 (4T-5T), 104 Count, Bluey Absorbent Pull Up Training Underwear, Up to 100%",
+    "title": "Easy Ups Girls & Boys Potty Training Pants, Size 7 (5T-6T), 84 Count, Bluey Absorbent Pull Up Training Underwear, Up to 100%",
     "price": 46.99
    },
    {
@@ -1183,34 +1183,34 @@
     "price": 10.98
    },
    {
-    "asin": "B0DF1FDKR4",
+    "asin": "B00U0NRI0W",
     "rank": 15,
+    "title": "GoodNites Boys Nighttime Underwear, Size S/M, 44 Ct, 2 Packs of 22 | Zoned Protection, Discreet Fit, Soft & Breathable, Secur",
+    "price": 32.49
+   },
+   {
+    "asin": "B0DF1FDKR4",
+    "rank": 16,
     "title": "Momcozy Official Detergent Tablets for Momcozy Bottle Washers, 120 Tablets | Official Tablets for Momcozy DeepClean & KleanPa",
     "price": 19.99
    },
    {
     "asin": "B0FXYGRQD4",
-    "rank": 16,
+    "rank": 17,
     "title": "Pampers Amore, Size 4 (15-34 lbs), 150 Count, Our Best Diaper – Hypoallergenic & Fragrance Free, Up to 100% Leakproof, Soft a",
     "price": 66.65
    },
    {
-    "asin": "B00U0NRI0W",
-    "rank": 17,
-    "title": "GoodNites Boys Nighttime Underwear, Size S/M, 44 Ct, 2 Packs of 22 | Zoned Protection, Discreet Fit, Soft & Breathable, Secur",
-    "price": 32.49
-   },
-   {
-    "asin": "B0BTYQ7Q5Y",
+    "asin": "B0DVT3XL2L",
     "rank": 18,
-    "title": "Zak Designs DinoRoar Zaksaurus Kelso 15oz Leak-Proof Toddler Cups, 2-Pack | BPA Free, Plastic, Sippy Cups, Cup Holder Friendl",
+    "title": "Zak Designs Sesame Street Kelso 15oz Leak-Proof Toddler Straw Cups, 2-Pack | BPA Free, Plastic, Sippy Cups, Cupholder Friendl",
     "price": 13.99
    },
    {
     "asin": "B08QS2KQ3F",
     "rank": 19,
     "title": "Huggies Overnites Diapers Size 5, 50 Count | Extra Absorbency, Nighttime Leak Protection, 4X Sleep Protection, Pillowy Soft L",
-    "price": 28.49
+    "price": 31.99
    },
    {
     "asin": "B07XCVX9B1",
@@ -1222,100 +1222,100 @@
     "asin": "B07SXBX1DM",
     "rank": 21,
     "title": "Amazon Brand - Mama Bear Gentle Touch Baby Diapers, Size 5, 27+ lb, Leak Protection, 12 Hours Protection, Wetness Indicator,",
-    "price": 33.72
-   },
-   {
-    "asin": "B07H3QY56J",
-    "rank": 22,
-    "title": "Pampers Baby Dry Ultra Cushiony Diapers, Size 6 (23-44 lbs), 144 Count, Up to 100% Leakproof (Packaging May Vary)",
-    "price": 49.77
+    "price": 34.49
    },
    {
     "asin": "B0CPPLFQKB",
-    "rank": 23,
+    "rank": 22,
     "title": "50 Count 30” x 36” Super Absorbency Disposable Underpads | Leakproof Quick Drying, Baby Puppy & Adults Bed Pads Disposable Ad",
     "price": 32.98
    },
    {
-    "asin": "B0BJ14XCDV",
-    "rank": 24,
-    "title": "Pampers ZZZ Overnight Diapers, Size 7 (26-50 lbs), 36 Count, Nighttime Protection Disposable Baby Diaper",
-    "price": 27.97
+    "asin": "B07H3QY56J",
+    "rank": 23,
+    "title": "Pampers Baby Dry Ultra Cushiony Diapers, Size 6 (23-44 lbs), 144 Count, Up to 100% Leakproof (Packaging May Vary)",
+    "price": 57.84
    },
    {
     "asin": "B0DFR4MG96",
-    "rank": 25,
+    "rank": 24,
     "title": "Huggies Snug & Dry Diapers Size 5, 84 Count | Ultra Soft and Ultra Dry, Day & Night Protection, GentleAbsorb Liner, Wetness I",
     "price": 24.99
    },
    {
-    "asin": "B0CKV2ZL1Y",
-    "rank": 26,
-    "title": "The Honest Company Diapers, Club Box, All the Alpacas, Size 1, 78 Count | Baby Diapers, Size 1 (8-14 Lbs), 78 Ct. Hypoallerge",
-    "price": 26.97
-   },
-   {
     "asin": "B0107QP1VE",
-    "rank": 27,
+    "rank": 25,
     "title": "Aquaphor Baby Advanced Therapy Healing Ointment Skin Protectant, 7 OZ | Baby Skin Protectant with Petrolatum for Chapped or D",
     "price": 12.97
    },
    {
-    "asin": "B011EVPAHG",
-    "rank": 28,
-    "title": "MYLICON Gas Relief Drops for Infants and Babies, Dye Free Formula, 1 Fl Oz. | Gentle simethicone drops relieve infant gas & d",
-    "price": 9.86
+    "asin": "B0BJ14XCDV",
+    "rank": 26,
+    "title": "Pampers ZZZ Overnight Diapers, Size 7 (26-50 lbs), 36 Count, Nighttime Protection Disposable Baby Diaper",
+    "price": 27.97
+   },
+   {
+    "asin": "B0CKV2ZL1Y",
+    "rank": 27,
+    "title": "The Honest Company Diapers, Club Box, All the Alpacas, Size 1, 78 Count | Baby Diapers, Size 1 (8-14 Lbs), 78 Ct. Hypoallerge",
+    "price": 26.97
    },
    {
     "asin": "B00569GU18",
-    "rank": 29,
+    "rank": 28,
     "title": "Boudreaux’s Butt Paste Maximum Strength Diaper Rash Cream, 4 Oz | Diaper Cream for Baby, Ointment With Zinc Oxide, Fast Relie",
     "price": 7.0
    },
    {
-    "asin": "B0F457DSNG",
+    "asin": "B011EVPAHG",
+    "rank": 29,
+    "title": "MYLICON Gas Relief Drops for Infants and Babies, Dye Free Formula, 1 Fl Oz. | Gentle simethicone drops relieve infant gas & d",
+    "price": 9.86
+   },
+   {
+    "asin": "B0D9GFYJBV",
     "rank": 30,
-    "title": "Philips Avent Natural Response Nipples, Fast Flow, 4-Pack | Baby-Controlled Flow, No-Drip Design, Anti-Colic Valve, Wide Brea",
-    "price": 14.53
+    "title": "OLANLY Area Rugs for Living Room and Bedroom, Machine Washable, 4x5.9 ft | Soft Fluffy Shaggy Bedside Rug, Indoor Floor Carpe",
+    "price": 12.99
    }
   ],
-  "prev_at": "2026-12-31 03:59 UTC",
+  "prev_at": "2027-01-01 04:15 UTC",
   "prev": {
    "B07SRBR7HW": 1,
    "B07SCL613T": 2,
    "B08QRKY3NJ": 3,
-   "B086LKQDJG": 4,
-   "B01C3H4ZTY": 5,
+   "B01C3H4ZTY": 4,
+   "B086LKQDJG": 5,
    "B008KJEYLO": 6,
    "B0824XNJSW": 7,
    "B0DKYWMHDX": 8,
-   "B08PX2V7PG": 9,
-   "B0DLZMH2WF": 10,
+   "B0DLZMH2WF": 9,
+   "B08PX2V7PG": 10,
    "B00ZQXT4EY": 11,
-   "B08SNLW94K": 12,
+   "B078WBDSBF": 12,
    "B072QXWXS6": 13,
    "B015XBYDLM": 14,
    "B0DF1FDKR4": 15,
-   "B00U0NRI0W": 16,
-   "B0FXYGRQD4": 17,
+   "B0FXYGRQD4": 16,
+   "B00U0NRI0W": 17,
    "B0BTYQ7Q5Y": 18,
-   "B07SXBX1DM": 19,
-   "B08QS2KQ3F": 20,
-   "B07XCVX9B1": 21,
-   "B0CPPLFQKB": 22,
-   "B07H3QY56J": 23,
-   "B0DFR4MG96": 24,
-   "B0BJ14XCDV": 25,
+   "B08QS2KQ3F": 19,
+   "B07XCVX9B1": 20,
+   "B07SXBX1DM": 21,
+   "B07H3QY56J": 22,
+   "B0CPPLFQKB": 23,
+   "B0BJ14XCDV": 24,
+   "B0DFR4MG96": 25,
    "B0CKV2ZL1Y": 26,
-   "B0D9GFYJBV": 27,
-   "B0F457DSNG": 28,
-   "B011EVPAHG": 29,
-   "B0107QP1VE": 30
+   "B0107QP1VE": 27,
+   "B011EVPAHG": 28,
+   "B00569GU18": 29,
+   "B0F457DSNG": 30
   }
  },
  "lawn-garden": {
-  "ts": 1798776904.3648136,
-  "at": "2027-01-01 04:15 UTC",
+  "ts": 1798871646.9898965,
+  "at": "2027-01-02 06:34 UTC",
   "items": [
    {
     "asin": "B0C3FTCYZL",
@@ -1327,19 +1327,19 @@
     "asin": "B00E4GACB8",
     "rank": 2,
     "title": "TERRO Liquid Ant Killer Bait Stations, 12-Pack, Indoor Ant Traps, T300B | Borax Formula, Kills the Queen & the Entire Colony,",
-    "price": 10.84
-   },
-   {
-    "asin": "B07TFS2QCY",
-    "rank": 3,
-    "title": "Fecedy Hello 2027 Happy New Year Door Banner, Black Gold New Year Porch Sign, Firework Champagne New Year Eve Hanging Decorat",
-    "price": 3.99
+    "price": 10.91
    },
    {
     "asin": "B00LHE5OSQ",
-    "rank": 4,
+    "rank": 3,
     "title": "Wagner's 53002 Farmer's Delight Wild Bird Food with Cherry Flavor, 10-Pound Bag",
     "price": 12.48
+   },
+   {
+    "asin": "B0CKY689WQ",
+    "rank": 4,
+    "title": "Zevo Flying Insect Trap for Fruit Flies & Gnats, 1 Plug-In Base & 3 Refills | Catches Fruit Flies & Gnats Near Fruit Bowls &",
+    "price": 25.96
    },
    {
     "asin": "B0CSDF3YFB",
@@ -1348,46 +1348,46 @@
     "price": 17.99
    },
    {
-    "asin": "B0CKY689WQ",
-    "rank": 6,
-    "title": "Zevo Flying Insect Trap for Fruit Flies & Gnats, 1 Plug-In Base & 3 Refills | Catches Fruit Flies & Gnats Near Fruit Bowls &",
-    "price": 25.96
-   },
-   {
     "asin": "B07XXSYLL8",
-    "rank": 7,
+    "rank": 6,
     "title": "TempPro TempSwift 19H 1s Display Time Instant Read Meat Thermometer Digital | Auto-Rotating Backlit, Motion-Activated, Waterp",
     "price": 14.77
    },
    {
-    "asin": "B0CQ8RSTC9",
-    "rank": 8,
-    "title": "Victor Metal Pedal Mouse Traps, 12-Pack, Reusable Wooden Snap Traps | FSC Certified Wood, Indoor Mice Control Pest Eliminatio",
-    "price": 13.08
-   },
-   {
     "asin": "B0CG9N76FG",
-    "rank": 9,
+    "rank": 7,
     "title": "Pennington Classic in Shell Peanuts 5 pounds | Peanuts in Shell for Squirrels, Peanuts for Birds, 100% Whole; Use on Ground N",
     "price": 13.97
    },
    {
-    "asin": "B00CEFPWV6",
+    "asin": "B07TFS2QCY",
+    "rank": 8,
+    "title": "Fecedy Hello 2027 Happy New Year Door Banner, Black Gold New Year Porch Sign, Firework Champagne New Year Eve Hanging Decorat",
+    "price": 3.99
+   },
+   {
+    "asin": "B01H1R0K68",
+    "rank": 9,
+    "title": "TempPro TP50 Digital Hygrometer Indoor Thermometer Room Thermometer | Humidity Meter Humidity Gauge with Temperature Humidity",
+    "price": 10.99
+   },
+   {
+    "asin": "B0CQ8RSTC9",
     "rank": 10,
-    "title": "Catchmaster Rat & Mouse Glue Traps 10 Pack, Large Heavy Duty Sticky Traps | Extra Large Glue Trays For Rats, Mice, Snakes & S",
-    "price": 22.49
+    "title": "Victor Metal Pedal Mouse Traps, 12-Pack, Reusable Wooden Snap Traps | FSC Certified Wood, Indoor Mice Control Pest Eliminatio",
+    "price": 13.08
    },
    {
     "asin": "B00730QW70",
     "rank": 11,
     "title": "advion 383920 4 Tubes and 4 Plungers Cockroach German Roach Pest Control Inse, Brown",
-    "price": 31.09
+    "price": 31.85
    },
    {
-    "asin": "B01H1R0K68",
+    "asin": "B00CEFPWV6",
     "rank": 12,
-    "title": "TempPro TP50 Digital Hygrometer Indoor Thermometer Room Thermometer | Humidity Meter Humidity Gauge with Temperature Humidity",
-    "price": 10.49
+    "title": "Catchmaster Rat & Mouse Glue Traps 10 Pack, Large Heavy Duty Sticky Traps | Extra Large Glue Trays For Rats, Mice, Snakes & S",
+    "price": 22.49
    },
    {
     "asin": "B0BV2Y8HMW",
@@ -1432,28 +1432,28 @@
     "price": 9.29
    },
    {
-    "asin": "B0BLG8NL23",
+    "asin": "B0F7J1M22D",
     "rank": 20,
+    "title": "Muddy Mat® | Super Water Absorbent Door Mat Indoor, Microfiber Quick Dry Chenille Entryway Rug, Slip Resistant Front Door Mat",
+    "price": 24.58
+   },
+   {
+    "asin": "B0BLG8NL23",
+    "rank": 21,
     "title": "LULUCATCH Mouse & Insect Traps 12 Pack, Heavier Sticky Traps with Non-Toxic Glue for Small Mice & Insects. Sticky Mouse Traps",
     "price": 9.99
    },
    {
     "asin": "B0CQSKPZ3S",
-    "rank": 21,
+    "rank": 22,
     "title": "6 Pack Mouse Traps Indoor for Home,Mice Traps for House,Reusable Mouse Trap that Work,Small Mice Catchers for Home Indoor, Qu",
     "price": 9.99
-   },
-   {
-    "asin": "B0F7J1M22D",
-    "rank": 22,
-    "title": "Muddy Mat® | Super Water Absorbent Door Mat Indoor, Microfiber Quick Dry Chenille Entryway Rug, Slip Resistant Front Door Mat",
-    "price": 24.58
    },
    {
     "asin": "B0H81WQBHR",
     "rank": 23,
     "title": "BugMD Vamoose! Pro Mouse and Rat Repellent Pouches, Mineral Pumice | No Corn or Grain Fill, Nothing for Mice to Eat - Rodent",
-    "price": 29.99
+    "price": 29.45
    },
    {
     "asin": "B07Y36FWTT",
@@ -1462,10 +1462,10 @@
     "price": 12.99
    },
    {
-    "asin": "B07MY7XVB1",
+    "asin": "B01D51VBFS",
     "rank": 25,
-    "title": "HOPELF 6\" Natural Bamboo Skewers for BBQ，Appetiser，Fruit，Cocktail，Kabob，Chocolate Fountain，Grilling，Barbecue，Kitchen，Crafting",
-    "price": 4.98
+    "title": "Flexzilla Garden Lead-in Hose 5/8 in. x 5 ft., Lightweight All-Weather Water Hose, Durable and Flexible, Leak-Free Connection",
+    "price": 12.94
    },
    {
     "asin": "B01MRHXM0I",
@@ -1477,64 +1477,64 @@
     "asin": "B000E28UQU",
     "rank": 27,
     "title": "CHAPIN 20004 1-Gallon Pump Sprayer for Lawn, Ultra Shot, Garden & Weeds | See Fluid Levels at a Glance; the Funnel top Makes",
-    "price": 19.63
-   },
-   {
-    "asin": "B01D51VBFS",
-    "rank": 28,
-    "title": "Flexzilla Garden Lead-in Hose 5/8 in. x 5 ft., Lightweight All-Weather Water Hose, Durable and Flexible, Leak-Free Connection",
-    "price": 12.94
+    "price": 26.99
    },
    {
     "asin": "B08GYFDWHF",
-    "rank": 29,
+    "rank": 28,
     "title": "Miracle-Gro Houseplant Potting Mix, 4 qt. | Fertilized, Perlite Soil for Indoor Gardening, Designed to Be Less Prone to Gnats",
-    "price": 10.91
+    "price": 11.5
    },
    {
     "asin": "B0001AUF8G",
-    "rank": 30,
+    "rank": 29,
     "title": "Summit Chemical CO 117-6 30OZ",
-    "price": 14.97
+    "price": 16.75
+   },
+   {
+    "asin": "B0C36WZBWC",
+    "rank": 30,
+    "title": "Aokrean Grow Lights for Indoor Plants,Full Spectrum Plant Light with Base | 48 LEDs Halo Grow Lamp for Small Plants, Base/Soi",
+    "price": 25.99
    }
   ],
-  "prev_at": "2026-12-31 03:59 UTC",
+  "prev_at": "2027-01-01 04:15 UTC",
   "prev": {
-   "B07TFS2QCY": 1,
-   "B0C3FTCYZL": 2,
-   "B00E4GACB8": 3,
+   "B0C3FTCYZL": 1,
+   "B00E4GACB8": 2,
+   "B07TFS2QCY": 3,
    "B00LHE5OSQ": 4,
    "B0CSDF3YFB": 5,
-   "B0CQ8RSTC9": 6,
-   "B00CEFPWV6": 7,
-   "B07XXSYLL8": 8,
+   "B0CKY689WQ": 6,
+   "B07XXSYLL8": 7,
+   "B0CQ8RSTC9": 8,
    "B0CG9N76FG": 9,
-   "B00730QW70": 10,
-   "B0CKY689WQ": 11,
-   "B0BRTJB518": 12,
-   "B01H1R0K68": 13,
-   "B0BV2Y8HMW": 14,
+   "B00CEFPWV6": 10,
+   "B00730QW70": 11,
+   "B01H1R0K68": 12,
+   "B0BV2Y8HMW": 13,
+   "B0BRTJB518": 14,
    "B07QYCJ1VV": 15,
-   "B007E83LUM": 16,
-   "B07JMDYDVJ": 17,
-   "B0CQSKPZ3S": 18,
-   "B0G21YBN37": 19,
-   "B0CQ8RSTDW": 20,
-   "B0F7J1M22D": 21,
-   "B0H81WQBHR": 22,
-   "B07Y36FWTT": 23,
-   "B07MY7XVB1": 24,
-   "B0BLG8NL23": 25,
-   "B08GYFDWHF": 26,
-   "B01D51VBFS": 27,
-   "B01MRHXM0I": 28,
-   "B000E28UQU": 29,
-   "B0DNGB724S": 30
+   "B07JMDYDVJ": 16,
+   "B007E83LUM": 17,
+   "B0G21YBN37": 18,
+   "B0CQ8RSTDW": 19,
+   "B0BLG8NL23": 20,
+   "B0CQSKPZ3S": 21,
+   "B0F7J1M22D": 22,
+   "B0H81WQBHR": 23,
+   "B07Y36FWTT": 24,
+   "B07MY7XVB1": 25,
+   "B01MRHXM0I": 26,
+   "B000E28UQU": 27,
+   "B01D51VBFS": 28,
+   "B08GYFDWHF": 29,
+   "B0001AUF8G": 30
   }
  },
  "hpc": {
-  "ts": 1798776904.3648136,
-  "at": "2027-01-01 04:15 UTC",
+  "ts": 1798871646.9898965,
+  "at": "2027-01-02 06:34 UTC",
   "items": [
    {
     "asin": "B00NTCH52W",
@@ -1561,16 +1561,16 @@
     "price": 6.97
    },
    {
-    "asin": "B09M5XF6JV",
-    "rank": 5,
-    "title": "Kleenex Ultra Soft Facial Tissues, 4 Cube Boxes, 60 Tissues per Box | 3-Ply, Silky Soft Tissues, Hypoallergenic, Helps Preven",
-    "price": 5.88
-   },
-   {
     "asin": "B0FN4NH4K8",
-    "rank": 6,
+    "rank": 5,
     "title": "Angel Soft Toilet Paper, 2-Ply, 18 Rolls | Long-lasting bath tissue with softness and strength, septic safe; household essent",
     "price": 13.44
+   },
+   {
+    "asin": "B09M5XF6JV",
+    "rank": 6,
+    "title": "Kleenex Ultra Soft Facial Tissues, 4 Cube Boxes, 60 Tissues per Box | 3-Ply, Silky Soft Tissues, Hypoallergenic, Helps Preven",
+    "price": 5.88
    },
    {
     "asin": "B0C2CY22B8",
@@ -1603,40 +1603,40 @@
     "price": 20.58
    },
    {
-    "asin": "B095CN96JS",
-    "rank": 12,
-    "title": "Amazon Basics 2-Ply Soft Toilet Paper, 30 Rolls (5 Packs of 6), 350 Sheets per Roll, Septic Safe, Equivalent to 185 Regular R",
-    "price": 25.21
-   },
-   {
     "asin": "B0798DVT68",
-    "rank": 13,
+    "rank": 12,
     "title": "Charmin Ultra Soft Cushiony Touch Toilet Paper, 24 Family Mega = 123 Regular Rolls, White",
     "price": 35.49
    },
    {
-    "asin": "B0748J34WZ",
+    "asin": "B095CN96JS",
+    "rank": 13,
+    "title": "Amazon Basics 2-Ply Soft Toilet Paper, 30 Rolls (5 Packs of 6), 350 Sheets per Roll, Septic Safe, Equivalent to 185 Regular R",
+    "price": 25.21
+   },
+   {
+    "asin": "B07ND3WR64",
     "rank": 14,
+    "title": "Cottonelle Fresh Feel Flushable Wet Wipes, Adult Wet Wipes, 8 Flip-Top Packs, 42 Wipes Per Pack (336 Total Wipes)",
+    "price": 15.79
+   },
+   {
+    "asin": "B0748J34WZ",
+    "rank": 15,
     "title": "Dixie Paper Plates 8.5 Inch, Medium Disposable Plates, 90 Count | Durable paper plates, microwave-safe, soak-proof, cut-resis",
     "price": 5.89
    },
    {
     "asin": "B0BB3JGBH5",
-    "rank": 15,
+    "rank": 16,
     "title": "Quilted Northern Ultra Plush Toilet Paper, 6 Mega Rolls = 24 Regular Rolls | 3-ply toilet paper for softness; high-absorbency",
     "price": 7.26
    },
    {
-    "asin": "B07ND3WR64",
-    "rank": 16,
-    "title": "Cottonelle Fresh Feel Flushable Wet Wipes, Adult Wet Wipes, 8 Flip-Top Packs, 42 Wipes Per Pack (336 Total Wipes)",
-    "price": 15.79
-   },
-   {
-    "asin": "B0BSRFKKZJ",
+    "asin": "B00B6A6XOK",
     "rank": 17,
-    "title": "Boka Toothpaste - Nano Hydroxyapatite Toothpaste, Fluoride Free Toothpaste | Appropriate for Sensitive Teeth - Adult Oral Car",
-    "price": 11.62
+    "title": "BAND-AID Brand Flexible Fabric Adhesive Bandages, Assorted Sizes, 100 Count | Comfortable Protection, Sterile Wound Care for",
+    "price": 8.97
    },
    {
     "asin": "B0FFPF97RV",
@@ -1645,10 +1645,10 @@
     "price": 14.97
    },
    {
-    "asin": "B09BWFX1L6",
+    "asin": "B0BSRFKKZJ",
     "rank": 19,
-    "title": "Amazon Basics 2-Ply Flex-Sheets Paper Towels, 12 Basics Rolls = 40 Regular Rolls, Everyday Value with 150 Sheets per Roll, Pa",
-    "price": 22.86
+    "title": "Boka Toothpaste - Nano Hydroxyapatite Toothpaste, Fluoride Free Toothpaste | Appropriate for Sensitive Teeth - Adult Oral Car",
+    "price": 11.62
    },
    {
     "asin": "B01BZ0LXL8",
@@ -1657,67 +1657,67 @@
     "price": 15.52
    },
    {
-    "asin": "B0CM4NXMV2",
-    "rank": 21,
-    "title": "Cottonelle Ultra Clean Toilet Paper, 24 Family Mega Rolls=132 Regular Rolls",
-    "price": 27.59
-   },
-   {
     "asin": "B00GL2HMES",
-    "rank": 22,
+    "rank": 21,
     "title": "Nutricost Micronized Creatine Monohydrate Powder - 500g (100 Servings) - Pure Unflavored - 5g Per Serving - GMO-Free, Gluten",
     "price": 16.13
    },
    {
-    "asin": "B07P5K7DQP",
+    "asin": "B0CM4NXMV2",
+    "rank": 22,
+    "title": "Cottonelle Ultra Clean Toilet Paper, 24 Family Mega Rolls=132 Regular Rolls",
+    "price": 27.59
+   },
+   {
+    "asin": "B09BWFX1L6",
     "rank": 23,
+    "title": "Amazon Basics 2-Ply Flex-Sheets Paper Towels, 12 Basics Rolls = 40 Regular Rolls, Everyday Value with 150 Sheets per Roll, Pa",
+    "price": 22.86
+   },
+   {
+    "asin": "B07P5K7DQP",
+    "rank": 24,
     "title": "Pure Encapsulations Magnesium (Glycinate), 90 Capsules | Supplement to Support Stress Relief, Sleep, Heart Health, Nerves, Mu",
     "price": 27.0
    },
    {
+    "asin": "B01HI7WP0U",
+    "rank": 25,
+    "title": "Tylenol Extra Strength Rapid Release Gels, 500 mg Acetaminophen, 100 Ct | Pain Reliever & Fever Reducer for Adults, Gelcaps w",
+    "price": 11.89
+   },
+   {
     "asin": "B0BVXQQNBB",
-    "rank": 24,
+    "rank": 26,
     "title": "Miss Mouth's Messy Eater Stain Treater Spray, Baby Stain Remover, 16 fl oz | Effective Stain Remover: Clothing, Sheets, Baby",
     "price": 27.99
    },
    {
-    "asin": "B00B6A6XOK",
-    "rank": 25,
-    "title": "BAND-AID Brand Flexible Fabric Adhesive Bandages, Assorted Sizes, 100 Count | Comfortable Protection, Sterile Wound Care for",
-    "price": 8.97
+    "asin": "B07BVYZL88",
+    "rank": 27,
+    "title": "LUMIFY Eye Drops for Red Eyes, Redness Reliever for Brighter Looking Eyes, Works in 1 Minute & Lasts Up to 8 Hours, Eye Drops",
+    "price": 16.63
    },
    {
     "asin": "B0FTGJGPTM",
-    "rank": 26,
+    "rank": 28,
     "title": "LMNT Zero Sugar Electrolytes - Variety Pack Bundle | Drink Mix | 18-Count",
     "price": 26.99
    },
    {
     "asin": "B093WMWKBP",
-    "rank": 27,
+    "rank": 29,
     "title": "Amazon Basics Gallon Food Storage Bags, 120 Count, Packaging May Vary",
     "price": 6.5
    },
    {
-    "asin": "B07BVYZL88",
-    "rank": 28,
-    "title": "LUMIFY Eye Drops for Red Eyes, Redness Reliever for Brighter Looking Eyes, Works in 1 Minute & Lasts Up to 8 Hours, Eye Drops",
-    "price": 16.63
-   },
-   {
     "asin": "B0DFHMZ922",
-    "rank": 29,
+    "rank": 30,
     "title": "Brawny Tear-A-Square 3-Ply Paper Towels, 6 Double Rolls = 12 Regular Rolls | Strong, absorbent, and durable to tackle any tou",
     "price": 11.64
-   },
-   {
-    "asin": "B0BJMV9BXJ",
-    "rank": 30,
-    "title": "Tide PODS Laundry Detergent Pacs, 3-in-1 Stain Remover, Odor Fighter, Color Protector, 112 Count, HE Compatible, Spring Meado",
-    "price": 27.24
    }
   ],
-  "prev_at": "2026-12-31 03:59 UTC",
+  "prev_at": "2027-01-01 04:15 UTC",
   "prev": {
    "B00NTCH52W": 1,
    "B07BGLT25K": 2,
@@ -1727,28 +1727,28 @@
    "B0FN4NH4K8": 6,
    "B0C2CY22B8": 7,
    "B0FX5X647R": 8,
-   "B00LH3DMUO": 9,
-   "B0DF8RSVJK": 10,
-   "B0798DVT68": 11,
+   "B0DF8RSVJK": 9,
+   "B00LH3DMUO": 10,
+   "B010NE2XPC": 11,
    "B095CN96JS": 12,
-   "B010NE2XPC": 13,
-   "B0BSRFKKZJ": 14,
+   "B0798DVT68": 13,
+   "B0748J34WZ": 14,
    "B0BB3JGBH5": 15,
-   "B0748J34WZ": 16,
-   "B0FFPF97RV": 17,
-   "B07ND3WR64": 18,
+   "B07ND3WR64": 16,
+   "B0BSRFKKZJ": 17,
+   "B0FFPF97RV": 18,
    "B09BWFX1L6": 19,
    "B01BZ0LXL8": 20,
    "B0CM4NXMV2": 21,
    "B00GL2HMES": 22,
-   "B0BVXQQNBB": 23,
-   "B093X8QQ12": 24,
-   "B07P5K7DQP": 25,
-   "B093WMWKBP": 26,
-   "B0FTGJGPTM": 27,
-   "B0DFHMZ922": 28,
-   "B00B6A6XOK": 29,
-   "B07BVYZL88": 30
+   "B07P5K7DQP": 23,
+   "B0BVXQQNBB": 24,
+   "B00B6A6XOK": 25,
+   "B0FTGJGPTM": 26,
+   "B093WMWKBP": 27,
+   "B07BVYZL88": 28,
+   "B0DFHMZ922": 29,
+   "B0BJMV9BXJ": 30
   }
  }
 }

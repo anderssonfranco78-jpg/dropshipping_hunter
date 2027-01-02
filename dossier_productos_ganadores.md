@@ -1,8 +1,8 @@
 ---
 title: "Dossier Oficial de Productos Ganadores Validados"
 source: "dropshipping_hunter"
-date: "2027-01-01"
-generated_at: "2027-01-01T22:10:14.599646+00:00"
+date: "2027-01-02"
+generated_at: "2027-01-02T06:34:26.675076+00:00"
 evaluation_engine_version: "1.0.0"
 audit_standard: "Antigravity 7 Golden Rules"
 scoring_threshold_approval: 80
@@ -11,7 +11,7 @@ summary:
   total_candidates_analyzed: 9
   winners_approved: 3
   avg_markup_factor: 3.99
-  avg_net_margin_percentage: 67.2
+  avg_net_margin_percentage: 67.7
 products:
   - id: "steamfur-pro"
     name: "SteamFur Pro™ — Ultrasonic Steam Grooming Brush for Dogs & Cats"
@@ -30,9 +30,9 @@ products:
 # DOSSIER OFICIAL: PRODUCTOS GANADORES VALIDADOS (2026)
 
 > **Estándar de Evaluación**: Filtro de Acero de las 7 Reglas de Oro de Antigravity  
-> **Fecha de Generación**: 2027-01-01 | **Entorno**: 100% Programático & Headless  
+> **Fecha de Generación**: 2027-01-02 | **Entorno**: 100% Programático & Headless  
 > **Candidatos Analizados**: 9 | **Ganadores Aprobados**: 3  
-> **Markup Promedio**: 3.99x | **Margen Neto Promedio**: 67.2%
+> **Markup Promedio**: 3.99x | **Margen Neto Promedio**: 67.7%
 
 ---
 
@@ -62,10 +62,10 @@ Cada ficha técnica incluye su desglose financiero completo, proveedores mayoris
 | **Landed Cost** (Costo Puesto) | $5.41 USD | CoGS + Flete internacional | ✅ Calculado |
 | **Precio de Venta Sugerido** (SRP) | $32.99 USD | Sweet spot de impulso ($29 – $69 USD) | ✅ Cumple R5 |
 | **Markup Multiplier** | **6.10x** | Mínimo requerido: $\ge 3.0\text{x}$ | ✅ SUPERADO |
-| **Comisión Pasarela** (Wompi El Salvador 3%) | $1.15 USD | Deducción automática por transacción | ✅ Incluido |
+| **Comisión Pasarela** (Wompi El Salvador 3%) | $0.99 USD | Deducción automática por transacción | ✅ Incluido |
 | **Buffer de Reserva** (1.0%) | $0.33 USD | Fondo para imprevistos / chargebacks | ✅ Incluido |
-| **Beneficio Neto Limpio por Unidad** | **$26.10 USD** | Ganancia neta líquida operativa | ✅ Auditado |
-| **Margen Neto** (%) | **79.1%** | Mínimo requerido: $\ge 65.0\%$ | ✅ EXCELENTE |
+| **Beneficio Neto Limpio por Unidad** | **$26.26 USD** | Ganancia neta líquida operativa | ✅ Auditado |
+| **Margen Neto** (%) | **79.6%** | Mínimo requerido: $\ge 65.0\%$ | ✅ EXCELENTE |
 
 #### Enlaces a Proveedores y Logística
 
@@ -183,10 +183,10 @@ A continuación se detallan los 4 guiones técnicos segundo a segundo bajo la pa
 | **Landed Cost** (Costo Puesto) | $16.84 USD | CoGS + Flete internacional | ✅ Calculado |
 | **Precio de Venta Sugerido** (SRP) | $44.99 USD | Sweet spot de impulso ($29 – $69 USD) | ✅ Cumple R5 |
 | **Markup Multiplier** | **2.67x** | Mínimo requerido: $\ge 3.0\text{x}$ | ⚠️ AJUSTADO |
-| **Comisión Pasarela** (Wompi El Salvador 3%) | $1.57 USD | Deducción automática por transacción | ✅ Incluido |
+| **Comisión Pasarela** (Wompi El Salvador 3%) | $1.35 USD | Deducción automática por transacción | ✅ Incluido |
 | **Buffer de Reserva** (1.0%) | $0.45 USD | Fondo para imprevistos / chargebacks | ✅ Incluido |
-| **Beneficio Neto Limpio por Unidad** | **$26.13 USD** | Ganancia neta líquida operativa | ✅ Auditado |
-| **Margen Neto** (%) | **58.1%** | Mínimo requerido: $\ge 65.0\%$ | ⚠️ MARGINAL |
+| **Beneficio Neto Limpio por Unidad** | **$26.35 USD** | Ganancia neta líquida operativa | ✅ Auditado |
+| **Margen Neto** (%) | **58.6%** | Mínimo requerido: $\ge 65.0\%$ | ⚠️ MARGINAL |
 
 #### Enlaces a Proveedores y Logística
 
@@ -304,10 +304,10 @@ A continuación se detallan los 4 guiones técnicos segundo a segundo bajo la pa
 | **Landed Cost** (Costo Puesto) | $12.47 USD | CoGS + Flete internacional | ✅ Calculado |
 | **Precio de Venta Sugerido** (SRP) | $39.99 USD | Sweet spot de impulso ($29 – $69 USD) | ✅ Cumple R5 |
 | **Markup Multiplier** | **3.21x** | Mínimo requerido: $\ge 3.0\text{x}$ | ✅ SUPERADO |
-| **Comisión Pasarela** (Wompi El Salvador 3%) | $1.40 USD | Deducción automática por transacción | ✅ Incluido |
+| **Comisión Pasarela** (Wompi El Salvador 3%) | $1.20 USD | Deducción automática por transacción | ✅ Incluido |
 | **Buffer de Reserva** (1.0%) | $0.40 USD | Fondo para imprevistos / chargebacks | ✅ Incluido |
-| **Beneficio Neto Limpio por Unidad** | **$25.72 USD** | Ganancia neta líquida operativa | ✅ Auditado |
-| **Margen Neto** (%) | **64.3%** | Mínimo requerido: $\ge 65.0\%$ | ⚠️ MARGINAL |
+| **Beneficio Neto Limpio por Unidad** | **$25.92 USD** | Ganancia neta líquida operativa | ✅ Auditado |
+| **Margen Neto** (%) | **64.8%** | Mínimo requerido: $\ge 65.0\%$ | ⚠️ MARGINAL |
 
 #### Enlaces a Proveedores y Logística
 

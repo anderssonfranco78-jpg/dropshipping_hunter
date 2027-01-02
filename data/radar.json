@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01 22:10:08 UTC",
+ "updated_at": "2027-01-02 06:34:06 UTC",
  "ideas": {
   "cat-water-fountain": {
    "youtube": {
@@ -364,56 +364,56 @@
   "lick-mat": {
    "youtube": {
     "keyword": "dog lick mat",
-    "shorts_found": 33,
-    "median_views_top10": 27878,
-    "max_views": 1321812,
+    "shorts_found": 30,
+    "median_views_top10": 11112,
+    "max_views": 1322823,
     "over_100k": 2,
     "over_1m": 1,
     "recent_90d": 27,
     "recent_over_10k": 2,
-    "likes_per_100_views": 3.3,
+    "likes_per_100_views": 3.26,
     "top": [
      {
       "title": "Cat Lickmat Enrichment #catasmr #catenrichment",
-      "views": 1321812,
+      "views": 1322823,
       "url": "https://www.youtube.com/shorts/gjOMcoYGlkc",
-      "age_days": 700,
-      "likes": 48296
+      "age_days": 702,
+      "likes": 48310
      },
      {
       "title": "*ASMR* PUPPY LICK MAT! #asmr #restock #dog #petproducts #amazonstorefront",
-      "views": 448897,
+      "views": 449265,
       "url": "https://www.youtube.com/shorts/MYuszDwVx7A",
-      "age_days": 862,
-      "likes": 11353
-     },
-     {
-      "title": "Healthy lick mats for rescue dogs 🥛🥩🦮🥹 #shorts #dog",
-      "views": 72793,
-      "url": "https://www.youtube.com/shorts/0ObRdWf1Rzo",
-      "age_days": 154,
-      "likes": 3118
+      "age_days": 864,
+      "likes": 11356
      },
      {
       "title": "Dog Licking Mat keeps your dog calm and busy #Shorts",
-      "views": 37286,
+      "views": 37288,
       "url": "https://www.youtube.com/shorts/NYxIgP9dzV0",
-      "age_days": 22,
+      "age_days": 24,
       "likes": 127
      },
      {
-      "title": "Bath time, but he didn't even notice 😂 #frenchbulldog #shorts",
-      "views": 36167,
-      "url": "https://www.youtube.com/shorts/YKBjotX5Mvo",
+      "title": "Why Dogs Need Licking Mats? #shorts",
+      "views": 31660,
+      "url": "https://www.youtube.com/shorts/ZknbbtJD4aY",
       "age_days": 1,
-      "likes": 186
+      "likes": 247
+     },
+     {
+      "title": "Perfect lick mat for any dog! #shorts #dachshund #lickmat #enrichment #dogenrichment #dogs",
+      "views": 19591,
+      "url": "https://www.youtube.com/shorts/MBO-h6SpZtM",
+      "age_days": 1250,
+      "likes": 913
      }
     ],
     "status": "LIVE",
     "via": "pagina+api",
     "comparable": true,
-    "_measured_ts": 1798689563.1217432,
-    "_measured_at": "2026-12-31 03:59 UTC"
+    "_measured_ts": 1798871596.6564176,
+    "_measured_at": "2027-01-02 06:33 UTC"
    },
    "youtube_status": "LIVE",
    "trends": {
@@ -452,22 +452,22 @@
    ],
    "trends_status": "LIVE",
    "market": {
-    "score": 67,
-    "video_score": 66,
+    "score": 63,
+    "video_score": 56,
     "trend_score": 65,
     "buy_score": 75,
     "crowding": "baja",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 28K vistas (el mayor, 1.3M)",
+     "Shorts: los 10 más vistos tienen una mediana de 11K vistas (el mayor, 1.3M)",
      "Competencia baja: casi nadie pasa el millón de vistas todavía",
      "Últimos 90 días: 27 Shorts nuevos, 2 ya pasan las 10K vistas",
      "Google (EE. UU.): estable -0% en las últimas 4 semanas vs las 12 anteriores",
      "Amazon (EE. UU.): los 10 que más venden suman al menos 26K compras al mes · precio típico $9.99"
     ]
    },
-   "measured_at": "2026-12-31 03:59:31 UTC",
-   "trends_at": "2026-12-31 03:59:25 UTC",
+   "measured_at": "2027-01-02 06:33:20 UTC",
+   "trends_at": "2026-12-31 03:59 UTC",
    "rising": [
     {
      "query": "stainless steel lick mat",
@@ -479,15 +479,15 @@
     }
    ],
    "rising_at": "2026-12-31 03:59:27 UTC",
-   "youtube_at": "2026-12-31 03:59 UTC",
+   "youtube_at": "2027-01-02 06:33 UTC",
    "demand": {
     "amazon": {
      "keyword": "dog lick mat",
      "listings": 48,
-     "matched": 42,
+     "matched": 44,
      "low_sample": false,
      "units_month_top10": 26000,
-     "sellers_1k": 14,
+     "sellers_1k": 12,
      "median_price": 9.99,
      "top": [
       {
@@ -499,22 +499,22 @@
       },
       {
        "asin": "B0DK6VVQJ3",
-       "title": "2 Pack Lick Mat for Dogs, Cats & Puppies with Suction CupsLick Mat for Dogs",
-       "units": 6000,
+       "title": "Stainless Steel Lick Mat for Dogs & Cats - Dishwasher Safe, Suction Cups | Chew-Proof Metal Licking Pad & Slow Feeder for Peanut Butter, Wet",
+       "units": 5000,
        "price": 6.19,
        "url": "https://www.amazon.com/dp/B0DK6VVQJ3"
       },
       {
        "asin": "B0CD1XDR76",
        "title": "LUKITO 3PCS Lick Mat for Dogs and Cats, Licking Mat with Suction Cups for Anxiety Relief, Cat Peanut Butter Lick Pad for Boredom Reducer, Do",
-       "units": 2000,
+       "units": 3000,
        "price": 8.99,
        "url": "https://www.amazon.com/dp/B0CD1XDR76"
       }
      ],
      "status": "LIVE",
-     "_measured_ts": 1798689571.14271,
-     "_measured_at": "2026-12-31 03:59 UTC"
+     "_measured_ts": 1798871599.8925812,
+     "_measured_at": "2027-01-02 06:33 UTC"
     },
     "shopping": {
      "keyword": "dog lick mat",
@@ -530,118 +530,118 @@
       "small dog lick mat"
      ],
      "status": "LIVE",
-     "_measured_ts": 1798689571.6809683,
-     "_measured_at": "2026-12-31 03:59 UTC"
+     "_measured_ts": 1798871600.4634688,
+     "_measured_at": "2027-01-02 06:33 UTC"
     }
    }
   },
   "laser-cat-toy": {
    "youtube": {
     "keyword": "automatic laser cat toy",
-    "shorts_found": 30,
-    "median_views_top10": 48828,
-    "max_views": 30576822,
-    "over_100k": 4,
-    "over_1m": 1,
-    "recent_90d": 25,
-    "recent_over_10k": 7,
-    "likes_per_100_views": 0.37,
+    "shorts_found": 29,
+    "median_views_top10": 586544,
+    "max_views": 31292504,
+    "over_100k": 7,
+    "over_1m": 4,
+    "recent_90d": 28,
+    "recent_over_10k": 10,
+    "likes_per_100_views": 0.36,
     "top": [
      {
       "title": "The best cat toy | interactive cat laser toy 😹🐭",
-      "views": 30576822,
+      "views": 31292504,
       "url": "https://www.youtube.com/shorts/HDtMFiuLKmY",
-      "age_days": 37,
-      "likes": 109170
-     },
-     {
-      "title": "Comment \"ADD\" for the ultimate indoor cat laser toy! #Shorts #Cats #Pets #Gadgets",
-      "views": 914672,
-      "url": "https://www.youtube.com/shorts/j4p9Icsn18Y",
-      "age_days": 36,
-      "likes": 4404
+      "age_days": 38,
+      "likes": 110567
      },
      {
       "title": "The best cat toy | interactive cat laser toy 😹🐭",
-      "views": 255056,
-      "url": "https://www.youtube.com/shorts/JYYnj8VQJLQ",
+      "views": 11586240,
+      "url": "https://www.youtube.com/shorts/0_EF_HP5HTU",
       "age_days": 37,
-      "likes": 1206
+      "likes": 32722
      },
      {
-      "title": "Cat Laser Mouse Projector Toy 🐭🔴 Cats Go Crazy for This! #shorts",
-      "views": 100829,
-      "url": "https://www.youtube.com/shorts/dXi8Oi6uL-U",
-      "age_days": 33,
-      "likes": 837
+      "title": "Link in bio 😹🐭 interactive cat toy, cat projector, cat laser toy, indoor cat toys, toys for bor",
+      "views": 1323623,
+      "url": "https://www.youtube.com/shorts/1MWkdsCOq2U",
+      "age_days": 18,
+      "likes": 4961
      },
      {
-      "title": "YVE LIFE 4th Gen Motion Activated Laser Cat Toy, USB Rechargeable Christmas Gift",
-      "views": 69834,
-      "url": "https://www.youtube.com/shorts/gSBVWRxFpxk",
-      "age_days": 23,
-      "likes": 505
+      "title": "Comment \"CAT\" for more info 🐱👇#cattoy #catmom #indoorcat #catorange #usa",
+      "views": 1025765,
+      "url": "https://www.youtube.com/shorts/3daYakI01CI",
+      "age_days": 43,
+      "likes": 13386
+     },
+     {
+      "title": "Comment \"ADD\" for the ultimate indoor cat laser toy! #Shorts #Cats #Pets #Gadgets",
+      "views": 916178,
+      "url": "https://www.youtube.com/shorts/j4p9Icsn18Y",
+      "age_days": 38,
+      "likes": 4411
      }
     ],
     "status": "LIVE",
     "via": "pagina+api",
     "comparable": true,
-    "_measured_ts": 1798724082.9022408,
-    "_measured_at": "2026-12-31 13:34 UTC"
+    "_measured_ts": 1798871633.0525122,
+    "_measured_at": "2027-01-02 06:33 UTC"
    },
    "youtube_status": "LIVE",
    "trends": {
-    "momentum_pct": 53.8,
+    "momentum_pct": 59.2,
     "low_volume": false,
     "peak_ratio": 0.56,
-    "mean_recent": 56.2
+    "mean_recent": 56.5
    },
    "trends_series": [
     40,
     37,
     33,
-    35,
     34,
-    32,
-    32,
-    31,
-    34,
-    32,
-    31,
-    29,
     33,
+    32,
+    32,
+    31,
     33,
     31,
+    31,
+    28,
     32,
-    32,
-    32,
-    34,
-    40,
-    51,
-    61,
-    57,
+    31,
+    30,
+    31,
+    31,
+    31,
+    33,
+    39,
+    50,
+    59,
     56,
-    57,
-    55
+    55,
+    59,
+    56
    ],
    "trends_status": "LIVE",
    "market": {
-    "score": 83,
-    "video_score": 72,
+    "score": 81,
+    "video_score": 99,
     "trend_score": 100,
     "buy_score": 81,
-    "crowding": "baja",
+    "crowding": "alta",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 49K vistas (el mayor, 30.6M)",
-     "Competencia baja: casi nadie pasa el millón de vistas todavía",
-     "Últimos 90 días: 25 Shorts nuevos, 7 ya pasan las 10K vistas",
-     "Google (EE. UU.): sube +54% en las últimas 4 semanas vs las 12 anteriores",
-     "Amazon (EE. UU.): los 10 que más venden suman al menos 42K compras al mes · precio típico $27.99"
+     "Shorts: los 10 más vistos tienen una mediana de 587K vistas (el mayor, 31.3M)",
+     "Competencia alta: 4 Shorts pasan el millón de vistas",
+     "Últimos 90 días: 28 Shorts nuevos, 10 ya pasan las 10K vistas",
+     "Google (EE. UU.): sube +59% en las últimas 4 semanas vs las 12 anteriores",
+     "Amazon (EE. UU.): los 10 que más venden suman al menos 43K compras al mes · precio típico $25.99"
     ]
    },
-   "measured_at": "2026-12-31 13:34:46 UTC",
-   "trends_at": "2026-12-29 22:54 UTC",
+   "measured_at": "2027-01-02 06:33:58 UTC",
+   "trends_at": "2027-01-02 06:33:55 UTC",
    "rising": [
     {
      "query": "wingmate cat toy",
@@ -669,16 +669,16 @@
     }
    ],
    "rising_at": "2026-12-29 22:54:57 UTC",
-   "youtube_at": "2026-12-31 13:34 UTC",
+   "youtube_at": "2027-01-02 06:33 UTC",
    "demand": {
     "amazon": {
      "keyword": "automatic laser cat toy",
      "listings": 48,
      "matched": 24,
      "low_sample": false,
-     "units_month_top10": 42500,
-     "sellers_1k": 5,
-     "median_price": 27.99,
+     "units_month_top10": 42600,
+     "sellers_1k": 6,
+     "median_price": 25.99,
      "top": [
       {
        "asin": "B0C7GMX4FT",
@@ -698,13 +698,13 @@
        "asin": "B0C7GKY7GN",
        "title": "YVE LIFE Interactive Cat Toys Laser for Indoor Cats,Automatic Kitten Toys",
        "units": 3000,
-       "price": 25.0,
+       "price": 22.99,
        "url": "https://www.amazon.com/dp/B0C7GKY7GN"
       }
      ],
      "status": "LIVE",
-     "_measured_ts": 1798724085.4981484,
-     "_measured_at": "2026-12-31 13:34 UTC"
+     "_measured_ts": 1798871637.882064,
+     "_measured_at": "2027-01-02 06:33 UTC"
     },
     "shopping": {
      "keyword": "automatic laser cat toy",
@@ -715,146 +715,146 @@
       "auto laser cat toy"
      ],
      "status": "LIVE",
-     "_measured_ts": 1798724086.0341692,
-     "_measured_at": "2026-12-31 13:34 UTC"
+     "_measured_ts": 1798871638.412909,
+     "_measured_at": "2027-01-02 06:33 UTC"
     }
    }
   },
   "pet-hair-roller": {
    "youtube": {
     "keyword": "pet hair remover roller",
-    "shorts_found": 31,
-    "median_views_top10": 229635,
-    "max_views": 389923203,
-    "over_100k": 7,
-    "over_1m": 1,
-    "recent_90d": 24,
-    "recent_over_10k": 1,
-    "likes_per_100_views": 1.17,
+    "shorts_found": 28,
+    "median_views_top10": 122652,
+    "max_views": 753413,
+    "over_100k": 5,
+    "over_1m": 0,
+    "recent_90d": 22,
+    "recent_over_10k": 0,
+    "likes_per_100_views": 1.4,
     "top": [
      {
-      "title": "This is the best and fastest way to remove pet hair! I use this everywhere #cleaning #petbrush #cat",
-      "views": 389923203,
-      "url": "https://www.youtube.com/shorts/sdNKcmKzcko",
-      "age_days": 540,
-      "likes": 4539990
-     },
-     {
       "title": "Pet Hair Remover for Clothes🐈shasha hair dress la iruntha ithulathan remove pannuven #cat #shorts",
-      "views": 753342,
+      "views": 753413,
       "url": "https://www.youtube.com/shorts/6Yvbksv0fa8",
-      "age_days": 444,
+      "age_days": 446,
       "likes": 9847
      },
      {
       "title": "ShaSha unnalathan itha vangiruken!Pet hair remover lint roller for clothes furniture sofa #shorts",
-      "views": 369122,
+      "views": 369315,
       "url": "https://www.youtube.com/shorts/fXNOkCJU4uI",
-      "age_days": 135,
-      "likes": 5193
+      "age_days": 137,
+      "likes": 5192
      },
      {
       "title": "IKEA Lint Roller #ikea #cleanreview",
-      "views": 348197,
+      "views": 350309,
       "url": "https://www.youtube.com/shorts/LvVW2dKQ1XQ",
-      "age_days": 876,
-      "likes": 2509
+      "age_days": 878,
+      "likes": 2516
      },
      {
       "title": "The holy grail laundry hack for removing pet hair from indigopetco #laundry #pethairremoval",
-      "views": 265999,
+      "views": 266663,
       "url": "https://www.youtube.com/shorts/51Clw6n2Cd0",
-      "age_days": 1337,
-      "likes": 2708
+      "age_days": 1339,
+      "likes": 2713
+     },
+     {
+      "title": "Testing the world’s most popular fur removing product! #bestpetsupplies #amazonfinds",
+      "views": 193728,
+      "url": "https://www.youtube.com/shorts/7nCh3gGMlcg",
+      "age_days": 1326,
+      "likes": 7389
      }
     ],
     "status": "LIVE",
     "via": "pagina+api",
     "comparable": true,
-    "_measured_ts": 1798689575.441959,
-    "_measured_at": "2026-12-31 03:59 UTC"
+    "_measured_ts": 1798871603.6648629,
+    "_measured_at": "2027-01-02 06:33 UTC"
    },
    "youtube_status": "LIVE",
    "trends": {
-    "momentum_pct": 5.0,
+    "momentum_pct": 1.9,
     "low_volume": false,
     "peak_ratio": 0.14,
-    "mean_recent": 14.0
+    "mean_recent": 13.8
    },
    "trends_series": [
     25,
     21,
     15,
     16,
-    14,
     12,
+    13,
     15,
     14,
     11,
-    17,
-    14,
-    12,
-    15,
-    13,
-    13,
-    14,
-    13,
-    13,
-    11,
-    13,
-    15,
-    14,
     16,
+    14,
+    13,
+    15,
+    13,
+    13,
+    14,
+    13,
+    13,
+    13,
+    13,
+    13,
+    15,
+    15,
     11,
     15,
     14
    ],
    "trends_status": "LIVE",
    "market": {
-    "score": 82,
-    "video_score": 89,
+    "score": 79,
+    "video_score": 82,
     "trend_score": 65,
     "buy_score": 92,
     "crowding": "baja",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 230K vistas (el mayor, 389.9M)",
+     "Shorts: los 10 más vistos tienen una mediana de 123K vistas (el mayor, 753K)",
      "Competencia baja: casi nadie pasa el millón de vistas todavía",
-     "Últimos 90 días: 24 Shorts nuevos, 1 ya pasan las 10K vistas",
-     "Google (EE. UU.): estable +5% en las últimas 4 semanas vs las 12 anteriores",
-     "Amazon (EE. UU.): los 10 que más venden suman al menos 119K compras al mes · precio típico $16.99"
+     "Últimos 90 días: 22 Shorts nuevos, 0 ya pasan las 10K vistas",
+     "Google (EE. UU.): estable +2% en las últimas 4 semanas vs las 12 anteriores",
+     "Amazon (EE. UU.): los 10 que más venden suman al menos 119K compras al mes · precio típico $15.99"
     ]
    },
-   "measured_at": "2026-12-31 03:59:39 UTC",
-   "trends_at": "2026-12-29 14:05 UTC",
+   "measured_at": "2027-01-02 06:33:31 UTC",
+   "trends_at": "2027-01-02 06:33:26 UTC",
    "rising": [
+    {
+     "query": "pure path pet hair remover reviews",
+     "growth": "Breakout"
+    },
     {
      "query": "odoban pet oxy stain remover",
      "growth": "Breakout"
     },
     {
-     "query": "nair body cream hair remover",
-     "growth": "Breakout"
-    },
-    {
-     "query": "ace2ace pet hair remover roller",
-     "growth": "Breakout"
-    },
-    {
      "query": "pure path pet hair remover",
-     "growth": "+450%"
+     "growth": "+1,450%"
     },
     {
-     "query": "chomchom pet hair remover",
-     "growth": "+200%"
+     "query": "chomchom roller pet hair remover",
+     "growth": "+250%"
+    },
+    {
+     "query": "furzapper pet hair remover",
+     "growth": "+180%"
     },
     {
      "query": "uproot pet hair remover",
-     "growth": "+200%"
+     "growth": "+170%"
     }
    ],
-   "rising_at": "2026-12-29 14:05:29 UTC",
-   "youtube_at": "2026-12-31 03:59 UTC",
+   "rising_at": "2027-01-02 06:33:27 UTC",
+   "youtube_at": "2027-01-02 06:33 UTC",
    "demand": {
     "amazon": {
      "keyword": "pet hair remover roller",
@@ -862,8 +862,8 @@
      "matched": 25,
      "low_sample": false,
      "units_month_top10": 119000,
-     "sellers_1k": 17,
-     "median_price": 16.99,
+     "sellers_1k": 16,
+     "median_price": 15.99,
      "top": [
       {
        "asin": "B07R5S96P2",
@@ -873,23 +873,23 @@
        "url": "https://www.amazon.com/dp/B07R5S96P2"
       },
       {
+       "asin": "B09YN468KG",
+       "title": "BLACK+DECKER Pet Hair Remover, Roller, Remove Dog Hair and Cat Hair Easily (HMSCT0001)",
+       "units": 10000,
+       "price": 15.88,
+       "url": "https://www.amazon.com/dp/B09YN468KG"
+      },
+      {
        "asin": "B00BAGTNAQ",
        "title": "ChomChom Roller Pet Hair Remover – Original Size Reusable Lint Roller for Cat & Dog Hair on Furniture, Couch, Carpet, Car, Rugs & Bedding – ",
        "units": 10000,
        "price": 24.99,
        "url": "https://www.amazon.com/dp/B00BAGTNAQ"
-      },
-      {
-       "asin": "B0C2FMZMHP",
-       "title": "ChomChom Roller Pet Hair Remover – Original Size Reusable Lint Roller for Cat & Dog Hair on Furniture, Couch, Carpet, Car, Rugs & Bedding – ",
-       "units": 10000,
-       "price": 24.99,
-       "url": "https://www.amazon.com/dp/B0C2FMZMHP"
       }
      ],
      "status": "LIVE",
-     "_measured_ts": 1798689579.3945732,
-     "_measured_at": "2026-12-31 03:59 UTC"
+     "_measured_ts": 1798871610.5041873,
+     "_measured_at": "2027-01-02 06:33 UTC"
     },
     "shopping": {
      "keyword": "pet hair remover roller",
@@ -902,118 +902,118 @@
       "lint roller pet hair remover"
      ],
      "status": "LIVE",
-     "_measured_ts": 1798689579.9322717,
-     "_measured_at": "2026-12-31 03:59 UTC"
+     "_measured_ts": 1798871611.0540302,
+     "_measured_at": "2027-01-02 06:33 UTC"
     }
    }
   },
   "spin-scrubber": {
    "youtube": {
     "keyword": "electric spin scrubber",
-    "shorts_found": 33,
-    "median_views_top10": 16993,
-    "max_views": 2200564,
-    "over_100k": 3,
+    "shorts_found": 41,
+    "median_views_top10": 315834,
+    "max_views": 2201336,
+    "over_100k": 6,
     "over_1m": 2,
-    "recent_90d": 26,
-    "recent_over_10k": 0,
-    "likes_per_100_views": 0.57,
+    "recent_90d": 34,
+    "recent_over_10k": 4,
+    "likes_per_100_views": 0.62,
     "top": [
      {
       "title": "Multi-Functional 5-in-1 Electric Spin Scrubber | Magic Power Cleaning Tool for Home 🧼✨",
-      "views": 2200564,
+      "views": 2201336,
       "url": "https://www.youtube.com/shorts/1gudMQbGsv0",
-      "age_days": 522,
-      "likes": 7605
+      "age_days": 523,
+      "likes": 7608
      },
      {
       "title": "New RYOBI USB Power Scrubber 🫧",
-      "views": 2142355,
+      "views": 2143501,
       "url": "https://www.youtube.com/shorts/es5ssAzZbnY",
-      "age_days": 1286,
+      "age_days": 1288,
       "likes": 15848
      },
      {
+      "title": "Home Cleaning Hacks | Easy Home Cleaning Tools | Agaro Spin Scrubber 🥳 #homefinds #finds #flipkart",
+      "views": 960833,
+      "url": "https://www.youtube.com/shorts/_tBx4F-4DBg",
+      "age_days": 613,
+      "likes": 5961
+     },
+     {
       "title": "Electric Spin Scrubber AMAZON FINDS",
-      "views": 425824,
+      "views": 426736,
       "url": "https://www.youtube.com/shorts/1wNm9y-8-7A",
-      "age_days": 1450,
-      "likes": 3446
+      "age_days": 1452,
+      "likes": 3450
      },
      {
-      "title": "Introducing the Power Spin Scrubber #shorts #youtubeshorts",
-      "views": 21854,
-      "url": "https://www.youtube.com/shorts/qvs_leEF_dg",
-      "age_days": 944,
-      "likes": 110
-     },
-     {
-      "title": "Best Power Spin Brush! 🤩 #shorts",
-      "views": 18612,
-      "url": "https://www.youtube.com/shorts/JgLj2YoZO30",
-      "age_days": 838,
-      "likes": 438
+      "title": "Minivlog #620 | No matter how much I have, it's never enough 🫣 | #shorts #agaro #agarolifestyle #...",
+      "views": 417696,
+      "url": "https://www.youtube.com/shorts/XW4IbaCi6kg",
+      "age_days": 85,
+      "likes": 6539
      }
     ],
     "status": "LIVE",
     "via": "pagina+api",
     "comparable": true,
-    "_measured_ts": 1798724066.778136,
-    "_measured_at": "2026-12-31 13:34 UTC"
+    "_measured_ts": 1798871613.7766156,
+    "_measured_at": "2027-01-02 06:33 UTC"
    },
    "youtube_status": "LIVE",
    "trends": {
-    "momentum_pct": 2.9,
+    "momentum_pct": -2.9,
     "low_volume": false,
-    "peak_ratio": 0.24,
-    "mean_recent": 23.8
+    "peak_ratio": 0.22,
+    "mean_recent": 22.2
    },
    "trends_series": [
-    41,
-    42,
-    29,
-    28,
-    33,
-    28,
-    31,
-    33,
-    28,
+    40,
+    40,
     30,
-    25,
-    18,
+    28,
+    32,
+    29,
+    30,
+    33,
+    30,
+    29,
+    23,
+    17,
     27,
-    22,
+    21,
     24,
-    26,
-    22,
-    19,
-    23,
-    22,
-    26,
-    23,
-    22,
+    24,
+    24,
     20,
-    25,
+    23,
+    22,
+    26,
+    24,
+    23,
+    17,
+    21,
     28
    ],
    "trends_status": "LIVE",
    "market": {
-    "score": 62,
-    "video_score": 61,
+    "score": 77,
+    "video_score": 92,
     "trend_score": 65,
-    "buy_score": 84,
+    "buy_score": 86,
     "crowding": "media",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 17K vistas (el mayor, 2.2M)",
+     "Shorts: los 10 más vistos tienen una mediana de 316K vistas (el mayor, 2.2M)",
      "Competencia media: 2 Shorts pasan el millón de vistas",
-     "Últimos 90 días: 26 Shorts nuevos, 0 ya pasan las 10K vistas",
-     "Google (EE. UU.): estable +3% en las últimas 4 semanas vs las 12 anteriores",
-     "Amazon (EE. UU.): los 10 que más venden suman al menos 58K compras al mes · precio típico $35.99"
+     "Últimos 90 días: 34 Shorts nuevos, 4 ya pasan las 10K vistas",
+     "Google (EE. UU.): estable -3% en las últimas 4 semanas vs las 12 anteriores",
+     "Amazon (EE. UU.): los 10 que más venden suman al menos 68K compras al mes · precio típico $35.99"
     ]
    },
-   "measured_at": "2026-12-31 13:34:31 UTC",
-   "trends_at": "2026-12-29 14:05 UTC",
+   "measured_at": "2027-01-02 06:33:41 UTC",
+   "trends_at": "2027-01-02 06:33:35 UTC",
    "rising": [
     {
      "query": "hoto grip cordless spin scrubber",
@@ -1021,41 +1021,41 @@
     },
     {
      "query": "hoto flexi cordless spin scrubber",
-     "growth": "+800%"
+     "growth": "+600%"
     },
     {
      "query": "hoto electric spin scrubber",
      "growth": "+100%"
     },
     {
-     "query": "hoto wand cordless spin scrubber",
-     "growth": "+90%"
+     "query": "electric cordless spin scrubber",
+     "growth": "+80%"
     },
     {
-     "query": "electric cordless spin scrubber",
-     "growth": "+90%"
+     "query": "hoto wand cordless spin scrubber",
+     "growth": "+70%"
     },
     {
      "query": "casabella power spin scrubber",
      "growth": "+60%"
     }
    ],
-   "rising_at": "2026-12-26 03:32:20 UTC",
-   "youtube_at": "2026-12-31 13:34 UTC",
+   "rising_at": "2027-01-02 06:33:37 UTC",
+   "youtube_at": "2027-01-02 06:33 UTC",
    "demand": {
     "amazon": {
      "keyword": "electric spin scrubber",
      "listings": 48,
      "matched": 45,
      "low_sample": false,
-     "units_month_top10": 58000,
-     "sellers_1k": 19,
+     "units_month_top10": 68000,
+     "sellers_1k": 16,
      "median_price": 35.99,
      "top": [
       {
        "asin": "B0C1NJDTTX",
        "title": "Electric Spin Scrubber, Cordless Cleaning Brush for Bathroom,Home",
-       "units": 20000,
+       "units": 30000,
        "price": 35.99,
        "url": "https://www.amazon.com/dp/B0C1NJDTTX"
       },
@@ -1075,8 +1075,8 @@
       }
      ],
      "status": "LIVE",
-     "_measured_ts": 1798724070.5522194,
-     "_measured_at": "2026-12-31 13:34 UTC"
+     "_measured_ts": 1798871621.2614012,
+     "_measured_at": "2027-01-02 06:33 UTC"
     },
     "shopping": {
      "keyword": "electric spin scrubber",
@@ -1092,8 +1092,8 @@
       "electric spin scrubber brush"
      ],
      "status": "LIVE",
-     "_measured_ts": 1798724071.1637797,
-     "_measured_at": "2026-12-31 13:34 UTC"
+     "_measured_ts": 1798871621.785987,
+     "_measured_at": "2027-01-02 06:33 UTC"
     }
    }
   },
@@ -1846,110 +1846,110 @@
   "oil-sprayer": {
    "youtube": {
     "keyword": "oil sprayer for cooking",
-    "shorts_found": 33,
-    "median_views_top10": 407638,
-    "max_views": 13598484,
-    "over_100k": 12,
+    "shorts_found": 34,
+    "median_views_top10": 554706,
+    "max_views": 13600398,
+    "over_100k": 15,
     "over_1m": 4,
-    "recent_90d": 18,
-    "recent_over_10k": 7,
-    "likes_per_100_views": 1.08,
+    "recent_90d": 16,
+    "recent_over_10k": 12,
+    "likes_per_100_views": 1.23,
     "top": [
      {
       "title": "\"Say Goodbye to Messy Bottles, This Oil Dispensers That Streamline Your Cooking Process\"",
-      "views": 13598484,
+      "views": 13600398,
       "url": "https://www.youtube.com/shorts/6ZWK26oY0ho",
-      "age_days": 776,
-      "likes": 187198
+      "age_days": 778,
+      "likes": 187209
      },
      {
       "title": "2-in-1 Oil Sprayer….#kitchen #reelitfeelit #reelkrofeeelkro #reelkrofeel #explore #viral #home",
-      "views": 2079137,
+      "views": 2084836,
       "url": "https://www.youtube.com/shorts/3-uzfOhrffg",
-      "age_days": 26,
-      "likes": 11091
+      "age_days": 27,
+      "likes": 11126
      },
      {
       "title": "olive oil spray & dispenser online shopping finds 🛍️🛒 #oildispenser #oliveoil #utilityproducts",
-      "views": 1765562,
+      "views": 1765958,
       "url": "https://www.youtube.com/shorts/UgXlrSlRKNY",
-      "age_days": 560,
+      "age_days": 561,
       "likes": 7669
      },
      {
       "title": "2-in-1 Oil Sprayer से तेल डालना हुआ आसान | Kitchen Gadget",
-      "views": 1678172,
+      "views": 1693080,
       "url": "https://www.youtube.com/shorts/mszxstuCoAI",
-      "age_days": 90,
-      "likes": 8312
+      "age_days": 91,
+      "likes": 8364
      },
      {
-      "title": "Oil spray bottle for cooking review|Glass oil dispenser bottle",
-      "views": 419264,
-      "url": "https://www.youtube.com/shorts/XvX2uNsDo_E",
-      "age_days": 569,
-      "likes": 1666
+      "title": "Oil Spray for Cooking - WoW",
+      "views": 688261,
+      "url": "https://www.youtube.com/shorts/Cnna0NjGFmM",
+      "age_days": 1516,
+      "likes": 31707
      }
     ],
     "status": "LIVE",
     "via": "pagina+api",
     "comparable": true,
-    "_measured_ts": 1798724090.1975925,
-    "_measured_at": "2026-12-31 13:34 UTC"
+    "_measured_ts": 1798871642.1185138,
+    "_measured_at": "2027-01-02 06:34 UTC"
    },
    "youtube_status": "LIVE",
    "trends_status": "LIVE",
    "market": {
-    "score": 61,
-    "video_score": 95,
+    "score": 64,
+    "video_score": 99,
     "trend_score": 40,
-    "buy_score": 90,
+    "buy_score": 92,
     "crowding": "alta",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 408K vistas (el mayor, 13.6M)",
+     "Shorts: los 10 más vistos tienen una mediana de 555K vistas (el mayor, 13.6M)",
      "Competencia alta: 4 Shorts pasan el millón de vistas",
-     "Últimos 90 días: 18 Shorts nuevos, 7 ya pasan las 10K vistas",
-     "Google (EE. UU.): baja -14% en las últimas 4 semanas vs las 12 anteriores",
-     "Amazon (EE. UU.): los 10 que más venden suman al menos 102K compras al mes · precio típico $13.93"
+     "Últimos 90 días: 16 Shorts nuevos, 12 ya pasan las 10K vistas",
+     "Google (EE. UU.): baja -10% en las últimas 4 semanas vs las 12 anteriores",
+     "Amazon (EE. UU.): los 10 que más venden suman al menos 115K compras al mes · precio típico $13.68"
     ]
    },
-   "measured_at": "2026-12-31 13:34:54 UTC",
+   "measured_at": "2027-01-02 06:34:06 UTC",
    "trends": {
-    "momentum_pct": -14.3,
+    "momentum_pct": -10.4,
     "low_volume": false,
-    "peak_ratio": 0.1,
-    "mean_recent": 10.5
+    "peak_ratio": 0.11,
+    "mean_recent": 10.8
    },
    "trends_series": [
     26,
-    17,
-    17,
+    16,
+    16,
     15,
     15,
     14,
-    14,
-    14,
+    15,
+    12,
     15,
     13,
     13,
+    12,
     13,
+    11,
     13,
+    11,
+    13,
+    11,
     11,
     14,
-    11,
-    13,
+    12,
+    10,
+    10,
     12,
     11,
-    13,
-    12,
-    11,
-    9,
-    11,
-    12,
     10
    ],
-   "trends_at": "2026-12-29 22:55 UTC",
+   "trends_at": "2027-01-02 06:34:03 UTC",
    "rising": [
     {
      "query": "bug sprayer",
@@ -1961,17 +1961,24 @@
     }
    ],
    "rising_at": "2026-12-29 22:55:09 UTC",
-   "youtube_at": "2026-12-31 13:34 UTC",
+   "youtube_at": "2027-01-02 06:34 UTC",
    "demand": {
     "amazon": {
      "keyword": "oil sprayer for cooking",
      "listings": 48,
-     "matched": 44,
+     "matched": 42,
      "low_sample": false,
-     "units_month_top10": 102000,
-     "sellers_1k": 21,
-     "median_price": 13.93,
+     "units_month_top10": 115000,
+     "sellers_1k": 19,
+     "median_price": 13.68,
      "top": [
+      {
+       "asin": "B0CP4XY9QC",
+       "title": "YARRAMATE 16 oz 2-in-1 Glass Olive Oil Sprayer for Cooking, Black",
+       "units": 30000,
+       "price": 7.99,
+       "url": "https://www.amazon.com/dp/B0CP4XY9QC"
+      },
       {
        "asin": "B0CJF94M8J",
        "title": "TrendPlain 16oz Olive Oil Sprayer for Cooking, Silicone Pad, Black | Olive Oil Dispenser Bottle, Oil Dispenser For Kitchen Appliances, Home ",
@@ -1980,23 +1987,16 @@
        "url": "https://www.amazon.com/dp/B0CJF94M8J"
       },
       {
-       "asin": "B0CP4XY9QC",
-       "title": "YARRAMATE 16 oz 2-in-1 Glass Olive Oil Sprayer for Cooking, Black",
-       "units": 20000,
-       "price": 9.99,
-       "url": "https://www.amazon.com/dp/B0CP4XY9QC"
-      },
-      {
-       "asin": "B0BLHJSPHW",
-       "title": "FLAIROSOL OLIVIA. The Original Advanced Oil Sprayer for Cooking, Salads, BBQs and More, Continuous Spray with Portion Control, Trusted by Ch",
-       "units": 9000,
-       "price": 18.69,
-       "url": "https://www.amazon.com/dp/B0BLHJSPHW"
+       "asin": "B0FQL2ZFVF",
+       "title": "FineDine 16 oz Glass Olive Oil Sprayer for Cooking, Oil Dispenser, Black",
+       "units": 10000,
+       "price": 7.99,
+       "url": "https://www.amazon.com/dp/B0FQL2ZFVF"
       }
      ],
      "status": "LIVE",
-     "_measured_ts": 1798724093.5624316,
-     "_measured_at": "2026-12-31 13:34 UTC"
+     "_measured_ts": 1798871646.4509938,
+     "_measured_at": "2027-01-02 06:34 UTC"
     },
     "shopping": {
      "keyword": "oil sprayer for cooking",
@@ -2012,8 +2012,8 @@
       "avocado oil spray for cooking"
      ],
      "status": "LIVE",
-     "_measured_ts": 1798724094.1021671,
-     "_measured_at": "2026-12-31 13:34 UTC"
+     "_measured_ts": 1798871646.9847827,
+     "_measured_at": "2027-01-02 06:34 UTC"
     }
    }
   },
@@ -2770,110 +2770,110 @@
   "posture-corrector": {
    "youtube": {
     "keyword": "posture corrector",
-    "shorts_found": 41,
-    "median_views_top10": 5424028,
-    "max_views": 90069184,
-    "over_100k": 24,
-    "over_1m": 14,
-    "recent_90d": 13,
-    "recent_over_10k": 3,
-    "likes_per_100_views": 2.82,
+    "shorts_found": 30,
+    "median_views_top10": 1204882,
+    "max_views": 90071661,
+    "over_100k": 11,
+    "over_1m": 6,
+    "recent_90d": 17,
+    "recent_over_10k": 4,
+    "likes_per_100_views": 2.9,
     "top": [
      {
       "title": "Posture corrector",
-      "views": 90069184,
+      "views": 90071661,
       "url": "https://www.youtube.com/shorts/U4__0IRP31s",
-      "age_days": 1099,
-      "likes": 3733829
+      "age_days": 1101,
+      "likes": 3733805
      },
      {
       "title": "Cross Back Adjustable Supportive Bra Posture Corrector ( # 2565  ) 1️⃣",
-      "views": 74371118,
+      "views": 74375407,
       "url": "https://www.youtube.com/shorts/XLZooRAuxIQ",
-      "age_days": 489,
-      "likes": 299933
+      "age_days": 491,
+      "likes": 299942
      },
      {
       "title": "Posture Hack #shorts",
-      "views": 36230292,
+      "views": 36230690,
       "url": "https://www.youtube.com/shorts/1rVdbHYz3C0",
-      "age_days": 1527,
-      "likes": 2028129
-     },
-     {
-      "title": "Scoliosis Back Brace 💪🦴 #shorts",
-      "views": 7305802,
-      "url": "https://www.youtube.com/shorts/hsYOi_SZAWc",
-      "age_days": 429,
-      "likes": 98969
+      "age_days": 1529,
+      "likes": 2028091
      },
      {
       "title": "Posture correcting chair from Amazon | amazon finds | shorts #amazonfinds #shorts",
-      "views": 7074332,
+      "views": 7075613,
       "url": "https://www.youtube.com/shorts/DgkfwCUCyz0",
-      "age_days": 724,
-      "likes": 48391
+      "age_days": 726,
+      "likes": 48392
+     },
+     {
+      "title": "Get good Posture corrector belt at reasonable price🙌🏻 #posturebelt #posturecorrection",
+      "views": 1407009,
+      "url": "https://www.youtube.com/shorts/1NrYwKuvUZQ",
+      "age_days": 463,
+      "likes": 3769
      }
     ],
     "status": "LIVE",
     "via": "pagina+api",
     "comparable": true,
-    "_measured_ts": 1798724075.3572974,
-    "_measured_at": "2026-12-31 13:34 UTC"
+    "_measured_ts": 1798871624.79446,
+    "_measured_at": "2027-01-02 06:33 UTC"
    },
    "youtube_status": "LIVE",
    "trends_status": "LIVE",
    "market": {
-    "score": 69,
+    "score": 70,
     "video_score": 100,
     "trend_score": 65,
-    "buy_score": 77,
+    "buy_score": 80,
     "crowding": "alta",
     "partial": false,
     "reasons": [
-     "Shorts: los 10 más vistos tienen una mediana de 5.4M vistas (el mayor, 90.1M)",
-     "Competencia alta: 14 Shorts pasan el millón de vistas",
-     "Últimos 90 días: 13 Shorts nuevos, 3 ya pasan las 10K vistas",
-     "Google (EE. UU.): estable +1% en las últimas 4 semanas vs las 12 anteriores",
-     "Amazon (EE. UU.): los 10 que más venden suman al menos 31K compras al mes · precio típico $26.98"
+     "Shorts: los 10 más vistos tienen una mediana de 1.2M vistas (el mayor, 90.1M)",
+     "Competencia alta: 6 Shorts pasan el millón de vistas",
+     "Últimos 90 días: 17 Shorts nuevos, 4 ya pasan las 10K vistas",
+     "Google (EE. UU.): estable +0% en las últimas 4 semanas vs las 12 anteriores",
+     "Amazon (EE. UU.): los 10 que más venden suman al menos 40K compras al mes · precio típico $26.98"
     ]
    },
-   "measured_at": "2026-12-31 13:34:38 UTC",
+   "measured_at": "2027-01-02 06:33:49 UTC",
    "trends": {
-    "momentum_pct": 0.8,
+    "momentum_pct": 0.4,
     "low_volume": false,
     "peak_ratio": 0.2,
-    "mean_recent": 20.0
+    "mean_recent": 19.8
    },
    "trends_series": [
     33,
-    32,
-    23,
+    31,
     25,
     24,
     23,
-    24,
+    23,
     23,
     24,
+    23,
     22,
     20,
     20,
     17,
-    18,
-    19,
-    25,
-    22,
     17,
     19,
+    24,
+    22,
+    16,
+    19,
     18,
     22,
-    21,
+    22,
     22,
     20,
     19,
-    19
+    18
    ],
-   "trends_at": "2026-12-29 14:05 UTC",
+   "trends_at": "2027-01-02 06:33:46 UTC",
    "rising": [
     {
      "query": "vortalex posture corrector",
@@ -2901,21 +2901,21 @@
     }
    ],
    "rising_at": "2026-12-26 03:32:33 UTC",
-   "youtube_at": "2026-12-31 13:34 UTC",
+   "youtube_at": "2027-01-02 06:33 UTC",
    "demand": {
     "amazon": {
      "keyword": "posture corrector",
      "listings": 48,
-     "matched": 44,
+     "matched": 41,
      "low_sample": false,
-     "units_month_top10": 31000,
-     "sellers_1k": 10,
+     "units_month_top10": 39900,
+     "sellers_1k": 9,
      "median_price": 26.98,
      "top": [
       {
        "asin": "B07ZQPKTVV",
        "title": "ComfyBrace Posture Corrector for Men and Women, Back Brace Straightener",
-       "units": 10000,
+       "units": 20000,
        "price": 26.97,
        "url": "https://www.amazon.com/dp/B07ZQPKTVV"
       },
@@ -2935,8 +2935,8 @@
       }
      ],
      "status": "LIVE",
-     "_measured_ts": 1798724078.3196917,
-     "_measured_at": "2026-12-31 13:34 UTC"
+     "_measured_ts": 1798871629.3900578,
+     "_measured_at": "2027-01-02 06:33 UTC"
     },
     "shopping": {
      "keyword": "posture corrector",
@@ -2952,8 +2952,8 @@
       "posture corrector brace"
      ],
      "status": "LIVE",
-     "_measured_ts": 1798724078.8756406,
-     "_measured_at": "2026-12-31 13:34 UTC"
+     "_measured_ts": 1798871629.9158769,
+     "_measured_at": "2027-01-02 06:33 UTC"
     }
    }
   },
